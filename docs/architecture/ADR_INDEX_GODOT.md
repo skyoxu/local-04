@@ -19,6 +19,9 @@
 - ADR-0030: Core 线程模型（Single-Thread Core + 明确跨线程边界） — `docs/adr/ADR-0030-core-threading-model.md`
 - ADR-0031: Security Profile（host-safe 默认，strict 可选） — `docs/adr/ADR-0031-security-profile-host-safe-default.md`
 - ADR-0032: Review Evidence Gate — `docs/adr/ADR-0032-review-evidence-gate.md`
+- ADR-0033: Local 04 条目、生命周期、快照与只读查询契约 — `docs/adr/ADR-0033-local-kb-catalog-and-readonly-query-contract.md`
+- ADR-0034: Local 04 仓内布局与 `local-kb` 工具栈 — `docs/adr/ADR-0034-local-kb-repository-layout-and-tooling.md`
+- ADR-0035: GDScript 工程模板打包与 Windows 验证 — `docs/adr/ADR-0035-gdscript-template-packaging-and-windows-verification.md`
 
 ## 附录（Addenda）
 - ADR-0005 Addendum: Godot+C# 质量门禁补充 — `docs/adr/addenda/ADR-0005-godot-quality-gates-addendum.md`

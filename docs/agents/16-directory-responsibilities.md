@@ -38,6 +38,12 @@ Use this file when you already know **which directory** you are touching but nee
   - Must hold: evidence of signal wiring, resource loading, scene/runtime integration.
   - Stop-loss: do not move core business assertions here if xUnit can cover them faster.
 
+## Local 04 Knowledge Catalog
+- `kb/`
+  - Responsibility: Local 04 versioned catalog entries, GDScript engineering template, snapshots, fixtures, decision and verification records, and the stdlib-only `local-kb` reader plus maintenance entrypoint (ADR-0033, ADR-0034, ADR-0035).
+  - Must hold: `kb/.gdignore`; immutable `entries/<kind>/<id>/<version>/` (except explicit single-time missing-archive backfill in ADR-0033); lifecycle only from `decisions/`; reader writes no file by default; `kb/tool/` must not import `scripts/python/**`.
+  - Stop-loss: do not move Local 04 entries into `knowledge/` or add `local-kb` subcommands to `dev_cli.py`; content changes require a new entry version.
+
 ## Tasks, Recovery, And Automation
 - `.taskmaster/tasks/`
   - Responsibility: task triplet SSoT (`tasks.json`, `tasks_back.json`, `tasks_gameplay.json`).
