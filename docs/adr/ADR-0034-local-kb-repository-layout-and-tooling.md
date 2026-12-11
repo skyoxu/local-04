@@ -15,6 +15,7 @@ verification:
 impact-scope:
   - kb/
   - .gitignore
+  - .gitattributes
   - scripts/ci/tests/
   - scripts/python/local_hard_checks_support.py
   - scripts/sc/schemas/sc-local-hard-checks-summary.schema.json
@@ -67,12 +68,12 @@ supersedes: []
 
 - `local-kb` 读取器与维护入口统一使用 Python（最低 3.11），仅依赖标准库（`json`、`hashlib`、`zipfile`、`argparse`、`unittest`、`subprocess` 等）。
 - 新模块不超过 400 行、新函数不超过 80 行；`kb/tool/local_kb/` 按职责拆分为请求解析、快照加载、查询管线、精确重开、结果序列化、受限 Schema 校验与管理维护模块。
-- 存储与输出路径一律使用相对 kb 根的 POSIX 路径，禁止盘符与绝对路径；单个文件相对仓库根路径不超过 180 字符；同目录禁止仅大小写不同的文件名。
+- 存储与输出路径一律使用相对 kb 根的 POSIX 路径，禁止盘符与绝对路径；单个文件相对 kb 根路径不超过 120 字符（为目标仓安装前缀与 `.godot/imported/` 预留 Windows `MAX_PATH` 余量；建议目标仓 kb 根绝对路径不超过 80 字符）；同目录禁止仅大小写不同的文件名。
 
 ### 3) 入口、别名脚本与维护子命令分期（OQ-7）
 
-- **读取器**：`python kb/tool/local_kb.py <query|open> ...`，并附 Windows 薄壳 `kb/tool/local-kb.cmd`（先通过 `where py >nul 2>nul` 探测可用解释器再单次执行 `local_kb.py`，不得用 `||` 在业务退出码 `2`/`3`/`4` 时二次重跑）。
-- **CLI 别名脚本**：`kb/tool/open_recipe.py <id@version>` 等价于 `open --kind recipe <id@version>`；`kb/tool/lookup_debug.py <症状>` 等价于 `query --kind troubleshooting --text <症状>`。两者禁止调用方覆盖 `--kind`、要求非空目标参数或筛选条件，并透传 `--kb-root`、`--snapshot`、`--log` 等公共选项，输出同一结果契约与退出码。
+- **读取器**：`python kb/tool/local_kb.py <query|open> ...`，并附 Windows 薄壳 `kb/tool/local-kb.cmd`（以 CRLF 提交，`.gitattributes` 增 `*.cmd text eol=crlf`；依次探测 `py -3` 与 `python`，选中后只执行一次 `local_kb.py` 并 `exit /b %ERRORLEVEL%`，不得用 `||` 在业务退出码 `2`/`3`/`4` 时二次重跑；解释器均不可用时退出码 `5`。`local_kb.py` 在 Python 低于 3.11 时同样退出 `5`）。
+- **CLI 别名脚本**：`kb/tool/open_recipe.py <id@version>` 等价于 `open --kind recipe <id@version>`；`kb/tool/lookup_debug.py <症状>` 等价于 `query --kind troubleshooting --text <症状>`。两者禁止调用方覆盖 `--kind`（返回 `invalid_request`/`kind_override`）、要求非空目标参数（空即 `invalid_request`/`target_empty`）或筛选条件，并透传 `--kb-root`、`--snapshot`、`--log` 等公共选项，输出同一结果契约与退出码。
 - **根目录解析**：`--kb-root` > 环境变量 `LOCAL_KB_ROOT` > 脚本所属的 `kb/` 根目录（空字符串视作未设置）。若解析后的根目录不存在或有效快照缺失，按 `ADR-0033 §3` 返回 `no_catalog`（或指定 `--snapshot` 时返回 `snapshot_missing`）。
 - **只读与编码边界**：读取器默认零写入，仅向显式 `--log <path>` 写日志；读取器不得导入维护代码；`kb/tool/` 不得导入 `scripts/python/**`；`dev_cli.py` 不新增 `local-kb` 子命令。读取器启动时将 stdout、stderr 重设为 UTF-8。
 - **维护入口分期（`python kb/tool/local_kb_admin.py`）**：
