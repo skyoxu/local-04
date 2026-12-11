@@ -9,6 +9,10 @@ sources:
 companions:
   - _bmad-output/initiative-local-04/prd-local-04/prd-local-04.md
   - _bmad-output/initiative-local-04/upstream-load-bearing-details.md
+  - _bmad-output/initiative-local-04/arch-spine-local-04/arch-spine-local-04.md
+  - docs/adr/ADR-0033-local-kb-catalog-and-readonly-query-contract.md
+  - docs/adr/ADR-0034-local-kb-repository-layout-and-tooling.md
+  - docs/adr/ADR-0035-gdscript-template-packaging-and-windows-verification.md
 risk: high
 ---
 
@@ -84,11 +88,11 @@ risk: high
 ## Done when
 
 - `local-kb query/open` 对 PRD 结果状态封闭枚举的每个状态各有夹具测试通过，同一快照重复运行 100 次的规范化输出逐字节一致（OKR-3 Good；INV-2 至 INV-6、INV-13）。
-- 目录校验 CLI 统计的已入库条目数达到 OKR-2 Passable，且全部条目带固定出处与许可信息（INV-11），`published` 条目均有管理员决定记录（INV-7）。
+- 维护入口 `python kb/tool/local_kb_admin.py stats` 统计的已入库条目数达到 OKR-2 Passable，且全部条目带固定出处与许可信息（INV-11），`published` 条目均有管理员决定记录（INV-7）。
 - 模板 `local04.godot.windows-gdscript@0.1.1` 与 `ui.score_display@0.1.0` 在 Windows Godot 4.5.1 上导入与 headless 冒烟通过，计数 1、1、2，“释放触发”变异在按下步骤失败，日志入 `logs/`（OKR-4 Passable；INV-12）。
 - PRD Acceptance traceability 中全部“④完整”行有自动化测试或记录证据，受 OQ-5 阻塞子项单列状态（OKR-1 Passable）。
 - 从一个夹具游戏项目目录运行 `local-kb` 后该目录无文件变化，全部交付 GDScript 通过 INV-15 静态检查（INV-1、INV-1a、INV-15）。
-- 本仓既有硬检查 `run-local-hard-checks` 保持绿色。
+- `python -m unittest discover -s kb/tool/tests -t kb/tool` 经 `scripts/ci/tests/` 桥接在 CI 中通过，本仓既有硬检查 `run-local-hard-checks` 保持绿色（ADR-0034 §4）。
 
 ## Boundaries
 
@@ -100,9 +104,10 @@ risk: high
 - Non-goal: 删除或扩展本仓继承的 Chapter 3-7、Taskmaster、Serena、旧 prototype lane、OpenAI bootstrap；④指引不引用它们（上游 §1.1）。
 - Non-goal: 3D 条目、Capability 来源批量全量导入、带对照场景的完整镜头/物理资源配方（以后做，见 PRD Scope）。
 - Non-goal: newrouge K3 C# 控件入模块目录；旧包断开回调 Debug 卡（上游 §6）。
-- Touch point: Local 01 — 消费 `local-kb query/open` 与查询/重开契约，不依赖④签认 H1；owner: E01。
-- Touch point: Local 02 — 消费 `local-kb`、静态模板、H2 与配方一致性夹具；owner: E01、E02、E04、E05。
-- Touch point: 本仓 `scripts/python/_knowledge_locator_core.py`、`knowledge/contracts/**` — E01 复用内核，契约扩展、替代或并列由架构决定；owner: E01。
+- Touch point: Local 01 — 以子进程调用 `python kb/tool/local_kb.py query/open`（或 `kb/tool/local-kb.cmd`），读 stdout UTF-8 JSON（`local-kb.result.v1`）与退出码，不依赖④签认 H1；owner: E01。
+- Touch point: Local 02 — 同一 CLI 与结果契约，外加静态模板、H2 与配方一致性夹具（`kb/fixtures/**`，经 `--kb-root` 选用）；owner: E01、E02、E04、E05。
+- Touch point: 本仓 `scripts/python/_knowledge_locator_core.py` — E01 复用算法（复制词元规则并注明来源，不跨目录导入）；新契约族 `local-kb.*.v1` 放 `kb/contracts/`，不扩展 `knowledge-locator-result.v3` 与 `knowledge/`；owner: E01。
+- Touch point: 根 `export_presets.cfg` 与 `.gitignore`、`.gitattributes` — 只追加 `kb/` 隔离与换行规则（`exclude_filter` 增 `res://kb/**`、`!kb/**/*.uid`、`*.cmd text eol=crlf`）；owner: E01（`.gitattributes`）、E02（其余）。
 
 ## References
 
@@ -110,6 +115,10 @@ risk: high
 - prd — _bmad-output/initiative-local-04/prd-local-04/prd-local-04.md, section Capabilities Matrix / Epic map / Acceptance traceability / Upstream coverage check
 - companion — _bmad-output/initiative-local-04/upstream-load-bearing-details.md
 - sibling — local-01-design-prd-v0.1.md（跨仓契约与 H1 冲突）
+- architecture — _bmad-output/initiative-local-04/arch-spine-local-04/arch-spine-local-04.md, section Invariants and decisions（AD-1 至 AD-15）/ Contract index / Capability map
+- adr — docs/adr/ADR-0033-local-kb-catalog-and-readonly-query-contract.md（条目、生命周期、快照、结果契约）
+- adr — docs/adr/ADR-0034-local-kb-repository-layout-and-tooling.md（`kb/` 布局、工具栈、入口与分期）
+- adr — docs/adr/ADR-0035-gdscript-template-packaging-and-windows-verification.md（模板打包、INV-15 扫描、Windows 验证、导出模板）
 - adr — docs/architecture/ADR_INDEX_GODOT.md（ADR-0019、ADR-0020、ADR-0024、ADR-0031 可引用）
 
 ## Notes
@@ -125,9 +134,14 @@ risk: high
 - Assumption: OKR-1 至 OKR-4 分档、以 E01 为首个 epic、PRD 的十一条无人值守假设均未经用户审阅，按 PRD 原文继承。
 - Assumption: 首轮实测平台为本机 Windows + Godot 4.5.1 mono；上游 Linux 4.7.2 结论不作本仓证据（INV-12）。
 - Assumption: OpenGame、GameASG-Bench 作 E02 设计方法参考，SWE-Game 作模板可复用性检验样本，均不在首轮完成判据内。
-- Open question: OQ-2 承载位置——静态模板 ZIP、条目数据、夹具快照、CLI 在本 C# 模板仓中的目录布局；嵌套 `project.godot` 如何避免被根工程导入；④条目扩展、替代还是并列 `knowledge/contracts/`；目标游戏仓的快照分发方式。owner: Winston，E01/E02 开始前。
-- Open question: OQ-4 ADR 门槛——条目/版本/退役契约与只读 CLI 契约的新 ADR（E01 前），模板打包 ADR（E02 前）；发布是否建在 `dev_cli knowledge-publish` 生成链之上；locator-result v3 能否表达 `id_missing`/`unavailable`/`no_catalog`（RSK-6）。owner: Winston，E01 开始前。
-- Open question: OQ-5 导出模板——安装 4.5.1 mono 还是标准版导出模板，GDScript 模板是否改用非 mono 编辑器验证；安装需联网与用户许可。owner: Winston + 用户，E02 导出验证前。
-- Open question: OQ-7 `local-kb` 命名——独立入口还是 `dev_cli.py` 子命令；`open_recipe`、`lookup_debug` 别名落点。owner: Winston，E01。
+- Decision: 2026-12-11（无人值守，编排方指示）采纳 draft 状态的架构骨干与 Accepted 的 ADR-0033/0034/0035 为 companions；用户回来后可推翻。
+- Decision: 2026-12-11 OQ-2 关闭——④全部数据、快照、夹具、契约与 `local-kb` 代码放并列顶层 `kb/`，`kb/.gdignore` 隔离嵌套 Godot 工程；目标游戏仓复制 `kb/` 只读副本（ADR-0034 §1、§5；spine AD-1、AD-2）。
+- Decision: 2026-12-11 OQ-4 关闭——新契约族 `local-kb.*.v1` 放 `kb/contracts/`，不建在 `dev_cli knowledge-publish` 之上；locator-result v3 不能表达结果枚举（RSK-6）（ADR-0033；spine AD-6）。
+- Decision: 2026-12-11 OQ-5 关闭——导出用已装 4.5.1 mono 编辑器加 4.5.1 mono 导出模板，E02 导出前联网安装一次（`BypassSandbox`，编排方授权），验证记录如实标 mono；标准版验证延后至 OKR-4 Excellent（ADR-0035 §4）。
+- Decision: 2026-12-11 OQ-7 关闭——读取器为独立入口 `python kb/tool/local_kb.py` 加 `kb/tool/local-kb.cmd`，不挂 `dev_cli`；别名 `kb/tool/open_recipe.py`、`kb/tool/lookup_debug.py`；维护入口 `kb/tool/local_kb_admin.py`。上游样例 `python knowledge/open_recipe.py` 在本仓对应 `python kb/tool/open_recipe.py`（ADR-0034 §3）。
+- Decision: 2026-12-11 epic 范围按架构增补——E01：`local-kb.request.v1`、最小 `local-kb.verification.v1`（含 `run_mode` 封闭枚举）与最小 `local-kb.decision.v1` 形状、5 套夹具根（`contract-l01`、`empty`、`game-project` 由 E01 填充，`recipe-l02`、`h2-l02` 由 E04、E05 填充）、`scripts/ci/tests/` 桥接测试、`.gitattributes` 的 `*.cmd text eol=crlf`；E02：导出模板联网安装、mono 变体记录、`locally-installed` 验证记录、根 `export_presets.cfg` 排除 `res://kb/**`；E07：`decide`、`restore-archive`、`export-readonly`、完整 INV-15 `validate`（ADR-0034 §3、ADR-0035）。
+- Decision: 2026-12-11 跨仓说明给 Local 01/02——以子进程调用 `local-kb`，按字节读 stdout 并以 UTF-8 解码 JSON；退出码 0 = `hit`/`multiple`/`zero_hit`/`ok`，2 = `invalid_request`，3 = `no_catalog`/`snapshot_missing`，4 = `id_missing`/`version_missing`/`unavailable`，5 = 运行环境不可用（不属结果契约）；`kb/tool/local_kb/` 的 Python 接口不作跨仓契约（spine AD-6、AD-11、AD-15）。
+- Open question: `catalog_version` 命名由管理员（用户）确定，E07 前暂用 `2026.12.0`；不阻塞 E01（spine Open questions）。
+- Open question: Local 01 调用 `local-kb.cmd` 还是直接 `python kb/tool/local_kb.py`。owner: Local 01 维护方，两仓联调前（spine Open questions）。
 - Open question: OQ-6 Local 01 PRD 的 H1 主机制锁定条件需按本 initiative 修订。owner: Local 01 维护方，两仓联调前。
 - Open question: OQ-8 逐源许可核验——四个 Capability 数据源、A2Z、Godot Demo 素材（字体、图像）、工具 README 摘录是否允许再分发。owner: E03、E04、E06，对应条目登记前。

@@ -66,7 +66,7 @@ source: local-04-knowledge-prd-v0.1.md
 | 原 HUD 参考截图为分数 8 的官方画面（`screenshots/dodge.png`，修订 `14fcc0e`），仅作源参考 | §3.2 拆分实例 |
 | 仅改接线顺序也须发布新配方版本 | §3.3 表第 1 行 |
 | 配方参与组件职责：Godot Timer 发时间事件，宿主持有分数，ScoreDisplay 只呈现输入值；宿主控制停表、清零与子树释放 | §3.3 表 |
-| 上游样例中 `knowledge/recipes.json` 按完整配方引用定位正文、模块卡与验证入口；`python knowledge/open_recipe.py <id@version>` 为上游样例命令形状 | §3.3、§4 第 7 行 |
+| 上游样例中 `knowledge/recipes.json` 按完整配方引用定位正文、模块卡与验证入口；`python knowledge/open_recipe.py <id@version>` 为上游样例命令形状，本仓对应 `python kb/tool/open_recipe.py <id@version>`（ADR-0034 §3） | §3.3、§4 第 7 行 |
 | F3 采用组合配方时计时器触发一次，宿主从 0 加到 1 | §4 第 10 行 |
 
 ## E05 机制骨架、轻预设与类型指南
@@ -102,7 +102,7 @@ source: local-04-knowledge-prd-v0.1.md
 | 工具查询输入：Godot 版本、语言、Windows 环境、可用桌面、已安装工具、当前任务；输出：适合操作、前提、限制、固定来源、选择理由 | §2.5 首段 |
 | 工具结果分类：适用、条件未满足、仅供参考，并列明依据；未知条件返回“待核验”及原因 | §7.7 G2、§8.3 末段 |
 | 示例：“Windows、Godot 4.5、GDScript、无交互桌面、检查主场景”先给无界面检查与脚本指导，需采集窗口画面时再列有桌面要求的操作 | §2.5 末段 |
-| 排错零命中显示版本与检索条目数，保留项目现象；`python knowledge/lookup_debug.py <症状>` 为上游样例命令形状 | §7.7 G3 |
+| 排错零命中显示版本与检索条目数，保留项目现象；`python knowledge/lookup_debug.py <症状>` 为上游样例命令形状，本仓对应 `python kb/tool/lookup_debug.py <症状>`（ADR-0034 §3） | §7.7 G3 |
 | 结果区分仅上游声明、本机已安装、项目已验证 | §7.7 G4 |
 
 ## E07 管理员维护与发布
@@ -118,13 +118,13 @@ source: local-04-knowledge-prd-v0.1.md
 | OQ | 处置 | 去向 |
 | --- | --- | --- |
 | OQ-1 | 已决定（无人值守）：沿用 0.1.1，0.1.0 登记缺失 | initiative Notes |
-| OQ-2 | 交架构 | Winston |
+| OQ-2 | 已关闭：并列顶层 `kb/`，复制 `kb/` 分发 | ADR-0034、spine AD-1/AD-2 |
 | OQ-3 | 已决定（无人值守）：首轮全部 candidate，发布只由管理员决定记录 | initiative Notes |
-| OQ-4 | 交架构 | Winston |
-| OQ-5 | 交架构 + 用户（安装导出模板需联网与许可） | Winston、用户 |
+| OQ-4 | 已关闭：新契约族 `local-kb.*.v1`，不建在 `knowledge-publish` 之上 | ADR-0033、spine AD-6 |
+| OQ-5 | 已关闭：4.5.1 mono 导出模板，E02 联网安装（编排方授权） | ADR-0035 §4 |
 | OQ-6 | 跨仓待办 | Local 01 维护方 |
-| OQ-7 | 交架构 | Winston |
+| OQ-7 | 已关闭：独立入口 `kb/tool/local_kb.py` + `local-kb.cmd`，别名同目录 | ADR-0034 §3 |
 | OQ-8 | 政策已决定（无人值守）；逐源核验留在 E03、E04、E06 | initiative Notes |
 | OQ-9 | 已决定（无人值守）：UAC-12 留在首轮，E04 增加最小反馈模块 | initiative Notes |
-| OQ-10 | 产品解释已决定（无人值守）；快照分发与布局并入 OQ-2 | initiative Notes、Winston |
+| OQ-10 | 产品解释已决定（无人值守）；快照分发与布局随 OQ-2 关闭 | initiative Notes、ADR-0034 §5 |
 | OQ-11 | 已决定（无人值守）：不裁剪 | initiative Notes |
