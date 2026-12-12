@@ -1,0 +1,30 @@
+{
+  "candidates": [],
+  "catalog_version": "2026.12.1",
+  "command": "query",
+  "request": {
+    "command": "query",
+    "filters": {},
+    "include_retired": false,
+    "kind": [
+      "capability"
+    ],
+    "limit": 20,
+    "scope": "public",
+    "text": "unmatchedx"
+  },
+  "schema": "local-kb.result.v1",
+  "searched_count": 3,
+  "searched_scope": {
+    "catalog_version": "2026.12.1",
+    "filters": {},
+    "include_retired": false,
+    "kind": [
+      "capability"
+    ],
+    "scope": "public",
+    "snapshot_id": "kbs-b40e640e8fa784fd"
+  },
+  "snapshot_id": "kbs-b40e640e8fa784fd",
+  "status": "zero_hit"
+}

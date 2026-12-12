@@ -1,0 +1,20 @@
+{
+  "catalog_version": "2026.12.1",
+  "command": "open",
+  "missing": [],
+  "request": {
+    "command": "open",
+    "ref": "demo.sample@2.0.0"
+  },
+  "schema": "local-kb.result.v1",
+  "searched_scope": {
+    "catalog_version": "2026.12.1",
+    "filters": {},
+    "include_retired": true,
+    "kind": [],
+    "scope": null,
+    "snapshot_id": "kbs-b40e640e8fa784fd"
+  },
+  "snapshot_id": "kbs-b40e640e8fa784fd",
+  "status": "version_missing"
+}

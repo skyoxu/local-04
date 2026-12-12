@@ -1,0 +1,69 @@
+{
+  "candidates": [
+    {
+      "aliases": [],
+      "archive_state": "present",
+      "by_operation": {},
+      "compatibility": "applicable",
+      "dependencies": [
+        "demo.retired@1.0.0"
+      ],
+      "details": {},
+      "difference": "A synthetic composite capability.",
+      "facets": {},
+      "id": "demo.composite",
+      "kind": "capability",
+      "license": {
+        "attribution": "Fixture authors",
+        "license": "CC0-1.0"
+      },
+      "lifecycle": "candidate",
+      "matched_tokens": [],
+      "maturity": "guidance",
+      "missing_conditions": [],
+      "provenance": {
+        "revision": "1.0.0",
+        "source": "离线样例"
+      },
+      "readiness": "readable",
+      "reasons": [
+        "filtered"
+      ],
+      "ref": "demo.composite@1.0.0",
+      "requirements": {},
+      "score": 0,
+      "summary": "A synthetic composite capability.",
+      "title": "Sample composite",
+      "unmet_conditions": [],
+      "verification_summary": [],
+      "version": "1.0.0"
+    }
+  ],
+  "catalog_version": "2026.12.1",
+  "command": "query",
+  "request": {
+    "command": "query",
+    "filters": {},
+    "include_retired": false,
+    "kind": [
+      "capability"
+    ],
+    "limit": 1,
+    "scope": "public"
+  },
+  "schema": "local-kb.result.v1",
+  "searched_count": 3,
+  "searched_scope": {
+    "catalog_version": "2026.12.1",
+    "filters": {},
+    "include_retired": false,
+    "kind": [
+      "capability"
+    ],
+    "scope": "public",
+    "snapshot_id": "kbs-b40e640e8fa784fd"
+  },
+  "snapshot_id": "kbs-b40e640e8fa784fd",
+  "status": "multiple",
+  "truncated": true
+}

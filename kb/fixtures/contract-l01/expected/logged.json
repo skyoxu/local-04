@@ -1,0 +1,40 @@
+{
+  "catalog_version": "2026.12.1",
+  "command": "open",
+  "entry": {
+    "entry_sha256": "8f365f6e87e3b6e79a4cbea0df7beb9e9cc17357ef60ceadfdb1a6578945958e",
+    "files": {
+      "entries/capability/demo.sample/1.0.0/body.md": "02bfbe3e15546ab1c6b9bb169703627d7435857c8d8f6ffa70dc8681421c622c"
+    },
+    "kind": "capability",
+    "license": {
+      "attribution": "Fixture authors",
+      "license": "CC0-1.0"
+    },
+    "lifecycle": "candidate",
+    "path": "entries/capability/demo.sample/1.0.0",
+    "provenance": {
+      "revision": "1.0.0",
+      "source": "离线样例"
+    },
+    "ref": "demo.sample@1.0.0",
+    "retired": false,
+    "retired_dependencies": [],
+    "verification_summary": []
+  },
+  "request": {
+    "command": "open",
+    "ref": "demo.sample@1.0.0"
+  },
+  "schema": "local-kb.result.v1",
+  "searched_scope": {
+    "catalog_version": "2026.12.1",
+    "filters": {},
+    "include_retired": true,
+    "kind": [],
+    "scope": null,
+    "snapshot_id": "kbs-b40e640e8fa784fd"
+  },
+  "snapshot_id": "kbs-b40e640e8fa784fd",
+  "status": "ok"
+}

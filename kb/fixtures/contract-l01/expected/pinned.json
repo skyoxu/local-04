@@ -1,0 +1,71 @@
+{
+  "candidates": [
+    {
+      "aliases": [],
+      "archive_state": "present",
+      "by_operation": {},
+      "compatibility": "applicable",
+      "dependencies": [],
+      "details": {},
+      "difference": "A synthetic sample capability.",
+      "facets": {},
+      "id": "demo.sample",
+      "kind": "capability",
+      "license": {
+        "attribution": "Fixture authors",
+        "license": "CC0-1.0"
+      },
+      "lifecycle": "candidate",
+      "matched_tokens": [
+        "demo.sample"
+      ],
+      "maturity": "guidance",
+      "missing_conditions": [],
+      "provenance": {
+        "revision": "1.0.0",
+        "source": "离线样例"
+      },
+      "readiness": "readable",
+      "reasons": [
+        "exact_id",
+        "tokens"
+      ],
+      "ref": "demo.sample@1.0.0",
+      "requirements": {},
+      "score": 1100,
+      "summary": "A synthetic sample capability.",
+      "title": "Sample sample",
+      "unmet_conditions": [],
+      "verification_summary": [],
+      "version": "1.0.0"
+    }
+  ],
+  "catalog_version": "2026.12.1",
+  "command": "query",
+  "request": {
+    "command": "query",
+    "filters": {},
+    "include_retired": false,
+    "kind": [
+      "capability"
+    ],
+    "limit": 20,
+    "scope": "public",
+    "snapshot": "kbs-b40e640e8fa784fd",
+    "text": "demo.sample"
+  },
+  "schema": "local-kb.result.v1",
+  "searched_count": 3,
+  "searched_scope": {
+    "catalog_version": "2026.12.1",
+    "filters": {},
+    "include_retired": false,
+    "kind": [
+      "capability"
+    ],
+    "scope": "public",
+    "snapshot_id": "kbs-b40e640e8fa784fd"
+  },
+  "snapshot_id": "kbs-b40e640e8fa784fd",
+  "status": "hit"
+}

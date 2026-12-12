@@ -1,0 +1,237 @@
+{
+  "snapshot_id": "kbs-b40e640e8fa784fd",
+  "instructions": [
+    "Keep kb/tool/, kb/contracts/, kb/fixtures/contract-l01/ and kb/fixtures/empty/ together under a common kb/ directory on Python 3.11+. These are synthetic entries, independent of the production catalog.",
+    "From any working directory run python <kb>/tool/local_kb.py followed by the args array and --kb-root <kb>/fixtures/<root>. On Windows replay with <kb>/tool/local-kb.cmd instead of the Python command. Pass each argument separately.",
+    "For root corrupt use an isolated temporary directory as --kb-root and copy snapshots/current.json to the same relative path there. Create snapshots/<snapshot_id>/catalog.json in that temporary root containing one ASCII opening brace, using the snapshot_id in this manifest. Never modify the checked-in snapshots.",
+    "When external_log is true append --log followed by a fresh temporary file outside the game and catalog. Expect the same bytes there as on stdout.",
+    "Encode stdin as UTF-8 without BOM or trailing newline. Use empty input when absent. Capture stdout as bytes, compare to the expected file relative to this manifest, and check the exit code against code. Stderr must be empty.",
+    "Exit 5 indicates an unsupported runtime outside this contract. Decode UTF-8 JSON only after comparing bytes. Always keep the original snapshot for legacy replays.",
+    "Example from the repository root: python kb/tool/local_kb.py query --kind capability --text demo.sample --kb-root kb/fixtures/contract-l01"
+  ],
+  "cases": [
+    {
+      "name": "hit",
+      "args": [
+        "query",
+        "--kind",
+        "capability",
+        "--text",
+        "demo.sample"
+      ],
+      "status": "hit",
+      "code": 0,
+      "root": "contract-l01",
+      "expected": "expected/hit.json"
+    },
+    {
+      "name": "multiple",
+      "args": [
+        "query",
+        "--kind",
+        "capability",
+        "--limit",
+        "1"
+      ],
+      "status": "multiple",
+      "code": 0,
+      "root": "contract-l01",
+      "expected": "expected/multiple.json"
+    },
+    {
+      "name": "zero_hit",
+      "args": [
+        "query",
+        "--kind",
+        "capability",
+        "--text",
+        "unmatchedx"
+      ],
+      "status": "zero_hit",
+      "code": 0,
+      "root": "contract-l01",
+      "expected": "expected/zero_hit.json"
+    },
+    {
+      "name": "ok",
+      "args": [
+        "open",
+        "demo.sample@1.0.0"
+      ],
+      "status": "ok",
+      "code": 0,
+      "root": "contract-l01",
+      "expected": "expected/ok.json"
+    },
+    {
+      "name": "unavailable",
+      "args": [
+        "open",
+        "demo.absent@1.0.0"
+      ],
+      "status": "unavailable",
+      "code": 4,
+      "root": "contract-l01",
+      "expected": "expected/unavailable.json"
+    },
+    {
+      "name": "version_missing",
+      "args": [
+        "open",
+        "demo.sample@2.0.0"
+      ],
+      "status": "version_missing",
+      "code": 4,
+      "root": "contract-l01",
+      "expected": "expected/version_missing.json"
+    },
+    {
+      "name": "id_missing",
+      "args": [
+        "open",
+        "demo.unknown@1.0.0"
+      ],
+      "status": "id_missing",
+      "code": 4,
+      "root": "contract-l01",
+      "expected": "expected/id_missing.json"
+    },
+    {
+      "name": "invalid_request",
+      "args": [
+        "query"
+      ],
+      "status": "invalid_request",
+      "code": 2,
+      "root": "contract-l01",
+      "expected": "expected/invalid_request.json"
+    },
+    {
+      "name": "no_catalog",
+      "args": [
+        "open",
+        "demo.sample@1.0.0"
+      ],
+      "status": "no_catalog",
+      "code": 3,
+      "root": "empty",
+      "expected": "expected/no_catalog.json"
+    },
+    {
+      "name": "snapshot_missing",
+      "args": [
+        "query",
+        "--kind",
+        "capability",
+        "--snapshot",
+        "kbs-0000000000000000"
+      ],
+      "status": "snapshot_missing",
+      "code": 3,
+      "root": "contract-l01",
+      "expected": "expected/snapshot_missing.json"
+    },
+    {
+      "name": "pinned",
+      "args": [
+        "query",
+        "--kind",
+        "capability",
+        "--text",
+        "demo.sample",
+        "--snapshot",
+        "kbs-b40e640e8fa784fd"
+      ],
+      "status": "hit",
+      "code": 0,
+      "root": "contract-l01",
+      "expected": "expected/pinned.json"
+    },
+    {
+      "name": "legacy",
+      "args": [
+        "open",
+        "demo.sample@1.0.0",
+        "--snapshot",
+        "kbs-6eec9bff22674670"
+      ],
+      "status": "ok",
+      "code": 0,
+      "root": "contract-l01",
+      "expected": "expected/legacy.json"
+    },
+    {
+      "name": "retired",
+      "args": [
+        "open",
+        "demo.retired@1.0.0"
+      ],
+      "status": "ok",
+      "code": 0,
+      "root": "contract-l01",
+      "expected": "expected/retired.json"
+    },
+    {
+      "name": "bad-snapshot",
+      "args": [
+        "open",
+        "demo.sample@1.0.0",
+        "--snapshot",
+        "abc"
+      ],
+      "status": "invalid_request",
+      "code": 2,
+      "root": "contract-l01",
+      "expected": "expected/bad-snapshot.json"
+    },
+    {
+      "name": "bad-json",
+      "args": [
+        "query",
+        "--request",
+        "-"
+      ],
+      "status": "invalid_request",
+      "code": 2,
+      "root": "contract-l01",
+      "expected": "expected/bad-json.json",
+      "stdin": "{"
+    },
+    {
+      "name": "chinese",
+      "args": [
+        "query",
+        "--request",
+        "-"
+      ],
+      "status": "zero_hit",
+      "code": 0,
+      "root": "contract-l01",
+      "expected": "expected/chinese.json",
+      "stdin": "{\"schema\": \"local-kb.request.v1\", \"command\": \"query\", \"kind\": [\"capability\"], \"text\": \"背包满时不入包\"}"
+    },
+    {
+      "name": "corrupt",
+      "args": [
+        "open",
+        "demo.sample@1.0.0"
+      ],
+      "status": "no_catalog",
+      "code": 3,
+      "root": "corrupt",
+      "expected": "expected/corrupt.json"
+    },
+    {
+      "name": "logged",
+      "args": [
+        "open",
+        "demo.sample@1.0.0"
+      ],
+      "status": "ok",
+      "code": 0,
+      "root": "contract-l01",
+      "expected": "expected/logged.json",
+      "external_log": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "catalog_version": null,
+  "command": "open",
+  "reason": "no_catalog",
+  "request": {
+    "command": "open",
+    "ref": "demo.sample@1.0.0"
+  },
+  "schema": "local-kb.result.v1",
+  "searched_scope": {
+    "catalog_version": null,
+    "filters": null,
+    "include_retired": null,
+    "kind": null,
+    "scope": null,
+    "snapshot_id": null
+  },
+  "snapshot_id": null,
+  "status": "no_catalog"
+}

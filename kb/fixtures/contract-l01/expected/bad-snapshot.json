@@ -1,0 +1,19 @@
+{
+  "catalog_version": null,
+  "command": "open",
+  "reason": "snapshot_id_malformed",
+  "request": {
+    "command": "open"
+  },
+  "schema": "local-kb.result.v1",
+  "searched_scope": {
+    "catalog_version": null,
+    "filters": null,
+    "include_retired": null,
+    "kind": null,
+    "scope": null,
+    "snapshot_id": null
+  },
+  "snapshot_id": null,
+  "status": "invalid_request"
+}
