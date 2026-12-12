@@ -1,0 +1,57 @@
+{
+  "aliases": [
+    "Text-Based"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "known_gaps": [
+      "{{input_system}}",
+      "{{location_structure}}",
+      "{{item_inventory}}",
+      "{{puzzle_design}}",
+      "{{narrative_writing}}",
+      "{{game_flow}}"
+    ],
+    "role": "reference-only",
+    "sections": [
+      "Input System",
+      "Room/Location Structure",
+      "Item and Inventory System",
+      "Puzzle Design",
+      "Narrative and Writing",
+      "Game Flow and Pacing"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "text",
+      "parser",
+      "interactive-fiction",
+      "mud"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "5895ca65dc93f676bb33b754f2c6be85d5d9b651df87d8431d404dc9bb736ee7"
+    }
+  ],
+  "id": "text-based",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+    "license": "Repository source, retain notices"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "docs/game-type-guides/text-based.md",
+    "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+    "source": "skyoxu/godotgame"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "Text input/output, parser or choice-based",
+  "title": "Text-Based",
+  "version": "0.1.0"
+}

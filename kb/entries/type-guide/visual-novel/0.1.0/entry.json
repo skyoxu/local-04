@@ -1,0 +1,57 @@
+{
+  "aliases": [
+    "Visual Novel"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "known_gaps": [
+      "{{branching_structure}}",
+      "{{choice_impact}}",
+      "{{route_design}}",
+      "{{relationship_systems}}",
+      "{{save_flowchart}}",
+      "{{art_assets}}"
+    ],
+    "role": "reference-only",
+    "sections": [
+      "Branching Story Structure",
+      "Choice Impact System",
+      "Route Design",
+      "Character Relationship Systems",
+      "Save/Load and Flowchart",
+      "Art Asset Requirements"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "visual-novel",
+      "narrative",
+      "choices",
+      "story"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "2d98f4c682f0abbd6330ac1bad04600c596e6b27302adbe9510fc0c0bf53052c"
+    }
+  ],
+  "id": "visual-novel",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+    "license": "Repository source, retain notices"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "docs/game-type-guides/visual-novel.md",
+    "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+    "source": "skyoxu/godotgame"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "Narrative choices, branching story, dialogue",
+  "title": "Visual Novel",
+  "version": "0.1.0"
+}

@@ -1,0 +1,57 @@
+{
+  "aliases": [
+    "Rhythm"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "known_gaps": [
+      "{{music_sync}}",
+      "{{note_charts}}",
+      "{{timing_windows}}",
+      "{{scoring}}",
+      "{{difficulty_tiers}}",
+      "{{song_selection}}"
+    ],
+    "role": "reference-only",
+    "sections": [
+      "Music Synchronization",
+      "Note Charts and Patterns",
+      "Timing Windows",
+      "Scoring System",
+      "Difficulty Tiers",
+      "Song Selection"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "rhythm",
+      "music",
+      "timing",
+      "beats"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "83bbf1761fdc604b8c2b50ed86c5874cce331417e1b3a46c65cb6c4c1a7c8db2"
+    }
+  ],
+  "id": "rhythm",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+    "license": "Repository source, retain notices"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "docs/game-type-guides/rhythm.md",
+    "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+    "source": "skyoxu/godotgame"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "Music synchronization, timing-based gameplay",
+  "title": "Rhythm",
+  "version": "0.1.0"
+}

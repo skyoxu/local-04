@@ -1,0 +1,60 @@
+{
+  "aliases": [
+    "Fighting"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "known_gaps": [
+      "{{character_roster}}",
+      "{{moves_frame_data}}",
+      "{{combo_system}}",
+      "{{defensive_mechanics}}",
+      "{{stage_design}}",
+      "{{single_player}}",
+      "{{competitive_features}}"
+    ],
+    "role": "reference-only",
+    "sections": [
+      "Character Roster",
+      "Move Lists and Frame Data",
+      "Combo System",
+      "Defensive Mechanics",
+      "Stage Design",
+      "Single Player Modes",
+      "Competitive Features"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "fighting",
+      "combat",
+      "competitive",
+      "combos",
+      "pvp"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "52e5a142aac496ae7154fc0829bfbce1ef22296f0a464cf8e595aa14ca02eb86"
+    }
+  ],
+  "id": "fighting",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+    "license": "Repository source, retain notices"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "docs/game-type-guides/fighting.md",
+    "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+    "source": "skyoxu/godotgame"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "1v1 combat, combos, frame data, competitive",
+  "title": "Fighting",
+  "version": "0.1.0"
+}

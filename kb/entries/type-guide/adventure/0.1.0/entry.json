@@ -1,0 +1,57 @@
+{
+  "aliases": [
+    "Adventure"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "known_gaps": [
+      "{{exploration_mechanics}}",
+      "{{story_integration}}",
+      "{{puzzle_systems}}",
+      "{{character_interaction}}",
+      "{{inventory_items}}",
+      "{{environmental_storytelling}}"
+    ],
+    "role": "reference-only",
+    "sections": [
+      "Exploration Mechanics",
+      "Story Integration",
+      "Puzzle Systems",
+      "Character Interaction",
+      "Inventory and Items",
+      "Environmental Storytelling"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "adventure",
+      "narrative",
+      "exploration",
+      "story"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "06aa57786c2e7ebc7580d501fcdefaabb28933c7b5785d6643bf643f58ae13e7"
+    }
+  ],
+  "id": "adventure",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+    "license": "Repository source, retain notices"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "docs/game-type-guides/adventure.md",
+    "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+    "source": "skyoxu/godotgame"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "Story-driven exploration and narrative",
+  "title": "Adventure",
+  "version": "0.1.0"
+}

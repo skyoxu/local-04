@@ -1,0 +1,57 @@
+{
+  "aliases": [
+    "Card Game"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "known_gaps": [
+      "{{card_types}}",
+      "{{deck_building}}",
+      "{{mana_resources}}",
+      "{{turn_structure}}",
+      "{{collection_progression}}",
+      "{{game_modes}}"
+    ],
+    "role": "reference-only",
+    "sections": [
+      "Card Types and Effects",
+      "Deck Building",
+      "Mana/Resource System",
+      "Turn Structure",
+      "Card Collection and Progression",
+      "Game Modes"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "card",
+      "deck-building",
+      "strategy",
+      "turns"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "6b9298ace2607c8e93d64533e6406828053234282e4977e4407faa2e9302fd0a"
+    }
+  ],
+  "id": "card-game",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+    "license": "Repository source, retain notices"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "docs/game-type-guides/card-game.md",
+    "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+    "source": "skyoxu/godotgame"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "Deck building, card mechanics, turn-based strategy",
+  "title": "Card Game",
+  "version": "0.1.0"
+}

@@ -1,0 +1,57 @@
+{
+  "aliases": [
+    "Tower Defense"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "known_gaps": [
+      "{{tower_types}}",
+      "{{wave_design}}",
+      "{{path_placement}}",
+      "{{economy}}",
+      "{{abilities_powers}}",
+      "{{difficulty_replay}}"
+    ],
+    "role": "reference-only",
+    "sections": [
+      "Tower Types and Upgrades",
+      "Enemy Wave Design",
+      "Path and Placement Strategy",
+      "Economy and Resources",
+      "Abilities and Powers",
+      "Difficulty and Replayability"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "tower-defense",
+      "waves",
+      "placement",
+      "strategy"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "03a2cc577fdd1a183ba04409b01b22f2f38713d28f1278481b0f221858f97ec8"
+    }
+  ],
+  "id": "tower-defense",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+    "license": "Repository source, retain notices"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "docs/game-type-guides/tower-defense.md",
+    "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+    "source": "skyoxu/godotgame"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "Wave-based defense, tower placement, resource management",
+  "title": "Tower Defense",
+  "version": "0.1.0"
+}

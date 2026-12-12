@@ -1,0 +1,59 @@
+{
+  "aliases": [
+    "Racing"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "known_gaps": [
+      "{{vehicle_physics}}",
+      "{{vehicle_roster}}",
+      "{{track_design}}",
+      "{{race_mechanics}}",
+      "{{powerups_boost}}",
+      "{{game_modes}}",
+      "{{progression}}"
+    ],
+    "role": "reference-only",
+    "sections": [
+      "Vehicle Handling and Physics",
+      "Vehicle Roster",
+      "Track Design",
+      "Race Mechanics",
+      "Powerups and Boost",
+      "Game Modes",
+      "Progression and Unlocks"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "racing",
+      "vehicles",
+      "tracks",
+      "speed"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "085ea5d0914d7bc6a233c479d0ad6288a575ad1c8b9a8a85881e779fac0e60fc"
+    }
+  ],
+  "id": "racing",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+    "license": "Repository source, retain notices"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "docs/game-type-guides/racing.md",
+    "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+    "source": "skyoxu/godotgame"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "Vehicle control, tracks, speed, lap times",
+  "title": "Racing",
+  "version": "0.1.0"
+}

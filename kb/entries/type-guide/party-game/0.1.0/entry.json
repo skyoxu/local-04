@@ -1,0 +1,57 @@
+{
+  "aliases": [
+    "Party Game"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "known_gaps": [
+      "{{minigame_variety}}",
+      "{{turn_structure}}",
+      "{{scoring_elimination}}",
+      "{{local_multiplayer}}",
+      "{{accessibility}}",
+      "{{session_length}}"
+    ],
+    "role": "reference-only",
+    "sections": [
+      "Minigame Variety",
+      "Turn Structure",
+      "Player Elimination vs. Points",
+      "Local Multiplayer UX",
+      "Accessibility and Skill Range",
+      "Session Length"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "party",
+      "multiplayer",
+      "minigames",
+      "casual"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "0cc50b3aede0c45c94cdff743cdac2d8ad67421ea80497a29d2300a1744ea703"
+    }
+  ],
+  "id": "party-game",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+    "license": "Repository source, retain notices"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "docs/game-type-guides/party-game.md",
+    "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+    "source": "skyoxu/godotgame"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "Local multiplayer, minigames, casual fun",
+  "title": "Party Game",
+  "version": "0.1.0"
+}

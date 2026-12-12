@@ -1,0 +1,57 @@
+{
+  "aliases": [
+    "Sandbox"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "known_gaps": [
+      "{{creation_tools}}",
+      "{{physics_building}}",
+      "{{sharing_community}}",
+      "{{constraints_rules}}",
+      "{{tools_editing}}",
+      "{{emergent_gameplay}}"
+    ],
+    "role": "reference-only",
+    "sections": [
+      "Creation Tools",
+      "Physics and Building Systems",
+      "Sharing and Community",
+      "Constraints and Rules",
+      "Tools and Editing",
+      "Emergent Gameplay"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "sandbox",
+      "creative",
+      "building",
+      "freedom"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "836f656bbaae549f31ac574c0865a61de451c08ab8c561db2c93398e147ece85"
+    }
+  ],
+  "id": "sandbox",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+    "license": "Repository source, retain notices"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "docs/game-type-guides/sandbox.md",
+    "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+    "source": "skyoxu/godotgame"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "Creative freedom, building, minimal objectives",
+  "title": "Sandbox",
+  "version": "0.1.0"
+}

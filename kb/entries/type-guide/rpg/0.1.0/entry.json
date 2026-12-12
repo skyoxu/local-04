@@ -1,0 +1,58 @@
+{
+  "aliases": [
+    "RPG"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "known_gaps": [
+      "{{character_system}}",
+      "{{inventory_equipment}}",
+      "{{quest_system}}",
+      "{{world_exploration}}",
+      "{{npc_dialogue}}",
+      "{{combat_system}}"
+    ],
+    "role": "reference-only",
+    "sections": [
+      "Character System",
+      "Inventory and Equipment",
+      "Quest System",
+      "World and Exploration",
+      "NPC and Dialogue",
+      "Combat System"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "rpg",
+      "stats",
+      "inventory",
+      "quests",
+      "narrative"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "5aa57ecefb448a0507ee0c8d503b43bd34d0c612ba130240d1af9842b80cba50"
+    }
+  ],
+  "id": "rpg",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+    "license": "Repository source, retain notices"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "docs/game-type-guides/rpg.md",
+    "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+    "source": "skyoxu/godotgame"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "Character progression, stats, inventory, quests",
+  "title": "RPG",
+  "version": "0.1.0"
+}

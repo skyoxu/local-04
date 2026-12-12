@@ -1,0 +1,54 @@
+{
+  "aliases": [
+    "Puzzle"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "known_gaps": [
+      "{{puzzle_mechanics}}",
+      "{{puzzle_progression}}",
+      "{{level_structure}}",
+      "{{player_assistance}}",
+      "{{replayability}}"
+    ],
+    "role": "reference-only",
+    "sections": [
+      "Core Puzzle Mechanics",
+      "Puzzle Progression",
+      "Level Structure",
+      "Player Assistance",
+      "Replayability"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "puzzle",
+      "logic",
+      "cerebral"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "f9c08b6f087bfaa41ea08c9dfa78aa034f5ae46b627b9f476bdf8b4f5c3389ed"
+    }
+  ],
+  "id": "puzzle",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+    "license": "Repository source, retain notices"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "docs/game-type-guides/puzzle.md",
+    "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+    "source": "skyoxu/godotgame"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "Logic-based challenges and problem-solving",
+  "title": "Puzzle",
+  "version": "0.1.0"
+}

@@ -1,0 +1,57 @@
+{
+  "aliases": [
+    "Survival"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "known_gaps": [
+      "{{resource_crafting}}",
+      "{{survival_needs}}",
+      "{{environmental_threats}}",
+      "{{base_building}}",
+      "{{progression_tech}}",
+      "{{world_structure}}"
+    ],
+    "role": "reference-only",
+    "sections": [
+      "Resource Gathering and Crafting",
+      "Survival Needs",
+      "Environmental Threats",
+      "Base Building",
+      "Progression and Technology",
+      "World Structure"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "survival",
+      "crafting",
+      "resources",
+      "danger"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "3647795ee0073a85217633412a41a938e51a553776acbe9ac953fb403e3437f9"
+    }
+  ],
+  "id": "survival",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+    "license": "Repository source, retain notices"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "docs/game-type-guides/survival.md",
+    "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+    "source": "skyoxu/godotgame"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "Resource gathering, crafting, persistent threats",
+  "title": "Survival",
+  "version": "0.1.0"
+}

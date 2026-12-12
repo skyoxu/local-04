@@ -1,0 +1,56 @@
+{
+  "aliases": [
+    "Shooter"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "known_gaps": [
+      "{{weapon_systems}}",
+      "{{aiming_combat}}",
+      "{{enemy_ai}}",
+      "{{arena_level_design}}",
+      "{{multiplayer}}"
+    ],
+    "role": "reference-only",
+    "sections": [
+      "Weapon Systems",
+      "Aiming and Combat Mechanics",
+      "Enemy Design and AI",
+      "Arena and Level Design",
+      "Multiplayer Considerations"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "shooter",
+      "combat",
+      "aiming",
+      "fps",
+      "tps"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "2452850295ac2b9fac04ce2d6126bfc19bb7dccbb04c40e7f89c801aecc5555d"
+    }
+  ],
+  "id": "shooter",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+    "license": "Repository source, retain notices"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "docs/game-type-guides/shooter.md",
+    "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+    "source": "skyoxu/godotgame"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "Projectile combat, aiming mechanics, arena/level design",
+  "title": "Shooter",
+  "version": "0.1.0"
+}

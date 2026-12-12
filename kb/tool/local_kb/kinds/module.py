@@ -26,6 +26,8 @@ def validate_pulse(entry):
 
 
 def validate(entry):
+    require(entry["facets"].get("primary_eligible", False) is False
+            and entry["details"].get("role") != "primary", "module cannot be a primary skeleton")
     if not entry.get("fixture") and entry["id"] + "@" + entry["version"] == PULSE:
         return validate_pulse(entry)
     if entry.get("fixture") or entry["id"] + "@" + entry["version"] != SCORE:

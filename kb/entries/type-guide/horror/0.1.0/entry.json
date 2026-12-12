@@ -1,0 +1,57 @@
+{
+  "aliases": [
+    "Horror"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "known_gaps": [
+      "{{atmosphere}}",
+      "{{fear_mechanics}}",
+      "{{enemy_threat}}",
+      "{{resource_scarcity}}",
+      "{{safe_zones}}",
+      "{{puzzles}}"
+    ],
+    "role": "reference-only",
+    "sections": [
+      "Atmosphere and Tension Building",
+      "Fear Mechanics",
+      "Enemy/Threat Design",
+      "Resource Scarcity",
+      "Safe Zones and Respite",
+      "Puzzle Integration"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "horror",
+      "atmosphere",
+      "tension",
+      "fear"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "7ff7599d5701bb7a8ef0e14f3ba614626cdd0d8960a8e880fc1cd41c5f508f75"
+    }
+  ],
+  "id": "horror",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+    "license": "Repository source, retain notices"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "docs/game-type-guides/horror.md",
+    "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+    "source": "skyoxu/godotgame"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "Atmosphere, tension, limited resources, fear mechanics",
+  "title": "Horror",
+  "version": "0.1.0"
+}

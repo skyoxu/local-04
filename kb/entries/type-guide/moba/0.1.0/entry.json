@@ -1,0 +1,58 @@
+{
+  "aliases": [
+    "MOBA"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "known_gaps": [
+      "{{hero_roster}}",
+      "{{lane_map}}",
+      "{{item_build}}",
+      "{{team_composition}}",
+      "{{match_phases}}",
+      "{{objectives_victory}}"
+    ],
+    "role": "reference-only",
+    "sections": [
+      "Hero/Champion Roster",
+      "Lane Structure and Map",
+      "Item and Build System",
+      "Team Composition and Roles",
+      "Match Phases",
+      "Objectives and Win Conditions"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "moba",
+      "multiplayer",
+      "pvp",
+      "heroes",
+      "lanes"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "92d0ba9f7508a38d5bfeac1651c6aee8a1a58c54659ad3f0e0d1fd678a1ef498"
+    }
+  ],
+  "id": "moba",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+    "license": "Repository source, retain notices"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "docs/game-type-guides/moba.md",
+    "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+    "source": "skyoxu/godotgame"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "Multiplayer team battles, hero/champion selection, lanes",
+  "title": "MOBA",
+  "version": "0.1.0"
+}

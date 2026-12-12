@@ -1,0 +1,57 @@
+{
+  "aliases": [
+    "Strategy"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "known_gaps": [
+      "{{resource_systems}}",
+      "{{unit_types}}",
+      "{{tech_progression}}",
+      "{{map_terrain}}",
+      "{{ai_opponent}}",
+      "{{victory_conditions}}"
+    ],
+    "role": "reference-only",
+    "sections": [
+      "Resource Systems",
+      "Unit Types and Stats",
+      "Technology and Progression",
+      "Map and Terrain",
+      "AI Opponent",
+      "Victory Conditions"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "strategy",
+      "tactics",
+      "resources",
+      "planning"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "997380919f6c1b408906c364f74e728b9c6b45bf2960d1f0bfe8b0def594735e"
+    }
+  ],
+  "id": "strategy",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+    "license": "Repository source, retain notices"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "docs/game-type-guides/strategy.md",
+    "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+    "source": "skyoxu/godotgame"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "Resource management, tactical decisions, long-term planning",
+  "title": "Strategy",
+  "version": "0.1.0"
+}

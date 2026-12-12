@@ -1,0 +1,57 @@
+{
+  "aliases": [
+    "Metroidvania"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "known_gaps": [
+      "{{world_map}}",
+      "{{ability_gating}}",
+      "{{backtracking}}",
+      "{{exploration_rewards}}",
+      "{{combat_system}}",
+      "{{sequence_breaking}}"
+    ],
+    "role": "reference-only",
+    "sections": [
+      "Interconnected World Map",
+      "Ability-Gating System",
+      "Backtracking Design",
+      "Exploration Rewards",
+      "Combat System",
+      "Sequence Breaking"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "metroidvania",
+      "exploration",
+      "abilities",
+      "interconnected"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "2a8c101dda7911d1cd1d9c66d1be86af3725832f5dcc7fab71e95204f45614ea"
+    }
+  ],
+  "id": "metroidvania",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+    "license": "Repository source, retain notices"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "docs/game-type-guides/metroidvania.md",
+    "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+    "source": "skyoxu/godotgame"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "Interconnected world, ability gating, exploration",
+  "title": "Metroidvania",
+  "version": "0.1.0"
+}

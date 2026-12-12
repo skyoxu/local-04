@@ -1,0 +1,57 @@
+{
+  "aliases": [
+    "Roguelike"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "known_gaps": [
+      "{{run_structure}}",
+      "{{procedural_generation}}",
+      "{{permadeath_progression}}",
+      "{{item_upgrade_system}}",
+      "{{character_selection}}",
+      "{{difficulty_modifiers}}"
+    ],
+    "role": "reference-only",
+    "sections": [
+      "Run Structure",
+      "Procedural Generation",
+      "Permadeath and Progression",
+      "Item and Upgrade System",
+      "Character Selection",
+      "Difficulty Modifiers"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "roguelike",
+      "procedural",
+      "permadeath",
+      "runs"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "fb1ebc838011020a6f740e6fb4f2ceb81be8477f9c67bc7ae3a8e34dfe548f00"
+    }
+  ],
+  "id": "roguelike",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+    "license": "Repository source, retain notices"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "docs/game-type-guides/roguelike.md",
+    "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+    "source": "skyoxu/godotgame"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "Procedural generation, permadeath, run-based progression",
+  "title": "Roguelike",
+  "version": "0.1.0"
+}

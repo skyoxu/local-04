@@ -1,0 +1,53 @@
+{
+  "aliases": [
+    "Action Platformer"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "known_gaps": [
+      "{{movement_mechanics}}",
+      "{{combat_system}}",
+      "{{level_design_patterns}}",
+      "{{player_abilities}}"
+    ],
+    "role": "reference-only",
+    "sections": [
+      "Movement System",
+      "Combat System",
+      "Level Design Patterns",
+      "Player Abilities and Unlocks"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "action",
+      "platformer",
+      "combat",
+      "movement"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "f1cbe9e9a52acd01ff120d05ce22fa81b30500933f62a3c6c36642280244057c"
+    }
+  ],
+  "id": "action-platformer",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+    "license": "Repository source, retain notices"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "docs/game-type-guides/action-platformer.md",
+    "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+    "source": "skyoxu/godotgame"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "Side-scrolling or 3D platforming with combat mechanics",
+  "title": "Action Platformer",
+  "version": "0.1.0"
+}

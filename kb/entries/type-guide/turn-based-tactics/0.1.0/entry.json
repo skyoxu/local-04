@@ -1,0 +1,57 @@
+{
+  "aliases": [
+    "Turn-Based Tactics"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "known_gaps": [
+      "{{grid_movement}}",
+      "{{unit_classes}}",
+      "{{action_economy}}",
+      "{{positioning_tactics}}",
+      "{{terrain_effects}}",
+      "{{campaign}}"
+    ],
+    "role": "reference-only",
+    "sections": [
+      "Grid System and Movement",
+      "Unit Types and Classes",
+      "Action Economy",
+      "Positioning and Tactics",
+      "Terrain and Environmental Effects",
+      "Campaign Structure"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "tactics",
+      "turn-based",
+      "grid",
+      "positioning"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "30a150d8a0ab746f0c67d414be79e7e421fff1b8b7a1b716e64800df72bdb6c2"
+    }
+  ],
+  "id": "turn-based-tactics",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+    "license": "Repository source, retain notices"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "docs/game-type-guides/turn-based-tactics.md",
+    "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+    "source": "skyoxu/godotgame"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "Grid-based movement, turn order, positioning",
+  "title": "Turn-Based Tactics",
+  "version": "0.1.0"
+}

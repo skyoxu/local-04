@@ -1,0 +1,57 @@
+{
+  "aliases": [
+    "Simulation"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "known_gaps": [
+      "{{simulation_systems}}",
+      "{{management_mechanics}}",
+      "{{building_construction}}",
+      "{{economic_loops}}",
+      "{{progression_unlocks}}",
+      "{{sandbox_scenario}}"
+    ],
+    "role": "reference-only",
+    "sections": [
+      "Core Simulation Systems",
+      "Management Mechanics",
+      "Building and Construction",
+      "Economic and Resource Loops",
+      "Progression and Unlocks",
+      "Sandbox vs. Scenario"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "simulation",
+      "management",
+      "sandbox",
+      "systems"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "fd74a7d21243f8d9827fe6a99263579309bc0aabd9e56261d3dd4eb5cfc75ad5"
+    }
+  ],
+  "id": "simulation",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+    "license": "Repository source, retain notices"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "docs/game-type-guides/simulation.md",
+    "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+    "source": "skyoxu/godotgame"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "Realistic systems, management, building",
+  "title": "Simulation",
+  "version": "0.1.0"
+}

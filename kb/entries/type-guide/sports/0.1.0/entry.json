@@ -1,0 +1,57 @@
+{
+  "aliases": [
+    "Sports"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "known_gaps": [
+      "{{sport_rules}}",
+      "{{team_player}}",
+      "{{match_structure}}",
+      "{{physics_realism}}",
+      "{{career_season}}",
+      "{{multiplayer}}"
+    ],
+    "role": "reference-only",
+    "sections": [
+      "Sport-Specific Rules",
+      "Team and Player Systems",
+      "Match Structure",
+      "Physics and Realism",
+      "Career and Season Modes",
+      "Multiplayer Modes"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "sports",
+      "teams",
+      "realistic",
+      "physics"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "2247ea87dbca74e879f8c686d9e80434618e9e61bd3572739274c1af64cb0bb8"
+    }
+  ],
+  "id": "sports",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+    "license": "Repository source, retain notices"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "docs/game-type-guides/sports.md",
+    "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+    "source": "skyoxu/godotgame"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "Team-based or individual sports simulation",
+  "title": "Sports",
+  "version": "0.1.0"
+}
