@@ -24,8 +24,11 @@ def verify_archive(root, row, report):
         return None
     path = directory(row) + "/entry.json"
     data = verify_file(root, path, row["entry_sha256"], report)
+    body = None
     for name, expected in row["files"].items():
-        verify_file(root, name, expected, report)
+        content = verify_file(root, name, expected, report)
+        if row["kind"] == "recipe" and name == directory(row) + "/body.md":
+            body = content
     if data is None:
         return None
     try:
@@ -34,6 +37,9 @@ def verify_archive(root, row, report):
         require(directory(entry) == directory(row) and entry["archive_state"] == "present" and
                 files_for(entry) == row["files"] and entry["dependencies"] == row["dependencies"],
                 "catalog mismatch")
+        if body is not None:
+            entry["body"] = body.decode("utf-8")
+            require(entry["body"].strip(), "empty recipe body")
         return entry
     except Exception:
         report(path, "entry_invalid")
@@ -99,6 +105,9 @@ def reopen(root, request, catalog):
                  retired=row["lifecycle"] == "retired", retired_dependencies=retired)
     if original["details"]:
         entry["details"] = original["details"]
+    if "body" in original:
+        entry["details"] = dict(original["details"], dependencies=row["dependencies"],
+                                body=original["body"])
     if status := visual_status(row):
         entry["visual_status"] = status
     return result(request, "ok", catalog, entry=entry)

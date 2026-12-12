@@ -1,0 +1,663 @@
+{
+  "cases": [
+    {
+      "binding": {
+        "capability": "display_score",
+        "connections": 1,
+        "node": "HUD/Score",
+        "owner": "Game",
+        "resources": [
+          "font"
+        ],
+        "scene": "res://host.tscn",
+        "source": "score_changed(int)",
+        "target": "show_value(int)"
+      },
+      "fixture": true,
+      "id": "flow_direct",
+      "local02_expected": "accept",
+      "observation": [
+        "HUD 7",
+        "HUD 9"
+      ],
+      "selection": {
+        "mode": "module",
+        "module": "ui.score_display@0.1.0"
+      },
+      "state_changes": 1,
+      "task": {
+        "flow": "F3",
+        "h4": {
+          "confirmed": true,
+          "owner": "F3",
+          "revision": "H4-r4"
+        },
+        "scope": "flow"
+      },
+      "trace": {
+        "binding": "flow_direct#/binding",
+        "candidate": "candidate-flow_direct-r1",
+        "evidence": {
+          "id": "check-flow_direct",
+          "observed": "HUD 7 to HUD 9",
+          "replayed_flows": [
+            "F3"
+          ],
+          "uncovered": [
+            "other platforms"
+          ]
+        },
+        "lookup": {
+          "flow": "F3",
+          "h4": {
+            "confirmed": true,
+            "owner": "F3",
+            "revision": "H4-r4"
+          }
+        },
+        "selection": "flow_direct#/selection"
+      }
+    },
+    {
+      "binding": {
+        "capability": "display_score",
+        "connections": 1,
+        "node": "HUD/Score",
+        "owner": "Game",
+        "resources": [
+          "font"
+        ],
+        "scene": "res://host.tscn",
+        "source": "score_changed(int)",
+        "target": "show_value(int)"
+      },
+      "connections_after": 1,
+      "fixture": true,
+      "id": "flow_replay",
+      "local02_expected": "reuse",
+      "prior": "flow_direct",
+      "selection": {
+        "mode": "module",
+        "module": "ui.score_display@0.1.0"
+      },
+      "task": {
+        "flow": "F3",
+        "h4": {
+          "confirmed": true,
+          "owner": "F3",
+          "revision": "H4-r4"
+        },
+        "scope": "flow"
+      }
+    },
+    {
+      "binding": {
+        "capability": "display_score",
+        "connections": 1,
+        "node": "HUD/Score",
+        "owner": "Game",
+        "resources": [
+          "font"
+        ],
+        "scene": "res://host.tscn",
+        "source": "score_changed(int)",
+        "target": "show_value(int)"
+      },
+      "fixture": true,
+      "id": "timer_recipe",
+      "local02_expected": "accept",
+      "observation": [
+        0,
+        1
+      ],
+      "selection": {
+        "mode": "recipe",
+        "module": "ui.score_display@0.1.0",
+        "recipe": "recipe.timer_score_display@0.1.0"
+      },
+      "state_changes": 1,
+      "task": {
+        "flow": "F3",
+        "h4": {
+          "confirmed": true,
+          "owner": "F3",
+          "revision": "H4-r4"
+        },
+        "scope": "flow"
+      },
+      "trace": {
+        "binding": "timer_recipe#/binding",
+        "candidate": "candidate-timer_recipe-r1",
+        "evidence": {
+          "id": "check-timer_recipe",
+          "observed": "0 to 1 once",
+          "replayed_flows": [
+            "F3"
+          ],
+          "uncovered": [
+            "other platforms"
+          ]
+        },
+        "lookup": {
+          "flow": "F3",
+          "h4": {
+            "confirmed": true,
+            "owner": "F3",
+            "revision": "H4-r4"
+          }
+        },
+        "selection": "timer_recipe#/selection"
+      }
+    },
+    {
+      "adaptation": "pickup event replaces timer",
+      "binding": {
+        "capability": "display_score",
+        "connections": 1,
+        "node": "HUD/Score",
+        "owner": "Game",
+        "resources": [
+          "font"
+        ],
+        "scene": "res://host.tscn",
+        "source": "score_changed(int)",
+        "target": "show_value(int)"
+      },
+      "fixture": true,
+      "id": "pickup_recipe",
+      "local02_expected": "accept",
+      "selection": {
+        "mode": "recipe",
+        "module": "ui.score_display@0.1.0",
+        "recipe": "recipe.timer_score_display@0.1.0"
+      },
+      "state_changes": 1,
+      "task": {
+        "flow": "F3",
+        "h4": {
+          "confirmed": true,
+          "owner": "F3",
+          "revision": "H4-r4"
+        },
+        "scope": "flow"
+      },
+      "trace": {
+        "binding": "pickup_recipe#/binding",
+        "candidate": "candidate-pickup_recipe-r1",
+        "evidence": {
+          "id": "check-pickup_recipe",
+          "observed": "0 to 1 once",
+          "replayed_flows": [
+            "F3"
+          ],
+          "uncovered": [
+            "other platforms"
+          ]
+        },
+        "lookup": {
+          "flow": "F3",
+          "h4": {
+            "confirmed": true,
+            "owner": "F3",
+            "revision": "H4-r4"
+          }
+        },
+        "selection": "pickup_recipe#/selection"
+      }
+    },
+    {
+      "binding": {
+        "capability": "display_score",
+        "connections": 1,
+        "node": "HUD/Score",
+        "owner": "Game",
+        "resources": [
+          "font"
+        ],
+        "scene": "res://host.tscn",
+        "source": "score_changed(int)",
+        "target": "show_value(int)"
+      },
+      "fixture": true,
+      "id": "project_many",
+      "local02_expected": "accept",
+      "repairs": 1,
+      "selection": {
+        "mode": "module",
+        "module": "ui.score_display@0.1.0"
+      },
+      "task": {
+        "affected_flows": [
+          "F2",
+          "F3"
+        ],
+        "batch": "P2",
+        "objective": "global-font-fix",
+        "scope": "project"
+      },
+      "trace": {
+        "binding": "project_many#/binding",
+        "candidate": "candidate-project_many-r1",
+        "evidence": {
+          "id": "check-project_many",
+          "observed": "font updated in F2 and F3",
+          "replayed_flows": [
+            "F2",
+            "F3"
+          ],
+          "uncovered": [
+            "other platforms"
+          ]
+        },
+        "lookup": {
+          "batch": "P2",
+          "objective": "global-font-fix"
+        },
+        "selection": "project_many#/selection"
+      }
+    },
+    {
+      "binding": {
+        "capability": "export_resources",
+        "owner": "Project",
+        "reason": "Local export preset correction",
+        "resources": [
+          "res://export_presets.cfg"
+        ],
+        "source": "project assets",
+        "target": "Windows Desktop"
+      },
+      "fixture": true,
+      "id": "project_empty",
+      "local02_expected": "accept",
+      "repairs": 1,
+      "selection": {
+        "mode": "custom",
+        "path": "res://export_presets.cfg"
+      },
+      "task": {
+        "affected_flows": [],
+        "batch": "P2",
+        "objective": "export-resources",
+        "scope": "project"
+      },
+      "trace": {
+        "binding": "project_empty#/binding",
+        "candidate": "candidate-project_empty-r1",
+        "evidence": {
+          "id": "check-project_empty",
+          "observed": "pack opens with project assets",
+          "replayed_flows": [],
+          "uncovered": [
+            "other platforms"
+          ]
+        },
+        "lookup": {
+          "batch": "P2",
+          "objective": "export-resources"
+        },
+        "selection": "project_empty#/selection"
+      }
+    },
+    {
+      "binding": {
+        "capability": "display_score",
+        "connections": 1,
+        "node": "HUD/Score",
+        "owner": "Game",
+        "resources": [
+          "font"
+        ],
+        "scene": "res://host.tscn",
+        "source": "score_changed(int)",
+        "target": "show_value(int)"
+      },
+      "fixture": true,
+      "id": "missing_h4",
+      "local02_expected": "missing_h4",
+      "selection": {
+        "mode": "module",
+        "module": "ui.score_display@0.1.0"
+      },
+      "task": {
+        "flow": "F3",
+        "scope": "flow"
+      }
+    },
+    {
+      "binding": {
+        "capability": "display_score",
+        "connections": 1,
+        "node": "HUD/Score",
+        "owner": "Game",
+        "resources": [
+          "font"
+        ],
+        "scene": "res://host.tscn",
+        "source": "score_changed(int)",
+        "target": "show_value(int)"
+      },
+      "fixture": true,
+      "id": "wrong_h4",
+      "local02_expected": "wrong_h4_owner",
+      "selection": {
+        "mode": "module",
+        "module": "ui.score_display@0.1.0"
+      },
+      "task": {
+        "flow": "F3",
+        "h4": {
+          "confirmed": true,
+          "owner": "F2",
+          "revision": "H4-r4"
+        },
+        "scope": "flow"
+      }
+    },
+    {
+      "binding": {
+        "capability": "display_score",
+        "connections": 1,
+        "node": "HUD/Score",
+        "owner": "Game",
+        "resources": [
+          "font"
+        ],
+        "scene": "res://host.tscn",
+        "source": "score_changed(int)",
+        "target": "show_value(int)"
+      },
+      "fixture": true,
+      "id": "unsigned_h4",
+      "local02_expected": "unconfirmed_h4",
+      "selection": {
+        "mode": "module",
+        "module": "ui.score_display@0.1.0"
+      },
+      "task": {
+        "flow": "F3",
+        "h4": {
+          "confirmed": false,
+          "owner": "F3",
+          "revision": "H4-r4"
+        },
+        "scope": "flow"
+      }
+    },
+    {
+      "binding": {
+        "capability": "display_score",
+        "connections": 1,
+        "node": "HUD/Score",
+        "owner": "Game",
+        "resources": [
+          "font"
+        ],
+        "scene": "res://host.tscn",
+        "source": "score_changed(int)",
+        "target": "show_value(int)"
+      },
+      "fixture": true,
+      "id": "missing_target",
+      "local02_expected": "missing_project_objective",
+      "selection": {
+        "mode": "module",
+        "module": "ui.score_display@0.1.0"
+      },
+      "task": {
+        "affected_flows": [
+          "F2",
+          "F3"
+        ],
+        "batch": "P2",
+        "scope": "project"
+      }
+    },
+    {
+      "binding": {
+        "capability": "display_score",
+        "connections": 1,
+        "node": "HUD/Score",
+        "owner": "Game",
+        "resources": [
+          "font"
+        ],
+        "scene": "res://host.tscn",
+        "source": "score_changed(int)",
+        "target": "show_value(int)"
+      },
+      "fixture": true,
+      "id": "missing_batch",
+      "local02_expected": "missing_batch",
+      "selection": {
+        "mode": "module",
+        "module": "ui.score_display@0.1.0"
+      },
+      "task": {
+        "affected_flows": [
+          "F2",
+          "F3"
+        ],
+        "objective": "global-font-fix",
+        "scope": "project"
+      }
+    },
+    {
+      "binding": {
+        "capability": "display_score",
+        "connections": 1,
+        "node": "HUD/Score",
+        "owner": "Game",
+        "resources": [
+          "font"
+        ],
+        "scene": "res://host.tscn",
+        "source": "score_changed(int)",
+        "target": "show_value(int)"
+      },
+      "fixture": true,
+      "id": "missing_list",
+      "local02_expected": "missing_affected_flows",
+      "selection": {
+        "mode": "module",
+        "module": "ui.score_display@0.1.0"
+      },
+      "task": {
+        "batch": "P2",
+        "objective": "global-font-fix",
+        "scope": "project"
+      }
+    },
+    {
+      "binding": {
+        "capability": "display_score",
+        "connections": 1,
+        "node": "HUD/Score",
+        "owner": "Game",
+        "resources": [
+          "font"
+        ],
+        "scene": "res://host.tscn",
+        "source": "score_changed(int)",
+        "target": "show_value(int)"
+      },
+      "fixture": true,
+      "id": "direct_missing_version",
+      "local02_expected": "missing_module_version",
+      "selection": {
+        "mode": "module",
+        "module": "ui.score_display"
+      },
+      "task": {
+        "flow": "F3",
+        "h4": {
+          "confirmed": true,
+          "owner": "F3",
+          "revision": "H4-r4"
+        },
+        "scope": "flow"
+      }
+    },
+    {
+      "binding": {
+        "capability": "display_score",
+        "connections": 1,
+        "node": "HUD/Score",
+        "owner": "Game",
+        "resources": [
+          "font"
+        ],
+        "scene": "res://host.tscn",
+        "source": "score_changed(int)",
+        "target": "show_value(int)"
+      },
+      "fixture": true,
+      "id": "missing_recipe",
+      "local02_expected": "missing_recipe_ref",
+      "selection": {
+        "mode": "recipe",
+        "module": "ui.score_display@0.1.0"
+      },
+      "task": {
+        "flow": "F3",
+        "h4": {
+          "confirmed": true,
+          "owner": "F3",
+          "revision": "H4-r4"
+        },
+        "scope": "flow"
+      }
+    },
+    {
+      "binding": {
+        "capability": "display_score",
+        "connections": 1,
+        "node": "HUD/Score",
+        "owner": "Game",
+        "resources": [
+          "font"
+        ],
+        "scene": "res://host.tscn",
+        "source": "score_changed(int)",
+        "target": "show_value(int)"
+      },
+      "fixture": true,
+      "id": "missing_module",
+      "local02_expected": "missing_module_ref",
+      "selection": {
+        "mode": "recipe",
+        "recipe": "recipe.timer_score_display@0.1.0"
+      },
+      "task": {
+        "flow": "F3",
+        "h4": {
+          "confirmed": true,
+          "owner": "F3",
+          "revision": "H4-r4"
+        },
+        "scope": "flow"
+      }
+    },
+    {
+      "binding": {
+        "capability": "display_score",
+        "connections": 1,
+        "node": "HUD/Score",
+        "owner": "Game",
+        "resources": [
+          "font"
+        ],
+        "scene": "res://host.tscn",
+        "source": "score_changed(int)",
+        "target": "show_value(int)"
+      },
+      "fixture": true,
+      "id": "unknown_recipe",
+      "local02_expected": "version_missing",
+      "selection": {
+        "mode": "recipe",
+        "module": "ui.score_display@0.1.0",
+        "recipe": "recipe.timer_score_display@0.2.0"
+      },
+      "task": {
+        "flow": "F3",
+        "h4": {
+          "confirmed": true,
+          "owner": "F3",
+          "revision": "H4-r4"
+        },
+        "scope": "flow"
+      }
+    },
+    {
+      "binding": {
+        "capability": "display_score",
+        "connections": 1,
+        "node": "HUD/Score",
+        "owner": "Game",
+        "resources": [
+          "font"
+        ],
+        "scene": "res://host.tscn",
+        "source": "score_changed(int)",
+        "target": "show_value(int)"
+      },
+      "fixture": true,
+      "id": "wrong_dependency",
+      "local02_expected": "dependency_version_conflict",
+      "selection": {
+        "mode": "recipe",
+        "module": "ui.score_display@0.2.0",
+        "recipe": "recipe.timer_score_display@0.1.0"
+      },
+      "task": {
+        "flow": "F3",
+        "h4": {
+          "confirmed": true,
+          "owner": "F3",
+          "revision": "H4-r4"
+        },
+        "scope": "flow"
+      }
+    },
+    {
+      "fixture": true,
+      "id": "evidence_only",
+      "local02_expected": "verify_without_adoption",
+      "selection": {
+        "mode": "verify_existing",
+        "path": "res://existing.gd"
+      },
+      "task": {
+        "flow": "F3",
+        "h4": {
+          "confirmed": true,
+          "owner": "F3",
+          "revision": "H4-r4"
+        },
+        "scope": "flow"
+      }
+    },
+    {
+      "fixture": true,
+      "id": "custom",
+      "local02_expected": "accept_without_public_ref",
+      "selection": {
+        "mode": "custom",
+        "path": "res://custom.gd"
+      },
+      "task": {
+        "flow": "F3",
+        "h4": {
+          "confirmed": true,
+          "owner": "F3",
+          "revision": "H4-r4"
+        },
+        "scope": "flow"
+      }
+    }
+  ],
+  "consumer": "Local 02 recipe plan/check",
+  "fixture": true,
+  "instructions": "Use this directory as --kb-root. Resolve exact selection references against its snapshot. Only Local 02 interprets task scope, wiring and adoption. The alternate module version exists to distinguish a conflict from a missing version."
+}

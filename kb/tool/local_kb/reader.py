@@ -26,10 +26,16 @@ def command_hint(argv):
     return next((arg for arg in argv if arg in {"open", "query"}), "open")
 
 
-def run(argv):
+def run(argv, *, recipe=False):
     fallback = {"command": command_hint(argv)}
     try:
+        if recipe and any(arg.split("=", 1)[0] == "--kind" for arg in argv):
+            raise ValueError("kind_override")
         args = options(argv)
+        if recipe:
+            if not (args["ref"] or "").strip():
+                raise ValueError("target_empty")
+            args["kind"] = ["recipe"]
         fallback["command"] = args["command"]
         request, root, log = parse_request(args)
     except ValueError as exc:
@@ -43,11 +49,12 @@ def run(argv):
     return data, code
 
 
-def main():
+def main(*, recipe=False):
+    argv = ["open", *sys.argv[1:]] if recipe else sys.argv[1:]
     try:
-        data, code = run(sys.argv[1:])
+        data, code = run(argv, recipe=recipe)
     except Exception:
-        fallback = {"command": command_hint(sys.argv[1:])}
+        fallback = {"command": command_hint(argv)}
         data, code = encode(result(fallback, "invalid_request", reason="internal_error"))
     sys.stdout.buffer.write(data)
     return code

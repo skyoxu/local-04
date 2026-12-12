@@ -1,0 +1,34 @@
+{
+  "aliases": [],
+  "archive_state": "present",
+  "dependencies": [
+    "ui.score_display@0.1.0"
+  ],
+  "details": {
+    "body_path": "body.md"
+  },
+  "facets": {},
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "5d58613b2edc2bf9889f655f8a2fd404b949a334c554a15dde7d37f96f41d0c6"
+    }
+  ],
+  "fixture": true,
+  "id": "recipe.timer_score_display",
+  "kind": "recipe",
+  "license": {
+    "attribution": "Local 04",
+    "license": "Internal fixture"
+  },
+  "maturity": "reference-implementation",
+  "provenance": {
+    "revision": "0.1.0",
+    "source": "Local 04 synthetic test"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "Synthetic fixture",
+  "title": "recipe.timer_score_display",
+  "version": "0.1.0",
+  "visual_verification_required": false
+}

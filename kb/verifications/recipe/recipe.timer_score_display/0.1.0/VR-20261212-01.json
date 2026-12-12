@@ -1,0 +1,28 @@
+{
+  "attachments": [],
+  "details": {
+    "checks": [
+      "UAC-11"
+    ],
+    "dependency": "ui.score_display@0.1.0",
+    "distribution_sha256": "a4efb3d0d491d67b03255e01a045accd32d3981c1e798b37dbd2a3188041516b",
+    "entry_sha256": "1169460f40bffb410c0131b7d01543c951a58c787430a42c2b03dcece32ce354",
+    "hosts": [
+      "timer",
+      "pickup"
+    ],
+    "module_sha256": "89e947ad86a78771a35d65e29c27dd94ecbf01409e54980ad8196675569faf49",
+    "mount": "GameMount",
+    "released": true,
+    "reset": true,
+    "template": "local04.godot.windows-gdscript@0.1.1",
+    "updates_per_event": 1
+  },
+  "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+  "evidence_level": "repo-verified",
+  "os": "Windows",
+  "raw_log": "kb/verify/local04-317bee3f5a5c/recipe.log",
+  "result": "pass",
+  "run_mode": "headless",
+  "schema": "local-kb.verification.v1"
+}

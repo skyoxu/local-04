@@ -1,0 +1,124 @@
+{
+  "catalog_version": "2026.12.0",
+  "decisions": {},
+  "entries": [
+    {
+      "aliases": [],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "body_path": "body.md"
+      },
+      "entry_sha256": "97c9b35f26649fa6a7b8afa6a01c2bfc76ee142e98d368d4b4083d916b5a7e5b",
+      "facets": {},
+      "files": {
+        "entries/module/ui.score_display/0.1.0/body.md": "651048ce30aa2640198b25ef8f3e616c1c0dfebb2b6ef80b125ec882e136f723"
+      },
+      "fixture": true,
+      "id": "ui.score_display",
+      "kind": "module",
+      "license": {
+        "attribution": "Local 04",
+        "license": "Internal fixture"
+      },
+      "lifecycle": "candidate",
+      "maturity": "reference-implementation",
+      "metadata_sha256": "f71ef1be9334d7d51d6539331d1bbfcbe56a1b57155052352b1e463ea8dcbc4a",
+      "provenance": {
+        "revision": "0.1.0",
+        "source": "Local 04 synthetic test"
+      },
+      "ref": "ui.score_display@0.1.0",
+      "summary": "Synthetic fixture",
+      "title": "ui.score_display",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "body_path": "body.md"
+      },
+      "entry_sha256": "1a5902874e0446351bc4967fa16ed6fd80c450342665e48d74198f381ee12cf3",
+      "facets": {},
+      "files": {
+        "entries/module/ui.score_display/0.2.0/body.md": "99a1f272dc5e513386cca81669aced7e19efda65527f87e0017e90cd0ab7ea15"
+      },
+      "fixture": true,
+      "id": "ui.score_display",
+      "kind": "module",
+      "license": {
+        "attribution": "Local 04",
+        "license": "Internal fixture"
+      },
+      "lifecycle": "candidate",
+      "maturity": "reference-implementation",
+      "metadata_sha256": "cc49fcd022cfb3c5a757b11a733cff0a1e9c93f0361debda295446974065a0eb",
+      "provenance": {
+        "revision": "0.1.0",
+        "source": "Local 04 synthetic test"
+      },
+      "ref": "ui.score_display@0.2.0",
+      "summary": "Synthetic fixture",
+      "title": "ui.score_display",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.2.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [],
+      "archive_state": "present",
+      "dependencies": [
+        "ui.score_display@0.1.0"
+      ],
+      "details": {
+        "body_path": "body.md"
+      },
+      "entry_sha256": "583ab6640a2c0d7a113db818dc4ddf64fa705e656f9fa25b433db67140ad0f38",
+      "facets": {},
+      "files": {
+        "entries/recipe/recipe.timer_score_display/0.1.0/body.md": "5d58613b2edc2bf9889f655f8a2fd404b949a334c554a15dde7d37f96f41d0c6"
+      },
+      "fixture": true,
+      "id": "recipe.timer_score_display",
+      "kind": "recipe",
+      "license": {
+        "attribution": "Local 04",
+        "license": "Internal fixture"
+      },
+      "lifecycle": "candidate",
+      "maturity": "reference-implementation",
+      "metadata_sha256": "887b5563f0ce98091e16514f4388cd71e7a0076bf58e5a2177f534a861486b4a",
+      "provenance": {
+        "revision": "0.1.0",
+        "source": "Local 04 synthetic test"
+      },
+      "ref": "recipe.timer_score_display@0.1.0",
+      "summary": "Synthetic fixture",
+      "title": "recipe.timer_score_display",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    }
+  ],
+  "schema": "local-kb.catalog.v1",
+  "snapshot_id": "kbs-5b0f17df22b69287",
+  "visibility_scopes": [
+    "public"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "aliases": [],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "body_path": "body.md"
+  },
+  "facets": {},
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "99a1f272dc5e513386cca81669aced7e19efda65527f87e0017e90cd0ab7ea15"
+    }
+  ],
+  "fixture": true,
+  "id": "ui.score_display",
+  "kind": "module",
+  "license": {
+    "attribution": "Local 04",
+    "license": "Internal fixture"
+  },
+  "maturity": "reference-implementation",
+  "provenance": {
+    "revision": "0.1.0",
+    "source": "Local 04 synthetic test"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "Synthetic fixture",
+  "title": "ui.score_display",
+  "version": "0.2.0",
+  "visual_verification_required": false
+}

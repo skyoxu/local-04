@@ -1,0 +1,78 @@
+{
+  "aliases": [
+    "计时加分",
+    "领取加分",
+    "计分配方"
+  ],
+  "archive_state": "present",
+  "dependencies": [
+    "ui.score_display@0.1.0"
+  ],
+  "details": {
+    "body_path": "body.md",
+    "check_path": "recipe/check_recipe.gd",
+    "module_card_path": "modules/score_display/CARD.md",
+    "order": [
+      "mount_label",
+      "connect_score_changed(int)",
+      "show_initial_value",
+      "start_timer"
+    ],
+    "pickup_path": "recipe/pickup.tscn",
+    "requirements": {
+      "godot_version": "4.5.1"
+    },
+    "template": "local04.godot.windows-gdscript@0.1.1",
+    "timer_path": "recipe/timer.tscn"
+  },
+  "facets": {
+    "godot_version": "4.5.1",
+    "input": [
+      "timeout",
+      "pickup"
+    ],
+    "language": "GDScript",
+    "scope": "HUD",
+    "state": "host"
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "6f5fd2c672110ea30048d7a65ce96ab2dec4a80dc3ca54e9f11843e8be908b2d"
+    },
+    {
+      "path": "recipe/check_recipe.gd",
+      "sha256": "e3f8f95b3f5545aeef71f9564c7cba0d1410090103c47cc5811f0f5f0dbba532"
+    },
+    {
+      "path": "recipe/host.gd",
+      "sha256": "b4e6970403751affffd59f14a3f26a9030cef6f41cab46ac28426b6080e0f967"
+    },
+    {
+      "path": "recipe/pickup.tscn",
+      "sha256": "978a006631df1c8c6e0afe9e250698ffa8188dde420f9d634eb271eb1c40c9bf"
+    },
+    {
+      "path": "recipe/timer.tscn",
+      "sha256": "56d1d64b685e500471876604fd82eca224f83a36eb6eeef06823b4f45c2c2af9"
+    }
+  ],
+  "fixture": false,
+  "id": "recipe.timer_score_display",
+  "kind": "recipe",
+  "license": {
+    "attribution": "Local 04 starter v0.1 and Local 04 recipe hosts",
+    "license": "Local 04 project material. Module carries separate MIT and OFL-1.1 notices."
+  },
+  "maturity": "reference-implementation",
+  "provenance": {
+    "path": "example/RECIPE.md",
+    "revision": "ca08a623c18bb9808a00df1a1d80475db40173ca8cc70c89a322909cfb20398c",
+    "source": "local-04-godot-starter-v0.1.zip"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "由宿主接收计时或领取事件并持有分数，显示控件只呈现整数。",
+  "title": "计时事件、领取与分数显示",
+  "version": "0.1.0",
+  "visual_verification_required": false
+}
