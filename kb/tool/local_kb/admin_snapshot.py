@@ -22,7 +22,8 @@ def freeze(catalog, rows, decisions):
         require(row["metadata_sha256"] == old["metadata_sha256"] and
                 row["kind"] == old["kind"], f"{ref}: metadata changed, register a new version")
         if old["archive_state"] == "missing":
-            require(row["archive_state"] == "missing", f"{ref}: explicit restore required")
+            require(row["archive_state"] == "missing" or "archive_restoration" in row["details"],
+                    f"{ref}: explicit restore required")
         else:
             require(all(old[k] == row[k] for k in ("entry_sha256", "files", "archive_state")),
                     f"{ref}: immutable, register a new version")
@@ -50,9 +51,16 @@ def history(root, files, rows, decisions):
         require(previous <= len(frozen) and set(frozen) == set(list(decisions)[:len(frozen)]),
                 f"{pin}: out-of-order decision history")
         previous = len(frozen)
-        replay = {row["ref"]: dict(row, lifecycle="candidate") for row in catalog["entries"]}
+        replay = {row["ref"]: dict(row, lifecycle="candidate", details={})
+                  for row in catalog["entries"]}
         apply_decisions(root, frozen, replay)
         for row in catalog["entries"]:
+            restored = row.get("details", {}).get("archive_restoration")
+            require(replay[row["ref"]]["details"].get("archive_restoration") == restored,
+                    f"{pin}: restore not backed by a decision")
+            if row["archive_state"] == "present":
+                require(rows[row["ref"]]["details"].get("archive_restoration") == restored,
+                        f"{pin}: cannot restore an existing archive")
             require(replay[row["ref"]]["lifecycle"] == row["lifecycle"],
                     f"{pin}: lifecycle not backed by a decision")
     if "snapshots/current.json" in files:

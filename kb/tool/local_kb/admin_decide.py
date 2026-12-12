@@ -16,19 +16,26 @@ def decide(root, ref, from_status, to_status, decider, day, reason, version):
         rows = {row["ref"]: row for row in catalog["entries"]}
         require(ref in rows, "unknown local entry")
         require(rows[ref]["lifecycle"] == from_status, "stale from_status")
-        latest = max((int(Path(p).stem[3:]) for p in catalog["decisions"]), default=0)
-        path = root / "decisions" / f"DR-{latest + 1:04d}.json"
-        path.parent.mkdir(exist_ok=True)
-        handle = path.open("xb")
-        try:
-            with handle:
-                handle.write(canonical(record))
-            # Reuse the exact transition, chronological and archive checks of validate.
-            pointer = activate_locked(root, version)
-        except ActivationPending:
-            raise
-        except BaseException:
+        return record_locked(root, catalog, record, version)
+
+
+def record_locked(root, catalog, record, version, rollback=None):
+    latest = max((int(Path(p).stem[3:]) for p in catalog["decisions"]), default=0)
+    path = root / "decisions" / f"DR-{latest + 1:04d}.json"
+    path.parent.mkdir(exist_ok=True)
+    handle = path.open("xb")
+    try:
+        with handle:
+            handle.write(canonical(record))
+        # Reuse the exact transition, chronological and archive checks of validate.
+        pointer = activate_locked(root, version)
+    except ActivationPending:
+        raise
+    except BaseException:
+        if rollback:
+            rollback(path)
+        else:
             path.unlink()
-            raise
+        raise
     return dict(status="ok", decision=path.relative_to(root).as_posix(),
                 record=record, pointer=pointer)

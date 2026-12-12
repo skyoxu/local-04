@@ -83,6 +83,7 @@ def source_row(root, path, fixture, scopes):
     visibility = entry.get("visibility", ["public"])
     require(set(visibility) <= set(scopes), "unknown visibility")
     check_detail_paths(entry["details"])
+    require("archive_restoration" not in entry["details"], "reserved restoration evidence")
     files = files_for(entry)
     if entry["archive_state"] == "missing":
         require(not files, "missing archive cannot declare files")

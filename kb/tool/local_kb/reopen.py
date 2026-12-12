@@ -112,6 +112,8 @@ def reopen(root, request, catalog):
     if "body" in original:
         entry["details"] = dict(original["details"], dependencies=row["dependencies"],
                                 body=original["body"])
+    if restored := row.get("details", {}).get("archive_restoration"):
+        entry.setdefault("details", {})["archive_restoration"] = restored
     if status := visual_status(row):
         entry["visual_status"] = status
     return result(request, "ok", catalog, entry=entry)

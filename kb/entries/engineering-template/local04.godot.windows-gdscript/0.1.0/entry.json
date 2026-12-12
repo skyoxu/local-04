@@ -3,7 +3,7 @@
     "通用工程",
     "GDScript 模板"
   ],
-  "archive_state": "missing",
+  "archive_state": "present",
   "dependencies": [],
   "details": {
     "limitations": [
@@ -20,7 +20,12 @@
     "language": "GDScript",
     "os": "Windows"
   },
-  "files": [],
+  "files": [
+    {
+      "path": "original.zip",
+      "sha256": "c651f4daa3e2d6d8c4a80681a0c08f7fffa140a61546b1be4a87bdf5f4dbe0ac"
+    }
+  ],
   "id": "local04.godot.windows-gdscript",
   "kind": "engineering-template",
   "license": {

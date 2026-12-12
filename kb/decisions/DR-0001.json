@@ -1,0 +1,10 @@
+{
+  "archive_sha256": "c651f4daa3e2d6d8c4a80681a0c08f7fffa140a61546b1be4a87bdf5f4dbe0ac",
+  "date": "2026-12-12",
+  "decider": "OpenAI Codex Local 04 implementation agent",
+  "entry_sha256": "774efb8d8facd78e649d92aea767645ec109d264814014b93127b49e16a2289f",
+  "original_unverified": false,
+  "reason": "Restore the original project-supplied archive under ADR-0036 with the pre-registered SHA-256.",
+  "ref": "local04.godot.windows-gdscript@0.1.0",
+  "schema": "local-kb.restore.v1"
+}

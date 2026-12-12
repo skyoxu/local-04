@@ -6,6 +6,22 @@ from .contracts import digest, parse, require, validate
 from .paths import checked, directory, safe_relative
 
 
+def apply_restoration(root, row, record, path):
+    ref = row["ref"]
+    sha = record["archive_sha256"]
+    entry = parse(checked(root, directory(row) + "/entry.json").read_bytes())
+    expected = entry.get("expected_archive_sha256")
+    require(row["archive_state"] == "present" and row["files"] and
+            row["entry_sha256"] == record["entry_sha256"], f"{ref}: invalid restoration")
+    if row["kind"] == "engineering-template":
+        require(row["files"] == {directory(row) + "/original.zip": sha}, "invalid template original")
+    require(expected is None or expected == sha, f"{ref}: original archive digest mismatch")
+    require(record["original_unverified"] == (expected is None), f"{ref}: invalid provenance")
+    require("archive_restoration" not in row["details"], f"{ref}: duplicate restore")
+    row["details"]["archive_restoration"] = dict(
+        decision=path, archive_sha256=sha, original_unverified=record["original_unverified"])
+
+
 def apply_decisions(root, files, rows):
     ordered = {}
     for path in files:
@@ -17,23 +33,32 @@ def apply_decisions(root, files, rows):
         require(number not in ordered, f"{path}: duplicate decision number")
         ordered[number] = path
 
+    published = set()
     previous = date.min
     decisions = {}
     for _, path in sorted(ordered.items()):
         data = checked(root, path).read_bytes()
         record = parse(data)
-        validate(record, "decision", path)
+        restoring = isinstance(record, dict) and record.get("schema") == "local-kb.restore.v1"
+        validate(record, "restore" if restoring else "decision", path)
         day = date.fromisoformat(record["date"])
         require(day >= previous, f"{path}: out-of-order decision date")
         previous = day
         row = rows.get(record["ref"])
         require(row, f"{path}: unknown local entry")
+        if restoring:
+            require(row["ref"] not in published, "cannot publish before restoration")
+            apply_restoration(root, row, record, path)
+            decisions[path] = digest(data)
+            continue
         before, after = record["from_status"], record["to_status"]
         require(before == row["lifecycle"] and (before, after) in {
             ("candidate", "published"), ("candidate", "retired"), ("published", "retired")
         }, f"{path}: illegal transition")
         require(after != "published" or row["archive_state"] == "present",
                 f"{path}: cannot publish missing archive")
+        if after == "published":
+            published.add(row["ref"])
         row["lifecycle"] = after
         decisions[path] = digest(data)
     return decisions

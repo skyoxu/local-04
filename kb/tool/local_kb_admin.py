@@ -7,7 +7,9 @@ if sys.version_info < (3, 11):
 
 import argparse
 
+from local_kb.admin_archive import restore_archive
 from local_kb.admin_decide import decide
+from local_kb.admin_readonly import export_readonly
 from local_kb.admin_exports import verify_exports
 from local_kb.admin_feedback import verify_feedback
 from local_kb.admin_recipe import verify_recipe
@@ -24,14 +26,23 @@ def main():
     parser = argparse.ArgumentParser(allow_abbrev=False)
     parser.add_argument("--kb-root")
     commands = parser.add_subparsers(required=True, dest="command")
-    for verb in ("validate", "decide", "snapshot", "stats", "build-template", "verify-template", "verify-exports", "verify-score", "verify-recipe", "verify-feedback"):
+    for verb in ("validate", "decide", "restore-archive", "export-readonly", "snapshot", "stats",
+                 "build-template", "verify-template", "verify-exports", "verify-score",
+                 "verify-recipe", "verify-feedback"):
         command = commands.add_parser(verb, allow_abbrev=False)
         command.add_argument("--kb-root", default=argparse.SUPPRESS)
+        if verb == "export-readonly":
+            command.add_argument("--output", required=True)
+        if verb == "restore-archive":
+            command.add_argument("--archive", required=True)
         if verb == "decide":
+            command.add_argument("--from-status", required=True)
+            command.add_argument("--to-status", required=True)
+        if verb in ("decide", "restore-archive"):
             command.add_argument("ref")
-            for field in ("from-status", "to-status", "decider", "date", "reason"):
+            for field in ("decider", "date", "reason"):
                 command.add_argument("--" + field, required=True)
-        if verb in ("snapshot", "decide"):
+        if verb in ("snapshot", "decide", "restore-archive"):
             command.add_argument("--catalog-version", required=True)
         if verb in ("verify-template", "verify-exports", "verify-score", "verify-recipe", "verify-feedback"):
             command.add_argument("--godot-bin")
@@ -40,7 +51,12 @@ def main():
     args = parser.parse_args()
     try:
         root = kb_root(args.kb_root)
-        if args.command == "decide":
+        if args.command == "export-readonly":
+            result = export_readonly(root, args.output)
+        elif args.command == "restore-archive":
+            result = restore_archive(root, args.ref, args.archive, args.decider, args.date,
+                                     args.reason, args.catalog_version)
+        elif args.command == "decide":
             result = decide(root, args.ref, args.from_status, args.to_status, args.decider,
                             args.date, args.reason, args.catalog_version)
         elif args.command == "build-template":
