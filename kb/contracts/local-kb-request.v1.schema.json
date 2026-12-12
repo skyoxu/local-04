@@ -48,7 +48,61 @@
       }
     },
     "env": {
-      "type": "object"
+      "type": "object",
+      "properties": {
+        "language": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "os": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "godot_version": {
+          "type": "string",
+          "pattern": "^[0-9]{1,6}(?:\\.[0-9]{1,6}){0,2}$"
+        },
+        "python_version": {
+          "type": "string",
+          "pattern": "^[0-9]{1,6}(?:\\.[0-9]{1,6}){0,2}$"
+        },
+        "node_version": {
+          "type": "string",
+          "pattern": "^[0-9]{1,6}(?:\\.[0-9]{1,6}){0,2}$"
+        },
+        "desktop": {
+          "type": "boolean"
+        },
+        "npm": {
+          "type": "boolean"
+        },
+        "uv": {
+          "type": "boolean"
+        },
+        "plugin": {
+          "type": "boolean"
+        },
+        "godot_bin": {
+          "type": "boolean"
+        },
+        "dotnet_editor": {
+          "type": "boolean"
+        },
+        "dotnet_sdk": {
+          "type": "boolean"
+        },
+        "assembly": {
+          "type": "boolean"
+        },
+        "installed_tool": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          }
+        }
+      },
+      "additionalProperties": false
     },
     "scope": {
       "type": "string",

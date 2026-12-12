@@ -1,6 +1,6 @@
 """Resolve one snapshot without consulting mutable state for pinned requests, ADR-0033."""
 from .contracts import canonical, digest, parse, require, validate
-from .paths import checked, directory, safe_relative
+from .paths import check_detail_paths, checked, directory, safe_relative
 
 
 def snapshot_id(catalog):
@@ -20,6 +20,7 @@ def verify_catalog(catalog, pin):
                 "duplicate or mismatched ref")
         refs.add(row["ref"])
         require(set(row["visibility"]) <= set(catalog["visibility_scopes"]), "unknown scope")
+        check_detail_paths(row.get("details", {}))
         for path in row["files"]:
             safe_relative(path)
             require(path.startswith(directory(row) + "/"), "foreign file")

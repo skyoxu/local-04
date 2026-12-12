@@ -8,6 +8,7 @@ if sys.version_info < (3, 11):
 import argparse
 
 from local_kb.admin_snapshot import snapshot, validate_root
+from local_kb.admin_stats import stats
 from local_kb.contracts import canonical
 from local_kb.paths import kb_root
 
@@ -16,7 +17,7 @@ def main():
     parser = argparse.ArgumentParser(allow_abbrev=False)
     parser.add_argument("--kb-root")
     commands = parser.add_subparsers(required=True, dest="command")
-    for verb in ("validate", "snapshot"):
+    for verb in ("validate", "snapshot", "stats"):
         command = commands.add_parser(verb, allow_abbrev=False)
         command.add_argument("--kb-root", default=argparse.SUPPRESS)
         if verb == "snapshot":
@@ -24,7 +25,9 @@ def main():
     args = parser.parse_args()
     try:
         root = kb_root(args.kb_root)
-        if args.command == "validate":
+        if args.command == "stats":
+            result = stats(validate_root(root)[0])
+        elif args.command == "validate":
             catalog, _ = validate_root(root)
             result = {"status": "ok", "entries": len(catalog["entries"])}
         else:

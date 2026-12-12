@@ -3,8 +3,9 @@ from pathlib import Path
 import sys
 
 from .catalog import load_catalog
+from .query import query
 from .reopen import reopen
-from .request import parse_request
+from .request import options, parse_request
 from .result import encode, result
 
 
@@ -16,13 +17,21 @@ def resolve(root, request):
         status = "snapshot_missing" if pin else "no_catalog"
         reason = status if isinstance(exc, FileNotFoundError) else "snapshot_corrupt"
         return result(request, status, reason=reason)
+    if request["command"] == "query":
+        return query(request, catalog)
     return reopen(root, request, catalog)
 
 
+def command_hint(argv):
+    return next((arg for arg in argv if arg in {"open", "query"}), "open")
+
+
 def run(argv):
-    fallback = {"command": "query" if "query" in argv and "open" not in argv else "open"}
+    fallback = {"command": command_hint(argv)}
     try:
-        request, root, log = parse_request(argv)
+        args = options(argv)
+        fallback["command"] = args["command"]
+        request, root, log = parse_request(args)
     except ValueError as exc:
         return encode(result(fallback, "invalid_request", reason=str(exc)))
     data, code = encode(resolve(root, request))
@@ -38,6 +47,7 @@ def main():
     try:
         data, code = run(sys.argv[1:])
     except Exception:
-        data, code = encode(result({"command": "open"}, "invalid_request", reason="internal_error"))
+        fallback = {"command": command_hint(sys.argv[1:])}
+        data, code = encode(result(fallback, "invalid_request", reason="internal_error"))
     sys.stdout.buffer.write(data)
     return code

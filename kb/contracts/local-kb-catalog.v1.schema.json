@@ -243,6 +243,53 @@
               "additionalProperties": false
             },
             "minItems": 0
+          },
+          "details": {
+            "type": "object"
+          },
+          "provenance": {
+            "type": "object",
+            "required": [
+              "source",
+              "revision"
+            ],
+            "properties": {
+              "source": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "revision": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "path": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "url": {
+                "type": "string",
+                "pattern": "\\S"
+              }
+            },
+            "additionalProperties": false
+          },
+          "license": {
+            "type": "object",
+            "required": [
+              "license",
+              "attribution"
+            ],
+            "properties": {
+              "license": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "attribution": {
+                "type": "string",
+                "pattern": "\\S"
+              }
+            },
+            "additionalProperties": false
           }
         },
         "additionalProperties": false

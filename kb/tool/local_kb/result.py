@@ -11,7 +11,8 @@ def result(request, status, catalog=None, **fields):
     scope = dict(selected, scope=None, kind=None, filters=None, include_retired=None)
     if catalog:
         scope.update(scope=request.get("scope"), kind=request.get("kind", []),
-                     filters=request.get("filters", {}), include_retired=True)
+                     filters=request.get("filters", {}),
+                     include_retired=request.get("include_retired", True))
     return dict(schema="local-kb.result.v1", command=request["command"], request=request,
                 status=status, searched_scope=scope, **selected, **fields)
 

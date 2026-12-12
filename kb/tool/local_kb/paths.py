@@ -18,6 +18,22 @@ def safe_relative(name):
                 not PureWindowsPath(part).is_reserved(), f"unsafe path: {name}")
 
 
+def check_detail_paths(value, key=""):
+    """Apply the kb-relative boundary to paths inside kind-specific payloads."""
+    if isinstance(value, dict):
+        for name, item in value.items():
+            check_detail_paths(item, name)
+    elif isinstance(value, list):
+        for item in value:
+            check_detail_paths(item, key)
+    elif isinstance(value, str):
+        if key in ("path", "paths") or key.endswith(("_path", "_paths")):
+            safe_relative(value)
+        else:
+            require(not PureWindowsPath(value).root and not PureWindowsPath(value).drive,
+                    "absolute path in details")
+
+
 def reject_link(path):
     info = path.lstat()
     require(not stat.S_ISLNK(info.st_mode) and

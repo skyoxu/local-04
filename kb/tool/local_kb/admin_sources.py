@@ -3,7 +3,7 @@ from importlib import import_module
 from pathlib import Path
 
 from .contracts import canonical, digest, parse, require, validate
-from .paths import checked, directory, files_for, reject_link, safe_relative
+from .paths import check_detail_paths, checked, directory, files_for, reject_link, safe_relative
 
 PACKAGE = Path(__file__).resolve().parent
 IGNORED = {".godot", "__pycache__", "artifacts"}
@@ -75,6 +75,7 @@ def source_row(root, path, fixture, scopes):
     require(entry.get("fixture", False) == fixture, "fixture isolation violation")
     visibility = entry.get("visibility", ["public"])
     require(set(visibility) <= set(scopes), "unknown visibility")
+    check_detail_paths(entry["details"])
     validate_plugins(entry)
     files = files_for(entry)
     if entry["archive_state"] == "missing":
@@ -87,7 +88,8 @@ def source_row(root, path, fixture, scopes):
         require(actual == expected, f"{name}: digest mismatch, register a new version")
     metadata = {k: v for k, v in entry.items() if k not in ("archive_state", "files")}
     row = {k: entry[k] for k in ("kind", "id", "version", "maturity", "title", "summary",
-                                "aliases", "archive_state", "facets", "dependencies")}
+                                "aliases", "archive_state", "facets", "dependencies",
+                                "details", "provenance", "license")}
     return dict(row, ref=entry["id"] + "@" + entry["version"], lifecycle="candidate",
                 fixture=fixture, visibility=visibility, files=files, entry_sha256=digest(data),
                 metadata_sha256=digest(canonical(metadata, compact=True)),

@@ -81,7 +81,61 @@
           }
         },
         "env": {
-          "type": "object"
+          "type": "object",
+          "properties": {
+            "language": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "os": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "godot_version": {
+              "type": "string",
+              "pattern": "^[0-9]{1,6}(?:\\.[0-9]{1,6}){0,2}$"
+            },
+            "python_version": {
+              "type": "string",
+              "pattern": "^[0-9]{1,6}(?:\\.[0-9]{1,6}){0,2}$"
+            },
+            "node_version": {
+              "type": "string",
+              "pattern": "^[0-9]{1,6}(?:\\.[0-9]{1,6}){0,2}$"
+            },
+            "desktop": {
+              "type": "boolean"
+            },
+            "npm": {
+              "type": "boolean"
+            },
+            "uv": {
+              "type": "boolean"
+            },
+            "plugin": {
+              "type": "boolean"
+            },
+            "godot_bin": {
+              "type": "boolean"
+            },
+            "dotnet_editor": {
+              "type": "boolean"
+            },
+            "dotnet_sdk": {
+              "type": "boolean"
+            },
+            "assembly": {
+              "type": "boolean"
+            },
+            "installed_tool": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "\\S"
+              }
+            }
+          },
+          "additionalProperties": false
         },
         "scope": {
           "type": "string",
@@ -397,12 +451,58 @@
     "candidates": {
       "type": "array",
       "items": {
-        "type": "object"
+        "type": "object",
+        "required": [
+          "ref",
+          "kind",
+          "lifecycle",
+          "score",
+          "reasons",
+          "difference",
+          "compatibility",
+          "readiness",
+          "verification_summary",
+          "provenance",
+          "license",
+          "details"
+        ],
+        "properties": {
+          "score": {
+            "type": "integer"
+          },
+          "reasons": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string"
+            }
+          },
+          "compatibility": {
+            "type": "string",
+            "enum": [
+              "applicable",
+              "unmet_conditions",
+              "needs_verification",
+              "reference_only"
+            ]
+          },
+          "readiness": {
+            "type": "string",
+            "enum": [
+              "installed",
+              "installable",
+              "readable"
+            ]
+          }
+        }
       },
       "minItems": 0
     },
     "truncated": {
       "type": "boolean"
+    },
+    "searched_count": {
+      "type": "integer"
     }
   },
   "additionalProperties": false
