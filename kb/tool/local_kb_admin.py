@@ -8,6 +8,7 @@ if sys.version_info < (3, 11):
 import argparse
 
 from local_kb.admin_exports import verify_exports
+from local_kb.admin_score import verify_score
 from local_kb.admin_snapshot import snapshot, validate_root
 from local_kb.admin_stats import stats
 from local_kb.admin_template import build_template
@@ -20,12 +21,12 @@ def main():
     parser = argparse.ArgumentParser(allow_abbrev=False)
     parser.add_argument("--kb-root")
     commands = parser.add_subparsers(required=True, dest="command")
-    for verb in ("validate", "snapshot", "stats", "build-template", "verify-template", "verify-exports"):
+    for verb in ("validate", "snapshot", "stats", "build-template", "verify-template", "verify-exports", "verify-score"):
         command = commands.add_parser(verb, allow_abbrev=False)
         command.add_argument("--kb-root", default=argparse.SUPPRESS)
         if verb == "snapshot":
             command.add_argument("--catalog-version", required=True)
-        if verb in ("verify-template", "verify-exports"):
+        if verb in ("verify-template", "verify-exports", "verify-score"):
             command.add_argument("--godot-bin")
     args = parser.parse_args()
     try:
@@ -36,6 +37,8 @@ def main():
             result = verify_template(root, args.godot_bin)
         elif args.command == "verify-exports":
             result = verify_exports(root, args.godot_bin)
+        elif args.command == "verify-score":
+            result = verify_score(root, args.godot_bin)
         elif args.command == "stats":
             result = stats(validate_root(root)[0])
         elif args.command == "validate":

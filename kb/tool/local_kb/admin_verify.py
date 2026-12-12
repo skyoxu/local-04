@@ -45,9 +45,14 @@ def append_record(root, row, record):
         return name
 
 
-def run_engine(engine, cwd, log, *args, expected=0):
+def run_engine(engine, cwd, log, *args, expected=0, hidden=False):
+    startup = None
+    if hidden and os.name == "nt":
+        startup = subprocess.STARTUPINFO()
+        startup.dwFlags |= subprocess.STARTF_USESHOWWINDOW
+        startup.wShowWindow = subprocess.SW_HIDE
     try:
-        result = subprocess.run([engine, *args], cwd=cwd, timeout=90,
+        result = subprocess.run([engine, *args], cwd=cwd, timeout=90, startupinfo=startup,
                                 stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
     except subprocess.TimeoutExpired as exc:
         log.write_bytes(exc.stdout or b"")

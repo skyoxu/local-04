@@ -1,0 +1,94 @@
+{
+  "aliases": [
+    "分数显示",
+    "HUD 分数",
+    "ScoreDisplay"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "card_path": "modules/score_display/CARD.md",
+    "check_path": "example/check_score_display.gd",
+    "host_path": "example/score_host.tscn",
+    "known_gaps": [
+      "模块导出与其他平台待验证",
+      "简中文字形需另测"
+    ],
+    "requirements": {
+      "godot_version": "4.5.1"
+    },
+    "scene_path": "modules/score_display/score_display.tscn",
+    "source_node": "ScoreLabel",
+    "source_paths": [
+      "2d/dodge_the_creeps/hud.tscn",
+      "2d/dodge_the_creeps/hud.gd",
+      "2d/dodge_the_creeps/main.gd",
+      "2d/dodge_the_creeps/fonts/Xolonium-Regular.ttf"
+    ],
+    "starter_sha256": "ca08a623c18bb9808a00df1a1d80475db40173ca8cc70c89a322909cfb20398c",
+    "template": "local04.godot.windows-gdscript@0.1.1"
+  },
+  "facets": {
+    "godot_version": "4.5.1",
+    "input": "int",
+    "language": "GDScript",
+    "scope": "HUD",
+    "state": "host"
+  },
+  "files": [
+    {
+      "path": "example/check_score_display.gd",
+      "sha256": "8799493e871af627a48b1840657b6d0e0ae8dba8b99cc8c1342737245eb67489"
+    },
+    {
+      "path": "example/score_host.gd",
+      "sha256": "691031303f12cbc38b740f3d02dc6eb3da0ff9a071a9d47c00d9666ccf0683d4"
+    },
+    {
+      "path": "example/score_host.tscn",
+      "sha256": "12d91b40883bea63a1f7050cd98c9c6a0d7697b8a942a5f8367c9c540fc20b5a"
+    },
+    {
+      "path": "modules/score_display/CARD.md",
+      "sha256": "0c2f1415a8700db45ccc42eafa25612c0c58cc4a2dd7e8d682e79184a61fb950"
+    },
+    {
+      "path": "modules/score_display/fonts/LICENSE.txt",
+      "sha256": "0e18b49e25c5697ca3c7e216ed39d0684a0d3a58a10435f699965e872105ab43"
+    },
+    {
+      "path": "modules/score_display/fonts/Xolonium-Regular.ttf",
+      "sha256": "d6453340972bfa0d42a660765021a915703e4536adc37888fe8eba3981e0ad3d"
+    },
+    {
+      "path": "modules/score_display/LICENSE-demo.txt",
+      "sha256": "fa7c29376d85c548b5ba7abfbb664faf55d407ddda7b4766c33022cfc9f385b0"
+    },
+    {
+      "path": "modules/score_display/score_display.gd",
+      "sha256": "ce7821d074154abaa7eeb65873f00becd417ab01fa840dedcfd18d64bf49c865"
+    },
+    {
+      "path": "modules/score_display/score_display.tscn",
+      "sha256": "a5231cc8114ef47f5922ecd9c0bfcfaa2a86346f1414bdcd7ee37c3f267c00ad"
+    }
+  ],
+  "id": "ui.score_display",
+  "kind": "module",
+  "license": {
+    "attribution": "Dodge the Creeps (c) 2017 KidsCanCode. Xolonium (c) 2011-2016 Severin Meyer.",
+    "license": "MIT AND OFL-1.1"
+  },
+  "maturity": "reference-implementation",
+  "provenance": {
+    "path": "2d/dodge_the_creeps/hud.tscn",
+    "revision": "14fcc0e133d7eca12596bc6cc92b381d1fa622b1",
+    "source": "godotengine/godot-demo-projects / Dodge the Creeps",
+    "url": "https://github.com/godotengine/godot-demo-projects/blob/14fcc0e133d7eca12596bc6cc92b381d1fa622b1/2d/dodge_the_creeps/hud.tscn"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "在 HUD 显示宿主提交的整数分数。支持前缀和字体替换，不负责计分或结算。",
+  "title": "计分显示",
+  "version": "0.1.0",
+  "visual_verification_required": true
+}

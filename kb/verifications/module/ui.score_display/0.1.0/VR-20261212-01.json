@@ -1,0 +1,36 @@
+{
+  "attachments": [],
+  "details": {
+    "checks": [
+      "UAC-06",
+      "UAC-09",
+      "UAC-16"
+    ],
+    "connections": 1,
+    "distribution_sha256": "a4efb3d0d491d67b03255e01a045accd32d3981c1e798b37dbd2a3188041516b",
+    "entry_sha256": "89e947ad86a78771a35d65e29c27dd94ecbf01409e54980ad8196675569faf49",
+    "independent_import": true,
+    "isolated": true,
+    "mount": "GameMount",
+    "released": true,
+    "repeated": 7,
+    "scene": "example/score_host.tscn",
+    "template": "local04.godot.windows-gdscript@0.1.1",
+    "template_counts": [
+      1,
+      1,
+      2
+    ],
+    "transition": [
+      7,
+      9
+    ]
+  },
+  "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+  "evidence_level": "repo-verified",
+  "os": "Windows",
+  "raw_log": "kb/verify/local04-c0ad4ab33b8c/headless.log",
+  "result": "pass",
+  "run_mode": "headless",
+  "schema": "local-kb.verification.v1"
+}

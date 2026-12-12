@@ -40,7 +40,7 @@ def apply_decisions(root, files, rows):
 
 
 def check_visual_record(root, parent, row, record):
-    if (row["kind"] != "visual-ref" or record["result"] != "pass" or
+    if (row["kind"] not in {"visual-ref", "module"} or record["result"] != "pass" or
             record["evidence_level"] != "repo-verified" or
             record["run_mode"] not in {"desktop-interactive", "visual-capture"}):
         return
@@ -52,10 +52,18 @@ def check_visual_record(root, parent, row, record):
             "visual capture requires state or input")
     images = [a for a in record["attachments"] if a["path"].lower().endswith(".png")]
     require(images, "visual capture requires PNG attachment")
-    references = {m["sha256"] for m in row["details"]["media"]}
+    references = set(row["files"].values())
+    if row["kind"] == "module":
+        require(details.get("entry_sha256") == row["entry_sha256"], "wrong captured version")
+        require(directory(row) + "/" + details["scene"] in row["files"], "unknown capture scene")
+        if row["ref"] == "ui.score_display@0.1.0":
+            require(details.get("state") == "SCORE  7" and details["scene"] == "example/score_host.tscn",
+                    "wrong score capture state")
     for item in images:
         require(item["sha256"] not in references, "reference is not a new capture")
-        plugin.png_dimensions(checked(root, parent + "/" + item["path"]).read_bytes())
+        size = plugin.png_dimensions(checked(root, parent + "/" + item["path"]).read_bytes())
+        if row["ref"] == "ui.score_display@0.1.0":
+            require(size == (800, 450), "unexpected score viewport")
 
 
 def read_verifications(root, files, rows):
