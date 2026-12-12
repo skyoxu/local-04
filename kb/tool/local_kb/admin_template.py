@@ -1,11 +1,11 @@
 """Pinned originals and reproducible GDScript distributions, ADR-0035/36."""
 from io import BytesIO
 from pathlib import PurePosixPath
-import re
 import stat
 import uuid
 from zipfile import BadZipFile, ZipFile, ZipInfo
 
+from .admin_boundary import check_source_text
 from .admin_snapshot import validate_root
 from .contracts import ROOT, canonical, digest, parse, require
 from .paths import checked, directory, reject_link, safe_relative
@@ -19,9 +19,6 @@ ORIGINALS = {
 MANIFEST = "template-manifest.json"
 SCRIPT = {".gd", ".tscn", ".tres", ".cfg", ".godot"}
 TEXT = SCRIPT | {".json", ".md", ".uid", ".import", ".txt"}
-FORBIDDEN = re.compile(r"http://|\bOS\s*\.\s*(execute|shell_open|create_process|create_instance)\b"
-                       r"|\.gdextension\b|\bProjectSettings\s*\.\s*load_resource_pack\b", re.I)
-LITERAL = re.compile(r"""["']([^"'\n]*)["']""")
 
 
 def check_source(name, data):
@@ -30,29 +27,8 @@ def check_source(name, data):
     suffix = PurePosixPath(name).suffix.lower()
     if suffix in TEXT:
         require(b"\r\n" not in data, f"{name}: CRLF in source")
-    if suffix not in SCRIPT:
-        return
-    text = data.decode("utf-8")
-    require(not FORBIDDEN.search(text), f"{name}: unsafe host operation")
-    for line in text.splitlines():
-        for match in LITERAL.finditer(line):
-            value = match[1]
-            path = value.replace("\\", "/")
-            require(".." not in path.split("/"), f"{name}: path traversal")
-            prefix = line[:match.start()]
-            if re.search(r"\b(?:load|preload)\s*\(\s*$", prefix):
-                require(path.startswith("res://"), f"{name}: external path in resource load")
-            if re.search(r"\b(?:open|save)\s*\(\s*$", prefix):
-                require(path.startswith(("res://", "user://")), f"{name}: external path in file access")
-            if path.startswith(("res://", "user://", "https://")):
-                continue
-            if name == "export_presets.cfg" and line.startswith(("export_path=", "exclude_filter=")):
-                require(not path.startswith("/") and ":" not in path, f"{name}: absolute export path")
-                continue
-            if path == "application/run/main_scene" and "ProjectSettings.get_setting(" in line:
-                continue
-            require("/" not in path and not re.match(r"^[A-Za-z]:", path),
-                    f"{name}: external path")
+    if suffix in SCRIPT or suffix == ".gdextension":
+        check_source_text(name, data.decode("utf-8"))
 
 
 def archive_files(data, version, *, keep_manifest=False):

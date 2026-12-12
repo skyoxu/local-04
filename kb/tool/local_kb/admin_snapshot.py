@@ -5,6 +5,7 @@ from pathlib import Path
 import tempfile
 import time
 
+from .admin_boundary import scan_tree
 from .admin_records import apply_decisions, read_verifications
 from .admin_sources import check_dependencies, check_text, fixture_root, inventory, read_entries
 from .catalog import load_catalog, snapshot_id, verify_catalog
@@ -88,6 +89,7 @@ def inspect_root(root):
 
 
 def validate_root(root):
+    scan_tree(root)
     catalog, index = inspect_root(root)
     fixtures = root / "fixtures"
     if fixtures.is_dir():

@@ -1,0 +1,1 @@
+var connection = WebSocketPeer.new()
