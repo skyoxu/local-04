@@ -7,3 +7,11 @@ def validate(entry):
         require(entry["archive_state"] == "present" and
                 [f["path"] for f in entry["files"]] == ["body.md"],
                 "engineering guidance requires only body.md")
+
+
+def validate_archive(root, entry):
+    from ..admin_template import ORIGINALS, TEMPLATE, verify_registered
+
+    if entry["id"] == TEMPLATE:
+        require(entry["version"] in ORIGINALS, "unregistered template version")
+        verify_registered(root, entry)

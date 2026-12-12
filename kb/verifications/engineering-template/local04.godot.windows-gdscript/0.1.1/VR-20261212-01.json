@@ -1,0 +1,34 @@
+{
+  "attachments": [],
+  "details": {
+    "check": "UAC-14a",
+    "counts": [
+      1,
+      1,
+      2
+    ],
+    "distribution_sha256": "a4efb3d0d491d67b03255e01a045accd32d3981c1e798b37dbd2a3188041516b",
+    "editor_variant": "mono",
+    "export_templates": "4.5.1.stable.mono",
+    "release_mutant": "failed-at-press",
+    "signals": [
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ]
+  },
+  "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+  "evidence_level": "repo-verified",
+  "os": "Windows",
+  "raw_log": "kb/verify/local04-086ef337f625/smoke.log",
+  "result": "pass",
+  "run_mode": "headless",
+  "schema": "local-kb.verification.v1"
+}

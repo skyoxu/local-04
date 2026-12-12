@@ -9,6 +9,8 @@ import argparse
 
 from local_kb.admin_snapshot import snapshot, validate_root
 from local_kb.admin_stats import stats
+from local_kb.admin_template import build_template
+from local_kb.admin_verify import verify_template
 from local_kb.contracts import canonical
 from local_kb.paths import kb_root
 
@@ -17,15 +19,21 @@ def main():
     parser = argparse.ArgumentParser(allow_abbrev=False)
     parser.add_argument("--kb-root")
     commands = parser.add_subparsers(required=True, dest="command")
-    for verb in ("validate", "snapshot", "stats"):
+    for verb in ("validate", "snapshot", "stats", "build-template", "verify-template"):
         command = commands.add_parser(verb, allow_abbrev=False)
         command.add_argument("--kb-root", default=argparse.SUPPRESS)
         if verb == "snapshot":
             command.add_argument("--catalog-version", required=True)
+        if verb == "verify-template":
+            command.add_argument("--godot-bin")
     args = parser.parse_args()
     try:
         root = kb_root(args.kb_root)
-        if args.command == "stats":
+        if args.command == "build-template":
+            result = build_template(root)
+        elif args.command == "verify-template":
+            result = verify_template(root, args.godot_bin)
+        elif args.command == "stats":
             result = stats(validate_root(root)[0])
         elif args.command == "validate":
             catalog, _ = validate_root(root)

@@ -57,11 +57,14 @@ def inventory(root):
     return files
 
 
-def validate_plugins(entry):
+def validate_plugins(root, entry):
     # This directory belongs to the tool, never to the selected data root.
     kind = entry["kind"]
     if (PACKAGE / "kinds" / (kind + ".py")).is_file():
-        import_module(f".kinds.{kind}", __package__).validate(entry)
+        plugin = import_module(f".kinds.{kind}", __package__)
+        plugin.validate(entry)
+        if hasattr(plugin, "validate_archive"):
+            plugin.validate_archive(root, entry)
     for rule in sorted((PACKAGE / "rules").glob("*.py")):
         if not rule.name.startswith("_"):
             import_module(f".rules.{rule.stem}", __package__).validate(entry)
@@ -76,7 +79,6 @@ def source_row(root, path, fixture, scopes):
     visibility = entry.get("visibility", ["public"])
     require(set(visibility) <= set(scopes), "unknown visibility")
     check_detail_paths(entry["details"])
-    validate_plugins(entry)
     files = files_for(entry)
     if entry["archive_state"] == "missing":
         require(not files, "missing archive cannot declare files")
@@ -86,6 +88,7 @@ def source_row(root, path, fixture, scopes):
         except FileNotFoundError:
             raise ValueError(f"{name}: missing file, restore or register a new version") from None
         require(actual == expected, f"{name}: digest mismatch, register a new version")
+    validate_plugins(root, entry)
     metadata = {k: v for k, v in entry.items() if k not in ("archive_state", "files")}
     row = {k: entry[k] for k in ("kind", "id", "version", "maturity", "title", "summary",
                                 "aliases", "archive_state", "facets", "dependencies",
