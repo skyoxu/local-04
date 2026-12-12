@@ -30,7 +30,7 @@ def execute(engine, project, log, *args):
     return output
 
 
-def independent_import(root, row, engine, run):
+def independent_import(root, row, engine, run, scene=SCENE):
     project = run / "standalone"
     project.mkdir()
     config = 'config_version=5\n[application]\nconfig/name="Local Game"\n'
@@ -38,7 +38,7 @@ def independent_import(root, row, engine, run):
     isolate(project, run.name + "-standalone")
     copy_package(root, row, project, "modules/")
     execute(engine, project, run / "module-import.log", "--headless", "--import")
-    execute(engine, project, run / "module.log", "--headless", "--quit-after", "3", "res://" + SCENE)
+    execute(engine, project, run / "module.log", "--headless", "--quit-after", "3", "res://" + scene)
 
 
 def run_host(engine, run, project, capture):
@@ -57,7 +57,7 @@ def run_host(engine, run, project, capture):
 
 def save_capture(root, row, record, data, filename):
     plugin = import_module(".kinds.visual-ref", __package__)
-    require(plugin.png_dimensions(data) == (800, 450), "unexpected score viewport")
+    require(plugin.png_dimensions(data) == (800, 450), "unexpected template viewport")
     parent = checked(root, directory(row).replace("entries/", "verifications/", 1))
     reject_link(parent)
     attachment = parent / filename

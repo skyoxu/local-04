@@ -2,13 +2,32 @@
 from ..contracts import require
 from ..paths import checked, directory
 
+PULSE = "ui.result_pulse@0.1.0"
+PULSE_SCENE = "modules/result_pulse/pulse.tscn"
+PULSE_CHECK = "example/check_pulse.gd"
+PULSE_HOST = "example/pulse_host.tscn"
 SCORE = "ui.score_display@0.1.0"
 SCENE = "modules/score_display/score_display.tscn"
 CHECK = "example/check_score_display.gd"
 HOST = "example/score_host.tscn"
 
 
+def validate_pulse(entry):
+    require(entry.get("visual_verification_required"), "pulse requires visual evidence")
+    require(entry["provenance"]["revision"] == "14fcc0e133d7eca12596bc6cc92b381d1fa622b1"
+            and entry["license"]["license"] == "MIT", "invalid pulse source")
+    if entry["archive_state"] == "present":
+        paths = {"card_path": "modules/result_pulse/CARD.md", "scene_path": PULSE_SCENE,
+                 "host_path": PULSE_HOST, "check_path": PULSE_CHECK}
+        require(all(entry["details"].get(k) == v for k, v in paths.items()), "pulse layout mismatch")
+        expected = set(paths.values()) | {"example/pulse_host.gd", "modules/result_pulse/pulse.gd",
+                                         "modules/result_pulse/LICENSE-demo.txt"}
+        require(expected == {f["path"] for f in entry["files"]}, "pulse files or license mismatch")
+
+
 def validate(entry):
+    if not entry.get("fixture") and entry["id"] + "@" + entry["version"] == PULSE:
+        return validate_pulse(entry)
     if entry.get("fixture") or entry["id"] + "@" + entry["version"] != SCORE:
         return
     require(entry.get("visual_verification_required"), "score requires visual evidence")

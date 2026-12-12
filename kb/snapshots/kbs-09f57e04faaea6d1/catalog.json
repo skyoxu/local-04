@@ -1,0 +1,1006 @@
+{
+  "catalog_version": "2026.12.0",
+  "decisions": {},
+  "entries": [
+    {
+      "aliases": [
+        "格子探索",
+        "地图探索",
+        "战争迷雾"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "behavior": "移动通过通行检查后更新所在格，再揭示相邻区域。",
+        "design_question": "返回旧格时是否保留上次发现的区域？",
+        "difference": "探索类型标签没有规定揭示半径或可见区域的保持方式。",
+        "editorial_basis": "Local 04 PRD 2.1-2.2. Original example, external reference supplies context only.",
+        "project_evidence": false,
+        "public_reference": true,
+        "relation": "reference",
+        "scope": "地图探索",
+        "suggested_term": "进入新格后揭示地图"
+      },
+      "entry_sha256": "f6ad14d16c6711339878e050a979b21e777143abd3641de825a6703ad695a194",
+      "facets": {
+        "coverage_scope": "地图探索",
+        "relation": "reference"
+      },
+      "files": {
+        "entries/capability/explore.reveal/0.1.0/body.md": "b2280be0f96620b064e8c374d76933e6be03d0e21ebc3e58b181d46d4dca0c7a"
+      },
+      "fixture": false,
+      "id": "explore.reveal",
+      "kind": "capability",
+      "license": {
+        "attribution": "GameGenres · Lab TecnoSocial. Page SHA-256 recorded. No source text or assets included.",
+        "license": "No redistribution assumed. Link and own summary only."
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "2ee8e61c4870b8a811d42ce5f476dac362dc46d90d2a79212c6a8fd607e87949",
+      "provenance": {
+        "revision": "796d08f2651e0abe0694a4bd0384e3f2fde21b6dbf4128aecde1ecc7c0cdec72",
+        "source": "https://gamegenres.labtecnosocial.org/en/",
+        "url": "https://gamegenres.labtecnosocial.org/en/"
+      },
+      "ref": "explore.reveal@0.1.0",
+      "summary": "移动通过通行检查后更新所在格，再揭示相邻区域。",
+      "title": "进入新格后揭示地图",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "左右分类",
+        "bin_bit",
+        "限时分类"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "behavior": "一次有效方向输入将当前对象分到对应侧，分别记录判定结果和剩余时间。",
+        "design_question": "计时结束的同一刻收到方向输入，先处理哪一个？",
+        "difference": "方向输入与正确判定分开表述，超时不等于选错。",
+        "editorial_basis": "Local 04 PRD 2.1-2.2. Original example, external reference supplies context only.",
+        "project_evidence": false,
+        "public_reference": true,
+        "relation": "question",
+        "scope": "限时分类回合",
+        "suggested_term": "按左右输入分类",
+        "task": "bin_bit"
+      },
+      "entry_sha256": "f67adda8f76f7bd5edf2b87ab0d951bb136317478a2b2252b28f31383d3b0f8d",
+      "facets": {
+        "coverage_scope": "限时分类回合",
+        "relation": "question"
+      },
+      "files": {
+        "entries/capability/input.sort_side/0.1.0/body.md": "674e81bd38ecbfa1f217b4c924de7b7d946f253a05548787fc5782080a194b5e"
+      },
+      "fixture": false,
+      "id": "input.sort_side",
+      "kind": "capability",
+      "license": {
+        "attribution": "KRAFTON · A2Z GameSpec-Bench, bin_bit. Task name only. Question written by Local 04.",
+        "license": "MIT per dataset metadata"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "b4c7dc1c573440139ba83fe2722281884973a96f53dfc6e97ab4c49b7f3e5ddf",
+      "provenance": {
+        "revision": "74343b5fa8522b4167a355bedbe8c004cb7450e2",
+        "source": "https://huggingface.co/datasets/KRAFTON/A2Z-GameSpec-Bench",
+        "url": "https://huggingface.co/datasets/KRAFTON/A2Z-GameSpec-Bench/tree/74343b5fa8522b4167a355bedbe8c004cb7450e2"
+      },
+      "ref": "input.sort_side@0.1.0",
+      "summary": "一次有效方向输入将当前对象分到对应侧，分别记录判定结果和剩余时间。",
+      "title": "按左右输入分类",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "背包满时不入包后销毁",
+        "多余奖励自动销毁",
+        "背包满时销毁"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "behavior": "除拒绝入包外，移除多余奖励，后续无法再次领取。",
+        "design_question": "溢出奖励是保留待领、掉落还是销毁？",
+        "difference": "新增销毁规则。原句没有授权删除奖励，须由创作者决定。",
+        "editorial_basis": "Local 04 PRD 2.1-2.2. Original example, external reference supplies context only.",
+        "original_text": "背包满时不入包",
+        "project_evidence": false,
+        "public_reference": true,
+        "relation": "new_rule",
+        "scope": "奖励去向",
+        "suggested_term": "销毁无法装入背包的奖励",
+        "visual_ref": "visual.inventory_full@0.1.0"
+      },
+      "entry_sha256": "567dec8cc5105031efdbddb5e27b936ba3214b325274d9160ef44f2b7b7efa91",
+      "facets": {
+        "coverage_scope": "奖励去向",
+        "relation": "new_rule"
+      },
+      "files": {
+        "entries/capability/inventory.destroy_excess/0.1.0/body.md": "b1d3403bc49575eadd6ddcd8fcc64fcd47bbce2e772be64433267e7f2ebdd80a"
+      },
+      "fixture": false,
+      "id": "inventory.destroy_excess",
+      "kind": "capability",
+      "license": {
+        "attribution": "CC0-1.0 dataset · Thaelith",
+        "license": "CC0-1.0 dataset"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "ccf33001fdbb62e81567eee1ef1eb9cb73680800e1d9a5c6e0732b454499537a",
+      "provenance": {
+        "path": "LICENSE",
+        "revision": "da3b1ce634613f3f5580205e9e6abdbd074d6cca",
+        "source": "Thaelith/open-game-mechanics-dataset",
+        "url": "https://github.com/Thaelith/open-game-mechanics-dataset/tree/da3b1ce634613f3f5580205e9e6abdbd074d6cca"
+      },
+      "ref": "inventory.destroy_excess@0.1.0",
+      "summary": "除拒绝入包外，移除多余奖励，后续无法再次领取。",
+      "title": "销毁无法装入背包的奖励",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "背包满时不入包",
+        "背包满时，多余奖励不入包",
+        "容量不足",
+        "满包拒收"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "behavior": "收到奖励且剩余容量为零时，不增加背包内的物品数量。",
+        "design_question": "部分容量足够时，按整批拒绝还是只接收放得下的数量？",
+        "difference": "等义改写。只约束背包数量，不决定溢出奖励的去向。",
+        "editorial_basis": "Local 04 PRD 2.1-2.2. Original example, external reference supplies context only.",
+        "original_text": "背包满时不入包",
+        "project_evidence": false,
+        "public_reference": true,
+        "relation": "equivalent",
+        "scope": "背包接收奖励",
+        "suggested_term": "容量已满时拒绝入包",
+        "visual_ref": "visual.inventory_full@0.1.0"
+      },
+      "entry_sha256": "78947aac974325104e31f613ef2a2713751db6d0173f79802648020545701c11",
+      "facets": {
+        "coverage_scope": "背包接收奖励",
+        "relation": "equivalent"
+      },
+      "files": {
+        "entries/capability/inventory.reject_full/0.1.0/body.md": "6d65c3fe23ff785804c37b6e6241120035d3a07fba784f2986b90fbad39f8e2c"
+      },
+      "fixture": false,
+      "id": "inventory.reject_full",
+      "kind": "capability",
+      "license": {
+        "attribution": "CC0-1.0 dataset · Thaelith",
+        "license": "CC0-1.0 dataset"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "bb097bca81a813eeccede3a550ba882bf6b66d3f67a97eeb58dc0ba6880ffd59",
+      "provenance": {
+        "path": "LICENSE",
+        "revision": "da3b1ce634613f3f5580205e9e6abdbd074d6cca",
+        "source": "Thaelith/open-game-mechanics-dataset",
+        "url": "https://github.com/Thaelith/open-game-mechanics-dataset/tree/da3b1ce634613f3f5580205e9e6abdbd074d6cca"
+      },
+      "ref": "inventory.reject_full@0.1.0",
+      "summary": "收到奖励且剩余容量为零时，不增加背包内的物品数量。",
+      "title": "容量已满时拒绝入包",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "回合出牌",
+        "构筑与出牌"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "behavior": "在行动阶段选取可支付费用的手牌。支付成功后才执行效果并推进结算。",
+        "design_question": "费用不足时是否保留手牌并允许重新选择？",
+        "difference": "构筑修改未来抽牌分布，出牌改变当前战局。",
+        "editorial_basis": "Local 04 PRD 2.1-2.2. Original example, external reference supplies context only.",
+        "project_evidence": false,
+        "public_reference": true,
+        "relation": "reference",
+        "scope": "战斗回合",
+        "suggested_term": "打出卡牌推进战斗"
+      },
+      "entry_sha256": "0089778b2653786d967cbc4c131b63c865d72ea74d76a45efea0ffdf68e72d25",
+      "facets": {
+        "coverage_scope": "战斗回合",
+        "relation": "reference"
+      },
+      "files": {
+        "entries/capability/progress.card_turn/0.1.0/body.md": "861eceda6ba2a9939c1b8590279659d6a9a98ad50497d54df121449b75acb531"
+      },
+      "fixture": false,
+      "id": "progress.card_turn",
+      "kind": "capability",
+      "license": {
+        "attribution": "MIT · Blazium Games",
+        "license": "MIT"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "a64f75941456eeebd445dd458f9012039de2e9b91658c923faacc08f70d34eb0",
+      "provenance": {
+        "path": "LICENSE",
+        "revision": "98b5c2d77cb94b3cec0dffb8acce934bb1530f30",
+        "source": "blazium-games/game-design-index",
+        "url": "https://github.com/blazium-games/game-design-index/tree/98b5c2d77cb94b3cec0dffb8acce934bb1530f30"
+      },
+      "ref": "progress.card_turn@0.1.0",
+      "summary": "在行动阶段选取可支付费用的手牌。支付成功后才执行效果并推进结算。",
+      "title": "打出卡牌推进战斗",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "计时器加分",
+        "定时加分",
+        "重复通知"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "behavior": "从未到期进入到期状态时累加一次。重复观察同一状态不重复累加。",
+        "design_question": "从暂停恢复后首个仿真步，分数是否只变化一次？",
+        "difference": "计时器产生事件，计分归宿主。界面刷新不能再次结算。",
+        "editorial_basis": "Local 04 PRD 2.1-2.2. Original example, external reference supplies context only.",
+        "project_evidence": false,
+        "public_reference": true,
+        "relation": "reference",
+        "scope": "计时事件",
+        "suggested_term": "计时到点仅结算一次"
+      },
+      "entry_sha256": "25c7a475f5d7b5e024a5ab0d135bea3de71e62912def289d4b83092750985db7",
+      "facets": {
+        "coverage_scope": "计时事件",
+        "relation": "reference"
+      },
+      "files": {
+        "entries/capability/timer.once/0.1.0/body.md": "def55058882eab751e5bcb66ec48e1bd9e02860d9153718297f9787d9c334735"
+      },
+      "fixture": false,
+      "id": "timer.once",
+      "kind": "capability",
+      "license": {
+        "attribution": "CC BY 4.0 specs / MIT code · NJU-LINK. External assets excluded.",
+        "license": "CC BY 4.0 specs / MIT code"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "cb39327bb0d4e4c1482e4129e21fe7abb8038680f5365aa604d69b451ea366e0",
+      "provenance": {
+        "path": "LICENSE",
+        "revision": "fcc0b01fcc2fd2d95998478152222e6ab916fcdf",
+        "source": "NJU-LINK/GameLogicBench-Tasks",
+        "url": "https://github.com/NJU-LINK/GameLogicBench-Tasks/tree/fcc0b01fcc2fd2d95998478152222e6ab916fcdf"
+      },
+      "ref": "timer.once@0.1.0",
+      "summary": "从未到期进入到期状态时累加一次。重复观察同一状态不重复累加。",
+      "title": "计时到点仅结算一次",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "通用工程",
+        "GDScript 模板"
+      ],
+      "archive_state": "missing",
+      "dependencies": [],
+      "details": {
+        "limitations": [
+          "Windows 4.5.1 mono 以外的引擎与环境需另行验证。"
+        ],
+        "mount": "GameMount",
+        "original": "original.zip",
+        "profile": "playable-ea",
+        "source_filename": "local-04-godot-project-template-v0.1.zip"
+      },
+      "entry_sha256": "3d7c887f74968da85befcf75f771e2f6065d774388ca624753b7bf4eb1a6272d",
+      "facets": {
+        "architecture": "x86_64",
+        "language": "GDScript",
+        "os": "Windows"
+      },
+      "files": {},
+      "fixture": false,
+      "id": "local04.godot.windows-gdscript",
+      "kind": "engineering-template",
+      "license": {
+        "attribution": "Local 04 project template, adapted from skyoxu/newrouge 47c8e1f0",
+        "license": "Project-supplied source"
+      },
+      "lifecycle": "candidate",
+      "maturity": "reference-implementation",
+      "metadata_sha256": "626656c34ccfa68b408b871f2e04d09ac8162c85cdf116298df93408ef893291",
+      "provenance": {
+        "path": "local-04-godot-project-template-v0.1.zip",
+        "revision": "c651f4daa3e2d6d8c4a80681a0c08f7fffa140a61546b1be4a87bdf5f4dbe0ac",
+        "source": "Local 04 PRD 1.3"
+      },
+      "ref": "local04.godot.windows-gdscript@0.1.0",
+      "summary": "Godot 4.5 工程、输入与计数反馈、Windows Desktop x86_64 导出预设。",
+      "title": "Windows 单机 GDScript 通用工程",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "通用工程",
+        "GDScript 模板"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "distribution": "local04.godot.windows-gdscript-0.1.1.zip",
+        "limitations": [
+          "Windows 4.5.1 mono 以外的引擎与环境需另行验证。",
+          "原件含 artifacts/.gdignore，原清单含来源与上游验证说明。派生包需自行创建 artifacts/.gdignore，重建清单仅列标识、版本和文件摘要。本地验证以 kb/verifications/engineering-template/local04.godot.windows-gdscript/0.1.1/ 下实际记录为准。"
+        ],
+        "mount": "GameMount",
+        "original": "original.zip",
+        "profile": "playable-ea",
+        "source_filename": "local-04-godot-project-template-v0.1.1.zip"
+      },
+      "entry_sha256": "07d8e67783e2e1851bf58981eba1ef879292abbe64e1dec6e0ffcaf2a02192f1",
+      "facets": {
+        "architecture": "x86_64",
+        "language": "GDScript",
+        "os": "Windows"
+      },
+      "files": {
+        "entries/engineering-template/local04.godot.windows-gdscript/0.1.1/local04.godot.windows-gdscript-0.1.1.zip": "a4efb3d0d491d67b03255e01a045accd32d3981c1e798b37dbd2a3188041516b",
+        "entries/engineering-template/local04.godot.windows-gdscript/0.1.1/original.zip": "01e3892fb4af8f63ef6461b35940d577fc4237ec06d2c39ed86864d7a8a34994",
+        "entries/engineering-template/local04.godot.windows-gdscript/0.1.1/src/README.md": "4fff16f6f50735c5702272d0b4474fa0723e141e9e7220c53d705a8965f867d0",
+        "entries/engineering-template/local04.godot.windows-gdscript/0.1.1/src/export_presets.cfg": "61801e5947148611642687a912491adf18642c871385f65d827d49ea462d1785",
+        "entries/engineering-template/local04.godot.windows-gdscript/0.1.1/src/project.godot": "c1b0d73a263fbfaea40c4bde4d78a287bcdcc0272c3e54829c7db630acbf7564",
+        "entries/engineering-template/local04.godot.windows-gdscript/0.1.1/src/qa/smoke.gd": "8b8a497f079850d20b41db3ee0f1b5a9012f84bb428306f05cee954a7c436aaf",
+        "entries/engineering-template/local04.godot.windows-gdscript/0.1.1/src/qa/smoke.gd.uid": "6f1ebeb50983b6d6bb83b201ced74f12a72ed7e422f395f615702271bf235d6b",
+        "entries/engineering-template/local04.godot.windows-gdscript/0.1.1/src/scenes/main.tscn": "0fc9bc6dc4bced837b6e9e18f56514d542bdfadb6cf6053767a35344137940a1",
+        "entries/engineering-template/local04.godot.windows-gdscript/0.1.1/src/scripts/main.gd": "21b4507e63c4ea4448a408adc25e20753f410d5717224dbc7bf5459e0e039bf1",
+        "entries/engineering-template/local04.godot.windows-gdscript/0.1.1/src/scripts/main.gd.uid": "d3f7ba3f0b360ab2345d0120c48bed886eee1863af25d95fd2b13bbb50994a48"
+      },
+      "fixture": false,
+      "id": "local04.godot.windows-gdscript",
+      "kind": "engineering-template",
+      "license": {
+        "attribution": "Local 04 project template, adapted from skyoxu/newrouge 47c8e1f0",
+        "license": "Project-supplied source"
+      },
+      "lifecycle": "candidate",
+      "maturity": "reference-implementation",
+      "metadata_sha256": "21b348f7ec8ca2022e00e4f681523d265f59dc6ff3a9f53cf723dc05f94b3524",
+      "provenance": {
+        "path": "local-04-godot-project-template-v0.1.1.zip",
+        "revision": "01e3892fb4af8f63ef6461b35940d577fc4237ec06d2c39ed86864d7a8a34994",
+        "source": "Local 04 PRD 1.3"
+      },
+      "ref": "local04.godot.windows-gdscript@0.1.1",
+      "summary": "Godot 4.5 工程、输入与计数反馈、Windows Desktop x86_64 导出预设。",
+      "title": "Windows 单机 GDScript 通用工程",
+      "verification_summary": [
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "repo-verified",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "headless"
+        },
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "locally-installed",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "export-launch"
+        },
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "repo-verified",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "export-launch"
+        },
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "repo-verified",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "export-launch"
+        },
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "repo-verified",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "export-launch"
+        },
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "repo-verified",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "export-launch"
+        },
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "repo-verified",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "export-launch"
+        },
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "repo-verified",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "export-launch"
+        },
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "repo-verified",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "export-launch"
+        },
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "repo-verified",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "export-launch"
+        },
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "repo-verified",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "export-launch"
+        }
+      ],
+      "verifications": [
+        {
+          "path": "verifications/engineering-template/local04.godot.windows-gdscript/0.1.1/VR-20261212-01.json",
+          "sha256": "51370002639d37d65b21ec992f4ab207b6ee0dfe303ecf83508c8894d68520ad"
+        },
+        {
+          "path": "verifications/engineering-template/local04.godot.windows-gdscript/0.1.1/VR-20261212-02.json",
+          "sha256": "52de34f2407f1a7078f0bd3ad8f5d96ee931ce93d370ba9c1b3ad53c5cfa6d7d"
+        },
+        {
+          "path": "verifications/engineering-template/local04.godot.windows-gdscript/0.1.1/VR-20261212-03.json",
+          "sha256": "932cc7d96ab7ebcbe95b2e24e72f88377ad6dd797872c970f1312b4e467a89d3"
+        },
+        {
+          "path": "verifications/engineering-template/local04.godot.windows-gdscript/0.1.1/VR-20261212-04.json",
+          "sha256": "f3d452edb48250da4565c3291d7d8d26e2689fd240803571c4e86d61b735241b"
+        },
+        {
+          "path": "verifications/engineering-template/local04.godot.windows-gdscript/0.1.1/VR-20261212-05.json",
+          "sha256": "519f7238dc673ebebbad4812e54e8448bdee04c805af9c269cf980517626a084"
+        },
+        {
+          "path": "verifications/engineering-template/local04.godot.windows-gdscript/0.1.1/VR-20261212-06.json",
+          "sha256": "735937afc5ff5c81982a0eb99367a4ae1499a86e290bbb1afaa543d3ac684382"
+        },
+        {
+          "path": "verifications/engineering-template/local04.godot.windows-gdscript/0.1.1/VR-20261212-07.json",
+          "sha256": "f773f34892979c789f6653f8eedb50b4f0fff215171503047f63d8debd18785c"
+        },
+        {
+          "path": "verifications/engineering-template/local04.godot.windows-gdscript/0.1.1/VR-20261212-08.json",
+          "sha256": "c02b267c51b6d9ed10d2b3f1e5da727ac04f572ea9f3be7f7e2f3fe860d7405a"
+        },
+        {
+          "path": "verifications/engineering-template/local04.godot.windows-gdscript/0.1.1/VR-20261212-09.json",
+          "sha256": "1d1d112007c8545fa1b76c80f9963131324aefc37851735fe2be366b8b8dcfee"
+        },
+        {
+          "path": "verifications/engineering-template/local04.godot.windows-gdscript/0.1.1/VR-20261212-10.json",
+          "sha256": "87adfd6275c54756e9f31bcdb5437e178b60826d773b8a16612e83c1dcf597a0"
+        },
+        {
+          "path": "verifications/engineering-template/local04.godot.windows-gdscript/0.1.1/VR-20261212-11.json",
+          "sha256": "ca8c4905f0f8d0c0b09468cede89a4fdc4c233dfa0a09c3f1b414c3e8d0ba94c"
+        }
+      ],
+      "version": "0.1.1",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "建仓指引",
+        "雾港",
+        "单项目 GDD"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "gdd_root": "docs/gdd/",
+        "index_fields": [
+          "source_project",
+          "revision",
+          "h1_ref",
+          "local_path"
+        ],
+        "metadata": "待重构",
+        "writes_project": false
+      },
+      "entry_sha256": "6a815c5e7f2a33008765e041d339b0b30d503974919e2f7657273181e567e2f6",
+      "facets": {
+        "delivery_profile": "playable-ea"
+      },
+      "files": {
+        "entries/engineering-template/local04.setup_guide/0.1.0/body.md": "250bbf9e7239ca7061b4ac678ce21cba471257b66c2ff06301d926aaf8fe1a68"
+      },
+      "fixture": false,
+      "id": "local04.setup_guide",
+      "kind": "engineering-template",
+      "license": {
+        "attribution": "Local 04 PRD 1.1-1.2 and skyoxu/newrouge workflow",
+        "license": "Project-authored summary"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "ed471ec8ea141216f2e95ce6c425e27001deba50db2ee0aacf82996f083e6e0f",
+      "provenance": {
+        "path": "workflow.md",
+        "revision": "47c8e1f02a3fd68af97fe2d218c066e7bcb79d11",
+        "source": "skyoxu/newrouge",
+        "url": "https://github.com/skyoxu/newrouge/blob/47c8e1f02a3fd68af97fe2d218c066e7bcb79d11/workflow.md#L16-L203"
+      },
+      "ref": "local04.setup_guide@0.1.0",
+      "summary": "按项目档位检查建仓入口并独立保存已接收的 GDD。",
+      "title": "单项目建仓与设计交接",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "结果提示",
+        "拒绝反馈",
+        "静音反馈",
+        "可采样动画"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "card_path": "modules/result_pulse/CARD.md",
+        "check_path": "example/check_pulse.gd",
+        "feedback": {
+          "audio": "Master, -18 dB, 550/352 Hz",
+          "duration_ms": 600,
+          "intensity": "1.08 倍，向上 12 或向下 8 像素",
+          "interrupt": "任意时刻新事件或 clear()",
+          "muted": "ACCEPTED 上移，REJECTED 下移",
+          "trigger": "宿主提交新事件及结果"
+        },
+        "host_path": "example/pulse_host.tscn",
+        "known_gaps": [
+          "外放听感、其他平台和导出待验证"
+        ],
+        "requirements": {
+          "godot_version": "4.5.1"
+        },
+        "scene_path": "modules/result_pulse/pulse.tscn",
+        "source_nodes": [
+          "DeathSound",
+          "MessageLabel",
+          "MessageTimer"
+        ],
+        "source_paths": [
+          "2d/dodge_the_creeps/main.gd",
+          "2d/dodge_the_creeps/main.tscn",
+          "2d/dodge_the_creeps/hud.gd",
+          "2d/dodge_the_creeps/hud.tscn"
+        ],
+        "template": "local04.godot.windows-gdscript@0.1.1"
+      },
+      "entry_sha256": "7ffc0386f43bd64492535b81974cca543c310365f7d2549f08442b14cecb80ee",
+      "facets": {
+        "clock": "absolute",
+        "godot_version": "4.5.1",
+        "input": "bool",
+        "language": "GDScript",
+        "muted": true,
+        "scope": "HUD",
+        "state": "host"
+      },
+      "files": {
+        "entries/module/ui.result_pulse/0.1.0/example/check_pulse.gd": "9fb60972ede762314d35972dfc1f8d57979beef21f92abb28091a4d5cb76b7b9",
+        "entries/module/ui.result_pulse/0.1.0/example/pulse_host.gd": "df0d4c713cd7eb2083afdf68af8bbf3658a146bc88cb61bebc24cdd57f403e93",
+        "entries/module/ui.result_pulse/0.1.0/example/pulse_host.tscn": "ed43b60e66c88f18790d27b717f77e5b134119cc43ea0cfc5c39a3cdb3bc8b10",
+        "entries/module/ui.result_pulse/0.1.0/modules/result_pulse/CARD.md": "5941ad67394b74c24e739a1cfe885d40f67c2d3ef0c981e62a445ca4f2655877",
+        "entries/module/ui.result_pulse/0.1.0/modules/result_pulse/LICENSE-demo.txt": "fa7c29376d85c548b5ba7abfbb664faf55d407ddda7b4766c33022cfc9f385b0",
+        "entries/module/ui.result_pulse/0.1.0/modules/result_pulse/pulse.gd": "f6226f77666c3e33082ded18d9cdb24c383b9e8b619b15445ffa5ec4cf8d7848",
+        "entries/module/ui.result_pulse/0.1.0/modules/result_pulse/pulse.tscn": "fdd225d4fc11653119b98a2bd585587408d293b7850815463780b91a29feeee7"
+      },
+      "fixture": false,
+      "id": "ui.result_pulse",
+      "kind": "module",
+      "license": {
+        "attribution": "Dodge the Creeps (c) 2017 KidsCanCode.",
+        "license": "MIT"
+      },
+      "lifecycle": "candidate",
+      "maturity": "reference-implementation",
+      "metadata_sha256": "bf6ffe6b211b754d1edb7f13485139dc206a752a253028514a6146de7dfe1e6a",
+      "provenance": {
+        "path": "2d/dodge_the_creeps/hud.tscn",
+        "revision": "14fcc0e133d7eca12596bc6cc92b381d1fa622b1",
+        "source": "godotengine/godot-demo-projects / Dodge the Creeps",
+        "url": "https://github.com/godotengine/godot-demo-projects/blob/14fcc0e133d7eca12596bc6cc92b381d1fa622b1/2d/dodge_the_creeps/hud.tscn"
+      },
+      "ref": "ui.result_pulse@0.1.0",
+      "summary": "使用调用方时钟采样动画。确认和拒绝使用同一结果驱动文字、位移和提示音，静音可辨，不触发结算。",
+      "title": "确认与拒绝反馈",
+      "verification_summary": [
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "repo-verified",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "headless"
+        },
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "repo-verified",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "visual-capture"
+        }
+      ],
+      "verifications": [
+        {
+          "path": "verifications/module/ui.result_pulse/0.1.0/VR-20261212-01.json",
+          "sha256": "c9e086c81bd2da5fcfa94e5b187211dfdeafdee8171dc291b86493b7258740e4"
+        },
+        {
+          "path": "verifications/module/ui.result_pulse/0.1.0/VR-20261212-02.json",
+          "sha256": "85ac6850012e882dcd65aa788919dab9482e386a2b8d2442d9e5f6473d489cc7"
+        },
+        {
+          "path": "verifications/module/ui.result_pulse/0.1.0/local04-1d312aad0121-pulse.png",
+          "sha256": "ace64fbaff67ea4e4892b58533264bb0062f627d84e0208a98124a341c348ad4"
+        }
+      ],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": true
+    },
+    {
+      "aliases": [
+        "分数显示",
+        "HUD 分数",
+        "ScoreDisplay"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "card_path": "modules/score_display/CARD.md",
+        "check_path": "example/check_score_display.gd",
+        "host_path": "example/score_host.tscn",
+        "known_gaps": [
+          "模块导出与其他平台待验证",
+          "简中文字形需另测"
+        ],
+        "requirements": {
+          "godot_version": "4.5.1"
+        },
+        "scene_path": "modules/score_display/score_display.tscn",
+        "source_node": "ScoreLabel",
+        "source_paths": [
+          "2d/dodge_the_creeps/hud.tscn",
+          "2d/dodge_the_creeps/hud.gd",
+          "2d/dodge_the_creeps/main.gd",
+          "2d/dodge_the_creeps/fonts/Xolonium-Regular.ttf"
+        ],
+        "starter_sha256": "ca08a623c18bb9808a00df1a1d80475db40173ca8cc70c89a322909cfb20398c",
+        "template": "local04.godot.windows-gdscript@0.1.1"
+      },
+      "entry_sha256": "89e947ad86a78771a35d65e29c27dd94ecbf01409e54980ad8196675569faf49",
+      "facets": {
+        "godot_version": "4.5.1",
+        "input": "int",
+        "language": "GDScript",
+        "scope": "HUD",
+        "state": "host"
+      },
+      "files": {
+        "entries/module/ui.score_display/0.1.0/example/check_score_display.gd": "8799493e871af627a48b1840657b6d0e0ae8dba8b99cc8c1342737245eb67489",
+        "entries/module/ui.score_display/0.1.0/example/score_host.gd": "691031303f12cbc38b740f3d02dc6eb3da0ff9a071a9d47c00d9666ccf0683d4",
+        "entries/module/ui.score_display/0.1.0/example/score_host.tscn": "12d91b40883bea63a1f7050cd98c9c6a0d7697b8a942a5f8367c9c540fc20b5a",
+        "entries/module/ui.score_display/0.1.0/modules/score_display/CARD.md": "0c2f1415a8700db45ccc42eafa25612c0c58cc4a2dd7e8d682e79184a61fb950",
+        "entries/module/ui.score_display/0.1.0/modules/score_display/LICENSE-demo.txt": "fa7c29376d85c548b5ba7abfbb664faf55d407ddda7b4766c33022cfc9f385b0",
+        "entries/module/ui.score_display/0.1.0/modules/score_display/fonts/LICENSE.txt": "0e18b49e25c5697ca3c7e216ed39d0684a0d3a58a10435f699965e872105ab43",
+        "entries/module/ui.score_display/0.1.0/modules/score_display/fonts/Xolonium-Regular.ttf": "d6453340972bfa0d42a660765021a915703e4536adc37888fe8eba3981e0ad3d",
+        "entries/module/ui.score_display/0.1.0/modules/score_display/score_display.gd": "ce7821d074154abaa7eeb65873f00becd417ab01fa840dedcfd18d64bf49c865",
+        "entries/module/ui.score_display/0.1.0/modules/score_display/score_display.tscn": "a5231cc8114ef47f5922ecd9c0bfcfaa2a86346f1414bdcd7ee37c3f267c00ad"
+      },
+      "fixture": false,
+      "id": "ui.score_display",
+      "kind": "module",
+      "license": {
+        "attribution": "Dodge the Creeps (c) 2017 KidsCanCode. Xolonium (c) 2011-2016 Severin Meyer.",
+        "license": "MIT AND OFL-1.1"
+      },
+      "lifecycle": "candidate",
+      "maturity": "reference-implementation",
+      "metadata_sha256": "cc0dd5d04f57cd16957ba3d7807ef5e1b5e46f53b6fee88e9c08489c2a04eb11",
+      "provenance": {
+        "path": "2d/dodge_the_creeps/hud.tscn",
+        "revision": "14fcc0e133d7eca12596bc6cc92b381d1fa622b1",
+        "source": "godotengine/godot-demo-projects / Dodge the Creeps",
+        "url": "https://github.com/godotengine/godot-demo-projects/blob/14fcc0e133d7eca12596bc6cc92b381d1fa622b1/2d/dodge_the_creeps/hud.tscn"
+      },
+      "ref": "ui.score_display@0.1.0",
+      "summary": "在 HUD 显示宿主提交的整数分数。支持前缀和字体替换，不负责计分或结算。",
+      "title": "计分显示",
+      "verification_summary": [
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "repo-verified",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "headless"
+        },
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "repo-verified",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "visual-capture"
+        }
+      ],
+      "verifications": [
+        {
+          "path": "verifications/module/ui.score_display/0.1.0/VR-20261212-01.json",
+          "sha256": "137f42ba2ef46a7bfada64cd67b3a127642f77e33afe2116da3137b48af9f70f"
+        },
+        {
+          "path": "verifications/module/ui.score_display/0.1.0/VR-20261212-02.json",
+          "sha256": "674128275563ae7e080736dd5a5bf6884bf103584b133542e6a090ad2abc05f2"
+        },
+        {
+          "path": "verifications/module/ui.score_display/0.1.0/local04-c0ad4ab33b8c-score-7.png",
+          "sha256": "c4129376ceb4d23531b7666d403d7bdb865452fdef3aecf88e0d2ed39acff838"
+        }
+      ],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": true
+    },
+    {
+      "aliases": [
+        "计时加分",
+        "领取加分",
+        "计分配方"
+      ],
+      "archive_state": "present",
+      "dependencies": [
+        "ui.score_display@0.1.0"
+      ],
+      "details": {
+        "body_path": "body.md",
+        "check_path": "recipe/check_recipe.gd",
+        "module_card_path": "modules/score_display/CARD.md",
+        "order": [
+          "mount_label",
+          "connect_score_changed(int)",
+          "show_initial_value",
+          "start_timer"
+        ],
+        "pickup_path": "recipe/pickup.tscn",
+        "requirements": {
+          "godot_version": "4.5.1"
+        },
+        "template": "local04.godot.windows-gdscript@0.1.1",
+        "timer_path": "recipe/timer.tscn"
+      },
+      "entry_sha256": "1169460f40bffb410c0131b7d01543c951a58c787430a42c2b03dcece32ce354",
+      "facets": {
+        "godot_version": "4.5.1",
+        "input": [
+          "timeout",
+          "pickup"
+        ],
+        "language": "GDScript",
+        "scope": "HUD",
+        "state": "host"
+      },
+      "files": {
+        "entries/recipe/recipe.timer_score_display/0.1.0/body.md": "6f5fd2c672110ea30048d7a65ce96ab2dec4a80dc3ca54e9f11843e8be908b2d",
+        "entries/recipe/recipe.timer_score_display/0.1.0/recipe/check_recipe.gd": "e3f8f95b3f5545aeef71f9564c7cba0d1410090103c47cc5811f0f5f0dbba532",
+        "entries/recipe/recipe.timer_score_display/0.1.0/recipe/host.gd": "b4e6970403751affffd59f14a3f26a9030cef6f41cab46ac28426b6080e0f967",
+        "entries/recipe/recipe.timer_score_display/0.1.0/recipe/pickup.tscn": "978a006631df1c8c6e0afe9e250698ffa8188dde420f9d634eb271eb1c40c9bf",
+        "entries/recipe/recipe.timer_score_display/0.1.0/recipe/timer.tscn": "56d1d64b685e500471876604fd82eca224f83a36eb6eeef06823b4f45c2c2af9"
+      },
+      "fixture": false,
+      "id": "recipe.timer_score_display",
+      "kind": "recipe",
+      "license": {
+        "attribution": "Local 04 starter v0.1 and Local 04 recipe hosts",
+        "license": "Local 04 project material. Module carries separate MIT and OFL-1.1 notices."
+      },
+      "lifecycle": "candidate",
+      "maturity": "reference-implementation",
+      "metadata_sha256": "dde5d6358583e2c5f0128169b88b57ae411bf738af062444d64dd39c79de93ea",
+      "provenance": {
+        "path": "example/RECIPE.md",
+        "revision": "ca08a623c18bb9808a00df1a1d80475db40173ca8cc70c89a322909cfb20398c",
+        "source": "local-04-godot-starter-v0.1.zip"
+      },
+      "ref": "recipe.timer_score_display@0.1.0",
+      "summary": "由宿主接收计时或领取事件并持有分数，显示控件只呈现整数。",
+      "title": "计时事件、领取与分数显示",
+      "verification_summary": [
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "repo-verified",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "headless"
+        }
+      ],
+      "verifications": [
+        {
+          "path": "verifications/recipe/recipe.timer_score_display/0.1.0/VR-20261212-01.json",
+          "sha256": "c8c068d2b652d8f0b3fbe581a5550b82fcab1abb10adeafd46488a47fbb522e8"
+        }
+      ],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "背包满时不入包",
+        "背包满",
+        "容量不足"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "background": "深色不透明面板，浅色图标及文字。角色出现时须保证轮廓不与环境融为一体。",
+        "capability": "inventory.reject_full@0.1.0",
+        "feedback": {
+          "audio": "可选提示音与视觉共享拒绝事件，播放失败不影响库存",
+          "duration_ms": 1800,
+          "intensity": "一次轻提示，不闪烁",
+          "interrupt": "已读确认或新的库存结果到达",
+          "muted": "保留三角警示、拒绝文本和原数量",
+          "trigger": "收到容量不足拒绝事件"
+        },
+        "media": [
+          {
+            "format": "PNG",
+            "height": 576,
+            "path": "reference.png",
+            "sha256": "802c8067d9a01379faa5371312368bd1616789d397addee60cfb1bae8c163171",
+            "width": 1024
+          }
+        ],
+        "perception_cues": [
+          "三角形叹号与背包已满文字并列",
+          "容量条填满，数量仍为 8 / 8",
+          "用轮廓和亮度区分物品、背景与提示，不仅依赖颜色"
+        ],
+        "replacement_conditions": "按目标分辨率复核换行、字形回退和背景对比，替换声音不能改变拒绝结果。",
+        "resource_slots": {
+          "Font": "标题 35 px，正文 23 px，覆盖简中字形和数字",
+          "Material": "避免环境发光遮蔽提示",
+          "StyleBox": "面板保留内边距与高对比度边框",
+          "Texture": "警示图标 80 x 80 px，替换后仍需远看可辨",
+          "Theme": "保留标题和正文层级"
+        },
+        "scope": "design-reference",
+        "target_resolution": "1024x576"
+      },
+      "entry_sha256": "6fecdab9934fd547d46f7f0fa0d9dcc6af05e269489ad71da84d4df1f1601303",
+      "facets": {
+        "coverage_scope": "背包接收奖励"
+      },
+      "files": {
+        "entries/visual-ref/visual.inventory_full/0.1.0/body.md": "329d5b9aef4581451d46bbbc8a53eb663fe60f3051bbe1dd8e6bdfec5d5354ac",
+        "entries/visual-ref/visual.inventory_full/0.1.0/reference.png": "802c8067d9a01379faa5371312368bd1616789d397addee60cfb1bae8c163171"
+      },
+      "fixture": false,
+      "id": "visual.inventory_full",
+      "kind": "visual-ref",
+      "license": {
+        "attribution": "Local 04, Godot 4.5.1 mono, original layout, no font software included",
+        "license": "Project-authored reference"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "4b350dd570a21dbbddabbb227c8bf3e1612ff9acb121a7290f3905bc782bbd05",
+      "provenance": {
+        "path": "reference.png",
+        "revision": "802c8067d9a01379faa5371312368bd1616789d397addee60cfb1bae8c163171",
+        "source": "Local 04 original illustration, PRD 2.4"
+      },
+      "ref": "visual.inventory_full@0.1.0",
+      "summary": "通过形状、文字和未变化的数量反馈拒绝结果。",
+      "title": "背包已满的拒绝反馈",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": true
+    }
+  ],
+  "schema": "local-kb.catalog.v1",
+  "snapshot_id": "kbs-09f57e04faaea6d1",
+  "visibility_scopes": [
+    "public"
+  ]
+}

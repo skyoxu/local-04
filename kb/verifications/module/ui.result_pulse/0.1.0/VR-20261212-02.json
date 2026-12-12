@@ -1,0 +1,47 @@
+{
+  "attachments": [
+    {
+      "path": "local04-1d312aad0121-pulse.png",
+      "sha256": "ace64fbaff67ea4e4892b58533264bb0062f627d84e0208a98124a341c348ad4"
+    }
+  ],
+  "details": {
+    "audio": "Dummy",
+    "checks": [
+      "UAC-12"
+    ],
+    "distribution_sha256": "a4efb3d0d491d67b03255e01a045accd32d3981c1e798b37dbd2a3188041516b",
+    "elapsed_ms": 120,
+    "entry_sha256": "7ffc0386f43bd64492535b81974cca543c310365f7d2549f08442b14cecb80ee",
+    "gameplay_changes": 0,
+    "independent_import": true,
+    "mount": "GameMount",
+    "mouse_passthrough": true,
+    "muted": true,
+    "paused": true,
+    "released": true,
+    "renderer": "gl_compatibility",
+    "resumed": true,
+    "rewound": true,
+    "samples_ms": [
+      120,
+      120,
+      460,
+      120
+    ],
+    "scene": "example/pulse_host.tscn",
+    "state": "REJECTED",
+    "template": "local04.godot.windows-gdscript@0.1.1",
+    "viewport": [
+      800,
+      450
+    ]
+  },
+  "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+  "evidence_level": "repo-verified",
+  "os": "Windows",
+  "raw_log": "kb/verify/local04-1d312aad0121/capture.log",
+  "result": "pass",
+  "run_mode": "visual-capture",
+  "schema": "local-kb.verification.v1"
+}

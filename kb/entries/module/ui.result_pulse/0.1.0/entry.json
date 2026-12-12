@@ -1,0 +1,99 @@
+{
+  "aliases": [
+    "结果提示",
+    "拒绝反馈",
+    "静音反馈",
+    "可采样动画"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "card_path": "modules/result_pulse/CARD.md",
+    "check_path": "example/check_pulse.gd",
+    "feedback": {
+      "audio": "Master, -18 dB, 550/352 Hz",
+      "duration_ms": 600,
+      "intensity": "1.08 倍，向上 12 或向下 8 像素",
+      "interrupt": "任意时刻新事件或 clear()",
+      "muted": "ACCEPTED 上移，REJECTED 下移",
+      "trigger": "宿主提交新事件及结果"
+    },
+    "host_path": "example/pulse_host.tscn",
+    "known_gaps": [
+      "外放听感、其他平台和导出待验证"
+    ],
+    "requirements": {
+      "godot_version": "4.5.1"
+    },
+    "scene_path": "modules/result_pulse/pulse.tscn",
+    "source_nodes": [
+      "DeathSound",
+      "MessageLabel",
+      "MessageTimer"
+    ],
+    "source_paths": [
+      "2d/dodge_the_creeps/main.gd",
+      "2d/dodge_the_creeps/main.tscn",
+      "2d/dodge_the_creeps/hud.gd",
+      "2d/dodge_the_creeps/hud.tscn"
+    ],
+    "template": "local04.godot.windows-gdscript@0.1.1"
+  },
+  "facets": {
+    "clock": "absolute",
+    "godot_version": "4.5.1",
+    "input": "bool",
+    "language": "GDScript",
+    "muted": true,
+    "scope": "HUD",
+    "state": "host"
+  },
+  "files": [
+    {
+      "path": "example/check_pulse.gd",
+      "sha256": "9fb60972ede762314d35972dfc1f8d57979beef21f92abb28091a4d5cb76b7b9"
+    },
+    {
+      "path": "example/pulse_host.gd",
+      "sha256": "df0d4c713cd7eb2083afdf68af8bbf3658a146bc88cb61bebc24cdd57f403e93"
+    },
+    {
+      "path": "example/pulse_host.tscn",
+      "sha256": "ed43b60e66c88f18790d27b717f77e5b134119cc43ea0cfc5c39a3cdb3bc8b10"
+    },
+    {
+      "path": "modules/result_pulse/CARD.md",
+      "sha256": "5941ad67394b74c24e739a1cfe885d40f67c2d3ef0c981e62a445ca4f2655877"
+    },
+    {
+      "path": "modules/result_pulse/LICENSE-demo.txt",
+      "sha256": "fa7c29376d85c548b5ba7abfbb664faf55d407ddda7b4766c33022cfc9f385b0"
+    },
+    {
+      "path": "modules/result_pulse/pulse.gd",
+      "sha256": "f6226f77666c3e33082ded18d9cdb24c383b9e8b619b15445ffa5ec4cf8d7848"
+    },
+    {
+      "path": "modules/result_pulse/pulse.tscn",
+      "sha256": "fdd225d4fc11653119b98a2bd585587408d293b7850815463780b91a29feeee7"
+    }
+  ],
+  "id": "ui.result_pulse",
+  "kind": "module",
+  "license": {
+    "attribution": "Dodge the Creeps (c) 2017 KidsCanCode.",
+    "license": "MIT"
+  },
+  "maturity": "reference-implementation",
+  "provenance": {
+    "path": "2d/dodge_the_creeps/hud.tscn",
+    "revision": "14fcc0e133d7eca12596bc6cc92b381d1fa622b1",
+    "source": "godotengine/godot-demo-projects / Dodge the Creeps",
+    "url": "https://github.com/godotengine/godot-demo-projects/blob/14fcc0e133d7eca12596bc6cc92b381d1fa622b1/2d/dodge_the_creeps/hud.tscn"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "使用调用方时钟采样动画。确认和拒绝使用同一结果驱动文字、位移和提示音，静音可辨，不触发结算。",
+  "title": "确认与拒绝反馈",
+  "version": "0.1.0",
+  "visual_verification_required": true
+}
