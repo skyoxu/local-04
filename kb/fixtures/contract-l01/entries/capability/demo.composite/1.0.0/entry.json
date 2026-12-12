@@ -1,0 +1,32 @@
+{
+  "aliases": [],
+  "archive_state": "present",
+  "dependencies": [
+    "demo.retired@1.0.0"
+  ],
+  "details": {},
+  "facets": {},
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "6fe67608989d2113a5e3a752d84aecef813bf30b4ee83f35c1291df9f05a5f45"
+    }
+  ],
+  "fixture": true,
+  "id": "demo.composite",
+  "kind": "capability",
+  "license": {
+    "attribution": "Fixture authors",
+    "license": "CC0-1.0"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "revision": "1.0.0",
+    "source": "离线样例"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "A synthetic composite capability.",
+  "title": "Sample composite",
+  "version": "1.0.0",
+  "visual_verification_required": false
+}

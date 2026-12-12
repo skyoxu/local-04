@@ -1,0 +1,81 @@
+{
+  "type": "object",
+  "required": [
+    "schema",
+    "engine_version",
+    "os",
+    "run_mode",
+    "evidence_level",
+    "result",
+    "attachments"
+  ],
+  "properties": {
+    "schema": {
+      "const": "local-kb.verification.v1"
+    },
+    "engine_version": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "os": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "run_mode": {
+      "type": "string",
+      "enum": [
+        "headless",
+        "desktop-interactive",
+        "visual-capture",
+        "export-launch"
+      ]
+    },
+    "evidence_level": {
+      "type": "string",
+      "enum": [
+        "upstream-claim",
+        "locally-installed",
+        "repo-verified"
+      ]
+    },
+    "result": {
+      "type": "string",
+      "enum": [
+        "pass",
+        "fail"
+      ]
+    },
+    "attachments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "sha256"
+        ],
+        "properties": {
+          "path": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        },
+        "additionalProperties": false
+      },
+      "minItems": 0
+    },
+    "raw_log": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "details": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": false
+}

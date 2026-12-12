@@ -1,0 +1,190 @@
+{
+  "type": "object",
+  "required": [
+    "schema",
+    "id",
+    "version",
+    "kind",
+    "maturity",
+    "title",
+    "summary",
+    "aliases",
+    "archive_state",
+    "dependencies",
+    "facets",
+    "provenance",
+    "license",
+    "files",
+    "details"
+  ],
+  "properties": {
+    "schema": {
+      "const": "local-kb.entry.v1"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+([._-][a-z0-9]+)*$"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)$"
+    },
+    "kind": {
+      "type": "string",
+      "enum": [
+        "capability",
+        "visual-ref",
+        "mechanic-skeleton",
+        "light-preset",
+        "type-guide",
+        "module",
+        "recipe",
+        "engineering-template",
+        "tool",
+        "troubleshooting"
+      ]
+    },
+    "maturity": {
+      "type": "string",
+      "enum": [
+        "guidance",
+        "reference-implementation",
+        "verified-component"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "summary": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "minItems": 0
+    },
+    "archive_state": {
+      "type": "string",
+      "enum": [
+        "present",
+        "missing"
+      ]
+    },
+    "visual_verification_required": {
+      "type": "boolean"
+    },
+    "dependencies": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+([._-][a-z0-9]+)*@(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)$"
+      },
+      "minItems": 0
+    },
+    "facets": {
+      "type": "object",
+      "additionalProperties": {
+        "type": [
+          "string",
+          "boolean",
+          "number",
+          "array",
+          "null"
+        ],
+        "items": {
+          "type": "string"
+        }
+      }
+    },
+    "visibility": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "minItems": 1
+    },
+    "fixture": {
+      "type": "boolean"
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "source",
+        "revision"
+      ],
+      "properties": {
+        "source": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "revision": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "path": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "url": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      },
+      "additionalProperties": false
+    },
+    "license": {
+      "type": "object",
+      "required": [
+        "license",
+        "attribution"
+      ],
+      "properties": {
+        "license": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "attribution": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      },
+      "additionalProperties": false
+    },
+    "files": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "sha256"
+        ],
+        "properties": {
+          "path": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        },
+        "additionalProperties": false
+      },
+      "minItems": 0
+    },
+    "details": {
+      "type": "object"
+    },
+    "expected_archive_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    }
+  },
+  "additionalProperties": false
+}

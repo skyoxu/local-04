@@ -1,0 +1,25 @@
+{
+  "aliases": [],
+  "archive_state": "missing",
+  "dependencies": [],
+  "details": {},
+  "facets": {},
+  "files": [],
+  "fixture": true,
+  "id": "demo.absent",
+  "kind": "capability",
+  "license": {
+    "attribution": "Fixture authors",
+    "license": "CC0-1.0"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "revision": "1.0.0",
+    "source": "离线样例"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "A synthetic absent capability.",
+  "title": "Sample absent",
+  "version": "1.0.0",
+  "visual_verification_required": false
+}

@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-12",
+  "decider": "Fixture maintainer",
+  "from_status": "candidate",
+  "reason": "Exercise retired archives.",
+  "ref": "demo.retired@1.0.0",
+  "schema": "local-kb.decision.v1",
+  "to_status": "retired"
+}

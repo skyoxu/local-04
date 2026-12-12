@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {},
+  "facets": {},
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "02bfbe3e15546ab1c6b9bb169703627d7435857c8d8f6ffa70dc8681421c622c"
+    }
+  ],
+  "fixture": true,
+  "id": "demo.sample",
+  "kind": "capability",
+  "license": {
+    "attribution": "Fixture authors",
+    "license": "CC0-1.0"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "revision": "1.0.0",
+    "source": "离线样例"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "A synthetic sample capability.",
+  "title": "Sample sample",
+  "version": "1.0.0",
+  "visual_verification_required": false
+}

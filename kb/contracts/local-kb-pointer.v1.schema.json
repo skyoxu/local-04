@@ -1,0 +1,27 @@
+{
+  "type": "object",
+  "required": [
+    "schema",
+    "snapshot_id",
+    "catalog_version",
+    "catalog_sha256"
+  ],
+  "properties": {
+    "schema": {
+      "const": "local-kb.pointer.v1"
+    },
+    "snapshot_id": {
+      "type": "string",
+      "pattern": "^kbs-[0-9a-f]{16}$"
+    },
+    "catalog_version": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "catalog_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    }
+  },
+  "additionalProperties": false
+}

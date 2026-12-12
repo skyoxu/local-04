@@ -1,0 +1,30 @@
+{
+  "aliases": [],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {},
+  "facets": {},
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "e2b4410c69ed024d61528afa2247d644a4917ce6fd3f864ce5b37fe4c030acf5"
+    }
+  ],
+  "fixture": true,
+  "id": "demo.retired",
+  "kind": "capability",
+  "license": {
+    "attribution": "Fixture authors",
+    "license": "CC0-1.0"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "revision": "1.0.0",
+    "source": "离线样例"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "A synthetic retired capability.",
+  "title": "Sample retired",
+  "version": "1.0.0",
+  "visual_verification_required": false
+}

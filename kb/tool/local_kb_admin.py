@@ -1,0 +1,41 @@
+"""Offline catalog maintenance CLI, ADR-0033 and ADR-0034."""
+import sys
+
+sys.dont_write_bytecode = True
+if sys.version_info < (3, 11):
+    sys.exit("Python 3.11 or newer is required.")
+
+import argparse
+
+from local_kb.admin_snapshot import snapshot, validate_root
+from local_kb.contracts import canonical
+from local_kb.paths import kb_root
+
+
+def main():
+    parser = argparse.ArgumentParser(allow_abbrev=False)
+    parser.add_argument("--kb-root")
+    commands = parser.add_subparsers(required=True, dest="command")
+    for verb in ("validate", "snapshot"):
+        command = commands.add_parser(verb, allow_abbrev=False)
+        command.add_argument("--kb-root", default=argparse.SUPPRESS)
+        if verb == "snapshot":
+            command.add_argument("--catalog-version", required=True)
+    args = parser.parse_args()
+    try:
+        root = kb_root(args.kb_root)
+        if args.command == "validate":
+            catalog, _ = validate_root(root)
+            result = {"status": "ok", "entries": len(catalog["entries"])}
+        else:
+            result = snapshot(root, args.catalog_version)
+    except (OSError, ValueError, RecursionError) as error:
+        print(f"Validation failed: {error}", file=sys.stderr)
+        return 1
+    sys.stdout.buffer.write(canonical(result))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.stderr.reconfigure(encoding="utf-8")
+    sys.exit(main())
