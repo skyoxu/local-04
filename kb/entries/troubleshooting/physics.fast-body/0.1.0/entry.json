@@ -1,0 +1,45 @@
+{
+  "aliases": [
+    "高速穿透",
+    "高速穿墙",
+    "tunneling",
+    "CCD",
+    "薄墙"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "applicable": "离散物理步长下的刚体碰撞。",
+    "check": "依据官方说明逐项对照连续碰撞检测、静态碰撞体厚度及物理步长。先记录当前设置，再分别试验。",
+    "docs_version": "4.5",
+    "project_recheck": "在相同速度和初态重复通过同一道障碍，同时核对正常速度下的表现。",
+    "source_section": "Objects are passing through each other at high speeds",
+    "symptom": "运动较快的刚体穿过薄碰撞体"
+  },
+  "facets": {
+    "godot_version": "4.5"
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "fafbc44e5fe26be13cb038839a1dca54ae6fa3e39964af5bc0189ed2e24ec53d"
+    }
+  ],
+  "id": "physics.fast-body",
+  "kind": "troubleshooting",
+  "license": {
+    "attribution": "CC BY 3.0 · Godot contributors · https://creativecommons.org/licenses/by/3.0/",
+    "license": "CC BY 3.0"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "tutorials/physics/troubleshooting_physics_issues.rst",
+    "revision": "33e08e14c517541fac3d9069e82fb3ee2fc99a10",
+    "source": "godotengine/godot-docs",
+    "url": "https://docs.godotengine.org/en/4.5/tutorials/physics/troubleshooting_physics_issues.html"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "依据官方说明逐项对照连续碰撞检测、静态碰撞体厚度及物理步长。先记录当前设置，再分别试验。",
+  "title": "运动较快的刚体穿过薄碰撞体",
+  "version": "0.1.0"
+}

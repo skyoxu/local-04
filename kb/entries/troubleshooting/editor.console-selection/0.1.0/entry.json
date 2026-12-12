@@ -1,0 +1,44 @@
+{
+  "aliases": [
+    "Windows 控制台卡住",
+    "控制台选择",
+    "点击控制台后编辑器假死",
+    "selection mode"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "applicable": "Windows，通过系统控制台启动 Godot。",
+    "check": "先在控制台按 Enter 退出选择模式，再回编辑器操作。",
+    "docs_version": "4.5",
+    "project_recheck": "用同一窗口复现一次选中与退出，记录编辑器是否恢复响应。",
+    "source_section": "The Godot editor appears frozen after clicking the system console",
+    "symptom": "点过系统控制台后，Godot 编辑器看起来冻结"
+  },
+  "facets": {
+    "godot_version": "4.5"
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "b3e57fd22c5dbc7aff2dc5c55946fe03ad9360937fb381019196fdaa539a1cfd"
+    }
+  ],
+  "id": "editor.console-selection",
+  "kind": "troubleshooting",
+  "license": {
+    "attribution": "CC BY 3.0 · Godot contributors · https://creativecommons.org/licenses/by/3.0/",
+    "license": "CC BY 3.0"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "tutorials/troubleshooting.rst",
+    "revision": "33e08e14c517541fac3d9069e82fb3ee2fc99a10",
+    "source": "godotengine/godot-docs",
+    "url": "https://docs.godotengine.org/en/4.5/tutorials/troubleshooting.html"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "先在控制台按 Enter 退出选择模式，再回编辑器操作。",
+  "title": "点过系统控制台后，Godot 编辑器看起来冻结",
+  "version": "0.1.0"
+}

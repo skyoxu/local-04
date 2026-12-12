@@ -1,0 +1,46 @@
+{
+  "aliases": [
+    "GDScript",
+    "报错",
+    "堆栈",
+    "断点",
+    "Debugger Errors",
+    "stack trace"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "applicable": "编辑器运行项目并开启调试，脚本执行错误。",
+    "check": "在 Debugger 的 Errors 查看错误，停在断点或错误时查看 Stack Trace 和对象状态。",
+    "docs_version": "4.5",
+    "project_recheck": "保存原动作和初态。修改后复跑同一动作，核对错误及预期行为。",
+    "source_section": "Stack Trace / Errors",
+    "symptom": "运行某个动作后脚本报错，需定位首个相关调用"
+  },
+  "facets": {
+    "godot_version": "4.5"
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "87a1fcb913e283da432606cc0de309f73138ab61d520479556caff21154eb362"
+    }
+  ],
+  "id": "script.first-error",
+  "kind": "troubleshooting",
+  "license": {
+    "attribution": "CC BY 3.0 · Godot contributors · https://creativecommons.org/licenses/by/3.0/",
+    "license": "CC BY 3.0"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "tutorials/scripting/debug/debugger_panel.rst",
+    "revision": "33e08e14c517541fac3d9069e82fb3ee2fc99a10",
+    "source": "godotengine/godot-docs",
+    "url": "https://docs.godotengine.org/en/4.5/tutorials/scripting/debug/debugger_panel.html"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "在 Debugger 的 Errors 查看错误，停在断点或错误时查看 Stack Trace 和对象状态。",
+  "title": "运行某个动作后脚本报错，需定位首个相关调用",
+  "version": "0.1.0"
+}

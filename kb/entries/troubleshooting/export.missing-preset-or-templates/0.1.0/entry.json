@@ -1,0 +1,45 @@
+{
+  "aliases": [
+    "Windows 导出",
+    "导出预设",
+    "缺少模板",
+    "export templates",
+    "export preset"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "applicable": "Godot 4.5 编辑器，目标 Windows Desktop。",
+    "check": "查看是否已添加 Windows Desktop 导出预设，按导出窗口指向的缺项检查安装的导出模板。",
+    "docs_version": "4.5",
+    "project_recheck": "用同一预设重新导出并启动实际产物，记录产物位置和启动结果。",
+    "source_section": "Export menu",
+    "symptom": "导出窗口没有目标平台，或提示缺少模板"
+  },
+  "facets": {
+    "godot_version": "4.5"
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "40bc567374027cc4c5674f7b8cfc21ace0850b1f83f1f4686c6a9ea56693fa0a"
+    }
+  ],
+  "id": "export.missing-preset-or-templates",
+  "kind": "troubleshooting",
+  "license": {
+    "attribution": "CC BY 3.0 · Godot contributors · https://creativecommons.org/licenses/by/3.0/",
+    "license": "CC BY 3.0"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "tutorials/export/exporting_projects.rst",
+    "revision": "33e08e14c517541fac3d9069e82fb3ee2fc99a10",
+    "source": "godotengine/godot-docs",
+    "url": "https://docs.godotengine.org/en/4.5/tutorials/export/exporting_projects.html"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "查看是否已添加 Windows Desktop 导出预设，按导出窗口指向的缺项检查安装的导出模板。",
+  "title": "导出窗口没有目标平台，或提示缺少模板",
+  "version": "0.1.0"
+}
