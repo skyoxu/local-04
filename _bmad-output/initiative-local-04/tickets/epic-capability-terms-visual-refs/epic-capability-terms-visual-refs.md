@@ -88,4 +88,4 @@ Local 01 与 Local 02 查“背包满时不入包”同时得到等义改写与�
 - Decision: 2026-12-11（无人值守）PRD 判断门：PRD E03 段、saved notes 与伴随文件 E03 节已给出来源、字段、黄金查询与许可政策；种类字段属 spine 明确延后到首个故事的决定，不构成开放产品问题。不另做 prd-epic、arch-epic；无界面（条目数据）。设 `refined: true`。
 - Decision: 2026-12-11 S2 排在 S1 之后：两者都扩展受限 Schema 校验器的种类模块，串行避免冲突。
 - Assumption: 抓取五个来源原料需联网，由构建代理在沙箱外执行；某来源不可达时该来源只登记固定链接与自写摘要（OQ-8 政策）。
-- Open question: OQ-8 逐源许可核验（Game Design Index、Open Game Mechanics Dataset、GameGenres、GameLogicBench、A2Z）在 S1 登记前完成。owner: S1 构建者。
+- Decision: 2026-12-12 OQ-8 已核实。六条词条记录五项来源的修订与许可。GameGenres 只保留链接、页面摘要值及自写说明，不复制原文。

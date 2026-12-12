@@ -110,4 +110,4 @@ Local 02 与独立开发者可打开模块卡与配方的固定版本、运行�
 - Decision: 2026-12-11（无人值守）PRD 判断门：PRD E04 段与 saved notes、伴随文件 E04 节已给出拆分方法、六问、接线顺序、两种接法与夹具用例；模块宿主挂载约定由 ADR-0035 §1 `GameMount` 定下，剩余“复制目录约定”属 spine 明确延后到本 epic 切分的实现细节（在 S1 决定）。不另做 prd-epic、arch-epic；无独立界面设计需求。设 `refined: true`。
 - Decision: 2026-12-11 S1 依赖 E02 S1（`GameMount`）与 E02 S2（`verify-template`）；S2 与 S3 都依赖 S1 的模块条目与宿主约定，彼此无共享代码，可并行。
 - Assumption: 反馈模块的官方 Demo 来源与修订在 S3 选定，须含可采样动画与声音（initiative OQ-9）。
-- Open question: OQ-8 Godot Demo 素材（字体、图像、声音）的再分发许可在 S1、S3 登记前核验。owner: S1、S3 构建者。
+- Decision: 2026-12-12 OQ-8 已核实。保留官方 Demo MIT 与字体 OFL-1.1 许可文件。实拍由本仓采集，反馈音由模块运行时生成，未分发上游截图和音轨。

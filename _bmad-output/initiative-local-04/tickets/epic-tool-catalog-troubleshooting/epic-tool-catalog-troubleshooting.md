@@ -90,4 +90,4 @@ Local 02 按“创建场景”与环境筛选工具时看到兼容性诊断（Go
 
 - Decision: 2026-12-11（无人值守）PRD 判断门：PRD E06 段、saved notes 与伴随文件 E06 节已给出工具清单、固定提交、症状与黄金查询；种类字段属 spine 延后到首个故事的决定。不另做 prd-epic、arch-epic；无界面。设 `refined: true`。
 - Decision: 2026-12-11 S1 与 S2 都扩展受限 Schema 的种类模块，串行；E06 与主链路弱耦合，排在 E05 之后（initiative OQ-11）。
-- Open question: OQ-8 五个工具 README 摘录与 godot-docs 摘录（CC BY 3.0）的许可在 S1、S2 登记前核验。owner: S1、S2 构建者。
+- Decision: 2026-12-12 OQ-8 已核实。五张工具卡保留来源修订和许可链接，以自写说明描述条件。排错内容记录 godot-docs 固定提交、改写和 CC BY 3.0 署名。

@@ -1,6 +1,50 @@
+# Local 04 · 模板内嵌知识库
+
+在 Windows 上用 Python 3.11 或更高版本打开 [离线知识库](kb/README.md)。检索、重开和查看来源只需 Python 标准库。运行样例另需 Godot。模板和条目的采用由目标项目决定。
+
+```powershell
+python kb/tool/local_kb.py query --kind capability --text "背包满时不入包"
+python kb/tool/local_kb.py open ui.score_display@0.1.0
+```
+
+- [上游需求](local-04-knowledge-prd-v0.1.md)与[工作流程图](local-04-knowledge-flows.pdf)
+- [逐项需求对账](_bmad-output/initiative-local-04/requirements-reconciliation.md)与[实施验证记录](_bmad-output/initiative-local-04/delivery-report.md)
+- [仓库维护约定](AGENTS.md)与[只读契约](docs/adr/ADR-0033-local-kb-catalog-and-readonly-query-contract.md)
+
+本仓保留原有 Godot + C# 根工程及其质量检查。下方的上游工程说明保留了原有徽章。可供游戏采用的 GDScript 工程包在知识库条目内。
+
+## Local 04 维护与复验
+
+以下命令从仓库根执行。只读分发副本不带维护入口。维护工具、条目、快照及契约归 `kb/`。模板工程本身的 `knowledge/` 目录仍沿用原有职责。
+
+```powershell
+python kb/tool/local_kb_admin.py validate
+python kb/tool/local_kb_admin.py stats
+python -m unittest discover -s kb/tool/tests -t kb/tool
+python kb/tool/local_kb_admin.py build-template
+python kb/tool/local_kb_admin.py export-readonly --output logs/kb/readonly-example
+```
+
+导出目录必须尚不存在。维护命令也支持 `--kb-root` 指向独立的维护副本。导出包含台账内快照以及它们引用的归档、验证附件和读取器。不会复制测试、夹具、决定文件或管理员代码。
+
+需要复验时在 Windows 上设置当前终端的 `GODOT_BIN`，指向 Godot 4.5.1 mono 控制台程序，安装对应的 Windows Desktop x86_64 导出模板。以下操作会运行引擎并追加验证记录。截图需要图形桌面。建议先在独立维护副本上复验。
+
+```powershell
+python kb/tool/local_kb_admin.py verify-template --godot-bin "$env:GODOT_BIN"
+python kb/tool/local_kb_admin.py verify-exports --godot-bin "$env:GODOT_BIN"
+python kb/tool/local_kb_admin.py verify-score --godot-bin "$env:GODOT_BIN"
+python kb/tool/local_kb_admin.py verify-recipe --godot-bin "$env:GODOT_BIN"
+python kb/tool/local_kb_admin.py verify-feedback --godot-bin "$env:GODOT_BIN" --capture
+```
+
+- 用 `snapshot --catalog-version <目录版本>` 生成和激活快照。相同输入产生相同快照。已有版本的内容冻结，修改内容时登记新版本。
+- 用 `decide --help` 查看发布与退役参数。只有管理员作出明确决定后才填写真实决定人、日期、理由及变更前后状态。测试数据放在独立夹具中。
+- 用 `restore-archive --help` 查看单次补档参数。摘要必须与预登记值一致。无预期摘要时记录原件未经比对。双重文件锁阻止切换与回滚时，保留已登记的内容，解锁后按错误提示用同一目录版本重试快照，避免再次补档或重复写决定。
+- 根工程全量检查前运行 `dotnet build GodotGame.csproj --configuration Debug`，再执行 `python scripts/python/dev_cli.py run-local-hard-checks --godot-bin "$env:GODOT_BIN" --delivery-profile playable-ea`。原始证据保存在 `logs/`。
+
 [![Windows Export Slim](https://github.com/skyoxu/godotgame/actions/workflows/windows-export-slim.yml/badge.svg)](https://github.com/skyoxu/godotgame/actions/workflows/windows-export-slim.yml) [![Windows Release](https://github.com/skyoxu/godotgame/actions/workflows/windows-release.yml/badge.svg)](https://github.com/skyoxu/godotgame/actions/workflows/windows-release.yml) [![Windows Quality Gate](https://github.com/skyoxu/godotgame/actions/workflows/windows-quality-gate.yml/badge.svg)](https://github.com/skyoxu/godotgame/actions/workflows/windows-quality-gate.yml)
 
-# Godot Windows-only Template (C#)
+## 上游 Godot Windows-only Template (C#)
 
 即开即用，可复制的 Godot 4 + .NET（Windows-only）项目模板。
 

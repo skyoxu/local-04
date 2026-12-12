@@ -144,6 +144,6 @@ risk: high
 - Open question: `catalog_version` 命名由管理员（用户）确定，E07 前暂用 `2026.12.0`；不阻塞 E01（spine Open questions）。
 - Open question: Local 01 调用 `local-kb.cmd` 还是直接 `python kb/tool/local_kb.py`。owner: Local 01 维护方，两仓联调前（spine Open questions）。
 - Open question: OQ-6 Local 01 PRD 的 H1 主机制锁定条件需按本 initiative 修订。owner: Local 01 维护方，两仓联调前。
-- Open question: OQ-8 逐源许可核验——四个 Capability 数据源、A2Z、Godot Demo 素材（字体、图像）、工具 README 摘录是否允许再分发。owner: E03、E04、E06，对应条目登记前。
+- Decision: 2026-12-12 OQ-8 已核实。E03、E04、E06 已按本次实际入库范围核实外部材料来源与许可，逐条见 entry.json 及随附许可文件。新增材料需单独核实。
 
 - Decision: 2026-12-12 更新 OQ-1，三份原件已核验。采用 ADR-0036 保留原 ZIP 和 Node 挂点，0.1.0 从已知摘要的缺档快照显式补回。正式快照按 Story 串行生成。

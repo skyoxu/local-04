@@ -476,16 +476,16 @@ Saved for this epic:
 | ID | 决定或问题 | 负责方 | 何时需要 |
 | --- | --- | --- | --- |
 | **OQ-1 — 已决** | 保留两版原件和缺档快照 | E02、E07 | ADR-0036 |
-| **OQ-2 — 承载位置** | 静态 GDScript 模板 ZIP、条目数据、夹具快照、CLI 在本 C# 模板仓中的目录布局；嵌套 `project.godot` 如何避免被根工程导入；④条目是扩展、替代还是并列现有 `knowledge/contracts/` 契约 | Winston（架构） | E01、E02 开始前 |
-| **OQ-3 — 首批发布** | 谁以管理员身份把候选骨架、模块、配方设为 `published`；首轮是否只发候选（候选可查可开，不阻塞任何 epic 关闭） | 用户（GitHub 版管理员） | ②做真实 H2 之前 |
-| **OQ-4 — ADR 门槛** | E01 开工前须接受新 ADR：条目/版本/退役契约与只读 CLI 契约；E02 前须接受模板打包 ADR。可引用的现有 ADR：ADR-0019（Godot 安全基线）、ADR-0020（契约位置）、ADR-0024（模板谱系）、ADR-0031（host-safe）。同时决定发布是否建在 `dev_cli knowledge-publish` 之上 | Winston | E01 开始前 |
+| **OQ-2 — 已决** | 独立 kb/ 树与 .gdignore 隔离，保留原 knowledge/ 职责。 | Local 04 | 见 initiative 与 delivery-report.md |
+| **OQ-3 — 已决** | 首轮候选，发布权保留给管理员。 | Local 04 | 见 initiative 与 delivery-report.md |
+| **OQ-4 — 已决** | 采用 ADR-0033 至 ADR-0038，维护入口独立。 | Local 04 | 见 initiative 与 delivery-report.md |
 | **OQ-5 — 已决** | 采用 4.5.1 mono 编辑器与同版本 mono 导出模板 | E02 | ADR-0035 |
 | **OQ-6 — Local 01 修订** | Local 01 PRD 的 H1 主机制锁定条件需按本 PRD 修订 | Local 01 维护方 | 两仓联调前 |
-| **OQ-7 — `local-kb` 命名** | CLI 是独立入口还是挂在 `dev_cli.py` 下的子命令；`open_recipe`/`lookup_debug` 别名的落点 | Winston | E01 |
-| **OQ-8 — 外部材料许可** | 四个 Capability 数据源、A2Z、Godot Demo 素材（字体、图像）、godot-docs 摘录（CC BY 3.0 须署名）、工具 README 摘录是否允许入库，如何署名 | 各归档 epic（E03、E04、E06） | 对应条目登记前（登记后受 INV-7b 约束） |
+| **OQ-7 — 已决** | Python 入口、Windows 包装和两个别名已交付。 | Local 04 | 见 initiative 与 delivery-report.md |
+| **OQ-8 — 已决** | E03、E04、E06 已按本次实际入库范围核实外部材料来源与许可，逐条见 entry.json 及随附许可文件。新增材料需单独核实。 | Local 04 | 见 initiative 与 delivery-report.md |
 | **OQ-9 — UAC-12 已决** | 按 initiative 决定纳入首轮实测 | E04 | S3 |
-| **OQ-10 — 部署形态** | “一个④仓库只对应一个游戏项目”是指本仓被复制为游戏仓并内嵌目录，还是独立公共仓；影响 OQ-2 与快照分发方式 | 用户 + Winston | 架构开始前 |
-| **OQ-11 — 首轮可缓的 epic** | 七个 epic 均为无人值守草拟。若需缩小首轮，候选为 E06（工具与排错，与主链路弱耦合）与 E03 的视觉部分；未做裁剪 | 用户 | PO 切分前 |
+| **OQ-10 — 已决** | 维护仓导出只读副本，项目独立采用。 | Local 04 | 见 initiative 与 delivery-report.md |
+| **OQ-11 — 已决** | 七个 Epic 全部实施，保留视觉、工具和排错。 | Local 04 | 见 initiative 与 delivery-report.md |
 
 | ID | 风险 | 应对 |
 | --- | --- | --- |

@@ -1,0 +1,60 @@
+# Local 04 离线读取指南
+
+在解压后的 `kb` 目录运行下列命令。Windows 使用 Python 3.11+，无需安装额外包。也可用 `tool\local-kb.cmd` 替代 `python tool/local_kb.py`。程序默认读取自身所属的知识库。指定 `--kb-root` 可覆盖环境变量 `LOCAL_KB_ROOT` 和默认位置。
+
+## 从原句到固定版本
+
+```powershell
+python tool/local_kb.py query --kind capability --text "背包满时不入包"
+python tool/local_kb.py open inventory.reject_full@0.1.0
+python tool/local_kb.py open visual.inventory_full@0.1.0
+python tool/local_kb.py open local04.setup_guide@0.1.0
+python tool/local_kb.py open local04.godot.windows-gdscript@0.1.1
+```
+
+先核对 `candidates` 的匹配理由、差异、适用条件、出处和许可。此例中“销毁”增加了物品去向规则，不能当成“不入包”的同义改写。视觉参考的待验证标记表示缺少该版合格的实拍记录。公共来源无法证明某个项目已经实现了这项行为。
+
+随项目保留 `ref`、`snapshot_id`、`catalog_version` 与所用文件摘要。固定快照时追加 `--snapshot <snapshot_id>`，找不到就报错。精确打开后从本目录拼接 `entry.path` 找到 `entry.json`，按 `entry.files` 中相对于本目录的路径和 SHA-256 读取归档。条目内部的媒体和示例路径相对于条目目录。条目状态与验证结论分开记录。候选需由项目自行评估，已退役版本默认不参与查询，仍可按固定版本重开。
+
+## 工程与内容
+
+```powershell
+python tool/local_kb.py query --kind type-guide --text action-platformer
+python tool/local_kb.py query --kind mechanic-skeleton,light-preset --text "回合移动"
+python tool/local_kb.py open ui.score_display@0.1.0
+python tool/open_recipe.py recipe.timer_score_display@0.1.0
+python tool/local_kb.py open ui.result_pulse@0.1.0
+python tool/local_kb.py query --kind tool --filter "operation=创建场景" --godot-version 4.6 --python-version 3.13
+python tool/local_kb.py query --kind tool --filter desktop=true
+python tool/lookup_debug.py "高速穿墙"
+```
+
+Local 01 和 Local 02 使用同一入口。Local 04 提供候选、绑定依据与固定依赖。设计确认、建仓、项目接线、H2 主次机制决策和升级均在消费方执行。对照环境条件只读取调用方声明的信息，不自动安装工具。建仓指引区分完整采用与仅采用导出预设。请将模板解压到独立工程，避免覆盖已有游戏。
+
+环境参数 `--desktop false` 保留候选，并说明缺少桌面时哪些操作不可用。硬筛选 `--filter desktop=true` 只列出要求桌面的操作。重复同一筛选键表示任选其一，不同键需同时满足。
+
+## 跑一次计分检查
+
+1. 打开 `local04.godot.windows-gdscript@0.1.1`。把条目里的 `local04.godot.windows-gdscript-0.1.1.zip` 解压到空目录。`original.zip` 是保留原件，`src/` 用于重建。
+2. 从 `ui.score_display@0.1.0` 条目目录复制 `modules/` 和 `example/` 到解压后的工程根。保留字体及许可文件。准备配方时还需从 `recipe.timer_score_display@0.1.0` 复制 `recipe/`。
+3. 在工程根执行下列命令。使用已加入 PATH 的 Windows Godot 4.5.1。第一个场景检查重复输入和双宿主隔离，第二个检查计时与拾取事件。
+
+```powershell
+godot --headless --import
+godot --headless --script res://example/check_score_display.gd
+godot --headless --script res://recipe/check_recipe.gd
+```
+
+## 调用约定
+
+首轮协议名为 `local-kb.result.v1`，模式标识为 `urn:local-kb:result:1.0.0`。若曾使用未包含 `entry.details` 的开发草稿，联调前请同步本包的模式。成功重开可返回种类专用的 `entry.details`。配方含正文和固定依赖，轻预设的 `pinned_dependencies` 与宿主条件分开，词条可读出 `aliases`。
+
+以 UTF-8 解码 stdout，诊断单独读取 stderr。调用方可以将 `local-kb.request.v1` JSON 作为 UTF-8 输入传给 `query --request -` 或 `open --request -`。请求中的命令必须一致。可见范围、种类、筛选和目录版本见 `searched_scope`。仅在显式传入 `--log` 时才写日志，请使用目标游戏与目录外的新文件。机器契约见 [请求](contracts/local-kb-request.v1.schema.json) 和 [结果](contracts/local-kb-result.v1.schema.json)。
+
+| 退出码 | 结果 | 调用方处理 |
+|---|---|---|
+| 0 | `hit`、`multiple`、`zero_hit`、`ok` | 根据候选和已查范围决定是否采用或调整条件 |
+| 2 | `invalid_request` | 检查请求格式、类别和参数组合 |
+| 3 | `no_catalog`、`snapshot_missing` | 核实目录根、快照与完整性，保留所需版本 |
+| 4 | `id_missing`、`version_missing`、`unavailable` | 区分未登记、缺版本和原件或依赖不可用，读取缺失清单 |
+| 5 | Python 版本过低 | 更换解释器，此时不返回契约 JSON |
