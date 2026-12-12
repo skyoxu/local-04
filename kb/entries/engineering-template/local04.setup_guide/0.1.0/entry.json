@@ -1,0 +1,46 @@
+{
+  "aliases": [
+    "建仓指引",
+    "雾港",
+    "单项目 GDD"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "gdd_root": "docs/gdd/",
+    "index_fields": [
+      "source_project",
+      "revision",
+      "h1_ref",
+      "local_path"
+    ],
+    "metadata": "待重构",
+    "writes_project": false
+  },
+  "facets": {
+    "delivery_profile": "playable-ea"
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "250bbf9e7239ca7061b4ac678ce21cba471257b66c2ff06301d926aaf8fe1a68"
+    }
+  ],
+  "id": "local04.setup_guide",
+  "kind": "engineering-template",
+  "license": {
+    "attribution": "Local 04 PRD 1.1-1.2 and skyoxu/newrouge workflow",
+    "license": "Project-authored summary"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "workflow.md",
+    "revision": "47c8e1f02a3fd68af97fe2d218c066e7bcb79d11",
+    "source": "skyoxu/newrouge",
+    "url": "https://github.com/skyoxu/newrouge/blob/47c8e1f02a3fd68af97fe2d218c066e7bcb79d11/workflow.md#L16-L203"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "按项目档位检查建仓入口并独立保存已接收的 GDD。",
+  "title": "单项目建仓与设计交接",
+  "version": "0.1.0"
+}

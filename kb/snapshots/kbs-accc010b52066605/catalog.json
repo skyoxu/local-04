@@ -1,0 +1,298 @@
+{
+  "catalog_version": "2026.12.0",
+  "decisions": {},
+  "entries": [
+    {
+      "aliases": [
+        "通用工程",
+        "GDScript 模板"
+      ],
+      "archive_state": "missing",
+      "dependencies": [],
+      "details": {
+        "limitations": [
+          "Windows 4.5.1 mono 以外的引擎与环境需另行验证。"
+        ],
+        "mount": "GameMount",
+        "original": "original.zip",
+        "profile": "playable-ea",
+        "source_filename": "local-04-godot-project-template-v0.1.zip"
+      },
+      "entry_sha256": "3d7c887f74968da85befcf75f771e2f6065d774388ca624753b7bf4eb1a6272d",
+      "facets": {
+        "architecture": "x86_64",
+        "language": "GDScript",
+        "os": "Windows"
+      },
+      "files": {},
+      "fixture": false,
+      "id": "local04.godot.windows-gdscript",
+      "kind": "engineering-template",
+      "license": {
+        "attribution": "Local 04 project template, adapted from skyoxu/newrouge 47c8e1f0",
+        "license": "Project-supplied source"
+      },
+      "lifecycle": "candidate",
+      "maturity": "reference-implementation",
+      "metadata_sha256": "626656c34ccfa68b408b871f2e04d09ac8162c85cdf116298df93408ef893291",
+      "provenance": {
+        "path": "local-04-godot-project-template-v0.1.zip",
+        "revision": "c651f4daa3e2d6d8c4a80681a0c08f7fffa140a61546b1be4a87bdf5f4dbe0ac",
+        "source": "Local 04 PRD 1.3"
+      },
+      "ref": "local04.godot.windows-gdscript@0.1.0",
+      "summary": "Godot 4.5 工程、输入与计数反馈、Windows Desktop x86_64 导出预设。",
+      "title": "Windows 单机 GDScript 通用工程",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "通用工程",
+        "GDScript 模板"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "distribution": "local04.godot.windows-gdscript-0.1.1.zip",
+        "limitations": [
+          "Windows 4.5.1 mono 以外的引擎与环境需另行验证。",
+          "原件含 artifacts/.gdignore，原清单含来源与上游验证说明。派生包需自行创建 artifacts/.gdignore，重建清单仅列标识、版本和文件摘要。本地验证以 kb/verifications/engineering-template/local04.godot.windows-gdscript/0.1.1/ 下实际记录为准。"
+        ],
+        "mount": "GameMount",
+        "original": "original.zip",
+        "profile": "playable-ea",
+        "source_filename": "local-04-godot-project-template-v0.1.1.zip"
+      },
+      "entry_sha256": "07d8e67783e2e1851bf58981eba1ef879292abbe64e1dec6e0ffcaf2a02192f1",
+      "facets": {
+        "architecture": "x86_64",
+        "language": "GDScript",
+        "os": "Windows"
+      },
+      "files": {
+        "entries/engineering-template/local04.godot.windows-gdscript/0.1.1/local04.godot.windows-gdscript-0.1.1.zip": "a4efb3d0d491d67b03255e01a045accd32d3981c1e798b37dbd2a3188041516b",
+        "entries/engineering-template/local04.godot.windows-gdscript/0.1.1/original.zip": "01e3892fb4af8f63ef6461b35940d577fc4237ec06d2c39ed86864d7a8a34994",
+        "entries/engineering-template/local04.godot.windows-gdscript/0.1.1/src/README.md": "4fff16f6f50735c5702272d0b4474fa0723e141e9e7220c53d705a8965f867d0",
+        "entries/engineering-template/local04.godot.windows-gdscript/0.1.1/src/export_presets.cfg": "61801e5947148611642687a912491adf18642c871385f65d827d49ea462d1785",
+        "entries/engineering-template/local04.godot.windows-gdscript/0.1.1/src/project.godot": "c1b0d73a263fbfaea40c4bde4d78a287bcdcc0272c3e54829c7db630acbf7564",
+        "entries/engineering-template/local04.godot.windows-gdscript/0.1.1/src/qa/smoke.gd": "8b8a497f079850d20b41db3ee0f1b5a9012f84bb428306f05cee954a7c436aaf",
+        "entries/engineering-template/local04.godot.windows-gdscript/0.1.1/src/qa/smoke.gd.uid": "6f1ebeb50983b6d6bb83b201ced74f12a72ed7e422f395f615702271bf235d6b",
+        "entries/engineering-template/local04.godot.windows-gdscript/0.1.1/src/scenes/main.tscn": "0fc9bc6dc4bced837b6e9e18f56514d542bdfadb6cf6053767a35344137940a1",
+        "entries/engineering-template/local04.godot.windows-gdscript/0.1.1/src/scripts/main.gd": "21b4507e63c4ea4448a408adc25e20753f410d5717224dbc7bf5459e0e039bf1",
+        "entries/engineering-template/local04.godot.windows-gdscript/0.1.1/src/scripts/main.gd.uid": "d3f7ba3f0b360ab2345d0120c48bed886eee1863af25d95fd2b13bbb50994a48"
+      },
+      "fixture": false,
+      "id": "local04.godot.windows-gdscript",
+      "kind": "engineering-template",
+      "license": {
+        "attribution": "Local 04 project template, adapted from skyoxu/newrouge 47c8e1f0",
+        "license": "Project-supplied source"
+      },
+      "lifecycle": "candidate",
+      "maturity": "reference-implementation",
+      "metadata_sha256": "21b348f7ec8ca2022e00e4f681523d265f59dc6ff3a9f53cf723dc05f94b3524",
+      "provenance": {
+        "path": "local-04-godot-project-template-v0.1.1.zip",
+        "revision": "01e3892fb4af8f63ef6461b35940d577fc4237ec06d2c39ed86864d7a8a34994",
+        "source": "Local 04 PRD 1.3"
+      },
+      "ref": "local04.godot.windows-gdscript@0.1.1",
+      "summary": "Godot 4.5 工程、输入与计数反馈、Windows Desktop x86_64 导出预设。",
+      "title": "Windows 单机 GDScript 通用工程",
+      "verification_summary": [
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "repo-verified",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "headless"
+        },
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "locally-installed",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "export-launch"
+        },
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "repo-verified",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "export-launch"
+        },
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "repo-verified",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "export-launch"
+        },
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "repo-verified",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "export-launch"
+        },
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "repo-verified",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "export-launch"
+        },
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "repo-verified",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "export-launch"
+        },
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "repo-verified",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "export-launch"
+        },
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "repo-verified",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "export-launch"
+        },
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "repo-verified",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "export-launch"
+        },
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "repo-verified",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "export-launch"
+        }
+      ],
+      "verifications": [
+        {
+          "path": "verifications/engineering-template/local04.godot.windows-gdscript/0.1.1/VR-20261212-01.json",
+          "sha256": "51370002639d37d65b21ec992f4ab207b6ee0dfe303ecf83508c8894d68520ad"
+        },
+        {
+          "path": "verifications/engineering-template/local04.godot.windows-gdscript/0.1.1/VR-20261212-02.json",
+          "sha256": "52de34f2407f1a7078f0bd3ad8f5d96ee931ce93d370ba9c1b3ad53c5cfa6d7d"
+        },
+        {
+          "path": "verifications/engineering-template/local04.godot.windows-gdscript/0.1.1/VR-20261212-03.json",
+          "sha256": "932cc7d96ab7ebcbe95b2e24e72f88377ad6dd797872c970f1312b4e467a89d3"
+        },
+        {
+          "path": "verifications/engineering-template/local04.godot.windows-gdscript/0.1.1/VR-20261212-04.json",
+          "sha256": "f3d452edb48250da4565c3291d7d8d26e2689fd240803571c4e86d61b735241b"
+        },
+        {
+          "path": "verifications/engineering-template/local04.godot.windows-gdscript/0.1.1/VR-20261212-05.json",
+          "sha256": "519f7238dc673ebebbad4812e54e8448bdee04c805af9c269cf980517626a084"
+        },
+        {
+          "path": "verifications/engineering-template/local04.godot.windows-gdscript/0.1.1/VR-20261212-06.json",
+          "sha256": "735937afc5ff5c81982a0eb99367a4ae1499a86e290bbb1afaa543d3ac684382"
+        },
+        {
+          "path": "verifications/engineering-template/local04.godot.windows-gdscript/0.1.1/VR-20261212-07.json",
+          "sha256": "f773f34892979c789f6653f8eedb50b4f0fff215171503047f63d8debd18785c"
+        },
+        {
+          "path": "verifications/engineering-template/local04.godot.windows-gdscript/0.1.1/VR-20261212-08.json",
+          "sha256": "c02b267c51b6d9ed10d2b3f1e5da727ac04f572ea9f3be7f7e2f3fe860d7405a"
+        },
+        {
+          "path": "verifications/engineering-template/local04.godot.windows-gdscript/0.1.1/VR-20261212-09.json",
+          "sha256": "1d1d112007c8545fa1b76c80f9963131324aefc37851735fe2be366b8b8dcfee"
+        },
+        {
+          "path": "verifications/engineering-template/local04.godot.windows-gdscript/0.1.1/VR-20261212-10.json",
+          "sha256": "87adfd6275c54756e9f31bcdb5437e178b60826d773b8a16612e83c1dcf597a0"
+        },
+        {
+          "path": "verifications/engineering-template/local04.godot.windows-gdscript/0.1.1/VR-20261212-11.json",
+          "sha256": "ca8c4905f0f8d0c0b09468cede89a4fdc4c233dfa0a09c3f1b414c3e8d0ba94c"
+        }
+      ],
+      "version": "0.1.1",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "建仓指引",
+        "雾港",
+        "单项目 GDD"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "gdd_root": "docs/gdd/",
+        "index_fields": [
+          "source_project",
+          "revision",
+          "h1_ref",
+          "local_path"
+        ],
+        "metadata": "待重构",
+        "writes_project": false
+      },
+      "entry_sha256": "6a815c5e7f2a33008765e041d339b0b30d503974919e2f7657273181e567e2f6",
+      "facets": {
+        "delivery_profile": "playable-ea"
+      },
+      "files": {
+        "entries/engineering-template/local04.setup_guide/0.1.0/body.md": "250bbf9e7239ca7061b4ac678ce21cba471257b66c2ff06301d926aaf8fe1a68"
+      },
+      "fixture": false,
+      "id": "local04.setup_guide",
+      "kind": "engineering-template",
+      "license": {
+        "attribution": "Local 04 PRD 1.1-1.2 and skyoxu/newrouge workflow",
+        "license": "Project-authored summary"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "ed471ec8ea141216f2e95ce6c425e27001deba50db2ee0aacf82996f083e6e0f",
+      "provenance": {
+        "path": "workflow.md",
+        "revision": "47c8e1f02a3fd68af97fe2d218c066e7bcb79d11",
+        "source": "skyoxu/newrouge",
+        "url": "https://github.com/skyoxu/newrouge/blob/47c8e1f02a3fd68af97fe2d218c066e7bcb79d11/workflow.md#L16-L203"
+      },
+      "ref": "local04.setup_guide@0.1.0",
+      "summary": "按项目档位检查建仓入口并独立保存已接收的 GDD。",
+      "title": "单项目建仓与设计交接",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    }
+  ],
+  "schema": "local-kb.catalog.v1",
+  "snapshot_id": "kbs-accc010b52066605",
+  "visibility_scopes": [
+    "public"
+  ]
+}
