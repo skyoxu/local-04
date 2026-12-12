@@ -62,6 +62,10 @@ def check_visual_record(root, parent, row, record):
     for item in images:
         require(item["sha256"] not in references, "reference is not a new capture")
         size = plugin.png_dimensions(checked(root, parent + "/" + item["path"]).read_bytes())
+        if row["kind"] == "visual-ref":
+            require(details.get("entry_sha256") == row["entry_sha256"], "wrong captured version")
+            require(details.get("reference") == row["ref"], "wrong visual reference")
+            require("%dx%d" % size == row["details"]["target_resolution"], "wrong visual resolution")
         if row["ref"] == "ui.score_display@0.1.0":
             require(size == (800, 450), "unexpected score viewport")
 

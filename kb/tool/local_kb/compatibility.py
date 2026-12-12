@@ -1,6 +1,40 @@
 """Assess each tool operation without silently hiding incompatible options."""
 import re
 
+from .matching import matches
+
+
+def tool_facets(row, filters):
+    """Keep conditions on the same operation. Never fuse two unrelated operations."""
+    facets = row["facets"]
+    if row["kind"] != "tool" or not filters:
+        return facets
+    details = row.get("details", {})
+    base = details.get("requirements", {})
+    extras = details.get("operation_requirements", {})
+    ops = facets.get("operation")
+    if not isinstance(ops, list) or not isinstance(base, dict) or not isinstance(extras, dict):
+        return facets
+    if not ({"desktop", "plugin", "dotnet_editor"} | set(base) |
+            {k for op in extras.values() if isinstance(op, dict) for k in op}) & filters.keys():
+        return facets
+    selected = []
+    for operation in ops:
+        extra = extras.get(operation, {})
+        if not isinstance(extra, dict):
+            continue
+        conditions = {**facets, **base, **extra, "operation": operation}
+        if "desktop_conditions" in details:
+            conditions["desktop"] = operation in details["desktop_conditions"]
+        if matches(conditions, filters):
+            selected.append(operation)
+    return dict(facets, operation=selected) if selected else None
+
+
+def operation_key(text):
+    # Preserve meaningful symbols such as the hash in C#.
+    return re.sub(r"[^\w#+]", "", text.casefold())
+
 
 def version(value):
     if isinstance(value, str) and re.fullmatch(r"[0-9]+(?:\.[0-9]+){0,2}", value):
@@ -55,7 +89,12 @@ def assess(row, details, request):
             continue
         extra = per_op.get(op) if isinstance(per_op, dict) else None
         by_operation[op] = diagnose({**required, **(extra if isinstance(extra, dict) else {})}, env)
-    selected = request.get("text", "").strip()
+    key = operation_key(request.get("text", ""))
+    selected = next((op for op in by_operation if operation_key(op) == key), None)
+    if selected is None and key:
+        # Prefer the longest named operation inside a natural-language query.
+        named = [op for op in by_operation if len(operation_key(op)) >= 2 and operation_key(op) in key]
+        selected = max(named, key=lambda op: len(operation_key(op)), default=None)
     # Repeated facet values are alternatives. Report the best supported operation,
     # keeping each independent diagnosis available to the caller.
     if by_operation and selected not in by_operation:

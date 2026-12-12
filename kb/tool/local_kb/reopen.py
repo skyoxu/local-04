@@ -105,6 +105,10 @@ def reopen(root, request, catalog):
                  retired=row["lifecycle"] == "retired", retired_dependencies=retired)
     if original["details"]:
         entry["details"] = original["details"]
+    if row["kind"] == "capability" and original["details"]:
+        entry["details"] = dict(original["details"], aliases=original["aliases"])
+    if row["kind"] == "light-preset" and original["details"]:
+        entry["details"] = dict(original["details"], pinned_dependencies=row["dependencies"])
     if "body" in original:
         entry["details"] = dict(original["details"], dependencies=row["dependencies"],
                                 body=original["body"])

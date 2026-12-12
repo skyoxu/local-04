@@ -50,6 +50,20 @@ class ToolTests(unittest.TestCase):
         self.assertEqual(self.query(SCENE, *ENV, "--language", "invalid")[AGENT]["unmet_conditions"],
                          ["language"])
 
+    def test_uac_13_operation_normalization_and_filters(self):
+        capture = self.query(None, "--text", CAPTURE + "\u3002", *ENV, "--desktop", "false")
+        self.assertEqual(capture[AGENT]["unmet_conditions"], ["desktop"])
+        uid = self.query(None, "--text", "uid \u64cd\u4f5c", "--godot-version", "4.3",
+                         "--godot-bin", "true", "--node-version", "18", "--npm", "true")
+        self.assertEqual(uid[SOLO]["unmet_conditions"], ["godot_version"])
+        self.assertEqual(set(self.query(None, "--filter", "dotnet_editor=true")), {IVAN})
+        self.assertEqual(set(self.query(None, "--filter", "plugin=true")), {AI})
+        desktop = self.query(None, "--filter", "desktop=true")
+        self.assertIn(CAPTURE, desktop[AGENT]["by_operation"])
+        self.assertNotIn(SCENE, desktop[AGENT]["by_operation"])
+        self.assertFalse(self.query(SCENE, "--filter", "desktop=true"))
+        self.assertIn(AGENT, self.query(SCENE, "--filter", "desktop=false"))
+
     def test_uac_13_interactive_desktop_operations(self):
         self.assertEqual(self.query(CAPTURE, *ENV)[AGENT]["missing_conditions"], ["desktop"])
         for op in [CAPTURE, "\u5f55\u5e27", "\u6293\u5c4f"]:

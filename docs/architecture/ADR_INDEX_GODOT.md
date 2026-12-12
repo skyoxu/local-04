@@ -23,6 +23,7 @@
 - ADR-0034: Local 04 仓内布局与 `local-kb` 工具栈 — `docs/adr/ADR-0034-local-kb-repository-layout-and-tooling.md`
 - ADR-0035: GDScript 工程模板打包与 Windows 验证 — `docs/adr/ADR-0035-gdscript-template-packaging-and-windows-verification.md`
 - ADR-0036: 固定原件与确定性分发包 — `docs/adr/ADR-0036-local-kb-source-archives.md`
+- ADR-0037 首次联调的结果模式与证据核验 — `docs/adr/ADR-0037-local-kb-consumer-baseline.md`
 
 ## 附录（Addenda）
 - ADR-0005 Addendum: Godot+C# 质量门禁补充 — `docs/adr/addenda/ADR-0005-godot-quality-gates-addendum.md`

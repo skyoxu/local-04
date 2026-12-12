@@ -1,5 +1,5 @@
 """Scope first, rank second, annotate conditions last. ADR-0033 section 5a."""
-from .compatibility import assess
+from .compatibility import assess, tool_facets
 from .matching import matches, order, score, tokens
 from .reopen import visual_status
 from .result import result
@@ -38,8 +38,11 @@ def query(request, catalog):
             continue
         if row["lifecycle"] == "retired" and not request["include_retired"]:
             continue
-        if not matches(row["facets"], request["filters"]):
+        facets = tool_facets(row, request["filters"])
+        if facets is None or (facets is row["facets"] and not matches(facets, request["filters"])):
             continue
+        if facets is not row["facets"]:
+            row = dict(row, facets=facets)
         searched += 1
         rating = score(row, text, terms)
         if rating is not None:

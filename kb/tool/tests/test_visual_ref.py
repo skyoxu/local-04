@@ -28,6 +28,14 @@ class VisualTests(unittest.TestCase):
         self.assertEqual(result.returncode, 0, (result.stdout, result.stderr))
         return json.loads(result.stdout)
 
+    def test_uac_04_formal_visual_count_and_local_source(self):
+        from local_kb.admin_stats import stats
+        self.assertGreaterEqual(stats(validate_root(ROOT)[0])["counts"]["visual-ref"], 1)
+        entry = read(SOURCE / "entry.json")
+        entry["provenance"]["path"] = "absent.png"
+        with self.assertRaisesRegex(ValueError, "unknown local"):
+            plugin.validate(entry)
+
     def test_uac_04_follow_visual_ref(self):
         term = self.call("query", "--kind", "capability", "--text", "inventory.reject_full")
         ref = term["candidates"][0]["details"]["visual_ref"]
@@ -99,6 +107,24 @@ class VisualTests(unittest.TestCase):
             write(path.with_name("VR-20261212-02.json"),
                   dict(vr, details={"scene": "test", "state": "black"},
                        attachments=[dict(path="isolated.png", sha256=digest(pixel))]))
+            with self.assertRaisesRegex(ValueError, "captured version"):
+                validate_root(root)
+            bad = pixel[:33] + chunk(b"IDAT", b"damaged") + chunk(b"IEND", b"")
+            with self.assertRaisesRegex(ValueError, "raster"):
+                plugin.png_dimensions(bad)
+            details = dict(scene="test", state="full", reference=REF,
+                           entry_sha256=digest((SOURCE / "entry.json").read_bytes()))
+            capture = path.with_name("VR-20261212-02.json")
+            write(capture, dict(vr, details=details,
+                                attachments=[dict(path="isolated.png", sha256=digest(pixel))]))
+            with self.assertRaisesRegex(ValueError, "resolution"):
+                validate_root(root)
+            # A size-matched raster is only a synthetic validator fixture.
+            pixels = (pixel[:8] + chunk(b"IHDR", pack(">IIBBBBB", 1024, 576, 8, 2, 0, 0, 0))
+                      + chunk(b"IDAT", compress(bytes((1024 * 3 + 1) * 576))) + chunk(b"IEND", b""))
+            image.with_name("isolated.png").write_bytes(pixels)
+            write(capture, dict(vr, details=details,
+                                attachments=[dict(path="isolated.png", sha256=digest(pixels))]))
             snapshot(root, "2")
             self.assertNotIn("visual_status", self.call("open", REF, root=root)["entry"])
             pinned = self.call("open", REF, "--snapshot", old, root=root)["entry"]
