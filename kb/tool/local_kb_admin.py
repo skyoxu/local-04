@@ -7,6 +7,7 @@ if sys.version_info < (3, 11):
 
 import argparse
 
+from local_kb.admin_decide import decide
 from local_kb.admin_exports import verify_exports
 from local_kb.admin_feedback import verify_feedback
 from local_kb.admin_recipe import verify_recipe
@@ -23,10 +24,14 @@ def main():
     parser = argparse.ArgumentParser(allow_abbrev=False)
     parser.add_argument("--kb-root")
     commands = parser.add_subparsers(required=True, dest="command")
-    for verb in ("validate", "snapshot", "stats", "build-template", "verify-template", "verify-exports", "verify-score", "verify-recipe", "verify-feedback"):
+    for verb in ("validate", "decide", "snapshot", "stats", "build-template", "verify-template", "verify-exports", "verify-score", "verify-recipe", "verify-feedback"):
         command = commands.add_parser(verb, allow_abbrev=False)
         command.add_argument("--kb-root", default=argparse.SUPPRESS)
-        if verb == "snapshot":
+        if verb == "decide":
+            command.add_argument("ref")
+            for field in ("from-status", "to-status", "decider", "date", "reason"):
+                command.add_argument("--" + field, required=True)
+        if verb in ("snapshot", "decide"):
             command.add_argument("--catalog-version", required=True)
         if verb in ("verify-template", "verify-exports", "verify-score", "verify-recipe", "verify-feedback"):
             command.add_argument("--godot-bin")
@@ -35,7 +40,10 @@ def main():
     args = parser.parse_args()
     try:
         root = kb_root(args.kb_root)
-        if args.command == "build-template":
+        if args.command == "decide":
+            result = decide(root, args.ref, args.from_status, args.to_status, args.decider,
+                            args.date, args.reason, args.catalog_version)
+        elif args.command == "build-template":
             result = build_template(root)
         elif args.command == "verify-template":
             result = verify_template(root, args.godot_bin)

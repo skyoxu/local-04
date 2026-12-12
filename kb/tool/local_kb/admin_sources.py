@@ -17,6 +17,13 @@ def fixture_root(path):
     return path.is_dir() and any((path / d).exists() for d in DATA_DIRS)
 
 
+def check_text(text, name):
+    require(not text.startswith("\ufeff") and
+            not any(mark in text for mark in ("\ufffd", "\x00", "\u00ef\u00bb\u00bf",
+                                              "\u00e2\u20ac", "\u951f\u65a4\u62f7")),
+            f"{name}: BOM or damaged text")
+
+
 def inventory(root):
     reject_link(root)
     pending = [root]
@@ -50,10 +57,7 @@ def inventory(root):
                     text = path.read_text(encoding="utf-8")
                 except UnicodeError as exc:
                     raise ValueError(f"{name}: expected UTF-8") from exc
-                require(not text.startswith("\ufeff") and
-                        not any(mark in text for mark in ("\ufffd", "\x00", "\u00ef\u00bb\u00bf",
-                                                          "\u00e2\u20ac", "\u951f\u65a4\u62f7")),
-                        f"{name}: BOM or damaged text")
+                check_text(text, name)
     return files
 
 

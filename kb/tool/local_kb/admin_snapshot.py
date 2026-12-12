@@ -1,11 +1,12 @@
 """Historical freeze and content-addressed activation, ADR-0033."""
+from contextlib import contextmanager
 import os
 from pathlib import Path
 import tempfile
 import time
 
 from .admin_records import apply_decisions, read_verifications
-from .admin_sources import check_dependencies, fixture_root, inventory, read_entries
+from .admin_sources import check_dependencies, check_text, fixture_root, inventory, read_entries
 from .catalog import load_catalog, snapshot_id, verify_catalog
 from .contracts import canonical, digest, parse, require, schema, validate
 from .paths import checked, reject_link
@@ -40,8 +41,20 @@ def history(root, files, rows, decisions):
         require(len(set(index)) == len(index), "duplicate snapshot in index")
     names = {p.name for p in snapshots.iterdir() if p.is_dir()}
     require(set(index) == names, "snapshots/index.json does not match snapshot directories")
+    previous = 0
     for pin in index:
-        freeze(load_catalog(root, pin), rows, decisions)
+        catalog = load_catalog(root, pin)
+        freeze(catalog, rows, decisions)
+        frozen = catalog["decisions"]
+        # apply_decisions returns paths in integer sequence, unlike canonical JSON key order.
+        require(previous <= len(frozen) and set(frozen) == set(list(decisions)[:len(frozen)]),
+                f"{pin}: out-of-order decision history")
+        previous = len(frozen)
+        replay = {row["ref"]: dict(row, lifecycle="candidate") for row in catalog["entries"]}
+        apply_decisions(root, frozen, replay)
+        for row in catalog["entries"]:
+            require(replay[row["ref"]]["lifecycle"] == row["lifecycle"],
+                    f"{pin}: lifecycle not backed by a decision")
     if "snapshots/current.json" in files:
         current = load_catalog(root)
         require(current["snapshot_id"] in index, "current snapshot is not registered")
@@ -76,11 +89,19 @@ def validate_root(root):
     return catalog, index
 
 
+class ActivationPending(OSError):
+    """Ledger already includes the snapshot. Preserve all sources for snapshot retry."""
+
+
 def atomic_json(path, value):
+    atomic_bytes(path, canonical(value))
+
+
+def atomic_bytes(path, data):
     with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as handle:
         temp = Path(handle.name)
     try:
-        temp.write_bytes(canonical(value))
+        temp.write_bytes(data)
         for attempt in range(4):
             try:
                 os.replace(temp, path)
@@ -93,7 +114,8 @@ def atomic_json(path, value):
         temp.unlink(missing_ok=True)
 
 
-def snapshot(root, version):
+@contextmanager
+def snapshot_lock(root):
     reject_link(root)
     guard = root / ".snapshot.lock"
     try:
@@ -101,13 +123,20 @@ def snapshot(root, version):
     except FileExistsError as exc:
         raise ValueError("snapshot already in progress for this root") from exc
     try:
-        return _snapshot(root, version)
+        yield
     finally:
         guard.rmdir()
 
 
-def _snapshot(root, version):
+def snapshot(root, version):
+    with snapshot_lock(root):
+        return activate_locked(root, version)
+
+
+def activate_locked(root, version):
+    """Caller holds snapshot_lock until all authoring changes commit or roll back."""
     catalog, index = validate_root(root)
+    check_text(version, "catalog version")
     catalog["catalog_version"] = version
     pin = catalog["snapshot_id"] = snapshot_id(catalog)
     verify_catalog(catalog, pin)
@@ -115,22 +144,44 @@ def _snapshot(root, version):
     parent = root / "snapshots"
     parent.mkdir(exist_ok=True)
     directory = parent / pin
-    if directory.exists():
-        require((directory / "catalog.json").read_bytes() == raw, "snapshot ID collision")
-    else:
-        directory.mkdir()
-        try:
-            with (directory / "catalog.json").open("xb") as handle:
-                handle.write(raw)
-            load_catalog(root, pin)
-            atomic_json(parent / "index.json", [*index, pin])
-        except Exception:
-            # This invocation created the directory and has not registered it.
-            (directory / "catalog.json").unlink(missing_ok=True)
-            directory.rmdir()
-            raise
     pointer = dict(schema="local-kb.pointer.v1", snapshot_id=pin, catalog_version=version,
                    catalog_sha256=digest(raw))
     validate(pointer, "pointer")
-    atomic_json(parent / "current.json", pointer)
+    if directory.exists():
+        require((directory / "catalog.json").read_bytes() == raw, "snapshot ID collision")
+        atomic_json(parent / "current.json", pointer)
+        return pointer
+
+    ledger = parent / "index.json"
+    current = parent / "current.json"
+    prior = ledger.read_bytes() if ledger.exists() else None
+    registered = False
+    directory.mkdir()
+    try:
+        with (directory / "catalog.json").open("xb") as handle:
+            handle.write(raw)
+        load_catalog(root, pin)
+        atomic_json(ledger, [*index, pin])
+        registered = True
+        atomic_json(current, pointer)
+    except BaseException as error:
+        # An interrupt can land just after replacing a file, before the call returns.
+        try:
+            if isinstance(error, KeyboardInterrupt) and current.exists() and (
+                    current.read_bytes() == canonical(pointer)):
+                return pointer
+            if registered or (isinstance(error, KeyboardInterrupt) and ledger.exists()
+                              and ledger.read_bytes() != prior):
+                if prior is None:
+                    ledger.unlink()
+                else:
+                    atomic_bytes(ledger, prior)
+        except OSError as recovery:
+            # Never remove a registered snapshot or its decisions. Readers keep their old pin.
+            raise ActivationPending(
+                f"{pin}: activation interrupted ({error}), retain sources and retry "
+                f"snapshot --catalog-version {version!r} after unlocking files") from recovery
+        (directory / "catalog.json").unlink(missing_ok=True)
+        directory.rmdir()
+        raise
     return pointer
