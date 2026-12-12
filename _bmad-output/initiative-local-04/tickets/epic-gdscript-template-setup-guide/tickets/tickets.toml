@@ -1,0 +1,61 @@
+# E02 story breakdown. Table order is build order. Story 1 may run in parallel with E01 story 1.
+
+[[entry]]
+id = 1
+type = "story"
+title = "Template source imports and passes the Windows headless smoke"
+description = "The rebuilt GDScript project under kb/entries imports on Windows Godot 4.5.1 and its smoke counts 1, 1, 2 for space press, space release and left click, while a release-trigger mutation fails at the press step. The root project stays isolated from kb/."
+verify = "Run Godot 4.5.1 headless import and qa/smoke.gd on a copy of src/ under logs/kb/verify/; the log shows [bootstrap] ready and counts 1, 1, 2; the mutated copy fails at the press step."
+covers = ["E02-REQ-01", "E02-REQ-02", "E02-REQ-03", "E02-REQ-04", "E02-REQ-05", "E02-REQ-06", "E02-REQ-07", "E02-REQ-08", "E02-REQ-09", "E02-REQ-27"]
+okrs = ["OKR-1", "OKR-4"]
+invariants = ["INV-12", "INV-15"]
+context = ["docs/adr/ADR-0035-gdscript-template-packaging-and-windows-verification.md", "_bmad-output/initiative-local-04/arch-spine-local-04/arch-spine-local-04.md", "_bmad-output/initiative-local-04/upstream-load-bearing-details.md", "export_presets.cfg", ".gitignore"]
+after = []
+hitl = false
+risk = "high"
+refine = true
+
+[[entry]]
+id = 2
+type = "story"
+title = "Maintainer packs verifies and registers the template deterministically"
+description = "build-template packs src/ into a byte-reproducible ZIP with an embedded manifest, verify-template reruns the smoke in an isolated copy and writes a verification record, and the template is registered so open returns 0.1.1 ok and 0.1.0 unavailable. Needs the entry envelope, snapshot and admin scaffold from E01 story 1."
+verify = "Two build-template runs give identical ZIP bytes; verify-template writes a VR record naming 4.5.1 mono, windows and headless; local-kb open returns ok for 0.1.1 and unavailable for 0.1.0."
+covers = ["E02-REQ-10", "E02-REQ-11", "E02-REQ-12", "E02-REQ-13", "E02-REQ-14", "E02-REQ-15", "E02-REQ-16", "E02-REQ-17", "E02-REQ-18", "E02-REQ-27"]
+okrs = ["OKR-1", "OKR-2", "OKR-4"]
+invariants = ["INV-3", "INV-7", "INV-11", "INV-12", "INV-15"]
+context = ["docs/adr/ADR-0035-gdscript-template-packaging-and-windows-verification.md", "docs/adr/ADR-0033-local-kb-catalog-and-readonly-query-contract.md", "docs/adr/ADR-0034-local-kb-repository-layout-and-tooling.md"]
+after = [1, "1.1"]
+hitl = false
+risk = "high"
+refine = true
+
+[[entry]]
+id = 3
+type = "story"
+title = "Two sibling projects and a sample existing game export and launch"
+description = "After installing the 4.5.1 mono export templates, two sibling copies of the template export under one build name and each PCK launches in an empty folder with its own project identity; a sample existing game adopting only the export preset keeps its scenes and InputMap. Needs network for the template download."
+verify = "The export-template install record exists; both sibling PCKs launched with --main-pack print different project names; the sample game export keeps its original scene and InputMap and its PCK and EXE results are recorded separately."
+covers = ["E02-REQ-19", "E02-REQ-20", "E02-REQ-21", "E02-REQ-22", "E02-REQ-23", "E02-REQ-27"]
+okrs = ["OKR-1", "OKR-4"]
+invariants = ["INV-12", "INV-15"]
+context = ["docs/adr/ADR-0035-gdscript-template-packaging-and-windows-verification.md", "_bmad-output/initiative-local-04/arch-spine-local-04/arch-spine-local-04.md", "scripts/ci/install_export_templates.ps1"]
+after = [2]
+hitl = false
+risk = "high"
+refine = true
+
+[[entry]]
+id = 4
+type = "story"
+title = "Developer reads the setup and single-project GDD guide read-only"
+description = "The setup guide entry local04.setup_guide@0.1.0 states the playable-ea default, entry and check order, the metadata to-be-refactored mark and the two-GDD convention, and opening it changes no game-repo file. Needs the entry envelope and open from E01 story 1."
+verify = "local-kb open local04.setup_guide@0.1.0 returns ok with body.md; the body contains the playable-ea default, the check order and the docs/gdd/ convention; a game-project tree digest is unchanged."
+covers = ["E02-REQ-24", "E02-REQ-25", "E02-REQ-26", "E02-REQ-27"]
+okrs = ["OKR-1"]
+invariants = ["INV-1", "INV-11"]
+context = ["_bmad-output/initiative-local-04/upstream-load-bearing-details.md", "docs/adr/ADR-0035-gdscript-template-packaging-and-windows-verification.md", "local-04-knowledge-prd-v0.1.md"]
+after = ["1.1"]
+hitl = false
+risk = "medium"
+refine = true

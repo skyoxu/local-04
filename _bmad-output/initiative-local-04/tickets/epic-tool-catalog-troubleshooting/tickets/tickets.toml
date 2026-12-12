@@ -1,0 +1,31 @@
+# E06 story breakdown. Table order is build order.
+
+[[entry]]
+id = 1
+type = "story"
+title = "Local 02 filters engine tools by operation and environment with compatibility diagnosis"
+description = "Five tool cards with pinned commits and structured facets are registered, and a tool query classifies each candidate as applicable, unmet, reference-only or needs-verification from caller-supplied environment without installing anything. Needs soft environment evaluation from E01 story 2."
+verify = "Query create-scene with Godot 4.6 and Python 3.13 marks aigengame/godot-agent applicable; the same query with Godot 4.5 marks it unmet with the version limit; an omitted condition yields needs_verification with a reason."
+covers = ["E06-REQ-01", "E06-REQ-02", "E06-REQ-03", "E06-REQ-04", "E06-REQ-05", "E06-REQ-06", "E06-REQ-07", "E06-REQ-08", "E06-REQ-13", "E06-REQ-14"]
+okrs = ["OKR-1", "OKR-2"]
+invariants = ["INV-10", "INV-11", "INV-12"]
+context = ["_bmad-output/initiative-local-04/upstream-load-bearing-details.md", "docs/adr/ADR-0033-local-kb-catalog-and-readonly-query-contract.md", "_bmad-output/initiative-local-04/arch-spine-local-04/arch-spine-local-04.md"]
+after = ["1.2"]
+hitl = false
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 2
+type = "story"
+title = "Local 02 looks up official troubleshooting by Chinese symptom"
+description = "Five official troubleshooting entries from godot-docs 33e08e14 are registered and lookup_debug.py returns the matching entry with its check and retest advice, or the catalog version and searched count for an unknown symptom."
+verify = "lookup_debug.py with the high-speed tunnelling symptom returns hit on the physics entry with retest advice; an unknown symptom returns zero_hit with catalog version and searched count; --kind returns invalid_request."
+covers = ["E06-REQ-09", "E06-REQ-10", "E06-REQ-11", "E06-REQ-12", "E06-REQ-13", "E06-REQ-14"]
+okrs = ["OKR-1", "OKR-2"]
+invariants = ["INV-5", "INV-10", "INV-11"]
+context = ["_bmad-output/initiative-local-04/upstream-load-bearing-details.md", "docs/adr/ADR-0034-local-kb-repository-layout-and-tooling.md", "docs/adr/ADR-0033-local-kb-catalog-and-readonly-query-contract.md"]
+after = [1]
+hitl = false
+risk = "low"
+refine = true

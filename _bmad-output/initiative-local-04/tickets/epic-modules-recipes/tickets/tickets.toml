@@ -1,0 +1,46 @@
+# E04 story breakdown. Table order is build order. Stories 2 and 3 both wait on story 1 and may run in parallel.
+
+[[entry]]
+id = 1
+type = "story"
+title = "Developer opens the score display module and runs its minimal host"
+description = "ui.score_display@0.1.0 is split from Dodge the Creeps 14fcc0e with a six-question card and a minimal host mounted on the template GameMount, verified headless on Windows Godot 4.5.1 with a current-version capture. Needs GameMount from E02 story 1 and verify-template from E02 story 2."
+verify = "local-kb open ui.score_display@0.1.0 returns ok with card, source and host paths; the host test shows 7 stays 7, 7 to 9 updates once, two hosts stay independent; a VR record and a SCORE 7 capture exist."
+covers = ["E04-REQ-01", "E04-REQ-02", "E04-REQ-03", "E04-REQ-04", "E04-REQ-05", "E04-REQ-06", "E04-REQ-07", "E04-REQ-08", "E04-REQ-09", "E04-REQ-10", "E04-REQ-23", "E04-REQ-24", "E04-REQ-25"]
+okrs = ["OKR-1", "OKR-2", "OKR-4"]
+invariants = ["INV-11", "INV-12", "INV-14", "INV-15"]
+context = ["_bmad-output/initiative-local-04/upstream-load-bearing-details.md", "docs/adr/ADR-0035-gdscript-template-packaging-and-windows-verification.md", "docs/adr/ADR-0033-local-kb-catalog-and-readonly-query-contract.md"]
+after = ["1.1", "2.1", "2.2"]
+hitl = false
+risk = "high"
+refine = true
+
+[[entry]]
+id = 2
+type = "story"
+title = "Developer reopens the timer score recipe and Local 02 checks it with fixtures"
+description = "recipe.timer_score_display@0.1.0 pins its module dependency, declares the wiring order and ships timer-driven and pickup-driven hosts; open_recipe.py reopens it and the recipe-l02 fixture gives Local 02 the four failure cases. Needs the module entry from story 1."
+verify = "open_recipe.py recipe.timer_score_display@0.1.0 returns ok with body, lifecycle and pinned dependency; an unknown version returns version_missing with searched scope; a fixture with a missing dependency returns unavailable; both hosts change the score once per event."
+covers = ["E04-REQ-11", "E04-REQ-12", "E04-REQ-13", "E04-REQ-14", "E04-REQ-15", "E04-REQ-16", "E04-REQ-17", "E04-REQ-18", "E04-REQ-23", "E04-REQ-24", "E04-REQ-25"]
+okrs = ["OKR-1", "OKR-2"]
+invariants = ["INV-3", "INV-11", "INV-15", "INV-16"]
+context = ["_bmad-output/initiative-local-04/upstream-load-bearing-details.md", "docs/adr/ADR-0033-local-kb-catalog-and-readonly-query-contract.md", "docs/adr/ADR-0034-local-kb-repository-layout-and-tooling.md"]
+after = [1]
+hitl = false
+risk = "high"
+refine = true
+
+[[entry]]
+id = 3
+type = "story"
+title = "Feedback module samples animation by caller clock and stays readable when muted"
+description = "A minimal feedback module split from an official Godot demo with sampled animation and a sound cue is registered and verified, sampling by caller-supplied absolute time and showing the same state visually when muted. Its verification does not block stories 1 and 2."
+verify = "A headless test samples the animation at fixed times and gets fixed frames; with sound muted the visual cue still shows the state; no gameplay settlement is triggered; a VR record exists."
+covers = ["E04-REQ-08", "E04-REQ-19", "E04-REQ-20", "E04-REQ-21", "E04-REQ-22", "E04-REQ-24", "E04-REQ-25"]
+okrs = ["OKR-1", "OKR-2", "OKR-4"]
+invariants = ["INV-11", "INV-12", "INV-15"]
+context = ["_bmad-output/initiative-local-04/upstream-load-bearing-details.md", "docs/adr/ADR-0035-gdscript-template-packaging-and-windows-verification.md", "_bmad-output/initiative-local-04/initiative-local-04.md"]
+after = [1]
+hitl = false
+risk = "medium"
+refine = true

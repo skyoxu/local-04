@@ -1,0 +1,31 @@
+# E03 story breakdown. Table order is build order.
+
+[[entry]]
+id = 1
+type = "story"
+title = "Local 01 and Local 02 compare capability terms with sources"
+description = "The capability kind gets its facets and details, and at least six license-checked capability entries from the five pinned sources are registered, so querying the inventory-full sentence separates an equivalent rewording from the destroy rule. Needs the query pipeline from E01 story 2."
+verify = "local-kb query --kind capability --text with the inventory-full sentence returns candidates labelled rewrite and new rule, each with source, revision and license; stats counts at least six capability entries."
+covers = ["E03-REQ-01", "E03-REQ-02", "E03-REQ-03", "E03-REQ-04", "E03-REQ-05", "E03-REQ-06", "E03-REQ-12"]
+okrs = ["OKR-1", "OKR-2"]
+invariants = ["INV-11"]
+context = ["_bmad-output/initiative-local-04/upstream-load-bearing-details.md", "docs/adr/ADR-0033-local-kb-catalog-and-readonly-query-contract.md", "_bmad-output/initiative-local-04/arch-spine-local-04/arch-spine-local-04.md"]
+after = ["1.2"]
+hitl = false
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 2
+type = "story"
+title = "Visual column opens a sourced visual reference"
+description = "The visual-ref kind gets media, source, perception-cue, resource-slot and feedback fields, one visual reference is registered, and open returns its media path while the pending-verification label shows until a repo-verified visual record exists."
+verify = "local-kb open on the visual reference returns ok with a media path and source; the result carries the pending-verification label; stats counts one visual-ref."
+covers = ["E03-REQ-07", "E03-REQ-08", "E03-REQ-09", "E03-REQ-10", "E03-REQ-11", "E03-REQ-12"]
+okrs = ["OKR-1", "OKR-2"]
+invariants = ["INV-11", "INV-12", "INV-14"]
+context = ["_bmad-output/initiative-local-04/upstream-load-bearing-details.md", "docs/adr/ADR-0033-local-kb-catalog-and-readonly-query-contract.md", "_bmad-output/initiative-local-04/arch-spine-local-04/arch-spine-local-04.md"]
+after = [1]
+hitl = false
+risk = "medium"
+refine = true

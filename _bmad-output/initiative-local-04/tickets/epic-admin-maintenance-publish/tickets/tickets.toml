@@ -1,0 +1,46 @@
+# E07 story breakdown. Table order is build order. All stories extend local_kb_admin.py in one lane.
+
+[[entry]]
+id = 1
+type = "story"
+title = "Admin retires or publishes an entry through a decision record"
+description = "decide writes a full decision record, the maintenance entry rejects missing, illegal, duplicate or out-of-order decisions and content changes, and the new snapshot switches atomically so query drops a retired entry while open still returns it with the retired flag. Needs the snapshot builder and minimal decision shape from E01 story 1."
+verify = "In a temporary kb root, retire one entry via decide and snapshot: default query no longer returns it, open returns ok with lifecycle retired; an illegal transition and an edited registered file are both rejected."
+covers = ["E07-REQ-01", "E07-REQ-02", "E07-REQ-03", "E07-REQ-04", "E07-REQ-05", "E07-REQ-06", "E07-REQ-07", "E07-REQ-08", "E07-REQ-09", "E07-REQ-17"]
+okrs = ["OKR-1", "OKR-3"]
+invariants = ["INV-7", "INV-8", "INV-9", "INV-16"]
+context = ["docs/adr/ADR-0033-local-kb-catalog-and-readonly-query-contract.md", "docs/adr/ADR-0034-local-kb-repository-layout-and-tooling.md", "_bmad-output/initiative-local-04/arch-spine-local-04/arch-spine-local-04.md"]
+after = ["1.1", "1.2"]
+hitl = false
+risk = "high"
+refine = true
+
+[[entry]]
+id = 2
+type = "story"
+title = "Admin restores a missing archive once and exports a read-only kb copy"
+description = "restore-archive turns a missing version present exactly once and marks it unverified when no expected digest exists, and export-readonly writes a kb copy without fixtures, tests, decisions or the maintenance entry that answers every query byte-for-byte like the source."
+verify = "Restore template 0.1.0 in a temporary kb root once (second attempt rejected); export-readonly output lacks fixtures, tests, decisions and local_kb_admin.py, and the contract-l01 cases give identical bytes on both roots."
+covers = ["E07-REQ-10", "E07-REQ-11", "E07-REQ-12", "E07-REQ-13", "E07-REQ-17"]
+okrs = ["OKR-1", "OKR-3"]
+invariants = ["INV-3", "INV-7"]
+context = ["docs/adr/ADR-0033-local-kb-catalog-and-readonly-query-contract.md", "docs/adr/ADR-0034-local-kb-repository-layout-and-tooling.md", "docs/adr/ADR-0035-gdscript-template-packaging-and-windows-verification.md"]
+after = [1, "1.3"]
+hitl = false
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 3
+type = "story"
+title = "All delivered GDScript passes the full host-boundary scan"
+description = "validate scans every .gd, .tscn, .tres, .cfg and project.godot under kb/entries and kb/fixtures against the full ADR-0035 rule list, fails with file and rule on any violation, and exempts only negative fixtures."
+verify = "validate passes on the formal tree; each rule has one negative fixture under kb/fixtures/<set>/negative/ that the same scan rejects when pointed at it, naming file and rule."
+covers = ["E07-REQ-14", "E07-REQ-15", "E07-REQ-16", "E07-REQ-17"]
+okrs = ["OKR-1"]
+invariants = ["INV-15", "INV-16"]
+context = ["docs/adr/ADR-0035-gdscript-template-packaging-and-windows-verification.md", "docs/adr/ADR-0034-local-kb-repository-layout-and-tooling.md", "_bmad-output/initiative-local-04/arch-spine-local-04/arch-spine-local-04.md"]
+after = [2, "2.2"]
+hitl = false
+risk = "medium"
+refine = true

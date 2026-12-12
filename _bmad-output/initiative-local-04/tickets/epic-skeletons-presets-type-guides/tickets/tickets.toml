@@ -1,0 +1,46 @@
+# E05 story breakdown. Table order is build order.
+
+[[entry]]
+id = 1
+type = "story"
+title = "Local 02 finds the 24 type guides with sources and known gaps"
+description = "The 24 game-type guides are imported as type-guide entries with source path and pinned commit, open questions and placeholders listed as known gaps, and the originals left untouched. Needs the entry envelope and query from E01 stories 1 and 2."
+verify = "stats counts 24 type-guide entries; local-kb query --kind type-guide --text action-platformer returns hit with source path and commit; git diff on docs/game-type-guides is empty."
+covers = ["E05-REQ-01", "E05-REQ-02", "E05-REQ-03", "E05-REQ-04", "E05-REQ-13"]
+okrs = ["OKR-2"]
+invariants = ["INV-11"]
+context = ["docs/game-type-guides/README.md", "docs/game-type-guides/game-types.csv", "docs/adr/ADR-0034-local-kb-repository-layout-and-tooling.md", "_bmad-output/initiative-local-04/upstream-load-bearing-details.md"]
+after = ["1.2"]
+hitl = false
+risk = "low"
+refine = true
+
+[[entry]]
+id = 2
+type = "story"
+title = "Local 02 queries candidate skeletons and light presets with defaults and conflicts"
+description = "Card battle and grid exploration are registered as candidate mechanic skeletons with eight dimensions, and light presets declare scope, dependency and conflict, so a skeleton query returns candidates, defaults, conflicts and searched scope."
+verify = "local-kb query --kind mechanic-skeleton for turn-based movement returns multiple with both skeletons, defaults and the shared turn and movement reasons; a single-dimension 2D skeleton is rejected by validate; each light preset shows scope, dependency and conflict."
+covers = ["E05-REQ-05", "E05-REQ-06", "E05-REQ-07", "E05-REQ-08", "E05-REQ-09", "E05-REQ-11", "E05-REQ-13", "E05-REQ-14"]
+okrs = ["OKR-1", "OKR-2"]
+invariants = ["INV-11"]
+context = ["_bmad-output/initiative-local-04/prd-local-04/prd-local-04.md", "_bmad-output/initiative-local-04/upstream-load-bearing-details.md", "docs/adr/ADR-0033-local-kb-catalog-and-readonly-query-contract.md"]
+after = [1]
+hitl = false
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 3
+type = "story"
+title = "Local 02 replays H2 skeleton decisions against a synthetic fixture snapshot"
+description = "The h2-l02 fixture is a full kb root with fixture-flagged published skeletons covering one-main-zero-secondary, one-main-many-secondary and every not-confirmable case, so Local 02 can test H2 selection through stdout JSON only."
+verify = "A table-driven test runs each h2-l02 case through local-kb with --kb-root and gets the stored status and lifecycle; validate rejects copying any fixture entry into the formal tree."
+covers = ["E05-REQ-10", "E05-REQ-11", "E05-REQ-12", "E05-REQ-14"]
+okrs = ["OKR-1"]
+invariants = ["INV-2", "INV-3", "INV-8", "INV-9", "INV-16"]
+context = ["_bmad-output/initiative-local-04/arch-spine-local-04/arch-spine-local-04.md", "docs/adr/ADR-0033-local-kb-catalog-and-readonly-query-contract.md", "_bmad-output/initiative-local-04/prd-local-04/prd-local-04.md"]
+after = [2]
+hitl = false
+risk = "medium"
+refine = true

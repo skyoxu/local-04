@@ -1,0 +1,64 @@
+# Local 04 initiative breakdown. Table order is build order (PRD Epic map order, adopted verbatim).
+# E02 template/smoke work has no whole-epic gate: its stories pin their own E01 prerequisites.
+
+[[epic]]
+id = 1
+slug = "epic-catalog-core-readonly-query"
+title = "E01 目录内核与只读查询"
+description = "独立开发者、Local 01 与 Local 02 可离线按 id@version 重开固定条目并做确定性查询，结果封闭枚举的每个状态都有夹具。"
+covers = ["CAP-1", "CAP-2", "CAP-3", "CAP-14"]
+okrs = ["OKR-1", "OKR-2", "OKR-3"]
+
+[[epic]]
+id = 2
+slug = "epic-gdscript-template-setup-guide"
+title = "E02 通用 GDScript 工程模板与建仓指引"
+description = "Local 02 与独立开发者取得固定版本 GDScript 模板 ZIP，在 Windows Godot 4.5.1 上冒烟计数 1、1、2 并可导出，另有只读建仓与单项目 GDD 指引。"
+covers = ["CAP-4", "CAP-5"]
+okrs = ["OKR-1", "OKR-2", "OKR-4"]
+after = [{ epic = 1, needs = "entry envelope, snapshot and admin scaffold from story 1.1 (stories 2.2 and 2.4 only; 2.1 runs in parallel)" }]
+
+[[epic]]
+id = 3
+slug = "epic-capability-terms-visual-refs"
+title = "E03 Capability 词条与视觉参考"
+description = "Local 01 与 Local 02 查同一原句得到带出处的词条比较，视觉栏可打开同一条目的参考。"
+covers = ["CAP-6", "CAP-7"]
+okrs = ["OKR-1", "OKR-2"]
+after = [{ epic = 1, needs = "entry envelope, query pipeline and open from story 1.1 and 1.2" }]
+
+[[epic]]
+id = 4
+slug = "epic-modules-recipes"
+title = "E04 原子模块与组合配方"
+description = "Local 02 与独立开发者可打开拆自官方 Demo 的模块卡与组合配方，运行最小宿主，并用配方夹具校验 recipe plan/check。"
+covers = ["CAP-8", "CAP-9", "CAP-14"]
+okrs = ["OKR-1", "OKR-2", "OKR-4"]
+after = [{ epic = 1, needs = "entry envelope, open with dependency checks, fixture root convention" }, { epic = 2, needs = "template GameMount from story 2.1 and verify-template from story 2.2" }]
+
+[[epic]]
+id = 5
+slug = "epic-skeletons-presets-type-guides"
+title = "E05 机制骨架、轻预设与类型指南"
+description = "Local 02 在 H2 可查询候选骨架、轻预设与 24 份类型指南，并以合成夹具快照复现各种主次判定。"
+covers = ["CAP-10", "CAP-14"]
+okrs = ["OKR-1", "OKR-2"]
+after = [{ epic = 1, needs = "entry envelope, query pipeline and fixture root convention" }]
+
+[[epic]]
+id = 6
+slug = "epic-tool-catalog-troubleshooting"
+title = "E06 引擎工具目录与官方排错索引"
+description = "Local 02 按操作与环境筛选工具并看到兼容性诊断，按中文症状查到官方排错条目与复测办法。"
+covers = ["CAP-11", "CAP-12"]
+okrs = ["OKR-1", "OKR-2"]
+after = [{ epic = 1, needs = "query pipeline with soft environment evaluation from story 1.2" }]
+
+[[epic]]
+id = 7
+slug = "epic-admin-maintenance-publish"
+title = "E07 管理员维护与发布"
+description = "GitHub 版管理员以决定记录发布或退役条目、单次补档缺失原件、导出只读副本，并对全部交付 GDScript 做完整宿主边界检查。"
+covers = ["CAP-13"]
+okrs = ["OKR-1", "OKR-3"]
+after = [{ epic = 1, needs = "snapshot builder, minimal decision shape and validate scaffold from story 1.1" }, { epic = 2, needs = "minimal INV-15 scan from story 2.2 that story 7.3 completes" }]

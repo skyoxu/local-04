@@ -1,0 +1,46 @@
+# E01 story breakdown. Table order is build order. All three stories share kb/tool/local_kb/ and run in one lane.
+
+[[entry]]
+id = 1
+type = "story"
+title = "Maintainer snapshots the catalog and anyone reopens a pinned entry offline"
+description = "A maintainer validates entries and writes an immutable snapshot with an atomic pointer; local-kb open then returns the pinned version or a distinct failure state. This lays the kb/ tree, contracts and CI bridge every other story builds on."
+verify = "Run the open fixtures: ok, retired ok, id_missing, version_missing, unavailable, snapshot_missing, no_catalog and invalid_request each return their status and exit code."
+covers = ["E01-REQ-01", "E01-REQ-02", "E01-REQ-03", "E01-REQ-04", "E01-REQ-05", "E01-REQ-06", "E01-REQ-07", "E01-REQ-08", "E01-REQ-09", "E01-REQ-18", "E01-REQ-19", "E01-REQ-20", "E01-REQ-23", "E01-REQ-24", "E01-REQ-25", "E01-REQ-27"]
+okrs = ["OKR-1", "OKR-3"]
+invariants = ["INV-2", "INV-3", "INV-6", "INV-7", "INV-9", "INV-10", "INV-11", "INV-16"]
+context = ["_bmad-output/initiative-local-04/arch-spine-local-04/arch-spine-local-04.md", "docs/adr/ADR-0033-local-kb-catalog-and-readonly-query-contract.md", "docs/adr/ADR-0034-local-kb-repository-layout-and-tooling.md"]
+after = []
+hitl = false
+risk = "high"
+refine = true
+
+[[entry]]
+id = 2
+type = "story"
+title = "Query returns deterministic explainable read-only candidates"
+description = "local-kb query filters by kind, scope, lifecycle and facets, scores aliases and tokens deterministically, and returns hit, multiple or zero_hit with reasons and searched scope without writing any file. Builds on the snapshot and result contract from story 1."
+verify = "Query fixtures return hit, multiple and zero_hit with echoed scope; 100 repeated runs are byte-identical; the game-project fixture tree is unchanged."
+covers = ["E01-REQ-08", "E01-REQ-10", "E01-REQ-11", "E01-REQ-12", "E01-REQ-13", "E01-REQ-14", "E01-REQ-15", "E01-REQ-16", "E01-REQ-17", "E01-REQ-26"]
+okrs = ["OKR-2", "OKR-3"]
+invariants = ["INV-1", "INV-4", "INV-5", "INV-8", "INV-10", "INV-13"]
+context = ["_bmad-output/initiative-local-04/arch-spine-local-04/arch-spine-local-04.md", "docs/adr/ADR-0033-local-kb-catalog-and-readonly-query-contract.md", "scripts/python/_knowledge_locator_core.py", "docs/game-type-guides/game-types.csv"]
+after = [1]
+hitl = false
+risk = "high"
+refine = true
+
+[[entry]]
+id = 3
+type = "story"
+title = "Local 01 and Local 02 verify the contract against one shared fixture"
+description = "The contract-l01 fixture gives every result status a reproducible input and expected output, and the cmd shell returns the same bytes and exit code as the Python entry. Sibling repos consume it through stdout JSON only."
+verify = "A table-driven test runs every contract-l01 case through local_kb.py and local-kb.cmd and compares stdout bytes and exit codes with the stored expectations."
+covers = ["E01-REQ-14", "E01-REQ-19", "E01-REQ-21", "E01-REQ-22", "E01-REQ-28"]
+okrs = ["OKR-1", "OKR-3"]
+invariants = ["INV-4", "INV-16"]
+context = ["_bmad-output/initiative-local-04/arch-spine-local-04/arch-spine-local-04.md", "docs/adr/ADR-0033-local-kb-catalog-and-readonly-query-contract.md", "docs/adr/ADR-0034-local-kb-repository-layout-and-tooling.md"]
+after = [2]
+hitl = false
+risk = "medium"
+refine = true
