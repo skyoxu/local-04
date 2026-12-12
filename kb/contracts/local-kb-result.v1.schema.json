@@ -407,6 +407,9 @@
           },
           "minItems": 0
         },
+        "details": {
+          "type": "object"
+        },
         "visual_status": {
           "type": "string",
           "pattern": "\\S"

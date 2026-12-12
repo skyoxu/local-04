@@ -1,0 +1,75 @@
+{
+  "aliases": [
+    "背包满时不入包",
+    "背包满",
+    "容量不足"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "background": "深色不透明面板，浅色图标及文字。角色出现时须保证轮廓不与环境融为一体。",
+    "capability": "inventory.reject_full@0.1.0",
+    "feedback": {
+      "audio": "可选提示音与视觉共享拒绝事件，播放失败不影响库存",
+      "duration_ms": 1800,
+      "intensity": "一次轻提示，不闪烁",
+      "interrupt": "已读确认或新的库存结果到达",
+      "muted": "保留三角警示、拒绝文本和原数量",
+      "trigger": "收到容量不足拒绝事件"
+    },
+    "media": [
+      {
+        "format": "PNG",
+        "height": 576,
+        "path": "reference.png",
+        "sha256": "802c8067d9a01379faa5371312368bd1616789d397addee60cfb1bae8c163171",
+        "width": 1024
+      }
+    ],
+    "perception_cues": [
+      "三角形叹号与背包已满文字并列",
+      "容量条填满，数量仍为 8 / 8",
+      "用轮廓和亮度区分物品、背景与提示，不仅依赖颜色"
+    ],
+    "replacement_conditions": "按目标分辨率复核换行、字形回退和背景对比，替换声音不能改变拒绝结果。",
+    "resource_slots": {
+      "Font": "标题 35 px，正文 23 px，覆盖简中字形和数字",
+      "Material": "避免环境发光遮蔽提示",
+      "StyleBox": "面板保留内边距与高对比度边框",
+      "Texture": "警示图标 80 x 80 px，替换后仍需远看可辨",
+      "Theme": "保留标题和正文层级"
+    },
+    "scope": "design-reference",
+    "target_resolution": "1024x576"
+  },
+  "facets": {
+    "coverage_scope": "背包接收奖励"
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "329d5b9aef4581451d46bbbc8a53eb663fe60f3051bbe1dd8e6bdfec5d5354ac"
+    },
+    {
+      "path": "reference.png",
+      "sha256": "802c8067d9a01379faa5371312368bd1616789d397addee60cfb1bae8c163171"
+    }
+  ],
+  "id": "visual.inventory_full",
+  "kind": "visual-ref",
+  "license": {
+    "attribution": "Local 04, Godot 4.5.1 mono, original layout, no font software included",
+    "license": "Project-authored reference"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "reference.png",
+    "revision": "802c8067d9a01379faa5371312368bd1616789d397addee60cfb1bae8c163171",
+    "source": "Local 04 original illustration, PRD 2.4"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "通过形状、文字和未变化的数量反馈拒绝结果。",
+  "title": "背包已满的拒绝反馈",
+  "version": "0.1.0",
+  "visual_verification_required": true
+}

@@ -39,6 +39,25 @@ def apply_decisions(root, files, rows):
     return decisions
 
 
+def check_visual_record(root, parent, row, record):
+    if (row["kind"] != "visual-ref" or record["result"] != "pass" or
+            record["evidence_level"] != "repo-verified" or
+            record["run_mode"] not in {"desktop-interactive", "visual-capture"}):
+        return
+    from importlib import import_module
+    plugin = import_module(".kinds.visual-ref", __package__)
+    details = record.get("details", {})
+    plugin.text_fields(details, ("scene",))
+    require(any(plugin.filled(details.get(k)) for k in ("state", "input")),
+            "visual capture requires state or input")
+    images = [a for a in record["attachments"] if a["path"].lower().endswith(".png")]
+    require(images, "visual capture requires PNG attachment")
+    references = {m["sha256"] for m in row["details"]["media"]}
+    for item in images:
+        require(item["sha256"] not in references, "reference is not a new capture")
+        plugin.png_dimensions(checked(root, parent + "/" + item["path"]).read_bytes())
+
+
 def read_verifications(root, files, rows):
     owners = {directory(row).replace("entries/", "verifications/", 1): row for row in rows.values()}
     unused = {p for p in files if p.startswith("verifications/") and p != "verifications/.keep"}
@@ -57,6 +76,7 @@ def read_verifications(root, files, rows):
         if log is not None or record["evidence_level"] == "repo-verified":
             require(log, f"{path}: raw_log required")
             safe_relative(log)
+        check_visual_record(root, parent, row, record)
         unused.discard(path)
         row["verifications"].append({"path": path, "sha256": digest(data)})
         row["verification_summary"].append({key: record[key] for key in (

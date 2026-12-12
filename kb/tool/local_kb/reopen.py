@@ -97,6 +97,8 @@ def reopen(root, request, catalog):
                                  "verification_summary")}
     entry.update(path=directory(row), provenance=original["provenance"], license=original["license"],
                  retired=row["lifecycle"] == "retired", retired_dependencies=retired)
+    if original["details"]:
+        entry["details"] = original["details"]
     if status := visual_status(row):
         entry["visual_status"] = status
     return result(request, "ok", catalog, entry=entry)
