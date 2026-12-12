@@ -1,0 +1,71 @@
+{
+  "aliases": [
+    "回合",
+    "移动",
+    "回合移动",
+    "turn-based movement"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "conflicts": [
+      "同一回合只能有一个状态写入者。并用时明确战斗与探索的阶段边界，互不代写。"
+    ],
+    "decision": "通过构筑、选牌与费用分配推进战斗，达成胜利条件后才进入下一阶段。",
+    "defaults": {
+      "clock": "turn",
+      "input_owner": "战斗",
+      "movement": "manual",
+      "presentation_paused": false
+    },
+    "difference": "通过构筑、选牌与费用分配推进战斗，达成胜利条件后才进入下一阶段。",
+    "dimensions": {
+      "camera": "固定镜头，缩放适配牌桌安全区。Camera2D 居中，朝向固定，初始缩放 1 倍。",
+      "input": "手牌区接收选择与取消，确认时只允许提交一次行动。使用指针选牌，ui_accept 确认，ui_cancel 取消。",
+      "integration": "战斗宿主拥有手牌、费用、弃牌堆，提交后发出行动结果。牌面资源可替换。更新费用和弃牌堆后通知 card_played。",
+      "loop": "回合开始、抽牌、选择目标、提交、结算、结束。目标失效或费用不足则返回选择阶段。胜利后移交探索输入，失败后允许重开。",
+      "motion_physics": "用槽位映射表现移动，无重力或刚体碰撞。无需碰撞体，碰撞层和掩码均为 0。",
+      "resources_rules": "出牌只扣一次费，拒绝时牌与费用不变。重开恢复初始牌组与种子。",
+      "space": "2D 牌桌采用逻辑槽位，屏幕坐标不决定结算顺序。每槽容纳一张牌。",
+      "time": "按回合决定，动画使用独立表现时钟。暂停不消耗剩余行动。按有效事件推进，不依赖固定仿真步长。暂停同时冻结表现时钟。"
+    },
+    "progress_condition": "通过构筑、选牌与费用分配推进战斗，达成胜利条件后才进入下一阶段。",
+    "roles": [
+      "primary",
+      "secondary"
+    ],
+    "scope": "战斗",
+    "shared_terms": [
+      "回合",
+      "移动"
+    ],
+    "state_owner": "card_battle"
+  },
+  "facets": {
+    "clock": "turn",
+    "coverage_scope": "战斗",
+    "dimension": "2D"
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "2a7d0c6be0142916dcf8ccde775f897d0ea645c2f0e990f834bd7af08e9fa7ec"
+    }
+  ],
+  "id": "skeleton.card_battle",
+  "kind": "mechanic-skeleton",
+  "license": {
+    "attribution": "Local 04, section 2.3",
+    "license": "Project-authored guidance"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "local-04-knowledge-prd-v0.1.md",
+    "revision": "3fabd417714e40ad28a75b86a47e04fdc19a4a94f2d4f77d16f3ce4628e78380",
+    "source": "Local 04 PRD"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "通过构筑、选牌与费用分配推进战斗，达成胜利条件后才进入下一阶段。",
+  "title": "卡牌战斗",
+  "version": "0.1.0"
+}
