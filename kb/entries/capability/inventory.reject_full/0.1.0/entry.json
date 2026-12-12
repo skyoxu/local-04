@@ -1,0 +1,50 @@
+{
+  "aliases": [
+    "背包满时不入包",
+    "背包满时，多余奖励不入包",
+    "容量不足",
+    "满包拒收"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "behavior": "收到奖励且剩余容量为零时，不增加背包内的物品数量。",
+    "design_question": "部分容量足够时，按整批拒绝还是只接收放得下的数量？",
+    "difference": "等义改写。只约束背包数量，不决定溢出奖励的去向。",
+    "editorial_basis": "Local 04 PRD 2.1-2.2. Original example, external reference supplies context only.",
+    "original_text": "背包满时不入包",
+    "project_evidence": false,
+    "public_reference": true,
+    "relation": "equivalent",
+    "scope": "背包接收奖励",
+    "suggested_term": "容量已满时拒绝入包",
+    "visual_ref": "visual.inventory_full@0.1.0"
+  },
+  "facets": {
+    "coverage_scope": "背包接收奖励",
+    "relation": "equivalent"
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "6d65c3fe23ff785804c37b6e6241120035d3a07fba784f2986b90fbad39f8e2c"
+    }
+  ],
+  "id": "inventory.reject_full",
+  "kind": "capability",
+  "license": {
+    "attribution": "CC0-1.0 dataset · Thaelith",
+    "license": "CC0-1.0 dataset"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "LICENSE",
+    "revision": "da3b1ce634613f3f5580205e9e6abdbd074d6cca",
+    "source": "Thaelith/open-game-mechanics-dataset",
+    "url": "https://github.com/Thaelith/open-game-mechanics-dataset/tree/da3b1ce634613f3f5580205e9e6abdbd074d6cca"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "收到奖励且剩余容量为零时，不增加背包内的物品数量。",
+  "title": "容量已满时拒绝入包",
+  "version": "0.1.0"
+}

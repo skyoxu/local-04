@@ -1,0 +1,49 @@
+{
+  "aliases": [
+    "背包满时不入包后销毁",
+    "多余奖励自动销毁",
+    "背包满时销毁"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "behavior": "除拒绝入包外，移除多余奖励，后续无法再次领取。",
+    "design_question": "溢出奖励是保留待领、掉落还是销毁？",
+    "difference": "新增销毁规则。原句没有授权删除奖励，须由创作者决定。",
+    "editorial_basis": "Local 04 PRD 2.1-2.2. Original example, external reference supplies context only.",
+    "original_text": "背包满时不入包",
+    "project_evidence": false,
+    "public_reference": true,
+    "relation": "new_rule",
+    "scope": "奖励去向",
+    "suggested_term": "销毁无法装入背包的奖励",
+    "visual_ref": "visual.inventory_full@0.1.0"
+  },
+  "facets": {
+    "coverage_scope": "奖励去向",
+    "relation": "new_rule"
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "b1d3403bc49575eadd6ddcd8fcc64fcd47bbce2e772be64433267e7f2ebdd80a"
+    }
+  ],
+  "id": "inventory.destroy_excess",
+  "kind": "capability",
+  "license": {
+    "attribution": "CC0-1.0 dataset · Thaelith",
+    "license": "CC0-1.0 dataset"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "LICENSE",
+    "revision": "da3b1ce634613f3f5580205e9e6abdbd074d6cca",
+    "source": "Thaelith/open-game-mechanics-dataset",
+    "url": "https://github.com/Thaelith/open-game-mechanics-dataset/tree/da3b1ce634613f3f5580205e9e6abdbd074d6cca"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "除拒绝入包外，移除多余奖励，后续无法再次领取。",
+  "title": "销毁无法装入背包的奖励",
+  "version": "0.1.0"
+}

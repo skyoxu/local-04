@@ -1,0 +1,46 @@
+{
+  "aliases": [
+    "回合出牌",
+    "构筑与出牌"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "behavior": "在行动阶段选取可支付费用的手牌。支付成功后才执行效果并推进结算。",
+    "design_question": "费用不足时是否保留手牌并允许重新选择？",
+    "difference": "构筑修改未来抽牌分布，出牌改变当前战局。",
+    "editorial_basis": "Local 04 PRD 2.1-2.2. Original example, external reference supplies context only.",
+    "project_evidence": false,
+    "public_reference": true,
+    "relation": "reference",
+    "scope": "战斗回合",
+    "suggested_term": "打出卡牌推进战斗"
+  },
+  "facets": {
+    "coverage_scope": "战斗回合",
+    "relation": "reference"
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "861eceda6ba2a9939c1b8590279659d6a9a98ad50497d54df121449b75acb531"
+    }
+  ],
+  "id": "progress.card_turn",
+  "kind": "capability",
+  "license": {
+    "attribution": "MIT · Blazium Games",
+    "license": "MIT"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "LICENSE",
+    "revision": "98b5c2d77cb94b3cec0dffb8acce934bb1530f30",
+    "source": "blazium-games/game-design-index",
+    "url": "https://github.com/blazium-games/game-design-index/tree/98b5c2d77cb94b3cec0dffb8acce934bb1530f30"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "在行动阶段选取可支付费用的手牌。支付成功后才执行效果并推进结算。",
+  "title": "打出卡牌推进战斗",
+  "version": "0.1.0"
+}

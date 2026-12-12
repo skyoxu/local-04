@@ -1,0 +1,47 @@
+{
+  "aliases": [
+    "左右分类",
+    "bin_bit",
+    "限时分类"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "behavior": "一次有效方向输入将当前对象分到对应侧，分别记录判定结果和剩余时间。",
+    "design_question": "计时结束的同一刻收到方向输入，先处理哪一个？",
+    "difference": "方向输入与正确判定分开表述，超时不等于选错。",
+    "editorial_basis": "Local 04 PRD 2.1-2.2. Original example, external reference supplies context only.",
+    "project_evidence": false,
+    "public_reference": true,
+    "relation": "question",
+    "scope": "限时分类回合",
+    "suggested_term": "按左右输入分类",
+    "task": "bin_bit"
+  },
+  "facets": {
+    "coverage_scope": "限时分类回合",
+    "relation": "question"
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "674e81bd38ecbfa1f217b4c924de7b7d946f253a05548787fc5782080a194b5e"
+    }
+  ],
+  "id": "input.sort_side",
+  "kind": "capability",
+  "license": {
+    "attribution": "KRAFTON · A2Z GameSpec-Bench, bin_bit. Task name only. Question written by Local 04.",
+    "license": "MIT per dataset metadata"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "revision": "74343b5fa8522b4167a355bedbe8c004cb7450e2",
+    "source": "https://huggingface.co/datasets/KRAFTON/A2Z-GameSpec-Bench",
+    "url": "https://huggingface.co/datasets/KRAFTON/A2Z-GameSpec-Bench/tree/74343b5fa8522b4167a355bedbe8c004cb7450e2"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "一次有效方向输入将当前对象分到对应侧，分别记录判定结果和剩余时间。",
+  "title": "按左右输入分类",
+  "version": "0.1.0"
+}

@@ -1,0 +1,46 @@
+{
+  "aliases": [
+    "格子探索",
+    "地图探索",
+    "战争迷雾"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "behavior": "移动通过通行检查后更新所在格，再揭示相邻区域。",
+    "design_question": "返回旧格时是否保留上次发现的区域？",
+    "difference": "探索类型标签没有规定揭示半径或可见区域的保持方式。",
+    "editorial_basis": "Local 04 PRD 2.1-2.2. Original example, external reference supplies context only.",
+    "project_evidence": false,
+    "public_reference": true,
+    "relation": "reference",
+    "scope": "地图探索",
+    "suggested_term": "进入新格后揭示地图"
+  },
+  "facets": {
+    "coverage_scope": "地图探索",
+    "relation": "reference"
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "b2280be0f96620b064e8c374d76933e6be03d0e21ebc3e58b181d46d4dca0c7a"
+    }
+  ],
+  "id": "explore.reveal",
+  "kind": "capability",
+  "license": {
+    "attribution": "GameGenres · Lab TecnoSocial. Page SHA-256 recorded. No source text or assets included.",
+    "license": "No redistribution assumed. Link and own summary only."
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "revision": "796d08f2651e0abe0694a4bd0384e3f2fde21b6dbf4128aecde1ecc7c0cdec72",
+    "source": "https://gamegenres.labtecnosocial.org/en/",
+    "url": "https://gamegenres.labtecnosocial.org/en/"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "移动通过通行检查后更新所在格，再揭示相邻区域。",
+  "title": "进入新格后揭示地图",
+  "version": "0.1.0"
+}

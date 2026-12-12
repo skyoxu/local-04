@@ -1,0 +1,47 @@
+{
+  "aliases": [
+    "计时器加分",
+    "定时加分",
+    "重复通知"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "behavior": "从未到期进入到期状态时累加一次。重复观察同一状态不重复累加。",
+    "design_question": "从暂停恢复后首个仿真步，分数是否只变化一次？",
+    "difference": "计时器产生事件，计分归宿主。界面刷新不能再次结算。",
+    "editorial_basis": "Local 04 PRD 2.1-2.2. Original example, external reference supplies context only.",
+    "project_evidence": false,
+    "public_reference": true,
+    "relation": "reference",
+    "scope": "计时事件",
+    "suggested_term": "计时到点仅结算一次"
+  },
+  "facets": {
+    "coverage_scope": "计时事件",
+    "relation": "reference"
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "def55058882eab751e5bcb66ec48e1bd9e02860d9153718297f9787d9c334735"
+    }
+  ],
+  "id": "timer.once",
+  "kind": "capability",
+  "license": {
+    "attribution": "CC BY 4.0 specs / MIT code · NJU-LINK. External assets excluded.",
+    "license": "CC BY 4.0 specs / MIT code"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "LICENSE",
+    "revision": "fcc0b01fcc2fd2d95998478152222e6ab916fcdf",
+    "source": "NJU-LINK/GameLogicBench-Tasks",
+    "url": "https://github.com/NJU-LINK/GameLogicBench-Tasks/tree/fcc0b01fcc2fd2d95998478152222e6ab916fcdf"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "从未到期进入到期状态时累加一次。重复观察同一状态不重复累加。",
+  "title": "计时到点仅结算一次",
+  "version": "0.1.0"
+}
