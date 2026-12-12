@@ -1,0 +1,97 @@
+{
+  "aliases": [
+    "场景",
+    "节点",
+    "GDScript 检查",
+    "C# 构建",
+    "运行时检查",
+    "创建场景",
+    "编辑节点"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "desktop_conditions": [],
+    "difference": "要求 Godot 4.3+ .NET 编辑器、.NET SDK，并生成或接入项目的 C# 工程与程序集。游戏脚本可用 GDScript。",
+    "evidence_level": "upstream-claim",
+    "license_url": "https://github.com/IvanMurzak/Godot-MCP/blob/81e695940260052bea37363fc920237e0b3f4de1/LICENSE",
+    "mode": [
+      "editor",
+      "live"
+    ],
+    "observed_on": "2026-12-10",
+    "operation_requirements": {
+      "C# 构建": {
+        "language": "C#"
+      },
+      "GDScript 检查": {
+        "language": "GDScript"
+      }
+    },
+    "operations": [
+      "场景",
+      "节点",
+      "GDScript 检查",
+      "C# 构建",
+      "运行时检查",
+      "创建场景",
+      "编辑节点"
+    ],
+    "recommendation": "已有 .NET 工具环境且允许安装 C# 编辑器插件时适用。运行时工具单独核对。",
+    "reference_only": false,
+    "requirements": {
+      "assembly": true,
+      "dotnet_editor": true,
+      "dotnet_sdk": true,
+      "godot_version": "4.3"
+    },
+    "stars_observed": 410,
+    "stars_snapshot": 326,
+    "supported_languages": [
+      "GDScript",
+      "C#"
+    ],
+    "tool_type": "C# 编辑器插件与 MCP"
+  },
+  "facets": {
+    "language": [
+      "GDScript",
+      "C#"
+    ],
+    "mode": [
+      "editor",
+      "live"
+    ],
+    "operation": [
+      "场景",
+      "节点",
+      "GDScript 检查",
+      "C# 构建",
+      "运行时检查",
+      "创建场景",
+      "编辑节点"
+    ]
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "3f51f373c9a8fd13a40508cbc2e3d254bf361de7b3949f7e1e29a14699d6c523"
+    }
+  ],
+  "id": "tool.ivanmurzak.godot-mcp",
+  "kind": "tool",
+  "license": {
+    "attribution": "Apache-2.0 · IvanMurzak",
+    "license": "Apache-2.0"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "revision": "81e695940260052bea37363fc920237e0b3f4de1",
+    "source": "IvanMurzak/Godot-MCP",
+    "url": "https://github.com/IvanMurzak/Godot-MCP/blob/81e695940260052bea37363fc920237e0b3f4de1/README.md"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "要求 Godot 4.3+ .NET 编辑器、.NET SDK，并生成或接入项目的 C# 工程与程序集。游戏脚本可用 GDScript。",
+  "title": "IvanMurzak/Godot-MCP",
+  "version": "0.1.0"
+}

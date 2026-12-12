@@ -1,0 +1,120 @@
+{
+  "aliases": [
+    "headless",
+    "创建场景",
+    "创建节点",
+    "编辑节点",
+    "连接节点信号",
+    "场景检查",
+    "脚本检查",
+    "导出",
+    "运行时输入和观测",
+    "截屏",
+    "录帧",
+    "检查主场景",
+    "抓屏"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "desktop_conditions": [
+      "截屏",
+      "录帧",
+      "抓屏"
+    ],
+    "difference": "本次固定版本要求 Godot 4.6+、Python 3.13+。上游列出 Windows 的 headless 与 live；抓屏或录帧需要可访问的交互桌面。",
+    "evidence_level": "upstream-claim",
+    "license_url": "https://github.com/aigengame/godot-agent/blob/ae208aebd47b23cfe94debde67329dde799c9b25/LICENSE",
+    "mode": [
+      "headless",
+      "live"
+    ],
+    "observed_on": "2026-12-10",
+    "operation_requirements": {
+      "录帧": {
+        "desktop": true
+      },
+      "截屏": {
+        "desktop": true
+      },
+      "抓屏": {
+        "desktop": true
+      }
+    },
+    "operations": [
+      "headless",
+      "创建场景",
+      "创建节点",
+      "编辑节点",
+      "连接节点信号",
+      "场景检查",
+      "脚本检查",
+      "导出",
+      "运行时输入和观测",
+      "截屏",
+      "录帧",
+      "检查主场景",
+      "抓屏"
+    ],
+    "recommendation": "场景创建可用 scene create，节点创建、属性编辑和信号连接可用 node add、node set、node connect-signal。满足版本条件时可做无界面编辑与验证，窗口抓屏另需交互桌面。",
+    "reference_only": false,
+    "requirements": {
+      "godot_version": "4.6",
+      "python_version": "3.13"
+    },
+    "stars_observed": 60,
+    "stars_snapshot": 57,
+    "supported_languages": [
+      "GDScript",
+      "C#"
+    ],
+    "tool_type": "CLI、Agent Skill、MCP"
+  },
+  "facets": {
+    "language": [
+      "GDScript",
+      "C#"
+    ],
+    "mode": [
+      "headless",
+      "live"
+    ],
+    "operation": [
+      "headless",
+      "创建场景",
+      "创建节点",
+      "编辑节点",
+      "连接节点信号",
+      "场景检查",
+      "脚本检查",
+      "导出",
+      "运行时输入和观测",
+      "截屏",
+      "录帧",
+      "检查主场景",
+      "抓屏"
+    ]
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "e0013793c857a8d94f5ae883714352126aaa4e1a045557c73097741ea281c315"
+    }
+  ],
+  "id": "tool.aigengame.godot-agent",
+  "kind": "tool",
+  "license": {
+    "attribution": "MIT · aigengame",
+    "license": "MIT"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "revision": "ae208aebd47b23cfe94debde67329dde799c9b25",
+    "source": "aigengame/godot-agent",
+    "url": "https://github.com/aigengame/godot-agent/blob/ae208aebd47b23cfe94debde67329dde799c9b25/README.md"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "本次固定版本要求 Godot 4.6+、Python 3.13+。上游列出 Windows 的 headless 与 live；抓屏或录帧需要可访问的交互桌面。",
+  "title": "aigengame/godot-agent",
+  "version": "0.1.0"
+}

@@ -1,0 +1,90 @@
+{
+  "aliases": [
+    "场景",
+    "节点",
+    "UI",
+    "信号",
+    "动画",
+    "材质",
+    "创建场景",
+    "编辑节点"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "desktop_conditions": [],
+    "difference": "本次固定版本要求 Godot 4.7+、uv 及编辑器插件。",
+    "evidence_level": "upstream-claim",
+    "license_url": "https://github.com/hi-godot/godot-ai/blob/24e776c39681bd0643a8182e8281b8b1bbd0abd1/LICENSE",
+    "mode": [
+      "editor"
+    ],
+    "observed_on": "2026-12-10",
+    "operation_requirements": {},
+    "operations": [
+      "场景",
+      "节点",
+      "UI",
+      "信号",
+      "动画",
+      "材质",
+      "创建场景",
+      "编辑节点"
+    ],
+    "recommendation": "4.7+ 的编辑器内批量创作。4.5 项目只作工具设计参考。",
+    "reference_only": false,
+    "requirements": {
+      "godot_version": "4.7",
+      "plugin": true,
+      "uv": true
+    },
+    "stars_observed": 4020,
+    "stars_snapshot": 3417,
+    "supported_languages": [
+      "GDScript",
+      "C#"
+    ],
+    "tool_type": "编辑器插件与 MCP"
+  },
+  "facets": {
+    "language": [
+      "GDScript",
+      "C#"
+    ],
+    "mode": [
+      "editor"
+    ],
+    "operation": [
+      "场景",
+      "节点",
+      "UI",
+      "信号",
+      "动画",
+      "材质",
+      "创建场景",
+      "编辑节点"
+    ]
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "cfbc0213bbc93c8408de582cde6314cdee22f015defc8cdbae09631194a69cb4"
+    }
+  ],
+  "id": "tool.hi-godot.godot-ai",
+  "kind": "tool",
+  "license": {
+    "attribution": "MIT · Godot AI contributors",
+    "license": "MIT"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "revision": "24e776c39681bd0643a8182e8281b8b1bbd0abd1",
+    "source": "hi-godot/godot-ai",
+    "url": "https://github.com/hi-godot/godot-ai/blob/24e776c39681bd0643a8182e8281b8b1bbd0abd1/README.md"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "本次固定版本要求 Godot 4.7+、uv 及编辑器插件。",
+  "title": "hi-godot/godot-ai",
+  "version": "0.1.0"
+}

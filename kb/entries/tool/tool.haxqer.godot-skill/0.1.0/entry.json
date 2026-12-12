@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "工程检查",
+    "场景编辑",
+    "GDScript",
+    "素材接入",
+    "导出",
+    "检查主场景"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "desktop_conditions": [],
+    "difference": "上游面向 Godot 4.7，声明兼容 4.x；各项脚本分别核对解释器、Godot 路径及目标版本。",
+    "evidence_level": "upstream-claim",
+    "license_url": "https://github.com/haxqer/godot-skill/blob/037c03e9858ae748bf66c010aeb9942dbe9b93d6/LICENSE",
+    "mode": [
+      "guidance"
+    ],
+    "observed_on": "2026-12-10",
+    "operation_requirements": {},
+    "operations": [
+      "工程检查",
+      "场景编辑",
+      "GDScript",
+      "素材接入",
+      "导出",
+      "检查主场景"
+    ],
+    "recommendation": "从引擎操作说明、结构检查、模板和导出流程入手，4.5 逐项试验。",
+    "reference_only": true,
+    "requirements": {
+      "godot_version": "4.0"
+    },
+    "stars_observed": 260,
+    "stars_snapshot": 254,
+    "supported_languages": [
+      "GDScript"
+    ],
+    "tool_type": "Agent Skill 与本地脚本"
+  },
+  "facets": {
+    "language": [
+      "GDScript"
+    ],
+    "mode": [
+      "guidance"
+    ],
+    "operation": [
+      "工程检查",
+      "场景编辑",
+      "GDScript",
+      "素材接入",
+      "导出",
+      "检查主场景"
+    ]
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "e148fe980faf982e039cc4e263b1a185f4f006d2106c9cecd33284bcf4a165b7"
+    }
+  ],
+  "id": "tool.haxqer.godot-skill",
+  "kind": "tool",
+  "license": {
+    "attribution": "MIT · Qian Xiao",
+    "license": "MIT"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "revision": "037c03e9858ae748bf66c010aeb9942dbe9b93d6",
+    "source": "haxqer/godot-skill",
+    "url": "https://github.com/haxqer/godot-skill/blob/037c03e9858ae748bf66c010aeb9942dbe9b93d6/README.md"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "上游面向 Godot 4.7，声明兼容 4.x；各项脚本分别核对解释器、Godot 路径及目标版本。",
+  "title": "haxqer/godot-skill",
+  "version": "0.1.0"
+}

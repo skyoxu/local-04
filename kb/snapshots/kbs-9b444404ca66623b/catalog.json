@@ -1,0 +1,3450 @@
+{
+  "catalog_version": "2026.12.0",
+  "decisions": {},
+  "entries": [
+    {
+      "aliases": [
+        "格子探索",
+        "地图探索",
+        "战争迷雾"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "behavior": "移动通过通行检查后更新所在格，再揭示相邻区域。",
+        "design_question": "返回旧格时是否保留上次发现的区域？",
+        "difference": "探索类型标签没有规定揭示半径或可见区域的保持方式。",
+        "editorial_basis": "Local 04 PRD 2.1-2.2. Original example, external reference supplies context only.",
+        "project_evidence": false,
+        "public_reference": true,
+        "relation": "reference",
+        "scope": "地图探索",
+        "suggested_term": "进入新格后揭示地图"
+      },
+      "entry_sha256": "f6ad14d16c6711339878e050a979b21e777143abd3641de825a6703ad695a194",
+      "facets": {
+        "coverage_scope": "地图探索",
+        "relation": "reference"
+      },
+      "files": {
+        "entries/capability/explore.reveal/0.1.0/body.md": "b2280be0f96620b064e8c374d76933e6be03d0e21ebc3e58b181d46d4dca0c7a"
+      },
+      "fixture": false,
+      "id": "explore.reveal",
+      "kind": "capability",
+      "license": {
+        "attribution": "GameGenres · Lab TecnoSocial. Page SHA-256 recorded. No source text or assets included.",
+        "license": "No redistribution assumed. Link and own summary only."
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "2ee8e61c4870b8a811d42ce5f476dac362dc46d90d2a79212c6a8fd607e87949",
+      "provenance": {
+        "revision": "796d08f2651e0abe0694a4bd0384e3f2fde21b6dbf4128aecde1ecc7c0cdec72",
+        "source": "https://gamegenres.labtecnosocial.org/en/",
+        "url": "https://gamegenres.labtecnosocial.org/en/"
+      },
+      "ref": "explore.reveal@0.1.0",
+      "summary": "移动通过通行检查后更新所在格，再揭示相邻区域。",
+      "title": "进入新格后揭示地图",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "左右分类",
+        "bin_bit",
+        "限时分类"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "behavior": "一次有效方向输入将当前对象分到对应侧，分别记录判定结果和剩余时间。",
+        "design_question": "计时结束的同一刻收到方向输入，先处理哪一个？",
+        "difference": "方向输入与正确判定分开表述，超时不等于选错。",
+        "editorial_basis": "Local 04 PRD 2.1-2.2. Original example, external reference supplies context only.",
+        "project_evidence": false,
+        "public_reference": true,
+        "relation": "question",
+        "scope": "限时分类回合",
+        "suggested_term": "按左右输入分类",
+        "task": "bin_bit"
+      },
+      "entry_sha256": "f67adda8f76f7bd5edf2b87ab0d951bb136317478a2b2252b28f31383d3b0f8d",
+      "facets": {
+        "coverage_scope": "限时分类回合",
+        "relation": "question"
+      },
+      "files": {
+        "entries/capability/input.sort_side/0.1.0/body.md": "674e81bd38ecbfa1f217b4c924de7b7d946f253a05548787fc5782080a194b5e"
+      },
+      "fixture": false,
+      "id": "input.sort_side",
+      "kind": "capability",
+      "license": {
+        "attribution": "KRAFTON · A2Z GameSpec-Bench, bin_bit. Task name only. Question written by Local 04.",
+        "license": "MIT per dataset metadata"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "b4c7dc1c573440139ba83fe2722281884973a96f53dfc6e97ab4c49b7f3e5ddf",
+      "provenance": {
+        "revision": "74343b5fa8522b4167a355bedbe8c004cb7450e2",
+        "source": "https://huggingface.co/datasets/KRAFTON/A2Z-GameSpec-Bench",
+        "url": "https://huggingface.co/datasets/KRAFTON/A2Z-GameSpec-Bench/tree/74343b5fa8522b4167a355bedbe8c004cb7450e2"
+      },
+      "ref": "input.sort_side@0.1.0",
+      "summary": "一次有效方向输入将当前对象分到对应侧，分别记录判定结果和剩余时间。",
+      "title": "按左右输入分类",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "背包满时不入包后销毁",
+        "多余奖励自动销毁",
+        "背包满时销毁"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "behavior": "除拒绝入包外，移除多余奖励，后续无法再次领取。",
+        "design_question": "溢出奖励是保留待领、掉落还是销毁？",
+        "difference": "新增销毁规则。原句没有授权删除奖励，须由创作者决定。",
+        "editorial_basis": "Local 04 PRD 2.1-2.2. Original example, external reference supplies context only.",
+        "original_text": "背包满时不入包",
+        "project_evidence": false,
+        "public_reference": true,
+        "relation": "new_rule",
+        "scope": "奖励去向",
+        "suggested_term": "销毁无法装入背包的奖励",
+        "visual_ref": "visual.inventory_full@0.1.0"
+      },
+      "entry_sha256": "567dec8cc5105031efdbddb5e27b936ba3214b325274d9160ef44f2b7b7efa91",
+      "facets": {
+        "coverage_scope": "奖励去向",
+        "relation": "new_rule"
+      },
+      "files": {
+        "entries/capability/inventory.destroy_excess/0.1.0/body.md": "b1d3403bc49575eadd6ddcd8fcc64fcd47bbce2e772be64433267e7f2ebdd80a"
+      },
+      "fixture": false,
+      "id": "inventory.destroy_excess",
+      "kind": "capability",
+      "license": {
+        "attribution": "CC0-1.0 dataset · Thaelith",
+        "license": "CC0-1.0 dataset"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "ccf33001fdbb62e81567eee1ef1eb9cb73680800e1d9a5c6e0732b454499537a",
+      "provenance": {
+        "path": "LICENSE",
+        "revision": "da3b1ce634613f3f5580205e9e6abdbd074d6cca",
+        "source": "Thaelith/open-game-mechanics-dataset",
+        "url": "https://github.com/Thaelith/open-game-mechanics-dataset/tree/da3b1ce634613f3f5580205e9e6abdbd074d6cca"
+      },
+      "ref": "inventory.destroy_excess@0.1.0",
+      "summary": "除拒绝入包外，移除多余奖励，后续无法再次领取。",
+      "title": "销毁无法装入背包的奖励",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "背包满时不入包",
+        "背包满时，多余奖励不入包",
+        "容量不足",
+        "满包拒收"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "behavior": "收到奖励且剩余容量为零时，不增加背包内的物品数量。",
+        "design_question": "部分容量足够时，按整批拒绝还是只接收放得下的数量？",
+        "difference": "等义改写。只约束背包数量，不决定溢出奖励的去向。",
+        "editorial_basis": "Local 04 PRD 2.1-2.2. Original example, external reference supplies context only.",
+        "original_text": "背包满时不入包",
+        "project_evidence": false,
+        "public_reference": true,
+        "relation": "equivalent",
+        "scope": "背包接收奖励",
+        "suggested_term": "容量已满时拒绝入包",
+        "visual_ref": "visual.inventory_full@0.1.0"
+      },
+      "entry_sha256": "78947aac974325104e31f613ef2a2713751db6d0173f79802648020545701c11",
+      "facets": {
+        "coverage_scope": "背包接收奖励",
+        "relation": "equivalent"
+      },
+      "files": {
+        "entries/capability/inventory.reject_full/0.1.0/body.md": "6d65c3fe23ff785804c37b6e6241120035d3a07fba784f2986b90fbad39f8e2c"
+      },
+      "fixture": false,
+      "id": "inventory.reject_full",
+      "kind": "capability",
+      "license": {
+        "attribution": "CC0-1.0 dataset · Thaelith",
+        "license": "CC0-1.0 dataset"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "bb097bca81a813eeccede3a550ba882bf6b66d3f67a97eeb58dc0ba6880ffd59",
+      "provenance": {
+        "path": "LICENSE",
+        "revision": "da3b1ce634613f3f5580205e9e6abdbd074d6cca",
+        "source": "Thaelith/open-game-mechanics-dataset",
+        "url": "https://github.com/Thaelith/open-game-mechanics-dataset/tree/da3b1ce634613f3f5580205e9e6abdbd074d6cca"
+      },
+      "ref": "inventory.reject_full@0.1.0",
+      "summary": "收到奖励且剩余容量为零时，不增加背包内的物品数量。",
+      "title": "容量已满时拒绝入包",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "回合出牌",
+        "构筑与出牌"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "behavior": "在行动阶段选取可支付费用的手牌。支付成功后才执行效果并推进结算。",
+        "design_question": "费用不足时是否保留手牌并允许重新选择？",
+        "difference": "构筑修改未来抽牌分布，出牌改变当前战局。",
+        "editorial_basis": "Local 04 PRD 2.1-2.2. Original example, external reference supplies context only.",
+        "project_evidence": false,
+        "public_reference": true,
+        "relation": "reference",
+        "scope": "战斗回合",
+        "suggested_term": "打出卡牌推进战斗"
+      },
+      "entry_sha256": "0089778b2653786d967cbc4c131b63c865d72ea74d76a45efea0ffdf68e72d25",
+      "facets": {
+        "coverage_scope": "战斗回合",
+        "relation": "reference"
+      },
+      "files": {
+        "entries/capability/progress.card_turn/0.1.0/body.md": "861eceda6ba2a9939c1b8590279659d6a9a98ad50497d54df121449b75acb531"
+      },
+      "fixture": false,
+      "id": "progress.card_turn",
+      "kind": "capability",
+      "license": {
+        "attribution": "MIT · Blazium Games",
+        "license": "MIT"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "a64f75941456eeebd445dd458f9012039de2e9b91658c923faacc08f70d34eb0",
+      "provenance": {
+        "path": "LICENSE",
+        "revision": "98b5c2d77cb94b3cec0dffb8acce934bb1530f30",
+        "source": "blazium-games/game-design-index",
+        "url": "https://github.com/blazium-games/game-design-index/tree/98b5c2d77cb94b3cec0dffb8acce934bb1530f30"
+      },
+      "ref": "progress.card_turn@0.1.0",
+      "summary": "在行动阶段选取可支付费用的手牌。支付成功后才执行效果并推进结算。",
+      "title": "打出卡牌推进战斗",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "计时器加分",
+        "定时加分",
+        "重复通知"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "behavior": "从未到期进入到期状态时累加一次。重复观察同一状态不重复累加。",
+        "design_question": "从暂停恢复后首个仿真步，分数是否只变化一次？",
+        "difference": "计时器产生事件，计分归宿主。界面刷新不能再次结算。",
+        "editorial_basis": "Local 04 PRD 2.1-2.2. Original example, external reference supplies context only.",
+        "project_evidence": false,
+        "public_reference": true,
+        "relation": "reference",
+        "scope": "计时事件",
+        "suggested_term": "计时到点仅结算一次"
+      },
+      "entry_sha256": "25c7a475f5d7b5e024a5ab0d135bea3de71e62912def289d4b83092750985db7",
+      "facets": {
+        "coverage_scope": "计时事件",
+        "relation": "reference"
+      },
+      "files": {
+        "entries/capability/timer.once/0.1.0/body.md": "def55058882eab751e5bcb66ec48e1bd9e02860d9153718297f9787d9c334735"
+      },
+      "fixture": false,
+      "id": "timer.once",
+      "kind": "capability",
+      "license": {
+        "attribution": "CC BY 4.0 specs / MIT code · NJU-LINK. External assets excluded.",
+        "license": "CC BY 4.0 specs / MIT code"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "cb39327bb0d4e4c1482e4129e21fe7abb8038680f5365aa604d69b451ea366e0",
+      "provenance": {
+        "path": "LICENSE",
+        "revision": "fcc0b01fcc2fd2d95998478152222e6ab916fcdf",
+        "source": "NJU-LINK/GameLogicBench-Tasks",
+        "url": "https://github.com/NJU-LINK/GameLogicBench-Tasks/tree/fcc0b01fcc2fd2d95998478152222e6ab916fcdf"
+      },
+      "ref": "timer.once@0.1.0",
+      "summary": "从未到期进入到期状态时累加一次。重复观察同一状态不重复累加。",
+      "title": "计时到点仅结算一次",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "通用工程",
+        "GDScript 模板"
+      ],
+      "archive_state": "missing",
+      "dependencies": [],
+      "details": {
+        "limitations": [
+          "Windows 4.5.1 mono 以外的引擎与环境需另行验证。"
+        ],
+        "mount": "GameMount",
+        "original": "original.zip",
+        "profile": "playable-ea",
+        "source_filename": "local-04-godot-project-template-v0.1.zip"
+      },
+      "entry_sha256": "3d7c887f74968da85befcf75f771e2f6065d774388ca624753b7bf4eb1a6272d",
+      "facets": {
+        "architecture": "x86_64",
+        "language": "GDScript",
+        "os": "Windows"
+      },
+      "files": {},
+      "fixture": false,
+      "id": "local04.godot.windows-gdscript",
+      "kind": "engineering-template",
+      "license": {
+        "attribution": "Local 04 project template, adapted from skyoxu/newrouge 47c8e1f0",
+        "license": "Project-supplied source"
+      },
+      "lifecycle": "candidate",
+      "maturity": "reference-implementation",
+      "metadata_sha256": "626656c34ccfa68b408b871f2e04d09ac8162c85cdf116298df93408ef893291",
+      "provenance": {
+        "path": "local-04-godot-project-template-v0.1.zip",
+        "revision": "c651f4daa3e2d6d8c4a80681a0c08f7fffa140a61546b1be4a87bdf5f4dbe0ac",
+        "source": "Local 04 PRD 1.3"
+      },
+      "ref": "local04.godot.windows-gdscript@0.1.0",
+      "summary": "Godot 4.5 工程、输入与计数反馈、Windows Desktop x86_64 导出预设。",
+      "title": "Windows 单机 GDScript 通用工程",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "通用工程",
+        "GDScript 模板"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "distribution": "local04.godot.windows-gdscript-0.1.1.zip",
+        "limitations": [
+          "Windows 4.5.1 mono 以外的引擎与环境需另行验证。",
+          "原件含 artifacts/.gdignore，原清单含来源与上游验证说明。派生包需自行创建 artifacts/.gdignore，重建清单仅列标识、版本和文件摘要。本地验证以 kb/verifications/engineering-template/local04.godot.windows-gdscript/0.1.1/ 下实际记录为准。"
+        ],
+        "mount": "GameMount",
+        "original": "original.zip",
+        "profile": "playable-ea",
+        "source_filename": "local-04-godot-project-template-v0.1.1.zip"
+      },
+      "entry_sha256": "07d8e67783e2e1851bf58981eba1ef879292abbe64e1dec6e0ffcaf2a02192f1",
+      "facets": {
+        "architecture": "x86_64",
+        "language": "GDScript",
+        "os": "Windows"
+      },
+      "files": {
+        "entries/engineering-template/local04.godot.windows-gdscript/0.1.1/local04.godot.windows-gdscript-0.1.1.zip": "a4efb3d0d491d67b03255e01a045accd32d3981c1e798b37dbd2a3188041516b",
+        "entries/engineering-template/local04.godot.windows-gdscript/0.1.1/original.zip": "01e3892fb4af8f63ef6461b35940d577fc4237ec06d2c39ed86864d7a8a34994",
+        "entries/engineering-template/local04.godot.windows-gdscript/0.1.1/src/README.md": "4fff16f6f50735c5702272d0b4474fa0723e141e9e7220c53d705a8965f867d0",
+        "entries/engineering-template/local04.godot.windows-gdscript/0.1.1/src/export_presets.cfg": "61801e5947148611642687a912491adf18642c871385f65d827d49ea462d1785",
+        "entries/engineering-template/local04.godot.windows-gdscript/0.1.1/src/project.godot": "c1b0d73a263fbfaea40c4bde4d78a287bcdcc0272c3e54829c7db630acbf7564",
+        "entries/engineering-template/local04.godot.windows-gdscript/0.1.1/src/qa/smoke.gd": "8b8a497f079850d20b41db3ee0f1b5a9012f84bb428306f05cee954a7c436aaf",
+        "entries/engineering-template/local04.godot.windows-gdscript/0.1.1/src/qa/smoke.gd.uid": "6f1ebeb50983b6d6bb83b201ced74f12a72ed7e422f395f615702271bf235d6b",
+        "entries/engineering-template/local04.godot.windows-gdscript/0.1.1/src/scenes/main.tscn": "0fc9bc6dc4bced837b6e9e18f56514d542bdfadb6cf6053767a35344137940a1",
+        "entries/engineering-template/local04.godot.windows-gdscript/0.1.1/src/scripts/main.gd": "21b4507e63c4ea4448a408adc25e20753f410d5717224dbc7bf5459e0e039bf1",
+        "entries/engineering-template/local04.godot.windows-gdscript/0.1.1/src/scripts/main.gd.uid": "d3f7ba3f0b360ab2345d0120c48bed886eee1863af25d95fd2b13bbb50994a48"
+      },
+      "fixture": false,
+      "id": "local04.godot.windows-gdscript",
+      "kind": "engineering-template",
+      "license": {
+        "attribution": "Local 04 project template, adapted from skyoxu/newrouge 47c8e1f0",
+        "license": "Project-supplied source"
+      },
+      "lifecycle": "candidate",
+      "maturity": "reference-implementation",
+      "metadata_sha256": "21b348f7ec8ca2022e00e4f681523d265f59dc6ff3a9f53cf723dc05f94b3524",
+      "provenance": {
+        "path": "local-04-godot-project-template-v0.1.1.zip",
+        "revision": "01e3892fb4af8f63ef6461b35940d577fc4237ec06d2c39ed86864d7a8a34994",
+        "source": "Local 04 PRD 1.3"
+      },
+      "ref": "local04.godot.windows-gdscript@0.1.1",
+      "summary": "Godot 4.5 工程、输入与计数反馈、Windows Desktop x86_64 导出预设。",
+      "title": "Windows 单机 GDScript 通用工程",
+      "verification_summary": [
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "repo-verified",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "headless"
+        },
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "locally-installed",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "export-launch"
+        },
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "repo-verified",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "export-launch"
+        },
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "repo-verified",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "export-launch"
+        },
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "repo-verified",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "export-launch"
+        },
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "repo-verified",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "export-launch"
+        },
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "repo-verified",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "export-launch"
+        },
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "repo-verified",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "export-launch"
+        },
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "repo-verified",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "export-launch"
+        },
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "repo-verified",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "export-launch"
+        },
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "repo-verified",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "export-launch"
+        }
+      ],
+      "verifications": [
+        {
+          "path": "verifications/engineering-template/local04.godot.windows-gdscript/0.1.1/VR-20261212-01.json",
+          "sha256": "51370002639d37d65b21ec992f4ab207b6ee0dfe303ecf83508c8894d68520ad"
+        },
+        {
+          "path": "verifications/engineering-template/local04.godot.windows-gdscript/0.1.1/VR-20261212-02.json",
+          "sha256": "52de34f2407f1a7078f0bd3ad8f5d96ee931ce93d370ba9c1b3ad53c5cfa6d7d"
+        },
+        {
+          "path": "verifications/engineering-template/local04.godot.windows-gdscript/0.1.1/VR-20261212-03.json",
+          "sha256": "932cc7d96ab7ebcbe95b2e24e72f88377ad6dd797872c970f1312b4e467a89d3"
+        },
+        {
+          "path": "verifications/engineering-template/local04.godot.windows-gdscript/0.1.1/VR-20261212-04.json",
+          "sha256": "f3d452edb48250da4565c3291d7d8d26e2689fd240803571c4e86d61b735241b"
+        },
+        {
+          "path": "verifications/engineering-template/local04.godot.windows-gdscript/0.1.1/VR-20261212-05.json",
+          "sha256": "519f7238dc673ebebbad4812e54e8448bdee04c805af9c269cf980517626a084"
+        },
+        {
+          "path": "verifications/engineering-template/local04.godot.windows-gdscript/0.1.1/VR-20261212-06.json",
+          "sha256": "735937afc5ff5c81982a0eb99367a4ae1499a86e290bbb1afaa543d3ac684382"
+        },
+        {
+          "path": "verifications/engineering-template/local04.godot.windows-gdscript/0.1.1/VR-20261212-07.json",
+          "sha256": "f773f34892979c789f6653f8eedb50b4f0fff215171503047f63d8debd18785c"
+        },
+        {
+          "path": "verifications/engineering-template/local04.godot.windows-gdscript/0.1.1/VR-20261212-08.json",
+          "sha256": "c02b267c51b6d9ed10d2b3f1e5da727ac04f572ea9f3be7f7e2f3fe860d7405a"
+        },
+        {
+          "path": "verifications/engineering-template/local04.godot.windows-gdscript/0.1.1/VR-20261212-09.json",
+          "sha256": "1d1d112007c8545fa1b76c80f9963131324aefc37851735fe2be366b8b8dcfee"
+        },
+        {
+          "path": "verifications/engineering-template/local04.godot.windows-gdscript/0.1.1/VR-20261212-10.json",
+          "sha256": "87adfd6275c54756e9f31bcdb5437e178b60826d773b8a16612e83c1dcf597a0"
+        },
+        {
+          "path": "verifications/engineering-template/local04.godot.windows-gdscript/0.1.1/VR-20261212-11.json",
+          "sha256": "ca8c4905f0f8d0c0b09468cede89a4fdc4c233dfa0a09c3f1b414c3e8d0ba94c"
+        }
+      ],
+      "version": "0.1.1",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "建仓指引",
+        "雾港",
+        "单项目 GDD"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "gdd_root": "docs/gdd/",
+        "index_fields": [
+          "source_project",
+          "revision",
+          "h1_ref",
+          "local_path"
+        ],
+        "metadata": "待重构",
+        "writes_project": false
+      },
+      "entry_sha256": "6a815c5e7f2a33008765e041d339b0b30d503974919e2f7657273181e567e2f6",
+      "facets": {
+        "delivery_profile": "playable-ea"
+      },
+      "files": {
+        "entries/engineering-template/local04.setup_guide/0.1.0/body.md": "250bbf9e7239ca7061b4ac678ce21cba471257b66c2ff06301d926aaf8fe1a68"
+      },
+      "fixture": false,
+      "id": "local04.setup_guide",
+      "kind": "engineering-template",
+      "license": {
+        "attribution": "Local 04 PRD 1.1-1.2 and skyoxu/newrouge workflow",
+        "license": "Project-authored summary"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "ed471ec8ea141216f2e95ce6c425e27001deba50db2ee0aacf82996f083e6e0f",
+      "provenance": {
+        "path": "workflow.md",
+        "revision": "47c8e1f02a3fd68af97fe2d218c066e7bcb79d11",
+        "source": "skyoxu/newrouge",
+        "url": "https://github.com/skyoxu/newrouge/blob/47c8e1f02a3fd68af97fe2d218c066e7bcb79d11/workflow.md#L16-L203"
+      },
+      "ref": "local04.setup_guide@0.1.0",
+      "summary": "按项目档位检查建仓入口并独立保存已接收的 GDD。",
+      "title": "单项目建仓与设计交接",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "回合",
+        "移动"
+      ],
+      "archive_state": "present",
+      "dependencies": [
+        "skeleton.card_battle@0.1.0"
+      ],
+      "details": {
+        "coexistence": "仅适用于当前作用域。不同阶段可以分别采用，输入所有者在阶段切换时交接。同一战斗界面在固定全景与选牌特写之间二选一，选择特写时替换镜头设置并保留战斗状态。",
+        "conflicts": [
+          "同一回合只能有一个状态写入者。并用时明确战斗与探索的阶段边界，互不代写。",
+          "两个镜头控制器不能同时改写同一视口的缩放。"
+        ],
+        "defaults": {
+          "camera": "fixed",
+          "clock": "turn",
+          "input_owner": "战斗",
+          "movement": "manual",
+          "presentation_paused": false,
+          "zoom": 1.0
+        },
+        "dependencies": [
+          "宿主提供阶段状态与可暂停表现时钟。",
+          "宿主提供单一 Camera2D 与输入路由。"
+        ],
+        "design_boundary": "实现差异按 ADR 记录。若改变速度、惯性或拒绝条件，保留已签 H1，交回设计来源复核。",
+        "dimensions": {
+          "camera": "固定镜头，缩放适配牌桌安全区。Camera2D 居中，朝向固定，初始缩放 1 倍。",
+          "input": "手牌区接收选择与取消，确认时只允许提交一次行动。使用指针选牌，ui_accept 确认，ui_cancel 取消。",
+          "integration": "战斗宿主拥有手牌、费用、弃牌堆，提交后发出行动结果。牌面资源可替换。更新费用和弃牌堆后通知 card_played。接入顺序为挂载资源与界面、恢复逻辑状态、启用镜头、最后交接输入。",
+          "loop": "回合开始、抽牌、选择目标、提交、结算、结束。目标失效或费用不足则返回选择阶段。胜利后移交探索输入，失败后允许重开。",
+          "motion_physics": "用槽位映射表现移动，无重力或刚体碰撞。无需碰撞体，碰撞层和掩码均为 0。",
+          "resources_rules": "出牌只扣一次费，拒绝时牌与费用不变。重开恢复初始牌组与种子。",
+          "space": "2D 牌桌采用逻辑槽位，屏幕坐标不决定结算顺序。每槽容纳一张牌。",
+          "time": "按回合决定，动画使用独立表现时钟。暂停不消耗剩余行动。按有效事件推进，不依赖固定仿真步长。暂停同时冻结表现时钟。"
+        },
+        "integration_order": [
+          "挂载资源与界面",
+          "恢复逻辑状态",
+          "启用镜头",
+          "最后交接输入"
+        ],
+        "scope": "战斗"
+      },
+      "entry_sha256": "ebdd7c2b7c3f55bb9227fa27c49ef0c6cd585f1affd529171f00071c3dd08812",
+      "facets": {
+        "coverage_scope": "战斗",
+        "primary_eligible": false
+      },
+      "files": {
+        "entries/light-preset/preset.card_battle/0.1.0/body.md": "687df9c6634d37fb1f16654a1e5ec322988ed23a2ab97fe3ed1bd32bf0216ff3"
+      },
+      "fixture": false,
+      "id": "preset.card_battle",
+      "kind": "light-preset",
+      "license": {
+        "attribution": "Local 04, section 2.3",
+        "license": "Project-authored guidance"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "25a2d30401bcb521182bacd48eb069d0f063368aef5a54221f85a81afcdd5e01",
+      "provenance": {
+        "path": "local-04-knowledge-prd-v0.1.md",
+        "revision": "3fabd417714e40ad28a75b86a47e04fdc19a4a94f2d4f77d16f3ce4628e78380",
+        "source": "Local 04 PRD"
+      },
+      "ref": "preset.card_battle@0.1.0",
+      "summary": "按回合决定，动画使用独立表现时钟。暂停不消耗剩余行动。",
+      "title": "卡牌战斗轻预设",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "选牌放大",
+        "卡牌特写"
+      ],
+      "archive_state": "present",
+      "dependencies": [
+        "skeleton.card_battle@0.1.0"
+      ],
+      "details": {
+        "coexistence": "仅适用于当前作用域。不同阶段可以分别采用，输入所有者在阶段切换时交接。同一战斗界面在固定全景与选牌特写之间二选一，选择特写时替换镜头设置并保留战斗状态。",
+        "conflicts": [
+          "同一回合只能有一个状态写入者。并用时明确战斗与探索的阶段边界，互不代写。",
+          "两个镜头控制器不能同时改写同一视口的缩放。"
+        ],
+        "defaults": {
+          "camera": "focus",
+          "clock": "turn",
+          "input_owner": "战斗",
+          "movement": "manual",
+          "presentation_paused": false,
+          "zoom": 1.25
+        },
+        "dependencies": [
+          "宿主提供阶段状态与可暂停表现时钟。",
+          "宿主提供单一 Camera2D 与输入路由。"
+        ],
+        "design_boundary": "实现差异按 ADR 记录。若改变速度、惯性或拒绝条件，保留已签 H1，交回设计来源复核。若特写改变可见信息或可选目标，暂停采用并交回设计方。",
+        "dimensions": {
+          "camera": "Camera2D 固定朝向。选择手牌时使用 1.25 倍局部特写，取消或提交时恢复全景。特写不得遮挡目标、费用或取消按钮。",
+          "input": "手牌区接收选择与取消，确认时只允许提交一次行动。使用指针选牌，ui_accept 确认，ui_cancel 取消。",
+          "integration": "战斗宿主拥有手牌、费用、弃牌堆，提交后发出行动结果。牌面资源可替换。更新费用和弃牌堆后通知 card_played。接入顺序为挂载资源与界面、恢复逻辑状态、启用镜头、最后交接输入。",
+          "loop": "回合开始、抽牌、选择目标、提交、结算、结束。目标失效或费用不足则返回选择阶段。胜利后移交探索输入，失败后允许重开。",
+          "motion_physics": "用槽位映射表现移动，无重力或刚体碰撞。无需碰撞体，碰撞层和掩码均为 0。",
+          "resources_rules": "出牌只扣一次费，拒绝时牌与费用不变。重开恢复初始牌组与种子。",
+          "space": "2D 牌桌采用逻辑槽位，屏幕坐标不决定结算顺序。每槽容纳一张牌。",
+          "time": "按回合决定，动画使用独立表现时钟。暂停不消耗剩余行动。按有效事件推进，不依赖固定仿真步长。暂停同时冻结表现时钟。"
+        },
+        "integration_order": [
+          "挂载资源与界面",
+          "恢复逻辑状态",
+          "启用镜头",
+          "最后交接输入"
+        ],
+        "scope": "战斗"
+      },
+      "entry_sha256": "b2eedc03d664b2469d6f7d06db053bd2df113edac87549ef68c6e4089f073cc3",
+      "facets": {
+        "coverage_scope": "战斗",
+        "primary_eligible": false
+      },
+      "files": {
+        "entries/light-preset/preset.card_focus/0.1.0/body.md": "3ab47f486263731e3524366e1e9984b39032db653d47906914f0e7c3286d5cd8"
+      },
+      "fixture": false,
+      "id": "preset.card_focus",
+      "kind": "light-preset",
+      "license": {
+        "attribution": "Local 04, section 2.3",
+        "license": "Project-authored guidance"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "82be2b518fec8017056c930b5c086e1cbfadcc5e38c5af9ede6176b06b1848c1",
+      "provenance": {
+        "path": "local-04-knowledge-prd-v0.1.md",
+        "revision": "3fabd417714e40ad28a75b86a47e04fdc19a4a94f2d4f77d16f3ce4628e78380",
+        "source": "Local 04 PRD"
+      },
+      "ref": "preset.card_focus@0.1.0",
+      "summary": "选择手牌时使用 1.25 倍局部特写，取消或提交时恢复全景。",
+      "title": "选牌特写轻预设",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "回合",
+        "移动"
+      ],
+      "archive_state": "present",
+      "dependencies": [
+        "skeleton.grid_explore@0.1.0"
+      ],
+      "details": {
+        "coexistence": "仅适用于当前作用域。不同阶段可以分别采用，输入所有者在阶段切换时交接。同一地图选择跟随或区域固定镜头之一。切换时先交接边界，避免双重跟随。",
+        "conflicts": [
+          "同一回合只能有一个状态写入者。并用时明确战斗与探索的阶段边界，互不代写。",
+          "两个镜头控制器不能同时改写同一视口的缩放。"
+        ],
+        "defaults": {
+          "camera": "follow",
+          "clock": "turn",
+          "input_owner": "探索",
+          "movement": "manual",
+          "presentation_paused": false,
+          "zoom": 1.0
+        },
+        "dependencies": [
+          "宿主提供阶段状态与可暂停表现时钟。",
+          "宿主提供单一 Camera2D 与输入路由。"
+        ],
+        "design_boundary": "实现差异按 ADR 记录。若改变速度、惯性或拒绝条件，保留已签 H1，交回设计来源复核。",
+        "dimensions": {
+          "camera": "镜头跟随角色并限制在地图边缘，区域切换时重置边界。Camera2D 朝向固定，缩放 1 倍，先设边界再启用跟随。",
+          "input": "地图接收四向移动与取消，事件结算期间拒绝移动。消费 ui_left、ui_right、ui_up、ui_down，弹窗期间由弹窗消费确认和取消。",
+          "integration": "探索宿主拥有格坐标、可见集、占用表。位置提交后发出进入格事件，瓦片资源可替换。更新逻辑坐标后通知 cell_entered。接入顺序为挂载资源与界面、恢复逻辑状态、启用镜头、最后交接输入。",
+          "loop": "选方向、验证、移动、揭示、触发、抵达或继续。重开清除本轮临时状态。抵达终点完成探索。战斗结束后恢复位置，重开恢复入口格。",
+          "motion_physics": "手动移动。先判越界及占用，再原子更新所在格，不依赖重力。占用表判阻挡，无物理碰撞层或掩码。",
+          "resources_rules": "受阻时位置与行动次数保持不变。格子进入事件只消费一次移动点。",
+          "space": "2D 俯视网格，逻辑坐标用整数列行，原点在左上。每格默认 32 像素，逻辑宽高均为一格。",
+          "time": "一次合法移动推进一个回合。暂停冻结表现时钟，不重复提交。按有效事件推进，不依赖固定仿真步长。暂停同时冻结表现时钟。"
+        },
+        "integration_order": [
+          "挂载资源与界面",
+          "恢复逻辑状态",
+          "启用镜头",
+          "最后交接输入"
+        ],
+        "scope": "探索"
+      },
+      "entry_sha256": "36ace8876a4df7a87b69369536d1e29c9edd5206c626efcf648b7a0c4feefbb6",
+      "facets": {
+        "coverage_scope": "探索",
+        "primary_eligible": false
+      },
+      "files": {
+        "entries/light-preset/preset.grid_explore/0.1.0/body.md": "33b74e5695d82a789528f81ad2f82f3bae5fc0a64e0b0c1e10d20c781905c40c"
+      },
+      "fixture": false,
+      "id": "preset.grid_explore",
+      "kind": "light-preset",
+      "license": {
+        "attribution": "Local 04, section 2.3",
+        "license": "Project-authored guidance"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "6ae6b6af669d766d8d49c8c61c11c489fc4a030c351bb9f2645bade2e785fcc2",
+      "provenance": {
+        "path": "local-04-knowledge-prd-v0.1.md",
+        "revision": "3fabd417714e40ad28a75b86a47e04fdc19a4a94f2d4f77d16f3ce4628e78380",
+        "source": "Local 04 PRD"
+      },
+      "ref": "preset.grid_explore@0.1.0",
+      "summary": "一次合法移动推进一个回合。暂停冻结表现时钟，不重复提交。",
+      "title": "格子探索轻预设",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "回合",
+        "移动",
+        "回合移动",
+        "turn-based movement"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "conflicts": [
+          "同一回合只能有一个状态写入者。并用时明确战斗与探索的阶段边界，互不代写。"
+        ],
+        "decision": "通过构筑、选牌与费用分配推进战斗，达成胜利条件后才进入下一阶段。",
+        "defaults": {
+          "clock": "turn",
+          "input_owner": "战斗",
+          "movement": "manual",
+          "presentation_paused": false
+        },
+        "difference": "通过构筑、选牌与费用分配推进战斗，达成胜利条件后才进入下一阶段。",
+        "dimensions": {
+          "camera": "固定镜头，缩放适配牌桌安全区。Camera2D 居中，朝向固定，初始缩放 1 倍。",
+          "input": "手牌区接收选择与取消，确认时只允许提交一次行动。使用指针选牌，ui_accept 确认，ui_cancel 取消。",
+          "integration": "战斗宿主拥有手牌、费用、弃牌堆，提交后发出行动结果。牌面资源可替换。更新费用和弃牌堆后通知 card_played。",
+          "loop": "回合开始、抽牌、选择目标、提交、结算、结束。目标失效或费用不足则返回选择阶段。胜利后移交探索输入，失败后允许重开。",
+          "motion_physics": "用槽位映射表现移动，无重力或刚体碰撞。无需碰撞体，碰撞层和掩码均为 0。",
+          "resources_rules": "出牌只扣一次费，拒绝时牌与费用不变。重开恢复初始牌组与种子。",
+          "space": "2D 牌桌采用逻辑槽位，屏幕坐标不决定结算顺序。每槽容纳一张牌。",
+          "time": "按回合决定，动画使用独立表现时钟。暂停不消耗剩余行动。按有效事件推进，不依赖固定仿真步长。暂停同时冻结表现时钟。"
+        },
+        "progress_condition": "通过构筑、选牌与费用分配推进战斗，达成胜利条件后才进入下一阶段。",
+        "roles": [
+          "primary",
+          "secondary"
+        ],
+        "scope": "战斗",
+        "shared_terms": [
+          "回合",
+          "移动"
+        ],
+        "state_owner": "card_battle"
+      },
+      "entry_sha256": "5e81019a1c143dfd956919f4076a8a945c81ecccf86d8069850b9b5aa65b30ad",
+      "facets": {
+        "clock": "turn",
+        "coverage_scope": "战斗",
+        "dimension": "2D"
+      },
+      "files": {
+        "entries/mechanic-skeleton/skeleton.card_battle/0.1.0/body.md": "2a7d0c6be0142916dcf8ccde775f897d0ea645c2f0e990f834bd7af08e9fa7ec"
+      },
+      "fixture": false,
+      "id": "skeleton.card_battle",
+      "kind": "mechanic-skeleton",
+      "license": {
+        "attribution": "Local 04, section 2.3",
+        "license": "Project-authored guidance"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "8170d88b3669de67420b634ea36da2f9b01292d4d263ac7273fae27ac2633492",
+      "provenance": {
+        "path": "local-04-knowledge-prd-v0.1.md",
+        "revision": "3fabd417714e40ad28a75b86a47e04fdc19a4a94f2d4f77d16f3ce4628e78380",
+        "source": "Local 04 PRD"
+      },
+      "ref": "skeleton.card_battle@0.1.0",
+      "summary": "通过构筑、选牌与费用分配推进战斗，达成胜利条件后才进入下一阶段。",
+      "title": "卡牌战斗",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "回合",
+        "移动",
+        "回合移动",
+        "turn-based movement"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "conflicts": [
+          "同一回合只能有一个状态写入者。并用时明确战斗与探索的阶段边界，互不代写。"
+        ],
+        "decision": "通过路线选择、逐格移动和区域揭示抵达目标格，触发事件后推进地图。",
+        "defaults": {
+          "clock": "turn",
+          "input_owner": "探索",
+          "movement": "manual",
+          "presentation_paused": false
+        },
+        "difference": "通过路线选择、逐格移动和区域揭示抵达目标格，触发事件后推进地图。",
+        "dimensions": {
+          "camera": "镜头跟随角色并限制在地图边缘，区域切换时重置边界。Camera2D 朝向固定，缩放 1 倍，先设边界再启用跟随。",
+          "input": "地图接收四向移动与取消，事件结算期间拒绝移动。消费 ui_left、ui_right、ui_up、ui_down，弹窗期间由弹窗消费确认和取消。",
+          "integration": "探索宿主拥有格坐标、可见集、占用表。位置提交后发出进入格事件，瓦片资源可替换。更新逻辑坐标后通知 cell_entered。",
+          "loop": "选方向、验证、移动、揭示、触发、抵达或继续。重开清除本轮临时状态。抵达终点完成探索。战斗结束后恢复位置，重开恢复入口格。",
+          "motion_physics": "手动移动。先判越界及占用，再原子更新所在格，不依赖重力。占用表判阻挡，无物理碰撞层或掩码。",
+          "resources_rules": "受阻时位置与行动次数保持不变。格子进入事件只消费一次移动点。",
+          "space": "2D 俯视网格，逻辑坐标用整数列行，原点在左上。每格默认 32 像素，逻辑宽高均为一格。",
+          "time": "一次合法移动推进一个回合。暂停冻结表现时钟，不重复提交。按有效事件推进，不依赖固定仿真步长。暂停同时冻结表现时钟。"
+        },
+        "progress_condition": "通过路线选择、逐格移动和区域揭示抵达目标格，触发事件后推进地图。",
+        "roles": [
+          "primary",
+          "secondary"
+        ],
+        "scope": "探索",
+        "shared_terms": [
+          "回合",
+          "移动"
+        ],
+        "state_owner": "grid_explore"
+      },
+      "entry_sha256": "b15ed4beef5a1f6555ca1d10259b5c56fd8a679c074d81a9e5a9647ba6d4abe0",
+      "facets": {
+        "clock": "turn",
+        "coverage_scope": "探索",
+        "dimension": "2D"
+      },
+      "files": {
+        "entries/mechanic-skeleton/skeleton.grid_explore/0.1.0/body.md": "51138ea5d0ab773a5e2b0d6d6554fd6f56513573226d8885fc0c99309dfd8d66"
+      },
+      "fixture": false,
+      "id": "skeleton.grid_explore",
+      "kind": "mechanic-skeleton",
+      "license": {
+        "attribution": "Local 04, section 2.3",
+        "license": "Project-authored guidance"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "e23046a9af6d2fe3a3194a5fbf92969bc191cfdf1ec8f3d271f39f7f365364b3",
+      "provenance": {
+        "path": "local-04-knowledge-prd-v0.1.md",
+        "revision": "3fabd417714e40ad28a75b86a47e04fdc19a4a94f2d4f77d16f3ce4628e78380",
+        "source": "Local 04 PRD"
+      },
+      "ref": "skeleton.grid_explore@0.1.0",
+      "summary": "通过路线选择、逐格移动和区域揭示抵达目标格，触发事件后推进地图。",
+      "title": "格子探索",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "结果提示",
+        "拒绝反馈",
+        "静音反馈",
+        "可采样动画"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "card_path": "modules/result_pulse/CARD.md",
+        "check_path": "example/check_pulse.gd",
+        "feedback": {
+          "audio": "Master, -18 dB, 550/352 Hz",
+          "duration_ms": 600,
+          "intensity": "1.08 倍，向上 12 或向下 8 像素",
+          "interrupt": "任意时刻新事件或 clear()",
+          "muted": "ACCEPTED 上移，REJECTED 下移",
+          "trigger": "宿主提交新事件及结果"
+        },
+        "host_path": "example/pulse_host.tscn",
+        "known_gaps": [
+          "外放听感、其他平台和导出待验证"
+        ],
+        "requirements": {
+          "godot_version": "4.5.1"
+        },
+        "scene_path": "modules/result_pulse/pulse.tscn",
+        "source_nodes": [
+          "DeathSound",
+          "MessageLabel",
+          "MessageTimer"
+        ],
+        "source_paths": [
+          "2d/dodge_the_creeps/main.gd",
+          "2d/dodge_the_creeps/main.tscn",
+          "2d/dodge_the_creeps/hud.gd",
+          "2d/dodge_the_creeps/hud.tscn"
+        ],
+        "template": "local04.godot.windows-gdscript@0.1.1"
+      },
+      "entry_sha256": "7ffc0386f43bd64492535b81974cca543c310365f7d2549f08442b14cecb80ee",
+      "facets": {
+        "clock": "absolute",
+        "godot_version": "4.5.1",
+        "input": "bool",
+        "language": "GDScript",
+        "muted": true,
+        "scope": "HUD",
+        "state": "host"
+      },
+      "files": {
+        "entries/module/ui.result_pulse/0.1.0/example/check_pulse.gd": "9fb60972ede762314d35972dfc1f8d57979beef21f92abb28091a4d5cb76b7b9",
+        "entries/module/ui.result_pulse/0.1.0/example/pulse_host.gd": "df0d4c713cd7eb2083afdf68af8bbf3658a146bc88cb61bebc24cdd57f403e93",
+        "entries/module/ui.result_pulse/0.1.0/example/pulse_host.tscn": "ed43b60e66c88f18790d27b717f77e5b134119cc43ea0cfc5c39a3cdb3bc8b10",
+        "entries/module/ui.result_pulse/0.1.0/modules/result_pulse/CARD.md": "5941ad67394b74c24e739a1cfe885d40f67c2d3ef0c981e62a445ca4f2655877",
+        "entries/module/ui.result_pulse/0.1.0/modules/result_pulse/LICENSE-demo.txt": "fa7c29376d85c548b5ba7abfbb664faf55d407ddda7b4766c33022cfc9f385b0",
+        "entries/module/ui.result_pulse/0.1.0/modules/result_pulse/pulse.gd": "f6226f77666c3e33082ded18d9cdb24c383b9e8b619b15445ffa5ec4cf8d7848",
+        "entries/module/ui.result_pulse/0.1.0/modules/result_pulse/pulse.tscn": "fdd225d4fc11653119b98a2bd585587408d293b7850815463780b91a29feeee7"
+      },
+      "fixture": false,
+      "id": "ui.result_pulse",
+      "kind": "module",
+      "license": {
+        "attribution": "Dodge the Creeps (c) 2017 KidsCanCode.",
+        "license": "MIT"
+      },
+      "lifecycle": "candidate",
+      "maturity": "reference-implementation",
+      "metadata_sha256": "bf6ffe6b211b754d1edb7f13485139dc206a752a253028514a6146de7dfe1e6a",
+      "provenance": {
+        "path": "2d/dodge_the_creeps/hud.tscn",
+        "revision": "14fcc0e133d7eca12596bc6cc92b381d1fa622b1",
+        "source": "godotengine/godot-demo-projects / Dodge the Creeps",
+        "url": "https://github.com/godotengine/godot-demo-projects/blob/14fcc0e133d7eca12596bc6cc92b381d1fa622b1/2d/dodge_the_creeps/hud.tscn"
+      },
+      "ref": "ui.result_pulse@0.1.0",
+      "summary": "使用调用方时钟采样动画。确认和拒绝使用同一结果驱动文字、位移和提示音，静音可辨，不触发结算。",
+      "title": "确认与拒绝反馈",
+      "verification_summary": [
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "repo-verified",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "headless"
+        },
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "repo-verified",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "visual-capture"
+        }
+      ],
+      "verifications": [
+        {
+          "path": "verifications/module/ui.result_pulse/0.1.0/VR-20261212-01.json",
+          "sha256": "c9e086c81bd2da5fcfa94e5b187211dfdeafdee8171dc291b86493b7258740e4"
+        },
+        {
+          "path": "verifications/module/ui.result_pulse/0.1.0/VR-20261212-02.json",
+          "sha256": "85ac6850012e882dcd65aa788919dab9482e386a2b8d2442d9e5f6473d489cc7"
+        },
+        {
+          "path": "verifications/module/ui.result_pulse/0.1.0/local04-1d312aad0121-pulse.png",
+          "sha256": "ace64fbaff67ea4e4892b58533264bb0062f627d84e0208a98124a341c348ad4"
+        }
+      ],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": true
+    },
+    {
+      "aliases": [
+        "分数显示",
+        "HUD 分数",
+        "ScoreDisplay"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "card_path": "modules/score_display/CARD.md",
+        "check_path": "example/check_score_display.gd",
+        "host_path": "example/score_host.tscn",
+        "known_gaps": [
+          "模块导出与其他平台待验证",
+          "简中文字形需另测"
+        ],
+        "requirements": {
+          "godot_version": "4.5.1"
+        },
+        "scene_path": "modules/score_display/score_display.tscn",
+        "source_node": "ScoreLabel",
+        "source_paths": [
+          "2d/dodge_the_creeps/hud.tscn",
+          "2d/dodge_the_creeps/hud.gd",
+          "2d/dodge_the_creeps/main.gd",
+          "2d/dodge_the_creeps/fonts/Xolonium-Regular.ttf"
+        ],
+        "starter_sha256": "ca08a623c18bb9808a00df1a1d80475db40173ca8cc70c89a322909cfb20398c",
+        "template": "local04.godot.windows-gdscript@0.1.1"
+      },
+      "entry_sha256": "89e947ad86a78771a35d65e29c27dd94ecbf01409e54980ad8196675569faf49",
+      "facets": {
+        "godot_version": "4.5.1",
+        "input": "int",
+        "language": "GDScript",
+        "scope": "HUD",
+        "state": "host"
+      },
+      "files": {
+        "entries/module/ui.score_display/0.1.0/example/check_score_display.gd": "8799493e871af627a48b1840657b6d0e0ae8dba8b99cc8c1342737245eb67489",
+        "entries/module/ui.score_display/0.1.0/example/score_host.gd": "691031303f12cbc38b740f3d02dc6eb3da0ff9a071a9d47c00d9666ccf0683d4",
+        "entries/module/ui.score_display/0.1.0/example/score_host.tscn": "12d91b40883bea63a1f7050cd98c9c6a0d7697b8a942a5f8367c9c540fc20b5a",
+        "entries/module/ui.score_display/0.1.0/modules/score_display/CARD.md": "0c2f1415a8700db45ccc42eafa25612c0c58cc4a2dd7e8d682e79184a61fb950",
+        "entries/module/ui.score_display/0.1.0/modules/score_display/LICENSE-demo.txt": "fa7c29376d85c548b5ba7abfbb664faf55d407ddda7b4766c33022cfc9f385b0",
+        "entries/module/ui.score_display/0.1.0/modules/score_display/fonts/LICENSE.txt": "0e18b49e25c5697ca3c7e216ed39d0684a0d3a58a10435f699965e872105ab43",
+        "entries/module/ui.score_display/0.1.0/modules/score_display/fonts/Xolonium-Regular.ttf": "d6453340972bfa0d42a660765021a915703e4536adc37888fe8eba3981e0ad3d",
+        "entries/module/ui.score_display/0.1.0/modules/score_display/score_display.gd": "ce7821d074154abaa7eeb65873f00becd417ab01fa840dedcfd18d64bf49c865",
+        "entries/module/ui.score_display/0.1.0/modules/score_display/score_display.tscn": "a5231cc8114ef47f5922ecd9c0bfcfaa2a86346f1414bdcd7ee37c3f267c00ad"
+      },
+      "fixture": false,
+      "id": "ui.score_display",
+      "kind": "module",
+      "license": {
+        "attribution": "Dodge the Creeps (c) 2017 KidsCanCode. Xolonium (c) 2011-2016 Severin Meyer.",
+        "license": "MIT AND OFL-1.1"
+      },
+      "lifecycle": "candidate",
+      "maturity": "reference-implementation",
+      "metadata_sha256": "cc0dd5d04f57cd16957ba3d7807ef5e1b5e46f53b6fee88e9c08489c2a04eb11",
+      "provenance": {
+        "path": "2d/dodge_the_creeps/hud.tscn",
+        "revision": "14fcc0e133d7eca12596bc6cc92b381d1fa622b1",
+        "source": "godotengine/godot-demo-projects / Dodge the Creeps",
+        "url": "https://github.com/godotengine/godot-demo-projects/blob/14fcc0e133d7eca12596bc6cc92b381d1fa622b1/2d/dodge_the_creeps/hud.tscn"
+      },
+      "ref": "ui.score_display@0.1.0",
+      "summary": "在 HUD 显示宿主提交的整数分数。支持前缀和字体替换，不负责计分或结算。",
+      "title": "计分显示",
+      "verification_summary": [
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "repo-verified",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "headless"
+        },
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "repo-verified",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "visual-capture"
+        }
+      ],
+      "verifications": [
+        {
+          "path": "verifications/module/ui.score_display/0.1.0/VR-20261212-01.json",
+          "sha256": "137f42ba2ef46a7bfada64cd67b3a127642f77e33afe2116da3137b48af9f70f"
+        },
+        {
+          "path": "verifications/module/ui.score_display/0.1.0/VR-20261212-02.json",
+          "sha256": "674128275563ae7e080736dd5a5bf6884bf103584b133542e6a090ad2abc05f2"
+        },
+        {
+          "path": "verifications/module/ui.score_display/0.1.0/local04-c0ad4ab33b8c-score-7.png",
+          "sha256": "c4129376ceb4d23531b7666d403d7bdb865452fdef3aecf88e0d2ed39acff838"
+        }
+      ],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": true
+    },
+    {
+      "aliases": [
+        "计时加分",
+        "领取加分",
+        "计分配方"
+      ],
+      "archive_state": "present",
+      "dependencies": [
+        "ui.score_display@0.1.0"
+      ],
+      "details": {
+        "body_path": "body.md",
+        "check_path": "recipe/check_recipe.gd",
+        "module_card_path": "modules/score_display/CARD.md",
+        "order": [
+          "mount_label",
+          "connect_score_changed(int)",
+          "show_initial_value",
+          "start_timer"
+        ],
+        "pickup_path": "recipe/pickup.tscn",
+        "requirements": {
+          "godot_version": "4.5.1"
+        },
+        "template": "local04.godot.windows-gdscript@0.1.1",
+        "timer_path": "recipe/timer.tscn"
+      },
+      "entry_sha256": "1169460f40bffb410c0131b7d01543c951a58c787430a42c2b03dcece32ce354",
+      "facets": {
+        "godot_version": "4.5.1",
+        "input": [
+          "timeout",
+          "pickup"
+        ],
+        "language": "GDScript",
+        "scope": "HUD",
+        "state": "host"
+      },
+      "files": {
+        "entries/recipe/recipe.timer_score_display/0.1.0/body.md": "6f5fd2c672110ea30048d7a65ce96ab2dec4a80dc3ca54e9f11843e8be908b2d",
+        "entries/recipe/recipe.timer_score_display/0.1.0/recipe/check_recipe.gd": "e3f8f95b3f5545aeef71f9564c7cba0d1410090103c47cc5811f0f5f0dbba532",
+        "entries/recipe/recipe.timer_score_display/0.1.0/recipe/host.gd": "b4e6970403751affffd59f14a3f26a9030cef6f41cab46ac28426b6080e0f967",
+        "entries/recipe/recipe.timer_score_display/0.1.0/recipe/pickup.tscn": "978a006631df1c8c6e0afe9e250698ffa8188dde420f9d634eb271eb1c40c9bf",
+        "entries/recipe/recipe.timer_score_display/0.1.0/recipe/timer.tscn": "56d1d64b685e500471876604fd82eca224f83a36eb6eeef06823b4f45c2c2af9"
+      },
+      "fixture": false,
+      "id": "recipe.timer_score_display",
+      "kind": "recipe",
+      "license": {
+        "attribution": "Local 04 starter v0.1 and Local 04 recipe hosts",
+        "license": "Local 04 project material. Module carries separate MIT and OFL-1.1 notices."
+      },
+      "lifecycle": "candidate",
+      "maturity": "reference-implementation",
+      "metadata_sha256": "dde5d6358583e2c5f0128169b88b57ae411bf738af062444d64dd39c79de93ea",
+      "provenance": {
+        "path": "example/RECIPE.md",
+        "revision": "ca08a623c18bb9808a00df1a1d80475db40173ca8cc70c89a322909cfb20398c",
+        "source": "local-04-godot-starter-v0.1.zip"
+      },
+      "ref": "recipe.timer_score_display@0.1.0",
+      "summary": "由宿主接收计时或领取事件并持有分数，显示控件只呈现整数。",
+      "title": "计时事件、领取与分数显示",
+      "verification_summary": [
+        {
+          "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+          "evidence_level": "repo-verified",
+          "os": "Windows",
+          "result": "pass",
+          "run_mode": "headless"
+        }
+      ],
+      "verifications": [
+        {
+          "path": "verifications/recipe/recipe.timer_score_display/0.1.0/VR-20261212-01.json",
+          "sha256": "c8c068d2b652d8f0b3fbe581a5550b82fcab1abb10adeafd46488a47fbb522e8"
+        }
+      ],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "headless",
+        "创建场景",
+        "创建节点",
+        "编辑节点",
+        "连接节点信号",
+        "场景检查",
+        "脚本检查",
+        "导出",
+        "运行时输入和观测",
+        "截屏",
+        "录帧",
+        "检查主场景",
+        "抓屏"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "desktop_conditions": [
+          "截屏",
+          "录帧",
+          "抓屏"
+        ],
+        "difference": "本次固定版本要求 Godot 4.6+、Python 3.13+。上游列出 Windows 的 headless 与 live；抓屏或录帧需要可访问的交互桌面。",
+        "evidence_level": "upstream-claim",
+        "license_url": "https://github.com/aigengame/godot-agent/blob/ae208aebd47b23cfe94debde67329dde799c9b25/LICENSE",
+        "mode": [
+          "headless",
+          "live"
+        ],
+        "observed_on": "2026-12-10",
+        "operation_requirements": {
+          "录帧": {
+            "desktop": true
+          },
+          "截屏": {
+            "desktop": true
+          },
+          "抓屏": {
+            "desktop": true
+          }
+        },
+        "operations": [
+          "headless",
+          "创建场景",
+          "创建节点",
+          "编辑节点",
+          "连接节点信号",
+          "场景检查",
+          "脚本检查",
+          "导出",
+          "运行时输入和观测",
+          "截屏",
+          "录帧",
+          "检查主场景",
+          "抓屏"
+        ],
+        "recommendation": "场景创建可用 scene create，节点创建、属性编辑和信号连接可用 node add、node set、node connect-signal。满足版本条件时可做无界面编辑与验证，窗口抓屏另需交互桌面。",
+        "reference_only": false,
+        "requirements": {
+          "godot_version": "4.6",
+          "python_version": "3.13"
+        },
+        "stars_observed": 60,
+        "stars_snapshot": 57,
+        "supported_languages": [
+          "GDScript",
+          "C#"
+        ],
+        "tool_type": "CLI、Agent Skill、MCP"
+      },
+      "entry_sha256": "4a89757258d4cdee08b729dfe203f1da3b8c434e21035d063a8ce9be2aaf4d56",
+      "facets": {
+        "language": [
+          "GDScript",
+          "C#"
+        ],
+        "mode": [
+          "headless",
+          "live"
+        ],
+        "operation": [
+          "headless",
+          "创建场景",
+          "创建节点",
+          "编辑节点",
+          "连接节点信号",
+          "场景检查",
+          "脚本检查",
+          "导出",
+          "运行时输入和观测",
+          "截屏",
+          "录帧",
+          "检查主场景",
+          "抓屏"
+        ]
+      },
+      "files": {
+        "entries/tool/tool.aigengame.godot-agent/0.1.0/body.md": "e0013793c857a8d94f5ae883714352126aaa4e1a045557c73097741ea281c315"
+      },
+      "fixture": false,
+      "id": "tool.aigengame.godot-agent",
+      "kind": "tool",
+      "license": {
+        "attribution": "MIT · aigengame",
+        "license": "MIT"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "df4e583c976cc5f03cbc1909551aff38cf1731efbf491484689df17164ec987e",
+      "provenance": {
+        "revision": "ae208aebd47b23cfe94debde67329dde799c9b25",
+        "source": "aigengame/godot-agent",
+        "url": "https://github.com/aigengame/godot-agent/blob/ae208aebd47b23cfe94debde67329dde799c9b25/README.md"
+      },
+      "ref": "tool.aigengame.godot-agent@0.1.0",
+      "summary": "本次固定版本要求 Godot 4.6+、Python 3.13+。上游列出 Windows 的 headless 与 live；抓屏或录帧需要可访问的交互桌面。",
+      "title": "aigengame/godot-agent",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "启动编辑器",
+        "运行工程",
+        "抓日志",
+        "创建场景",
+        "创建节点",
+        "UID 操作"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "desktop_conditions": [],
+        "difference": "Godot 可执行文件，Node.js 18+ 与 npm。4.4+ 的 UID 操作按版本判断。",
+        "evidence_level": "upstream-claim",
+        "license_url": "https://github.com/Coding-Solo/godot-mcp/blob/1209744fad78f3998f98c7394fd0f6ef50da5281/LICENSE",
+        "mode": [
+          "headless",
+          "editor"
+        ],
+        "observed_on": "2026-12-10",
+        "operation_requirements": {
+          "UID 操作": {
+            "godot_version": "4.4"
+          }
+        },
+        "operations": [
+          "启动编辑器",
+          "运行工程",
+          "抓日志",
+          "创建场景",
+          "创建节点",
+          "UID 操作"
+        ],
+        "recommendation": "Windows/GDScript 项目要启动、看报错或做简单场景操作时列为候选。",
+        "reference_only": false,
+        "requirements": {
+          "godot_bin": true,
+          "godot_version": "4.0",
+          "node_version": "18",
+          "npm": true
+        },
+        "stars_observed": 6988,
+        "stars_snapshot": 6536,
+        "supported_languages": [
+          "GDScript",
+          "C#"
+        ],
+        "tool_type": "MCP"
+      },
+      "entry_sha256": "22bb3daf13735f1012534fd06b4956387b2a96e5cbfde77c0d8f80d7e51261ac",
+      "facets": {
+        "language": [
+          "GDScript",
+          "C#"
+        ],
+        "mode": [
+          "headless",
+          "editor"
+        ],
+        "operation": [
+          "启动编辑器",
+          "运行工程",
+          "抓日志",
+          "创建场景",
+          "创建节点",
+          "UID 操作"
+        ]
+      },
+      "files": {
+        "entries/tool/tool.coding-solo.godot-mcp/0.1.0/body.md": "6c9cd23f28b2b37f9b9f10e6680e3a43b919ccf534e5980131215f6947dcf411"
+      },
+      "fixture": false,
+      "id": "tool.coding-solo.godot-mcp",
+      "kind": "tool",
+      "license": {
+        "attribution": "MIT · Solomon Elias",
+        "license": "MIT"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "d22a97a36dd181cd13d4082b9d1e9c3ab4e094b378d5393dfe007020eb973d4c",
+      "provenance": {
+        "revision": "1209744fad78f3998f98c7394fd0f6ef50da5281",
+        "source": "Coding-Solo/godot-mcp",
+        "url": "https://github.com/Coding-Solo/godot-mcp/blob/1209744fad78f3998f98c7394fd0f6ef50da5281/README.md"
+      },
+      "ref": "tool.coding-solo.godot-mcp@0.1.0",
+      "summary": "Godot 可执行文件，Node.js 18+ 与 npm。4.4+ 的 UID 操作按版本判断。",
+      "title": "Coding-Solo/godot-mcp",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "工程检查",
+        "场景编辑",
+        "GDScript",
+        "素材接入",
+        "导出",
+        "检查主场景"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "desktop_conditions": [],
+        "difference": "上游面向 Godot 4.7，声明兼容 4.x；各项脚本分别核对解释器、Godot 路径及目标版本。",
+        "evidence_level": "upstream-claim",
+        "license_url": "https://github.com/haxqer/godot-skill/blob/037c03e9858ae748bf66c010aeb9942dbe9b93d6/LICENSE",
+        "mode": [
+          "guidance"
+        ],
+        "observed_on": "2026-12-10",
+        "operation_requirements": {},
+        "operations": [
+          "工程检查",
+          "场景编辑",
+          "GDScript",
+          "素材接入",
+          "导出",
+          "检查主场景"
+        ],
+        "recommendation": "从引擎操作说明、结构检查、模板和导出流程入手，4.5 逐项试验。",
+        "reference_only": true,
+        "requirements": {
+          "godot_version": "4.0"
+        },
+        "stars_observed": 260,
+        "stars_snapshot": 254,
+        "supported_languages": [
+          "GDScript"
+        ],
+        "tool_type": "Agent Skill 与本地脚本"
+      },
+      "entry_sha256": "c0e669b6d31d36a9d50b222e707279a5aafa56208e4042132d90088b2b0a4a86",
+      "facets": {
+        "language": [
+          "GDScript"
+        ],
+        "mode": [
+          "guidance"
+        ],
+        "operation": [
+          "工程检查",
+          "场景编辑",
+          "GDScript",
+          "素材接入",
+          "导出",
+          "检查主场景"
+        ]
+      },
+      "files": {
+        "entries/tool/tool.haxqer.godot-skill/0.1.0/body.md": "e148fe980faf982e039cc4e263b1a185f4f006d2106c9cecd33284bcf4a165b7"
+      },
+      "fixture": false,
+      "id": "tool.haxqer.godot-skill",
+      "kind": "tool",
+      "license": {
+        "attribution": "MIT · Qian Xiao",
+        "license": "MIT"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "dc677b5e765fc8d9fb77aea55ecc7cb70d0c4b4325836d9e874c73e66d69c791",
+      "provenance": {
+        "revision": "037c03e9858ae748bf66c010aeb9942dbe9b93d6",
+        "source": "haxqer/godot-skill",
+        "url": "https://github.com/haxqer/godot-skill/blob/037c03e9858ae748bf66c010aeb9942dbe9b93d6/README.md"
+      },
+      "ref": "tool.haxqer.godot-skill@0.1.0",
+      "summary": "上游面向 Godot 4.7，声明兼容 4.x；各项脚本分别核对解释器、Godot 路径及目标版本。",
+      "title": "haxqer/godot-skill",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "场景",
+        "节点",
+        "UI",
+        "信号",
+        "动画",
+        "材质",
+        "创建场景",
+        "编辑节点"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "desktop_conditions": [],
+        "difference": "本次固定版本要求 Godot 4.7+、uv 及编辑器插件。",
+        "evidence_level": "upstream-claim",
+        "license_url": "https://github.com/hi-godot/godot-ai/blob/24e776c39681bd0643a8182e8281b8b1bbd0abd1/LICENSE",
+        "mode": [
+          "editor"
+        ],
+        "observed_on": "2026-12-10",
+        "operation_requirements": {},
+        "operations": [
+          "场景",
+          "节点",
+          "UI",
+          "信号",
+          "动画",
+          "材质",
+          "创建场景",
+          "编辑节点"
+        ],
+        "recommendation": "4.7+ 的编辑器内批量创作。4.5 项目只作工具设计参考。",
+        "reference_only": false,
+        "requirements": {
+          "godot_version": "4.7",
+          "plugin": true,
+          "uv": true
+        },
+        "stars_observed": 4020,
+        "stars_snapshot": 3417,
+        "supported_languages": [
+          "GDScript",
+          "C#"
+        ],
+        "tool_type": "编辑器插件与 MCP"
+      },
+      "entry_sha256": "9303806a7d206d507f8439ad90aa0e337ec9481dab1bca7b7cb70f2c3059bf04",
+      "facets": {
+        "language": [
+          "GDScript",
+          "C#"
+        ],
+        "mode": [
+          "editor"
+        ],
+        "operation": [
+          "场景",
+          "节点",
+          "UI",
+          "信号",
+          "动画",
+          "材质",
+          "创建场景",
+          "编辑节点"
+        ]
+      },
+      "files": {
+        "entries/tool/tool.hi-godot.godot-ai/0.1.0/body.md": "cfbc0213bbc93c8408de582cde6314cdee22f015defc8cdbae09631194a69cb4"
+      },
+      "fixture": false,
+      "id": "tool.hi-godot.godot-ai",
+      "kind": "tool",
+      "license": {
+        "attribution": "MIT · Godot AI contributors",
+        "license": "MIT"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "d9b7ee2ae5bc283ce75a277452f14b95a77e7759fe1e2cd291873b7742885f1b",
+      "provenance": {
+        "revision": "24e776c39681bd0643a8182e8281b8b1bbd0abd1",
+        "source": "hi-godot/godot-ai",
+        "url": "https://github.com/hi-godot/godot-ai/blob/24e776c39681bd0643a8182e8281b8b1bbd0abd1/README.md"
+      },
+      "ref": "tool.hi-godot.godot-ai@0.1.0",
+      "summary": "本次固定版本要求 Godot 4.7+、uv 及编辑器插件。",
+      "title": "hi-godot/godot-ai",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "场景",
+        "节点",
+        "GDScript 检查",
+        "C# 构建",
+        "运行时检查",
+        "创建场景",
+        "编辑节点"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "desktop_conditions": [],
+        "difference": "要求 Godot 4.3+ .NET 编辑器、.NET SDK，并生成或接入项目的 C# 工程与程序集。游戏脚本可用 GDScript。",
+        "evidence_level": "upstream-claim",
+        "license_url": "https://github.com/IvanMurzak/Godot-MCP/blob/81e695940260052bea37363fc920237e0b3f4de1/LICENSE",
+        "mode": [
+          "editor",
+          "live"
+        ],
+        "observed_on": "2026-12-10",
+        "operation_requirements": {
+          "C# 构建": {
+            "language": "C#"
+          },
+          "GDScript 检查": {
+            "language": "GDScript"
+          }
+        },
+        "operations": [
+          "场景",
+          "节点",
+          "GDScript 检查",
+          "C# 构建",
+          "运行时检查",
+          "创建场景",
+          "编辑节点"
+        ],
+        "recommendation": "已有 .NET 工具环境且允许安装 C# 编辑器插件时适用。运行时工具单独核对。",
+        "reference_only": false,
+        "requirements": {
+          "assembly": true,
+          "dotnet_editor": true,
+          "dotnet_sdk": true,
+          "godot_version": "4.3"
+        },
+        "stars_observed": 410,
+        "stars_snapshot": 326,
+        "supported_languages": [
+          "GDScript",
+          "C#"
+        ],
+        "tool_type": "C# 编辑器插件与 MCP"
+      },
+      "entry_sha256": "d4b62ef6085d88d41119819ce4d7bb4bb3ab90a6a12982bbf013cee80f5c3e46",
+      "facets": {
+        "language": [
+          "GDScript",
+          "C#"
+        ],
+        "mode": [
+          "editor",
+          "live"
+        ],
+        "operation": [
+          "场景",
+          "节点",
+          "GDScript 检查",
+          "C# 构建",
+          "运行时检查",
+          "创建场景",
+          "编辑节点"
+        ]
+      },
+      "files": {
+        "entries/tool/tool.ivanmurzak.godot-mcp/0.1.0/body.md": "3f51f373c9a8fd13a40508cbc2e3d254bf361de7b3949f7e1e29a14699d6c523"
+      },
+      "fixture": false,
+      "id": "tool.ivanmurzak.godot-mcp",
+      "kind": "tool",
+      "license": {
+        "attribution": "Apache-2.0 · IvanMurzak",
+        "license": "Apache-2.0"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "78f12fb60651d1aa7ef637865b812c4a1ca8502e89f0cadb58b3a8a6e0d5ff8c",
+      "provenance": {
+        "revision": "81e695940260052bea37363fc920237e0b3f4de1",
+        "source": "IvanMurzak/Godot-MCP",
+        "url": "https://github.com/IvanMurzak/Godot-MCP/blob/81e695940260052bea37363fc920237e0b3f4de1/README.md"
+      },
+      "ref": "tool.ivanmurzak.godot-mcp@0.1.0",
+      "summary": "要求 Godot 4.3+ .NET 编辑器、.NET SDK，并生成或接入项目的 C# 工程与程序集。游戏脚本可用 GDScript。",
+      "title": "IvanMurzak/Godot-MCP",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "Action Platformer"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "known_gaps": [
+          "{{movement_mechanics}}",
+          "{{combat_system}}",
+          "{{level_design_patterns}}",
+          "{{player_abilities}}"
+        ],
+        "role": "reference-only",
+        "sections": [
+          "Movement System",
+          "Combat System",
+          "Level Design Patterns",
+          "Player Abilities and Unlocks"
+        ]
+      },
+      "entry_sha256": "7e9e09a15a03b769296fc82d9c0b8764e99543eb3bf66aa2814ebbabd3e89873",
+      "facets": {
+        "genre": [
+          "action",
+          "platformer",
+          "combat",
+          "movement"
+        ],
+        "primary_eligible": false
+      },
+      "files": {
+        "entries/type-guide/action-platformer/0.1.0/body.md": "f1cbe9e9a52acd01ff120d05ce22fa81b30500933f62a3c6c36642280244057c"
+      },
+      "fixture": false,
+      "id": "action-platformer",
+      "kind": "type-guide",
+      "license": {
+        "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+        "license": "Repository source, retain notices"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "571734195b34bb4ee94e841fedd66ff160f36b779d13e4d5fb3b9d31508078b3",
+      "provenance": {
+        "path": "docs/game-type-guides/action-platformer.md",
+        "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+        "source": "skyoxu/godotgame"
+      },
+      "ref": "action-platformer@0.1.0",
+      "summary": "Side-scrolling or 3D platforming with combat mechanics",
+      "title": "Action Platformer",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "Adventure"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "known_gaps": [
+          "{{exploration_mechanics}}",
+          "{{story_integration}}",
+          "{{puzzle_systems}}",
+          "{{character_interaction}}",
+          "{{inventory_items}}",
+          "{{environmental_storytelling}}"
+        ],
+        "role": "reference-only",
+        "sections": [
+          "Exploration Mechanics",
+          "Story Integration",
+          "Puzzle Systems",
+          "Character Interaction",
+          "Inventory and Items",
+          "Environmental Storytelling"
+        ]
+      },
+      "entry_sha256": "b2524199c05e633a2e8c4becc2c5143168e9be56643665c8c381185acdb6e973",
+      "facets": {
+        "genre": [
+          "adventure",
+          "narrative",
+          "exploration",
+          "story"
+        ],
+        "primary_eligible": false
+      },
+      "files": {
+        "entries/type-guide/adventure/0.1.0/body.md": "06aa57786c2e7ebc7580d501fcdefaabb28933c7b5785d6643bf643f58ae13e7"
+      },
+      "fixture": false,
+      "id": "adventure",
+      "kind": "type-guide",
+      "license": {
+        "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+        "license": "Repository source, retain notices"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "c94bf99f3b60de3e97a27776b95a738886c348fcc05adcad08a1edd57d2330c2",
+      "provenance": {
+        "path": "docs/game-type-guides/adventure.md",
+        "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+        "source": "skyoxu/godotgame"
+      },
+      "ref": "adventure@0.1.0",
+      "summary": "Story-driven exploration and narrative",
+      "title": "Adventure",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "Card Game"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "known_gaps": [
+          "{{card_types}}",
+          "{{deck_building}}",
+          "{{mana_resources}}",
+          "{{turn_structure}}",
+          "{{collection_progression}}",
+          "{{game_modes}}"
+        ],
+        "role": "reference-only",
+        "sections": [
+          "Card Types and Effects",
+          "Deck Building",
+          "Mana/Resource System",
+          "Turn Structure",
+          "Card Collection and Progression",
+          "Game Modes"
+        ]
+      },
+      "entry_sha256": "0030002dbe4642a02b3fe331025eefc1b4e925bb1310beae44dd467470e5d4ca",
+      "facets": {
+        "genre": [
+          "card",
+          "deck-building",
+          "strategy",
+          "turns"
+        ],
+        "primary_eligible": false
+      },
+      "files": {
+        "entries/type-guide/card-game/0.1.0/body.md": "6b9298ace2607c8e93d64533e6406828053234282e4977e4407faa2e9302fd0a"
+      },
+      "fixture": false,
+      "id": "card-game",
+      "kind": "type-guide",
+      "license": {
+        "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+        "license": "Repository source, retain notices"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "20343fb95703eed2d5dc953ac1a77d58e3e037298d53b89a01597d7bab42ff49",
+      "provenance": {
+        "path": "docs/game-type-guides/card-game.md",
+        "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+        "source": "skyoxu/godotgame"
+      },
+      "ref": "card-game@0.1.0",
+      "summary": "Deck building, card mechanics, turn-based strategy",
+      "title": "Card Game",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "Fighting"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "known_gaps": [
+          "{{character_roster}}",
+          "{{moves_frame_data}}",
+          "{{combo_system}}",
+          "{{defensive_mechanics}}",
+          "{{stage_design}}",
+          "{{single_player}}",
+          "{{competitive_features}}"
+        ],
+        "role": "reference-only",
+        "sections": [
+          "Character Roster",
+          "Move Lists and Frame Data",
+          "Combo System",
+          "Defensive Mechanics",
+          "Stage Design",
+          "Single Player Modes",
+          "Competitive Features"
+        ]
+      },
+      "entry_sha256": "e0980424f0070e51c4f5bd4c212f0a669fb9a6229771c7804485e8bba17c3acf",
+      "facets": {
+        "genre": [
+          "fighting",
+          "combat",
+          "competitive",
+          "combos",
+          "pvp"
+        ],
+        "primary_eligible": false
+      },
+      "files": {
+        "entries/type-guide/fighting/0.1.0/body.md": "52e5a142aac496ae7154fc0829bfbce1ef22296f0a464cf8e595aa14ca02eb86"
+      },
+      "fixture": false,
+      "id": "fighting",
+      "kind": "type-guide",
+      "license": {
+        "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+        "license": "Repository source, retain notices"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "14bf802cc9d4551671c9b334c75e81c5de2853836593ede96d51c243c51dc19b",
+      "provenance": {
+        "path": "docs/game-type-guides/fighting.md",
+        "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+        "source": "skyoxu/godotgame"
+      },
+      "ref": "fighting@0.1.0",
+      "summary": "1v1 combat, combos, frame data, competitive",
+      "title": "Fighting",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "Horror"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "known_gaps": [
+          "{{atmosphere}}",
+          "{{fear_mechanics}}",
+          "{{enemy_threat}}",
+          "{{resource_scarcity}}",
+          "{{safe_zones}}",
+          "{{puzzles}}"
+        ],
+        "role": "reference-only",
+        "sections": [
+          "Atmosphere and Tension Building",
+          "Fear Mechanics",
+          "Enemy/Threat Design",
+          "Resource Scarcity",
+          "Safe Zones and Respite",
+          "Puzzle Integration"
+        ]
+      },
+      "entry_sha256": "09226aa91e2cff58b603dd87e2f6710a848fff6ba23a6fb88d2ba2f112ab7610",
+      "facets": {
+        "genre": [
+          "horror",
+          "atmosphere",
+          "tension",
+          "fear"
+        ],
+        "primary_eligible": false
+      },
+      "files": {
+        "entries/type-guide/horror/0.1.0/body.md": "7ff7599d5701bb7a8ef0e14f3ba614626cdd0d8960a8e880fc1cd41c5f508f75"
+      },
+      "fixture": false,
+      "id": "horror",
+      "kind": "type-guide",
+      "license": {
+        "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+        "license": "Repository source, retain notices"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "0d1ca46567ee404969a28fb59532fedfdc1aa2771d5ddba647950df308146f5d",
+      "provenance": {
+        "path": "docs/game-type-guides/horror.md",
+        "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+        "source": "skyoxu/godotgame"
+      },
+      "ref": "horror@0.1.0",
+      "summary": "Atmosphere, tension, limited resources, fear mechanics",
+      "title": "Horror",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "Idle/Incremental"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "known_gaps": [
+          "{{core_interaction}}",
+          "{{upgrade_trees}}",
+          "{{automation}}",
+          "{{prestige_reset}}",
+          "{{number_balancing}}",
+          "{{meta_progression}}"
+        ],
+        "role": "reference-only",
+        "sections": [
+          "Core Click/Interaction",
+          "Upgrade Trees",
+          "Automation Systems",
+          "Prestige and Reset Mechanics",
+          "Number Balancing",
+          "Meta-Progression"
+        ]
+      },
+      "entry_sha256": "b372c4b74ef3440e3c4e990653aeb2268581d22c397b0526f5c19ff73e76cd58",
+      "facets": {
+        "genre": [
+          "idle",
+          "incremental",
+          "automation",
+          "progression"
+        ],
+        "primary_eligible": false
+      },
+      "files": {
+        "entries/type-guide/idle-incremental/0.1.0/body.md": "515b52bb301e467c1f096cc55abde47159bb0b0d87157b9fa565973b48601ddf"
+      },
+      "fixture": false,
+      "id": "idle-incremental",
+      "kind": "type-guide",
+      "license": {
+        "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+        "license": "Repository source, retain notices"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "58c27e1dde8f79c7c2d5d673d10ec4d50fa8b861e626c3eafe10082a5ecec20f",
+      "provenance": {
+        "path": "docs/game-type-guides/idle-incremental.md",
+        "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+        "source": "skyoxu/godotgame"
+      },
+      "ref": "idle-incremental@0.1.0",
+      "summary": "Passive progression, upgrades, automation",
+      "title": "Idle/Incremental",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "Metroidvania"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "known_gaps": [
+          "{{world_map}}",
+          "{{ability_gating}}",
+          "{{backtracking}}",
+          "{{exploration_rewards}}",
+          "{{combat_system}}",
+          "{{sequence_breaking}}"
+        ],
+        "role": "reference-only",
+        "sections": [
+          "Interconnected World Map",
+          "Ability-Gating System",
+          "Backtracking Design",
+          "Exploration Rewards",
+          "Combat System",
+          "Sequence Breaking"
+        ]
+      },
+      "entry_sha256": "12042e190f1d5a373cfe281de1da88ccaa301658faafb31a26b809250cc5dd53",
+      "facets": {
+        "genre": [
+          "metroidvania",
+          "exploration",
+          "abilities",
+          "interconnected"
+        ],
+        "primary_eligible": false
+      },
+      "files": {
+        "entries/type-guide/metroidvania/0.1.0/body.md": "2a8c101dda7911d1cd1d9c66d1be86af3725832f5dcc7fab71e95204f45614ea"
+      },
+      "fixture": false,
+      "id": "metroidvania",
+      "kind": "type-guide",
+      "license": {
+        "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+        "license": "Repository source, retain notices"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "f427ea05e62a3e70599458c09809f145fbdf036913b782d7e66901c4ef5b6d47",
+      "provenance": {
+        "path": "docs/game-type-guides/metroidvania.md",
+        "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+        "source": "skyoxu/godotgame"
+      },
+      "ref": "metroidvania@0.1.0",
+      "summary": "Interconnected world, ability gating, exploration",
+      "title": "Metroidvania",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "MOBA"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "known_gaps": [
+          "{{hero_roster}}",
+          "{{lane_map}}",
+          "{{item_build}}",
+          "{{team_composition}}",
+          "{{match_phases}}",
+          "{{objectives_victory}}"
+        ],
+        "role": "reference-only",
+        "sections": [
+          "Hero/Champion Roster",
+          "Lane Structure and Map",
+          "Item and Build System",
+          "Team Composition and Roles",
+          "Match Phases",
+          "Objectives and Win Conditions"
+        ]
+      },
+      "entry_sha256": "2a2acebd1d01852b92a7f4e2a83bb9fd6fb6fc339a880852797bbfb336dd75df",
+      "facets": {
+        "genre": [
+          "moba",
+          "multiplayer",
+          "pvp",
+          "heroes",
+          "lanes"
+        ],
+        "primary_eligible": false
+      },
+      "files": {
+        "entries/type-guide/moba/0.1.0/body.md": "92d0ba9f7508a38d5bfeac1651c6aee8a1a58c54659ad3f0e0d1fd678a1ef498"
+      },
+      "fixture": false,
+      "id": "moba",
+      "kind": "type-guide",
+      "license": {
+        "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+        "license": "Repository source, retain notices"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "1741ea80f1c85c29be8a9c20bd04a06bddcc31bbafdcd91c2597d3d6a101f22d",
+      "provenance": {
+        "path": "docs/game-type-guides/moba.md",
+        "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+        "source": "skyoxu/godotgame"
+      },
+      "ref": "moba@0.1.0",
+      "summary": "Multiplayer team battles, hero/champion selection, lanes",
+      "title": "MOBA",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "Party Game"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "known_gaps": [
+          "{{minigame_variety}}",
+          "{{turn_structure}}",
+          "{{scoring_elimination}}",
+          "{{local_multiplayer}}",
+          "{{accessibility}}",
+          "{{session_length}}"
+        ],
+        "role": "reference-only",
+        "sections": [
+          "Minigame Variety",
+          "Turn Structure",
+          "Player Elimination vs. Points",
+          "Local Multiplayer UX",
+          "Accessibility and Skill Range",
+          "Session Length"
+        ]
+      },
+      "entry_sha256": "23f7f970e05cd746b9771a1704c5ac76c8b21dab1019d36f0b1a966c5210b477",
+      "facets": {
+        "genre": [
+          "party",
+          "multiplayer",
+          "minigames",
+          "casual"
+        ],
+        "primary_eligible": false
+      },
+      "files": {
+        "entries/type-guide/party-game/0.1.0/body.md": "0cc50b3aede0c45c94cdff743cdac2d8ad67421ea80497a29d2300a1744ea703"
+      },
+      "fixture": false,
+      "id": "party-game",
+      "kind": "type-guide",
+      "license": {
+        "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+        "license": "Repository source, retain notices"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "3a44ad717e534059845a04da41a6d8e2de3cb99ba02627f88064aedfc3822f4c",
+      "provenance": {
+        "path": "docs/game-type-guides/party-game.md",
+        "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+        "source": "skyoxu/godotgame"
+      },
+      "ref": "party-game@0.1.0",
+      "summary": "Local multiplayer, minigames, casual fun",
+      "title": "Party Game",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "Puzzle"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "known_gaps": [
+          "{{puzzle_mechanics}}",
+          "{{puzzle_progression}}",
+          "{{level_structure}}",
+          "{{player_assistance}}",
+          "{{replayability}}"
+        ],
+        "role": "reference-only",
+        "sections": [
+          "Core Puzzle Mechanics",
+          "Puzzle Progression",
+          "Level Structure",
+          "Player Assistance",
+          "Replayability"
+        ]
+      },
+      "entry_sha256": "08bed8609d25ada84a46ab286dc9f4621df2dcf6d5c585e29ff5db9aec58815f",
+      "facets": {
+        "genre": [
+          "puzzle",
+          "logic",
+          "cerebral"
+        ],
+        "primary_eligible": false
+      },
+      "files": {
+        "entries/type-guide/puzzle/0.1.0/body.md": "f9c08b6f087bfaa41ea08c9dfa78aa034f5ae46b627b9f476bdf8b4f5c3389ed"
+      },
+      "fixture": false,
+      "id": "puzzle",
+      "kind": "type-guide",
+      "license": {
+        "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+        "license": "Repository source, retain notices"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "c70f3ee5404fceea9491727237b6e228e2270458814355b68f9b52927eb7127d",
+      "provenance": {
+        "path": "docs/game-type-guides/puzzle.md",
+        "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+        "source": "skyoxu/godotgame"
+      },
+      "ref": "puzzle@0.1.0",
+      "summary": "Logic-based challenges and problem-solving",
+      "title": "Puzzle",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "Racing"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "known_gaps": [
+          "{{vehicle_physics}}",
+          "{{vehicle_roster}}",
+          "{{track_design}}",
+          "{{race_mechanics}}",
+          "{{powerups_boost}}",
+          "{{game_modes}}",
+          "{{progression}}"
+        ],
+        "role": "reference-only",
+        "sections": [
+          "Vehicle Handling and Physics",
+          "Vehicle Roster",
+          "Track Design",
+          "Race Mechanics",
+          "Powerups and Boost",
+          "Game Modes",
+          "Progression and Unlocks"
+        ]
+      },
+      "entry_sha256": "94a4193f5f572cbd54a0335dac9dfc6778ad0f72dc3bd863304ff07219ca4f4b",
+      "facets": {
+        "genre": [
+          "racing",
+          "vehicles",
+          "tracks",
+          "speed"
+        ],
+        "primary_eligible": false
+      },
+      "files": {
+        "entries/type-guide/racing/0.1.0/body.md": "085ea5d0914d7bc6a233c479d0ad6288a575ad1c8b9a8a85881e779fac0e60fc"
+      },
+      "fixture": false,
+      "id": "racing",
+      "kind": "type-guide",
+      "license": {
+        "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+        "license": "Repository source, retain notices"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "9119634ac9a7662d47be50957b2c752a2a1e459782c40eab8df5ed9b60751f2c",
+      "provenance": {
+        "path": "docs/game-type-guides/racing.md",
+        "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+        "source": "skyoxu/godotgame"
+      },
+      "ref": "racing@0.1.0",
+      "summary": "Vehicle control, tracks, speed, lap times",
+      "title": "Racing",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "Rhythm"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "known_gaps": [
+          "{{music_sync}}",
+          "{{note_charts}}",
+          "{{timing_windows}}",
+          "{{scoring}}",
+          "{{difficulty_tiers}}",
+          "{{song_selection}}"
+        ],
+        "role": "reference-only",
+        "sections": [
+          "Music Synchronization",
+          "Note Charts and Patterns",
+          "Timing Windows",
+          "Scoring System",
+          "Difficulty Tiers",
+          "Song Selection"
+        ]
+      },
+      "entry_sha256": "f2f78b864bec87b84d9697ef59002cfe3f36d48700e6793b76a08eb4e1093c77",
+      "facets": {
+        "genre": [
+          "rhythm",
+          "music",
+          "timing",
+          "beats"
+        ],
+        "primary_eligible": false
+      },
+      "files": {
+        "entries/type-guide/rhythm/0.1.0/body.md": "83bbf1761fdc604b8c2b50ed86c5874cce331417e1b3a46c65cb6c4c1a7c8db2"
+      },
+      "fixture": false,
+      "id": "rhythm",
+      "kind": "type-guide",
+      "license": {
+        "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+        "license": "Repository source, retain notices"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "2283390994ed0393dc9b266711a53f87913c45f7656ee443fbb4782514097b8d",
+      "provenance": {
+        "path": "docs/game-type-guides/rhythm.md",
+        "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+        "source": "skyoxu/godotgame"
+      },
+      "ref": "rhythm@0.1.0",
+      "summary": "Music synchronization, timing-based gameplay",
+      "title": "Rhythm",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "Roguelike"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "known_gaps": [
+          "{{run_structure}}",
+          "{{procedural_generation}}",
+          "{{permadeath_progression}}",
+          "{{item_upgrade_system}}",
+          "{{character_selection}}",
+          "{{difficulty_modifiers}}"
+        ],
+        "role": "reference-only",
+        "sections": [
+          "Run Structure",
+          "Procedural Generation",
+          "Permadeath and Progression",
+          "Item and Upgrade System",
+          "Character Selection",
+          "Difficulty Modifiers"
+        ]
+      },
+      "entry_sha256": "9bf9e9ac83080219dae92f582a414c27076b71057d6fc3f862cc1e8269a58d6f",
+      "facets": {
+        "genre": [
+          "roguelike",
+          "procedural",
+          "permadeath",
+          "runs"
+        ],
+        "primary_eligible": false
+      },
+      "files": {
+        "entries/type-guide/roguelike/0.1.0/body.md": "fb1ebc838011020a6f740e6fb4f2ceb81be8477f9c67bc7ae3a8e34dfe548f00"
+      },
+      "fixture": false,
+      "id": "roguelike",
+      "kind": "type-guide",
+      "license": {
+        "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+        "license": "Repository source, retain notices"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "7366f6c9020bbab62a3776d4bc9fbc021363212773497626d524624ca3c86705",
+      "provenance": {
+        "path": "docs/game-type-guides/roguelike.md",
+        "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+        "source": "skyoxu/godotgame"
+      },
+      "ref": "roguelike@0.1.0",
+      "summary": "Procedural generation, permadeath, run-based progression",
+      "title": "Roguelike",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "RPG"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "known_gaps": [
+          "{{character_system}}",
+          "{{inventory_equipment}}",
+          "{{quest_system}}",
+          "{{world_exploration}}",
+          "{{npc_dialogue}}",
+          "{{combat_system}}"
+        ],
+        "role": "reference-only",
+        "sections": [
+          "Character System",
+          "Inventory and Equipment",
+          "Quest System",
+          "World and Exploration",
+          "NPC and Dialogue",
+          "Combat System"
+        ]
+      },
+      "entry_sha256": "b119683aa131002495087010c71a1ccb270ab8cb33a0a88d9c0354d9c1923f78",
+      "facets": {
+        "genre": [
+          "rpg",
+          "stats",
+          "inventory",
+          "quests",
+          "narrative"
+        ],
+        "primary_eligible": false
+      },
+      "files": {
+        "entries/type-guide/rpg/0.1.0/body.md": "5aa57ecefb448a0507ee0c8d503b43bd34d0c612ba130240d1af9842b80cba50"
+      },
+      "fixture": false,
+      "id": "rpg",
+      "kind": "type-guide",
+      "license": {
+        "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+        "license": "Repository source, retain notices"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "9f310bed6a1d4b9e3b46f4b844b094bba8dffb341eca7986b21dd59d2062215a",
+      "provenance": {
+        "path": "docs/game-type-guides/rpg.md",
+        "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+        "source": "skyoxu/godotgame"
+      },
+      "ref": "rpg@0.1.0",
+      "summary": "Character progression, stats, inventory, quests",
+      "title": "RPG",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "Sandbox"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "known_gaps": [
+          "{{creation_tools}}",
+          "{{physics_building}}",
+          "{{sharing_community}}",
+          "{{constraints_rules}}",
+          "{{tools_editing}}",
+          "{{emergent_gameplay}}"
+        ],
+        "role": "reference-only",
+        "sections": [
+          "Creation Tools",
+          "Physics and Building Systems",
+          "Sharing and Community",
+          "Constraints and Rules",
+          "Tools and Editing",
+          "Emergent Gameplay"
+        ]
+      },
+      "entry_sha256": "0d759fd9c0c184cd24312b17896691b74dfc1908b606c68b2955823a1ba3bec3",
+      "facets": {
+        "genre": [
+          "sandbox",
+          "creative",
+          "building",
+          "freedom"
+        ],
+        "primary_eligible": false
+      },
+      "files": {
+        "entries/type-guide/sandbox/0.1.0/body.md": "836f656bbaae549f31ac574c0865a61de451c08ab8c561db2c93398e147ece85"
+      },
+      "fixture": false,
+      "id": "sandbox",
+      "kind": "type-guide",
+      "license": {
+        "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+        "license": "Repository source, retain notices"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "5ee81c9b102caca11d0f104fc7e0972860f2ed10d76b30c98fcfc3d1874d852f",
+      "provenance": {
+        "path": "docs/game-type-guides/sandbox.md",
+        "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+        "source": "skyoxu/godotgame"
+      },
+      "ref": "sandbox@0.1.0",
+      "summary": "Creative freedom, building, minimal objectives",
+      "title": "Sandbox",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "Shooter"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "known_gaps": [
+          "{{weapon_systems}}",
+          "{{aiming_combat}}",
+          "{{enemy_ai}}",
+          "{{arena_level_design}}",
+          "{{multiplayer}}"
+        ],
+        "role": "reference-only",
+        "sections": [
+          "Weapon Systems",
+          "Aiming and Combat Mechanics",
+          "Enemy Design and AI",
+          "Arena and Level Design",
+          "Multiplayer Considerations"
+        ]
+      },
+      "entry_sha256": "d91202f86217a3e26684592d4a99659f69a37d7f9e875a93147929d14fee784c",
+      "facets": {
+        "genre": [
+          "shooter",
+          "combat",
+          "aiming",
+          "fps",
+          "tps"
+        ],
+        "primary_eligible": false
+      },
+      "files": {
+        "entries/type-guide/shooter/0.1.0/body.md": "2452850295ac2b9fac04ce2d6126bfc19bb7dccbb04c40e7f89c801aecc5555d"
+      },
+      "fixture": false,
+      "id": "shooter",
+      "kind": "type-guide",
+      "license": {
+        "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+        "license": "Repository source, retain notices"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "7901c13aa475e7d8d7884587c7e0484bc1d8cb40fdb2287eb7951d000ad50f4e",
+      "provenance": {
+        "path": "docs/game-type-guides/shooter.md",
+        "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+        "source": "skyoxu/godotgame"
+      },
+      "ref": "shooter@0.1.0",
+      "summary": "Projectile combat, aiming mechanics, arena/level design",
+      "title": "Shooter",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "Simulation"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "known_gaps": [
+          "{{simulation_systems}}",
+          "{{management_mechanics}}",
+          "{{building_construction}}",
+          "{{economic_loops}}",
+          "{{progression_unlocks}}",
+          "{{sandbox_scenario}}"
+        ],
+        "role": "reference-only",
+        "sections": [
+          "Core Simulation Systems",
+          "Management Mechanics",
+          "Building and Construction",
+          "Economic and Resource Loops",
+          "Progression and Unlocks",
+          "Sandbox vs. Scenario"
+        ]
+      },
+      "entry_sha256": "cd81d0868a5cb7c2fae650892e8cf52718d556bf80692d399c7448cfe49ce017",
+      "facets": {
+        "genre": [
+          "simulation",
+          "management",
+          "sandbox",
+          "systems"
+        ],
+        "primary_eligible": false
+      },
+      "files": {
+        "entries/type-guide/simulation/0.1.0/body.md": "fd74a7d21243f8d9827fe6a99263579309bc0aabd9e56261d3dd4eb5cfc75ad5"
+      },
+      "fixture": false,
+      "id": "simulation",
+      "kind": "type-guide",
+      "license": {
+        "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+        "license": "Repository source, retain notices"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "6882b5e79191530c5f51f9066396e28238186f397ffab2040bff3be458edea48",
+      "provenance": {
+        "path": "docs/game-type-guides/simulation.md",
+        "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+        "source": "skyoxu/godotgame"
+      },
+      "ref": "simulation@0.1.0",
+      "summary": "Realistic systems, management, building",
+      "title": "Simulation",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "Sports"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "known_gaps": [
+          "{{sport_rules}}",
+          "{{team_player}}",
+          "{{match_structure}}",
+          "{{physics_realism}}",
+          "{{career_season}}",
+          "{{multiplayer}}"
+        ],
+        "role": "reference-only",
+        "sections": [
+          "Sport-Specific Rules",
+          "Team and Player Systems",
+          "Match Structure",
+          "Physics and Realism",
+          "Career and Season Modes",
+          "Multiplayer Modes"
+        ]
+      },
+      "entry_sha256": "dc14f3929ad1f876c1ddbdcbe171805884c5295cc86c838544dcec4297fe4a37",
+      "facets": {
+        "genre": [
+          "sports",
+          "teams",
+          "realistic",
+          "physics"
+        ],
+        "primary_eligible": false
+      },
+      "files": {
+        "entries/type-guide/sports/0.1.0/body.md": "2247ea87dbca74e879f8c686d9e80434618e9e61bd3572739274c1af64cb0bb8"
+      },
+      "fixture": false,
+      "id": "sports",
+      "kind": "type-guide",
+      "license": {
+        "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+        "license": "Repository source, retain notices"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "c2d47e5fe335709a88b9df5e43b5ebbf7253b518e409a2fa171f913874ec27df",
+      "provenance": {
+        "path": "docs/game-type-guides/sports.md",
+        "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+        "source": "skyoxu/godotgame"
+      },
+      "ref": "sports@0.1.0",
+      "summary": "Team-based or individual sports simulation",
+      "title": "Sports",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "Strategy"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "known_gaps": [
+          "{{resource_systems}}",
+          "{{unit_types}}",
+          "{{tech_progression}}",
+          "{{map_terrain}}",
+          "{{ai_opponent}}",
+          "{{victory_conditions}}"
+        ],
+        "role": "reference-only",
+        "sections": [
+          "Resource Systems",
+          "Unit Types and Stats",
+          "Technology and Progression",
+          "Map and Terrain",
+          "AI Opponent",
+          "Victory Conditions"
+        ]
+      },
+      "entry_sha256": "be48f1a3e4444ecaae97f3b73d25256af9e3cc8c2c9b60022fb7c1fd7ad75a1b",
+      "facets": {
+        "genre": [
+          "strategy",
+          "tactics",
+          "resources",
+          "planning"
+        ],
+        "primary_eligible": false
+      },
+      "files": {
+        "entries/type-guide/strategy/0.1.0/body.md": "997380919f6c1b408906c364f74e728b9c6b45bf2960d1f0bfe8b0def594735e"
+      },
+      "fixture": false,
+      "id": "strategy",
+      "kind": "type-guide",
+      "license": {
+        "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+        "license": "Repository source, retain notices"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "440d3f762cdbdf3cd043f21ec7f21c0c8aeca30a9a00e692cf0a571dfdd8abb1",
+      "provenance": {
+        "path": "docs/game-type-guides/strategy.md",
+        "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+        "source": "skyoxu/godotgame"
+      },
+      "ref": "strategy@0.1.0",
+      "summary": "Resource management, tactical decisions, long-term planning",
+      "title": "Strategy",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "Survival"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "known_gaps": [
+          "{{resource_crafting}}",
+          "{{survival_needs}}",
+          "{{environmental_threats}}",
+          "{{base_building}}",
+          "{{progression_tech}}",
+          "{{world_structure}}"
+        ],
+        "role": "reference-only",
+        "sections": [
+          "Resource Gathering and Crafting",
+          "Survival Needs",
+          "Environmental Threats",
+          "Base Building",
+          "Progression and Technology",
+          "World Structure"
+        ]
+      },
+      "entry_sha256": "a95d2dac053162fba03e3702c251a65a40a706b67b12b4f3ab8a0ad332bf9fee",
+      "facets": {
+        "genre": [
+          "survival",
+          "crafting",
+          "resources",
+          "danger"
+        ],
+        "primary_eligible": false
+      },
+      "files": {
+        "entries/type-guide/survival/0.1.0/body.md": "3647795ee0073a85217633412a41a938e51a553776acbe9ac953fb403e3437f9"
+      },
+      "fixture": false,
+      "id": "survival",
+      "kind": "type-guide",
+      "license": {
+        "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+        "license": "Repository source, retain notices"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "af240bf62f82214e33a2be7b98e615f7dc22b3312fc5041f15ab06f775ea5ecd",
+      "provenance": {
+        "path": "docs/game-type-guides/survival.md",
+        "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+        "source": "skyoxu/godotgame"
+      },
+      "ref": "survival@0.1.0",
+      "summary": "Resource gathering, crafting, persistent threats",
+      "title": "Survival",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "Text-Based"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "known_gaps": [
+          "{{input_system}}",
+          "{{location_structure}}",
+          "{{item_inventory}}",
+          "{{puzzle_design}}",
+          "{{narrative_writing}}",
+          "{{game_flow}}"
+        ],
+        "role": "reference-only",
+        "sections": [
+          "Input System",
+          "Room/Location Structure",
+          "Item and Inventory System",
+          "Puzzle Design",
+          "Narrative and Writing",
+          "Game Flow and Pacing"
+        ]
+      },
+      "entry_sha256": "cfd7c12bf115a13d29ec60125143ae3d813256b11d83ed86345d96307c70cb51",
+      "facets": {
+        "genre": [
+          "text",
+          "parser",
+          "interactive-fiction",
+          "mud"
+        ],
+        "primary_eligible": false
+      },
+      "files": {
+        "entries/type-guide/text-based/0.1.0/body.md": "5895ca65dc93f676bb33b754f2c6be85d5d9b651df87d8431d404dc9bb736ee7"
+      },
+      "fixture": false,
+      "id": "text-based",
+      "kind": "type-guide",
+      "license": {
+        "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+        "license": "Repository source, retain notices"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "11f73e31755df1f25de2b09a4988f40a30f85ccbf3521de54adc31fd52a8fcf5",
+      "provenance": {
+        "path": "docs/game-type-guides/text-based.md",
+        "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+        "source": "skyoxu/godotgame"
+      },
+      "ref": "text-based@0.1.0",
+      "summary": "Text input/output, parser or choice-based",
+      "title": "Text-Based",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "Tower Defense"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "known_gaps": [
+          "{{tower_types}}",
+          "{{wave_design}}",
+          "{{path_placement}}",
+          "{{economy}}",
+          "{{abilities_powers}}",
+          "{{difficulty_replay}}"
+        ],
+        "role": "reference-only",
+        "sections": [
+          "Tower Types and Upgrades",
+          "Enemy Wave Design",
+          "Path and Placement Strategy",
+          "Economy and Resources",
+          "Abilities and Powers",
+          "Difficulty and Replayability"
+        ]
+      },
+      "entry_sha256": "cc7a8884ba0662d52a5730146e075c2c4f0452f6721ce4c2ed4b9d1f2a771900",
+      "facets": {
+        "genre": [
+          "tower-defense",
+          "waves",
+          "placement",
+          "strategy"
+        ],
+        "primary_eligible": false
+      },
+      "files": {
+        "entries/type-guide/tower-defense/0.1.0/body.md": "03a2cc577fdd1a183ba04409b01b22f2f38713d28f1278481b0f221858f97ec8"
+      },
+      "fixture": false,
+      "id": "tower-defense",
+      "kind": "type-guide",
+      "license": {
+        "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+        "license": "Repository source, retain notices"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "d4860d5703a7ffedec62e680ecb44485958e19c4cc82d03463aee06eda3187f9",
+      "provenance": {
+        "path": "docs/game-type-guides/tower-defense.md",
+        "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+        "source": "skyoxu/godotgame"
+      },
+      "ref": "tower-defense@0.1.0",
+      "summary": "Wave-based defense, tower placement, resource management",
+      "title": "Tower Defense",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "Turn-Based Tactics"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "known_gaps": [
+          "{{grid_movement}}",
+          "{{unit_classes}}",
+          "{{action_economy}}",
+          "{{positioning_tactics}}",
+          "{{terrain_effects}}",
+          "{{campaign}}"
+        ],
+        "role": "reference-only",
+        "sections": [
+          "Grid System and Movement",
+          "Unit Types and Classes",
+          "Action Economy",
+          "Positioning and Tactics",
+          "Terrain and Environmental Effects",
+          "Campaign Structure"
+        ]
+      },
+      "entry_sha256": "1d36fc51f5127e234dcb8934ef6c8b0d64b2d87a9dcf33207b6295666ac75857",
+      "facets": {
+        "genre": [
+          "tactics",
+          "turn-based",
+          "grid",
+          "positioning"
+        ],
+        "primary_eligible": false
+      },
+      "files": {
+        "entries/type-guide/turn-based-tactics/0.1.0/body.md": "30a150d8a0ab746f0c67d414be79e7e421fff1b8b7a1b716e64800df72bdb6c2"
+      },
+      "fixture": false,
+      "id": "turn-based-tactics",
+      "kind": "type-guide",
+      "license": {
+        "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+        "license": "Repository source, retain notices"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "3973185fb53d7259d660cd173ebc8710532dbae761503a88e2a09b36f28f2832",
+      "provenance": {
+        "path": "docs/game-type-guides/turn-based-tactics.md",
+        "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+        "source": "skyoxu/godotgame"
+      },
+      "ref": "turn-based-tactics@0.1.0",
+      "summary": "Grid-based movement, turn order, positioning",
+      "title": "Turn-Based Tactics",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "Visual Novel"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "known_gaps": [
+          "{{branching_structure}}",
+          "{{choice_impact}}",
+          "{{route_design}}",
+          "{{relationship_systems}}",
+          "{{save_flowchart}}",
+          "{{art_assets}}"
+        ],
+        "role": "reference-only",
+        "sections": [
+          "Branching Story Structure",
+          "Choice Impact System",
+          "Route Design",
+          "Character Relationship Systems",
+          "Save/Load and Flowchart",
+          "Art Asset Requirements"
+        ]
+      },
+      "entry_sha256": "b97f002bdcb3dc4e9ec3796778831baac8340e40a8ced53d9aa3af15a5658dfa",
+      "facets": {
+        "genre": [
+          "visual-novel",
+          "narrative",
+          "choices",
+          "story"
+        ],
+        "primary_eligible": false
+      },
+      "files": {
+        "entries/type-guide/visual-novel/0.1.0/body.md": "2d98f4c682f0abbd6330ac1bad04600c596e6b27302adbe9510fc0c0bf53052c"
+      },
+      "fixture": false,
+      "id": "visual-novel",
+      "kind": "type-guide",
+      "license": {
+        "attribution": "BMAD/GDS game-type guides in skyoxu/godotgame",
+        "license": "Repository source, retain notices"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "2796a71984fbc5cdcb62caccb2e698b6686e80cdf3e9a3461cffe92f02d67e3a",
+      "provenance": {
+        "path": "docs/game-type-guides/visual-novel.md",
+        "revision": "8cc609834f389f2356542fb8d83bf5f9368c6235",
+        "source": "skyoxu/godotgame"
+      },
+      "ref": "visual-novel@0.1.0",
+      "summary": "Narrative choices, branching story, dialogue",
+      "title": "Visual Novel",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "背包满时不入包",
+        "背包满",
+        "容量不足"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "background": "深色不透明面板，浅色图标及文字。角色出现时须保证轮廓不与环境融为一体。",
+        "capability": "inventory.reject_full@0.1.0",
+        "feedback": {
+          "audio": "可选提示音与视觉共享拒绝事件，播放失败不影响库存",
+          "duration_ms": 1800,
+          "intensity": "一次轻提示，不闪烁",
+          "interrupt": "已读确认或新的库存结果到达",
+          "muted": "保留三角警示、拒绝文本和原数量",
+          "trigger": "收到容量不足拒绝事件"
+        },
+        "media": [
+          {
+            "format": "PNG",
+            "height": 576,
+            "path": "reference.png",
+            "sha256": "802c8067d9a01379faa5371312368bd1616789d397addee60cfb1bae8c163171",
+            "width": 1024
+          }
+        ],
+        "perception_cues": [
+          "三角形叹号与背包已满文字并列",
+          "容量条填满，数量仍为 8 / 8",
+          "用轮廓和亮度区分物品、背景与提示，不仅依赖颜色"
+        ],
+        "replacement_conditions": "按目标分辨率复核换行、字形回退和背景对比，替换声音不能改变拒绝结果。",
+        "resource_slots": {
+          "Font": "标题 35 px，正文 23 px，覆盖简中字形和数字",
+          "Material": "避免环境发光遮蔽提示",
+          "StyleBox": "面板保留内边距与高对比度边框",
+          "Texture": "警示图标 80 x 80 px，替换后仍需远看可辨",
+          "Theme": "保留标题和正文层级"
+        },
+        "scope": "design-reference",
+        "target_resolution": "1024x576"
+      },
+      "entry_sha256": "6fecdab9934fd547d46f7f0fa0d9dcc6af05e269489ad71da84d4df1f1601303",
+      "facets": {
+        "coverage_scope": "背包接收奖励"
+      },
+      "files": {
+        "entries/visual-ref/visual.inventory_full/0.1.0/body.md": "329d5b9aef4581451d46bbbc8a53eb663fe60f3051bbe1dd8e6bdfec5d5354ac",
+        "entries/visual-ref/visual.inventory_full/0.1.0/reference.png": "802c8067d9a01379faa5371312368bd1616789d397addee60cfb1bae8c163171"
+      },
+      "fixture": false,
+      "id": "visual.inventory_full",
+      "kind": "visual-ref",
+      "license": {
+        "attribution": "Local 04, Godot 4.5.1 mono, original layout, no font software included",
+        "license": "Project-authored reference"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "4b350dd570a21dbbddabbb227c8bf3e1612ff9acb121a7290f3905bc782bbd05",
+      "provenance": {
+        "path": "reference.png",
+        "revision": "802c8067d9a01379faa5371312368bd1616789d397addee60cfb1bae8c163171",
+        "source": "Local 04 original illustration, PRD 2.4"
+      },
+      "ref": "visual.inventory_full@0.1.0",
+      "summary": "通过形状、文字和未变化的数量反馈拒绝结果。",
+      "title": "背包已满的拒绝反馈",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": true
+    }
+  ],
+  "schema": "local-kb.catalog.v1",
+  "snapshot_id": "kbs-9b444404ca66623b",
+  "visibility_scopes": [
+    "public"
+  ]
+}

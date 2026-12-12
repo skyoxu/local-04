@@ -1,0 +1,91 @@
+{
+  "aliases": [
+    "启动编辑器",
+    "运行工程",
+    "抓日志",
+    "创建场景",
+    "创建节点",
+    "UID 操作"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "desktop_conditions": [],
+    "difference": "Godot 可执行文件，Node.js 18+ 与 npm。4.4+ 的 UID 操作按版本判断。",
+    "evidence_level": "upstream-claim",
+    "license_url": "https://github.com/Coding-Solo/godot-mcp/blob/1209744fad78f3998f98c7394fd0f6ef50da5281/LICENSE",
+    "mode": [
+      "headless",
+      "editor"
+    ],
+    "observed_on": "2026-12-10",
+    "operation_requirements": {
+      "UID 操作": {
+        "godot_version": "4.4"
+      }
+    },
+    "operations": [
+      "启动编辑器",
+      "运行工程",
+      "抓日志",
+      "创建场景",
+      "创建节点",
+      "UID 操作"
+    ],
+    "recommendation": "Windows/GDScript 项目要启动、看报错或做简单场景操作时列为候选。",
+    "reference_only": false,
+    "requirements": {
+      "godot_bin": true,
+      "godot_version": "4.0",
+      "node_version": "18",
+      "npm": true
+    },
+    "stars_observed": 6988,
+    "stars_snapshot": 6536,
+    "supported_languages": [
+      "GDScript",
+      "C#"
+    ],
+    "tool_type": "MCP"
+  },
+  "facets": {
+    "language": [
+      "GDScript",
+      "C#"
+    ],
+    "mode": [
+      "headless",
+      "editor"
+    ],
+    "operation": [
+      "启动编辑器",
+      "运行工程",
+      "抓日志",
+      "创建场景",
+      "创建节点",
+      "UID 操作"
+    ]
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "6c9cd23f28b2b37f9b9f10e6680e3a43b919ccf534e5980131215f6947dcf411"
+    }
+  ],
+  "id": "tool.coding-solo.godot-mcp",
+  "kind": "tool",
+  "license": {
+    "attribution": "MIT · Solomon Elias",
+    "license": "MIT"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "revision": "1209744fad78f3998f98c7394fd0f6ef50da5281",
+    "source": "Coding-Solo/godot-mcp",
+    "url": "https://github.com/Coding-Solo/godot-mcp/blob/1209744fad78f3998f98c7394fd0f6ef50da5281/README.md"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "Godot 可执行文件，Node.js 18+ 与 npm。4.4+ 的 UID 操作按版本判断。",
+  "title": "Coding-Solo/godot-mcp",
+  "version": "0.1.0"
+}

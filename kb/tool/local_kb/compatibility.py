@@ -35,7 +35,13 @@ def assess(row, details, request):
     env = request.get("env", {})
     configured = details.get("requirements", {})
     required = dict(configured) if isinstance(configured, dict) else {}
+    # A list of supported languages can check a declared environment without
+    # making language mandatory for a language-independent operation.
     for key in ("language", "os"):
+        if key == "language" and row["kind"] == "tool" and details.get("supported_languages"):
+            if key in env:
+                required.setdefault(key, details["supported_languages"])
+            continue
         choices = details.get(key, row["facets"].get(key))
         if choices:
             required.setdefault(key, choices)
@@ -65,4 +71,8 @@ def assess(row, details, request):
     if row["kind"] == "tool" and not details.get("reference_only"):
         identities = {row[k].casefold() for k in ("id", "ref", "title")}
         readiness = "installed" if identities & installed else "installable"
+    if row["kind"] == "tool" and details.get("evidence_level") == "upstream-claim":
+        assessment["evidence"] = {"upstream": "upstream-claim",
+                                  "local_installation": "caller-reported" if readiness == "installed" else None,
+                                  "project_verification": None}
     return dict(assessment, readiness=readiness, by_operation=by_operation)
