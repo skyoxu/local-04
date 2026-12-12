@@ -1,0 +1,472 @@
+{
+  "cases": [
+    {
+      "adr": "ADR-LOCAL-1",
+      "h1": "design-r8",
+      "id": "one_main",
+      "local02_expected": "confirm",
+      "main": [
+        "h2.card@0.1.0"
+      ],
+      "probes": [
+        {
+          "args": [
+            "open",
+            "h2.card@0.1.0",
+            "--snapshot",
+            "kbs-aee1d4296c8f05ce"
+          ],
+          "lifecycle": "published",
+          "refs": [],
+          "status": "ok"
+        }
+      ],
+      "reason": "one published main",
+      "root": "h2-l02",
+      "secondary": [],
+      "snapshot_id": "kbs-aee1d4296c8f05ce"
+    },
+    {
+      "adr": "ADR-LOCAL-1",
+      "h1": "design-r8",
+      "id": "many_secondary",
+      "local02_expected": "confirm",
+      "main": [
+        "h2.grid@0.1.0"
+      ],
+      "probes": [
+        {
+          "args": [
+            "open",
+            "h2.grid@0.1.0",
+            "--snapshot",
+            "kbs-aee1d4296c8f05ce"
+          ],
+          "lifecycle": "published",
+          "refs": [],
+          "status": "ok"
+        },
+        {
+          "args": [
+            "open",
+            "h2.card@0.1.0",
+            "--snapshot",
+            "kbs-aee1d4296c8f05ce"
+          ],
+          "lifecycle": "published",
+          "refs": [],
+          "status": "ok"
+        },
+        {
+          "args": [
+            "open",
+            "h2.event@0.1.0",
+            "--snapshot",
+            "kbs-aee1d4296c8f05ce"
+          ],
+          "lifecycle": "published",
+          "refs": [],
+          "status": "ok"
+        }
+      ],
+      "reason": "independent secondary scopes",
+      "root": "h2-l02",
+      "secondary": [
+        "h2.card@0.1.0",
+        "h2.event@0.1.0"
+      ],
+      "snapshot_id": "kbs-aee1d4296c8f05ce"
+    },
+    {
+      "adr": "ADR-LOCAL-1",
+      "h1": "design-r8",
+      "id": "no_main",
+      "local02_expected": "draft",
+      "main": [],
+      "probes": [
+        {
+          "args": [
+            "open",
+            "h2.card@0.1.0",
+            "--snapshot",
+            "kbs-aee1d4296c8f05ce"
+          ],
+          "lifecycle": "published",
+          "refs": [],
+          "status": "ok"
+        }
+      ],
+      "reason": "main missing",
+      "root": "h2-l02",
+      "secondary": [
+        "h2.card@0.1.0"
+      ],
+      "snapshot_id": "kbs-aee1d4296c8f05ce"
+    },
+    {
+      "adr": "ADR-LOCAL-1",
+      "h1": "design-r8",
+      "id": "many_main",
+      "local02_expected": "draft",
+      "main": [
+        "h2.card@0.1.0",
+        "h2.grid@0.1.0"
+      ],
+      "probes": [
+        {
+          "args": [
+            "open",
+            "h2.card@0.1.0",
+            "--snapshot",
+            "kbs-aee1d4296c8f05ce"
+          ],
+          "lifecycle": "published",
+          "refs": [],
+          "status": "ok"
+        },
+        {
+          "args": [
+            "open",
+            "h2.grid@0.1.0",
+            "--snapshot",
+            "kbs-aee1d4296c8f05ce"
+          ],
+          "lifecycle": "published",
+          "refs": [],
+          "status": "ok"
+        }
+      ],
+      "reason": "too many main selections",
+      "root": "h2-l02",
+      "secondary": [],
+      "snapshot_id": "kbs-aee1d4296c8f05ce"
+    },
+    {
+      "adr": "ADR-LOCAL-1",
+      "h1": "design-r8",
+      "id": "tie",
+      "local02_expected": "draft",
+      "main": [],
+      "probes": [
+        {
+          "args": [
+            "query",
+            "--kind",
+            "mechanic-skeleton",
+            "--text",
+            "回合移动",
+            "--snapshot",
+            "kbs-aee1d4296c8f05ce"
+          ],
+          "lifecycle": null,
+          "refs": [
+            "h2.card@0.1.0",
+            "h2.grid@0.1.0"
+          ],
+          "status": "multiple"
+        }
+      ],
+      "reason": "creator must select advancement criterion",
+      "root": "h2-l02",
+      "secondary": [],
+      "snapshot_id": "kbs-aee1d4296c8f05ce"
+    },
+    {
+      "adr": "ADR-LOCAL-1",
+      "h1": "design-r8",
+      "id": "temporary",
+      "local02_expected": "draft",
+      "main": [
+        "h2.draft@0.1.0"
+      ],
+      "probes": [
+        {
+          "args": [
+            "open",
+            "h2.draft@0.1.0",
+            "--snapshot",
+            "kbs-aee1d4296c8f05ce"
+          ],
+          "lifecycle": "candidate",
+          "refs": [],
+          "status": "ok"
+        }
+      ],
+      "reason": "candidate is not published",
+      "root": "h2-l02",
+      "secondary": [],
+      "snapshot_id": "kbs-aee1d4296c8f05ce"
+    },
+    {
+      "adr": "ADR-LOCAL-1",
+      "h1": "design-r8",
+      "id": "unresolved",
+      "local02_expected": "draft",
+      "main": [
+        "h2.grid@0.2.0"
+      ],
+      "probes": [
+        {
+          "args": [
+            "open",
+            "h2.grid@0.2.0",
+            "--snapshot",
+            "kbs-aee1d4296c8f05ce"
+          ],
+          "lifecycle": null,
+          "refs": [],
+          "status": "version_missing"
+        }
+      ],
+      "reason": "exact version unavailable",
+      "root": "h2-l02",
+      "secondary": [],
+      "snapshot_id": "kbs-aee1d4296c8f05ce"
+    },
+    {
+      "adr": "ADR-LOCAL-1",
+      "h1": "design-r8",
+      "id": "retired",
+      "local02_expected": "reopen_only",
+      "main": [
+        "h2.old@0.1.0"
+      ],
+      "probes": [
+        {
+          "args": [
+            "open",
+            "h2.old@0.1.0",
+            "--snapshot",
+            "kbs-aee1d4296c8f05ce"
+          ],
+          "lifecycle": "retired",
+          "refs": [],
+          "status": "ok"
+        }
+      ],
+      "reason": "retired version stays readable",
+      "root": "h2-l02",
+      "secondary": [],
+      "snapshot_id": "kbs-aee1d4296c8f05ce"
+    },
+    {
+      "adr": "ADR-LOCAL-1",
+      "h1": "design-r8",
+      "id": "snapshot_missing",
+      "local02_expected": "draft",
+      "main": [
+        "h2.grid@0.1.0"
+      ],
+      "probes": [
+        {
+          "args": [
+            "open",
+            "h2.grid@0.1.0",
+            "--snapshot",
+            "kbs-0000000000000000"
+          ],
+          "lifecycle": null,
+          "refs": [],
+          "status": "snapshot_missing"
+        }
+      ],
+      "reason": "cannot resolve requested snapshot",
+      "root": "h2-l02",
+      "secondary": [],
+      "snapshot_id": "kbs-0000000000000000"
+    },
+    {
+      "adr": "ADR-LOCAL-1",
+      "h1": "design-r8",
+      "id": "zero_hit",
+      "local02_expected": "draft",
+      "main": [],
+      "probes": [
+        {
+          "args": [
+            "query",
+            "--kind",
+            "mechanic-skeleton",
+            "--text",
+            "unknown-x",
+            "--snapshot",
+            "kbs-aee1d4296c8f05ce"
+          ],
+          "lifecycle": null,
+          "refs": [],
+          "status": "zero_hit"
+        }
+      ],
+      "reason": "no match",
+      "root": "h2-l02",
+      "secondary": [],
+      "snapshot_id": "kbs-aee1d4296c8f05ce"
+    },
+    {
+      "adr": "ADR-LOCAL-1",
+      "h1": "design-r8",
+      "id": "duplicate_role",
+      "local02_expected": "draft",
+      "main": [
+        "h2.card@0.1.0"
+      ],
+      "probes": [
+        {
+          "args": [
+            "open",
+            "h2.card@0.1.0",
+            "--snapshot",
+            "kbs-aee1d4296c8f05ce"
+          ],
+          "lifecycle": "published",
+          "refs": [],
+          "status": "ok"
+        }
+      ],
+      "reason": "roles overlap",
+      "root": "h2-l02",
+      "secondary": [
+        "h2.card@0.1.0"
+      ],
+      "snapshot_id": "kbs-aee1d4296c8f05ce"
+    },
+    {
+      "adr": "ADR-LOCAL-1",
+      "h1": "design-r8",
+      "id": "duplicate_secondary",
+      "local02_expected": "draft",
+      "main": [
+        "h2.grid@0.1.0"
+      ],
+      "probes": [
+        {
+          "args": [
+            "open",
+            "h2.grid@0.1.0",
+            "--snapshot",
+            "kbs-aee1d4296c8f05ce"
+          ],
+          "lifecycle": "published",
+          "refs": [],
+          "status": "ok"
+        },
+        {
+          "args": [
+            "open",
+            "h2.card@0.1.0",
+            "--snapshot",
+            "kbs-aee1d4296c8f05ce"
+          ],
+          "lifecycle": "published",
+          "refs": [],
+          "status": "ok"
+        }
+      ],
+      "reason": "duplicate secondary",
+      "root": "h2-l02",
+      "secondary": [
+        "h2.card@0.1.0",
+        "h2.card@0.1.0"
+      ],
+      "snapshot_id": "kbs-aee1d4296c8f05ce"
+    },
+    {
+      "adr": "ADR-LOCAL-1",
+      "h1": "design-r8",
+      "id": "conflict",
+      "local02_expected": "draft",
+      "main": [
+        "h2.card@0.1.0"
+      ],
+      "probes": [
+        {
+          "args": [
+            "open",
+            "h2.card@0.1.0",
+            "--snapshot",
+            "kbs-aee1d4296c8f05ce"
+          ],
+          "lifecycle": "published",
+          "refs": [],
+          "status": "ok"
+        },
+        {
+          "args": [
+            "open",
+            "h2.opponent@0.1.0",
+            "--snapshot",
+            "kbs-aee1d4296c8f05ce"
+          ],
+          "lifecycle": "published",
+          "refs": [],
+          "status": "ok"
+        }
+      ],
+      "reason": "same state writer and scope",
+      "root": "h2-l02",
+      "secondary": [
+        "h2.opponent@0.1.0"
+      ],
+      "snapshot_id": "kbs-aee1d4296c8f05ce"
+    },
+    {
+      "adr": "ADR-LOCAL-1",
+      "h1": "design-r8",
+      "id": "unknown_id",
+      "local02_expected": "draft",
+      "main": [
+        "h2.unknown@0.1.0"
+      ],
+      "probes": [
+        {
+          "args": [
+            "open",
+            "h2.unknown@0.1.0",
+            "--snapshot",
+            "kbs-aee1d4296c8f05ce"
+          ],
+          "lifecycle": null,
+          "refs": [],
+          "status": "id_missing"
+        }
+      ],
+      "reason": "unknown skeleton",
+      "root": "h2-l02",
+      "secondary": [],
+      "snapshot_id": "kbs-aee1d4296c8f05ce"
+    },
+    {
+      "adr": "ADR-LOCAL-1",
+      "h1": "design-r8",
+      "id": "no_catalog",
+      "local02_expected": "draft",
+      "main": [
+        "h2.grid@0.1.0"
+      ],
+      "probes": [
+        {
+          "args": [
+            "open",
+            "h2.grid@0.1.0"
+          ],
+          "lifecycle": null,
+          "refs": [],
+          "status": "no_catalog"
+        }
+      ],
+      "reason": "no current catalog",
+      "root": "empty",
+      "secondary": [],
+      "snapshot_id": null
+    }
+  ],
+  "consumer": "Local 02",
+  "instructions": [
+    "Keep kb/tool, kb/contracts, kb/fixtures/h2-l02 and kb/fixtures/empty together on Python 3.11+.",
+    "Run python kb/tool/local_kb.py with each probe args array followed by --kb-root kb/fixtures/<root> using the case root.",
+    "Read UTF-8 stdout JSON. Compare status, entry.lifecycle when present, and the ordered candidates refs.",
+    "Only Local 02 evaluates local02_expected. Draft means not confirmable. Reopen_only preserves historical access.",
+    "The h1 and adr values are synthetic consumer metadata. Do not send them to the reader. No H1 lock is required.",
+    "Published and retired examples are confined to this fixture. No real publication or project approval is implied."
+  ]
+}

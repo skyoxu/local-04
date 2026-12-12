@@ -1,0 +1,60 @@
+{
+  "aliases": [
+    "old"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "conflicts": [
+      "同一回合只能有一个状态写入者。并用时明确战斗与探索的阶段边界，互不代写。"
+    ],
+    "decision": "Select a old option.",
+    "defaults": {
+      "clock": "turn",
+      "input_owner": "探索",
+      "movement": "manual",
+      "presentation_paused": false
+    },
+    "difference": "archive",
+    "dimensions": {
+      "camera": "镜头跟随角色并限制在地图边缘，区域切换时重置边界。",
+      "input": "地图接收四向移动与取消，事件结算期间拒绝移动。",
+      "integration": "探索宿主拥有格坐标、可见集、占用表。位置提交后发出进入格事件，瓦片资源可替换。",
+      "loop": "选方向、验证、移动、揭示、触发、抵达或继续。重开清除本轮临时状态。",
+      "motion_physics": "手动移动。先判越界及占用，再原子更新所在格，不依赖重力。",
+      "resources_rules": "受阻时位置与行动次数保持不变。格子进入事件只消费一次移动点。",
+      "space": "2D 俯视网格，逻辑坐标用整数列行，原点在左上。",
+      "time": "一次合法移动推进一个回合。暂停冻结表现时钟，不重复提交。"
+    },
+    "progress_condition": "Reach the old goal.",
+    "roles": [
+      "primary",
+      "secondary"
+    ],
+    "scope": "archive",
+    "shared_terms": [],
+    "state_owner": "archive"
+  },
+  "facets": {
+    "clock": "turn",
+    "coverage_scope": "archive",
+    "dimension": "2D"
+  },
+  "files": [],
+  "fixture": true,
+  "id": "h2.old",
+  "kind": "mechanic-skeleton",
+  "license": {
+    "attribution": "Local 04 fixtures",
+    "license": "CC0-1.0"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "revision": "0.1.0",
+    "source": "Synthetic Local 02 integration example"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "Independent archive activity.",
+  "title": "Additional old fixture",
+  "version": "0.1.0"
+}

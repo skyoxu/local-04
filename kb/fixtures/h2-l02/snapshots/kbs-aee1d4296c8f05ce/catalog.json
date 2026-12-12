@@ -1,0 +1,443 @@
+{
+  "catalog_version": "2026.12.0",
+  "decisions": {
+    "decisions/DR-0001.json": "5b0ef97ba8423350569ba0088eb940ba8e85fc61059b7331b9cbb735e22fa551",
+    "decisions/DR-0002.json": "d6bc4019436be9fcdcdfc0d21e72c59de95fcb905976b6cd31f38993e67638fd",
+    "decisions/DR-0003.json": "65d94fec31f4bb7ad6eced32064e89c43f7b1ed7c2c28ae49a044b30d1ccbd2c",
+    "decisions/DR-0004.json": "c0937879a246c6ef7a232d7ac8b978d2a3a3de445c378256f4d5f74d0c759aee",
+    "decisions/DR-0005.json": "225ccebc08936b86383005016277ff0b2c32fa6e3e42235f5f8797f4133fba8d"
+  },
+  "entries": [
+    {
+      "aliases": [
+        "回合",
+        "移动",
+        "回合移动",
+        "turn-based movement"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "conflicts": [
+          "同一回合只能有一个状态写入者。并用时明确战斗与探索的阶段边界，互不代写。"
+        ],
+        "decision": "通过构筑、选牌与费用分配推进战斗，达成胜利条件后才进入下一阶段。",
+        "defaults": {
+          "clock": "turn",
+          "input_owner": "战斗",
+          "movement": "manual",
+          "presentation_paused": false
+        },
+        "difference": "通过构筑、选牌与费用分配推进战斗，达成胜利条件后才进入下一阶段。",
+        "dimensions": {
+          "camera": "固定镜头，缩放适配牌桌安全区。",
+          "input": "手牌区接收选择与取消，确认时只允许提交一次行动。",
+          "integration": "战斗宿主拥有手牌、费用、弃牌堆，提交后发出行动结果。牌面资源可替换。",
+          "loop": "回合开始、抽牌、选择目标、提交、结算、结束。目标失效或费用不足则返回选择阶段。",
+          "motion_physics": "用槽位映射表现移动，无重力或刚体碰撞。",
+          "resources_rules": "出牌只扣一次费，拒绝时牌与费用不变。重开恢复初始牌组与种子。",
+          "space": "2D 牌桌采用逻辑槽位，屏幕坐标不决定结算顺序。",
+          "time": "按回合决定，动画使用独立表现时钟。暂停不消耗剩余行动。"
+        },
+        "progress_condition": "通过构筑、选牌与费用分配推进战斗，达成胜利条件后才进入下一阶段。",
+        "roles": [
+          "primary",
+          "secondary"
+        ],
+        "scope": "combat",
+        "shared_terms": [
+          "回合",
+          "移动"
+        ],
+        "state_owner": "combat"
+      },
+      "entry_sha256": "7a14a22ddb33fce0e72df89f40379f3537f1c8e9c010db4eac34d2e670891cc3",
+      "facets": {
+        "clock": "turn",
+        "coverage_scope": "combat",
+        "dimension": "2D"
+      },
+      "files": {},
+      "fixture": true,
+      "id": "h2.card",
+      "kind": "mechanic-skeleton",
+      "license": {
+        "attribution": "Local 04 fixtures",
+        "license": "CC0-1.0"
+      },
+      "lifecycle": "published",
+      "maturity": "guidance",
+      "metadata_sha256": "2fe00a9df8e99b9bcba62c430170b2d817e710c23148a177508f79dbb24b053c",
+      "provenance": {
+        "revision": "0.1.0",
+        "source": "Synthetic Local 02 integration example"
+      },
+      "ref": "h2.card@0.1.0",
+      "summary": "通过构筑、选牌与费用分配推进战斗，达成胜利条件后才进入下一阶段。",
+      "title": "卡牌战斗",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "draft"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "conflicts": [
+          "同一回合只能有一个状态写入者。并用时明确战斗与探索的阶段边界，互不代写。"
+        ],
+        "decision": "Select a draft option.",
+        "defaults": {
+          "clock": "turn",
+          "input_owner": "战斗",
+          "movement": "manual",
+          "presentation_paused": false
+        },
+        "difference": "draft",
+        "dimensions": {
+          "camera": "固定镜头，缩放适配牌桌安全区。",
+          "input": "手牌区接收选择与取消，确认时只允许提交一次行动。",
+          "integration": "战斗宿主拥有手牌、费用、弃牌堆，提交后发出行动结果。牌面资源可替换。",
+          "loop": "回合开始、抽牌、选择目标、提交、结算、结束。目标失效或费用不足则返回选择阶段。",
+          "motion_physics": "用槽位映射表现移动，无重力或刚体碰撞。",
+          "resources_rules": "出牌只扣一次费，拒绝时牌与费用不变。重开恢复初始牌组与种子。",
+          "space": "2D 牌桌采用逻辑槽位，屏幕坐标不决定结算顺序。",
+          "time": "按回合决定，动画使用独立表现时钟。暂停不消耗剩余行动。"
+        },
+        "progress_condition": "Reach the draft goal.",
+        "roles": [
+          "primary",
+          "secondary"
+        ],
+        "scope": "draft",
+        "shared_terms": [],
+        "state_owner": "draft"
+      },
+      "entry_sha256": "706d7a3f7e7cd66fdd598341ce736820489f33772a0dc559cafd64999633fe53",
+      "facets": {
+        "clock": "turn",
+        "coverage_scope": "draft",
+        "dimension": "2D"
+      },
+      "files": {},
+      "fixture": true,
+      "id": "h2.draft",
+      "kind": "mechanic-skeleton",
+      "license": {
+        "attribution": "Local 04 fixtures",
+        "license": "CC0-1.0"
+      },
+      "lifecycle": "candidate",
+      "maturity": "guidance",
+      "metadata_sha256": "16b6c95fe3d574daf7fcc14d76764fda3f03ab5f91e652df9761e1fd6e8e6d8c",
+      "provenance": {
+        "revision": "0.1.0",
+        "source": "Synthetic Local 02 integration example"
+      },
+      "ref": "h2.draft@0.1.0",
+      "summary": "Independent draft activity.",
+      "title": "Additional draft fixture",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "event"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "conflicts": [
+          "同一回合只能有一个状态写入者。并用时明确战斗与探索的阶段边界，互不代写。"
+        ],
+        "decision": "Select a event option.",
+        "defaults": {
+          "clock": "turn",
+          "input_owner": "探索",
+          "movement": "manual",
+          "presentation_paused": false
+        },
+        "difference": "side_event",
+        "dimensions": {
+          "camera": "镜头跟随角色并限制在地图边缘，区域切换时重置边界。",
+          "input": "地图接收四向移动与取消，事件结算期间拒绝移动。",
+          "integration": "探索宿主拥有格坐标、可见集、占用表。位置提交后发出进入格事件，瓦片资源可替换。",
+          "loop": "选方向、验证、移动、揭示、触发、抵达或继续。重开清除本轮临时状态。",
+          "motion_physics": "手动移动。先判越界及占用，再原子更新所在格，不依赖重力。",
+          "resources_rules": "受阻时位置与行动次数保持不变。格子进入事件只消费一次移动点。",
+          "space": "2D 俯视网格，逻辑坐标用整数列行，原点在左上。",
+          "time": "一次合法移动推进一个回合。暂停冻结表现时钟，不重复提交。"
+        },
+        "progress_condition": "Reach the event goal.",
+        "roles": [
+          "primary",
+          "secondary"
+        ],
+        "scope": "side_event",
+        "shared_terms": [],
+        "state_owner": "side_event"
+      },
+      "entry_sha256": "e5e775b9990e5e189dd93a48a3fde4117234d2f7f9554c3125fd98cd4fdc36e9",
+      "facets": {
+        "clock": "turn",
+        "coverage_scope": "side_event",
+        "dimension": "2D"
+      },
+      "files": {},
+      "fixture": true,
+      "id": "h2.event",
+      "kind": "mechanic-skeleton",
+      "license": {
+        "attribution": "Local 04 fixtures",
+        "license": "CC0-1.0"
+      },
+      "lifecycle": "published",
+      "maturity": "guidance",
+      "metadata_sha256": "1e4ff782380f0672c5081053dcec926b8c794d39ff5e75bd324e0364ac69ffba",
+      "provenance": {
+        "revision": "0.1.0",
+        "source": "Synthetic Local 02 integration example"
+      },
+      "ref": "h2.event@0.1.0",
+      "summary": "Independent side_event activity.",
+      "title": "Additional event fixture",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "回合",
+        "移动",
+        "回合移动",
+        "turn-based movement"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "conflicts": [
+          "同一回合只能有一个状态写入者。并用时明确战斗与探索的阶段边界，互不代写。"
+        ],
+        "decision": "通过路线选择、逐格移动和区域揭示抵达目标格，触发事件后推进地图。",
+        "defaults": {
+          "clock": "turn",
+          "input_owner": "探索",
+          "movement": "manual",
+          "presentation_paused": false
+        },
+        "difference": "通过路线选择、逐格移动和区域揭示抵达目标格，触发事件后推进地图。",
+        "dimensions": {
+          "camera": "镜头跟随角色并限制在地图边缘，区域切换时重置边界。",
+          "input": "地图接收四向移动与取消，事件结算期间拒绝移动。",
+          "integration": "探索宿主拥有格坐标、可见集、占用表。位置提交后发出进入格事件，瓦片资源可替换。",
+          "loop": "选方向、验证、移动、揭示、触发、抵达或继续。重开清除本轮临时状态。",
+          "motion_physics": "手动移动。先判越界及占用，再原子更新所在格，不依赖重力。",
+          "resources_rules": "受阻时位置与行动次数保持不变。格子进入事件只消费一次移动点。",
+          "space": "2D 俯视网格，逻辑坐标用整数列行，原点在左上。",
+          "time": "一次合法移动推进一个回合。暂停冻结表现时钟，不重复提交。"
+        },
+        "progress_condition": "通过路线选择、逐格移动和区域揭示抵达目标格，触发事件后推进地图。",
+        "roles": [
+          "primary",
+          "secondary"
+        ],
+        "scope": "exploration",
+        "shared_terms": [
+          "回合",
+          "移动"
+        ],
+        "state_owner": "exploration"
+      },
+      "entry_sha256": "becb3ab1be51829f152dd061a616f4963fce5cb61f576f5659c63d572c6c3b9e",
+      "facets": {
+        "clock": "turn",
+        "coverage_scope": "exploration",
+        "dimension": "2D"
+      },
+      "files": {},
+      "fixture": true,
+      "id": "h2.grid",
+      "kind": "mechanic-skeleton",
+      "license": {
+        "attribution": "Local 04 fixtures",
+        "license": "CC0-1.0"
+      },
+      "lifecycle": "published",
+      "maturity": "guidance",
+      "metadata_sha256": "c649144305163377dfe0e007111805012e1a1447a24ad9ce5572337a03df61fb",
+      "provenance": {
+        "revision": "0.1.0",
+        "source": "Synthetic Local 02 integration example"
+      },
+      "ref": "h2.grid@0.1.0",
+      "summary": "通过路线选择、逐格移动和区域揭示抵达目标格，触发事件后推进地图。",
+      "title": "格子探索",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "old"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "conflicts": [
+          "同一回合只能有一个状态写入者。并用时明确战斗与探索的阶段边界，互不代写。"
+        ],
+        "decision": "Select a old option.",
+        "defaults": {
+          "clock": "turn",
+          "input_owner": "探索",
+          "movement": "manual",
+          "presentation_paused": false
+        },
+        "difference": "archive",
+        "dimensions": {
+          "camera": "镜头跟随角色并限制在地图边缘，区域切换时重置边界。",
+          "input": "地图接收四向移动与取消，事件结算期间拒绝移动。",
+          "integration": "探索宿主拥有格坐标、可见集、占用表。位置提交后发出进入格事件，瓦片资源可替换。",
+          "loop": "选方向、验证、移动、揭示、触发、抵达或继续。重开清除本轮临时状态。",
+          "motion_physics": "手动移动。先判越界及占用，再原子更新所在格，不依赖重力。",
+          "resources_rules": "受阻时位置与行动次数保持不变。格子进入事件只消费一次移动点。",
+          "space": "2D 俯视网格，逻辑坐标用整数列行，原点在左上。",
+          "time": "一次合法移动推进一个回合。暂停冻结表现时钟，不重复提交。"
+        },
+        "progress_condition": "Reach the old goal.",
+        "roles": [
+          "primary",
+          "secondary"
+        ],
+        "scope": "archive",
+        "shared_terms": [],
+        "state_owner": "archive"
+      },
+      "entry_sha256": "6b1c87e1eaec210e85917d97b8ad49ba374b7520d9dfe5a475e2dc01cfc07807",
+      "facets": {
+        "clock": "turn",
+        "coverage_scope": "archive",
+        "dimension": "2D"
+      },
+      "files": {},
+      "fixture": true,
+      "id": "h2.old",
+      "kind": "mechanic-skeleton",
+      "license": {
+        "attribution": "Local 04 fixtures",
+        "license": "CC0-1.0"
+      },
+      "lifecycle": "retired",
+      "maturity": "guidance",
+      "metadata_sha256": "ccc76f2eb2746ba1820583dfb2621245befdc6c5a08a5e6e2fb482d34ee81794",
+      "provenance": {
+        "revision": "0.1.0",
+        "source": "Synthetic Local 02 integration example"
+      },
+      "ref": "h2.old@0.1.0",
+      "summary": "Independent archive activity.",
+      "title": "Additional old fixture",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    },
+    {
+      "aliases": [
+        "opponent"
+      ],
+      "archive_state": "present",
+      "dependencies": [],
+      "details": {
+        "conflicts": [
+          "同一回合只能有一个状态写入者。并用时明确战斗与探索的阶段边界，互不代写。"
+        ],
+        "decision": "Select a opponent option.",
+        "defaults": {
+          "clock": "turn",
+          "input_owner": "战斗",
+          "movement": "manual",
+          "presentation_paused": false
+        },
+        "difference": "combat",
+        "dimensions": {
+          "camera": "固定镜头，缩放适配牌桌安全区。",
+          "input": "手牌区接收选择与取消，确认时只允许提交一次行动。",
+          "integration": "战斗宿主拥有手牌、费用、弃牌堆，提交后发出行动结果。牌面资源可替换。",
+          "loop": "回合开始、抽牌、选择目标、提交、结算、结束。目标失效或费用不足则返回选择阶段。",
+          "motion_physics": "用槽位映射表现移动，无重力或刚体碰撞。",
+          "resources_rules": "出牌只扣一次费，拒绝时牌与费用不变。重开恢复初始牌组与种子。",
+          "space": "2D 牌桌采用逻辑槽位，屏幕坐标不决定结算顺序。",
+          "time": "按回合决定，动画使用独立表现时钟。暂停不消耗剩余行动。"
+        },
+        "progress_condition": "Reach the opponent goal.",
+        "roles": [
+          "primary",
+          "secondary"
+        ],
+        "scope": "combat",
+        "shared_terms": [],
+        "state_owner": "combat"
+      },
+      "entry_sha256": "b12f93a8af800c9189e2b943a6194f4132fc6c0df24ae26a62b1fbab4829fce3",
+      "facets": {
+        "clock": "turn",
+        "coverage_scope": "combat",
+        "dimension": "2D"
+      },
+      "files": {},
+      "fixture": true,
+      "id": "h2.opponent",
+      "kind": "mechanic-skeleton",
+      "license": {
+        "attribution": "Local 04 fixtures",
+        "license": "CC0-1.0"
+      },
+      "lifecycle": "published",
+      "maturity": "guidance",
+      "metadata_sha256": "c61ea66f6872cc66b2c597002bdee1e7b883f40c67a9682ab2bd90daa31960dc",
+      "provenance": {
+        "revision": "0.1.0",
+        "source": "Synthetic Local 02 integration example"
+      },
+      "ref": "h2.opponent@0.1.0",
+      "summary": "Independent combat activity.",
+      "title": "Additional opponent fixture",
+      "verification_summary": [],
+      "verifications": [],
+      "version": "0.1.0",
+      "visibility": [
+        "public"
+      ],
+      "visual_verification_required": false
+    }
+  ],
+  "schema": "local-kb.catalog.v1",
+  "snapshot_id": "kbs-aee1d4296c8f05ce",
+  "visibility_scopes": [
+    "public"
+  ]
+}

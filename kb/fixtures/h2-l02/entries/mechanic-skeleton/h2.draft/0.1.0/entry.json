@@ -1,0 +1,60 @@
+{
+  "aliases": [
+    "draft"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "conflicts": [
+      "同一回合只能有一个状态写入者。并用时明确战斗与探索的阶段边界，互不代写。"
+    ],
+    "decision": "Select a draft option.",
+    "defaults": {
+      "clock": "turn",
+      "input_owner": "战斗",
+      "movement": "manual",
+      "presentation_paused": false
+    },
+    "difference": "draft",
+    "dimensions": {
+      "camera": "固定镜头，缩放适配牌桌安全区。",
+      "input": "手牌区接收选择与取消，确认时只允许提交一次行动。",
+      "integration": "战斗宿主拥有手牌、费用、弃牌堆，提交后发出行动结果。牌面资源可替换。",
+      "loop": "回合开始、抽牌、选择目标、提交、结算、结束。目标失效或费用不足则返回选择阶段。",
+      "motion_physics": "用槽位映射表现移动，无重力或刚体碰撞。",
+      "resources_rules": "出牌只扣一次费，拒绝时牌与费用不变。重开恢复初始牌组与种子。",
+      "space": "2D 牌桌采用逻辑槽位，屏幕坐标不决定结算顺序。",
+      "time": "按回合决定，动画使用独立表现时钟。暂停不消耗剩余行动。"
+    },
+    "progress_condition": "Reach the draft goal.",
+    "roles": [
+      "primary",
+      "secondary"
+    ],
+    "scope": "draft",
+    "shared_terms": [],
+    "state_owner": "draft"
+  },
+  "facets": {
+    "clock": "turn",
+    "coverage_scope": "draft",
+    "dimension": "2D"
+  },
+  "files": [],
+  "fixture": true,
+  "id": "h2.draft",
+  "kind": "mechanic-skeleton",
+  "license": {
+    "attribution": "Local 04 fixtures",
+    "license": "CC0-1.0"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "revision": "0.1.0",
+    "source": "Synthetic Local 02 integration example"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "Independent draft activity.",
+  "title": "Additional draft fixture",
+  "version": "0.1.0"
+}
