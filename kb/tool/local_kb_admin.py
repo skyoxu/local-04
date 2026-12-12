@@ -7,6 +7,7 @@ if sys.version_info < (3, 11):
 
 import argparse
 
+from local_kb.admin_exports import verify_exports
 from local_kb.admin_snapshot import snapshot, validate_root
 from local_kb.admin_stats import stats
 from local_kb.admin_template import build_template
@@ -19,12 +20,12 @@ def main():
     parser = argparse.ArgumentParser(allow_abbrev=False)
     parser.add_argument("--kb-root")
     commands = parser.add_subparsers(required=True, dest="command")
-    for verb in ("validate", "snapshot", "stats", "build-template", "verify-template"):
+    for verb in ("validate", "snapshot", "stats", "build-template", "verify-template", "verify-exports"):
         command = commands.add_parser(verb, allow_abbrev=False)
         command.add_argument("--kb-root", default=argparse.SUPPRESS)
         if verb == "snapshot":
             command.add_argument("--catalog-version", required=True)
-        if verb == "verify-template":
+        if verb in ("verify-template", "verify-exports"):
             command.add_argument("--godot-bin")
     args = parser.parse_args()
     try:
@@ -33,6 +34,8 @@ def main():
             result = build_template(root)
         elif args.command == "verify-template":
             result = verify_template(root, args.godot_bin)
+        elif args.command == "verify-exports":
+            result = verify_exports(root, args.godot_bin)
         elif args.command == "stats":
             result = stats(validate_root(root)[0])
         elif args.command == "validate":

@@ -1,0 +1,28 @@
+{
+  "attachments": [],
+  "details": {
+    "artifact": "game.exe",
+    "build": "demo",
+    "check": "UAC-14b",
+    "counts": [
+      1,
+      1,
+      2
+    ],
+    "display": "headless",
+    "distribution_sha256": "a4efb3d0d491d67b03255e01a045accd32d3981c1e798b37dbd2a3188041516b",
+    "editor_variant": "mono",
+    "export_templates": "4.5.1.stable.mono",
+    "identity": "local04-edf535de7421-A",
+    "probe": "automated input",
+    "sha256": "9186c4aa21d659035a6bcc33bea644d7399dda42ac24f9e0d3a9e5965e92e00f",
+    "target": "Windows x86_64"
+  },
+  "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+  "evidence_level": "repo-verified",
+  "os": "Windows",
+  "raw_log": "kb/verify/local04-edf535de7421/local04-edf535de7421-A-game.exe.log",
+  "result": "pass",
+  "run_mode": "export-launch",
+  "schema": "local-kb.verification.v1"
+}

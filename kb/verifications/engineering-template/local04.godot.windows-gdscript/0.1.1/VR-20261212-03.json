@@ -1,0 +1,28 @@
+{
+  "attachments": [],
+  "details": {
+    "artifact": "package.pck",
+    "build": "demo",
+    "check": "UAC-14b",
+    "counts": [
+      1,
+      1,
+      2
+    ],
+    "display": "headless",
+    "distribution_sha256": "a4efb3d0d491d67b03255e01a045accd32d3981c1e798b37dbd2a3188041516b",
+    "editor_variant": "mono",
+    "export_templates": "4.5.1.stable.mono",
+    "identity": "local04-edf535de7421-A",
+    "probe": "automated input",
+    "sha256": "ef9576a13da4fc81d52f93b404b2f00be66abfc99023daf0248bdd8aa5df72b8",
+    "target": "Windows x86_64"
+  },
+  "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+  "evidence_level": "repo-verified",
+  "os": "Windows",
+  "raw_log": "kb/verify/local04-edf535de7421/local04-edf535de7421-A-package.pck.log",
+  "result": "pass",
+  "run_mode": "export-launch",
+  "schema": "local-kb.verification.v1"
+}
