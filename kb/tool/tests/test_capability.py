@@ -75,6 +75,8 @@ class CapabilityTests(unittest.TestCase):
                 ("details", "behavior", ""), ("details", "difference", " "),
                 ("details", "public_reference", False), ("details", "project_evidence", True),
                 ("provenance", "revision", "main"), ("provenance", "url", "https://example.org"),
+                ("provenance", "url", "https://example.org/?id=/" + base["provenance"]["revision"]),
+                ("provenance", "url", "http://example.org/" + base["provenance"]["revision"]),
                 ("facets", "relation", "equivalent")]:
             with self.subTest(key=key), self.assertRaises(ValueError):
                 changed = deepcopy(base)

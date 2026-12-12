@@ -1,6 +1,5 @@
 """Public capability terms and source boundaries, ADR-0033 section 1."""
 import re
-from urllib.parse import urlsplit
 
 from ..contracts import require
 
@@ -31,10 +30,12 @@ def validate(entry):
                     "a new rule cannot alias the original text")
     source = entry["provenance"]
     revision = source["revision"]
-    link = urlsplit(source.get("url", ""))
-    require(link.scheme == "https" and link.hostname and
+    # Validate the three supported public source URL forms entirely offline.
+    link = re.fullmatch(r"https://(?:[a-zA-Z0-9-]+\.)+[a-zA-Z]{2,}(/[^?#\s\\]*)"
+                        r"(?:[?#][^\s\\]*)?", source.get("url", ""))
+    require(link and
             re.fullmatch(r"[0-9a-f]{40}(?:[0-9a-f]{24})?", revision) and
-            (len(revision) == 64 or revision in link.path.split("/")),
+            (len(revision) == 64 or revision in link[1].split("/")),
             "capability requires a pinned commit link or a page digest")
     if "A2Z-GameSpec-Bench" in source["source"]:
         require(filled(details.get("task")) and filled(details.get("design_question")),
