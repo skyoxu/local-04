@@ -99,3 +99,8 @@ _bmad/*
 .agents/*
 !.agents/skills/
 !.agents/skills/**
+
+# Source UIDs are versioned in the isolated knowledge tree (ADR-0035).
+!kb/**/*.uid
+kb/**/.godot/
+kb/**/artifacts/

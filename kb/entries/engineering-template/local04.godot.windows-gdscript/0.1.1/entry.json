@@ -1,0 +1,83 @@
+{
+  "aliases": [
+    "通用工程",
+    "GDScript 模板"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "distribution": "local04.godot.windows-gdscript-0.1.1.zip",
+    "limitations": [
+      "Windows 4.5.1 mono 以外的引擎与环境需另行验证。",
+      "原件含 artifacts/.gdignore，原清单含来源与上游验证说明。派生包需自行创建 artifacts/.gdignore，重建清单仅列标识、版本和文件摘要。本地验证以 kb/verifications/engineering-template/local04.godot.windows-gdscript/0.1.1/ 下实际记录为准。"
+    ],
+    "mount": "GameMount",
+    "original": "original.zip",
+    "profile": "playable-ea",
+    "source_filename": "local-04-godot-project-template-v0.1.1.zip"
+  },
+  "expected_archive_sha256": "01e3892fb4af8f63ef6461b35940d577fc4237ec06d2c39ed86864d7a8a34994",
+  "facets": {
+    "architecture": "x86_64",
+    "language": "GDScript",
+    "os": "Windows"
+  },
+  "files": [
+    {
+      "path": "local04.godot.windows-gdscript-0.1.1.zip",
+      "sha256": "a4efb3d0d491d67b03255e01a045accd32d3981c1e798b37dbd2a3188041516b"
+    },
+    {
+      "path": "original.zip",
+      "sha256": "01e3892fb4af8f63ef6461b35940d577fc4237ec06d2c39ed86864d7a8a34994"
+    },
+    {
+      "path": "src/export_presets.cfg",
+      "sha256": "61801e5947148611642687a912491adf18642c871385f65d827d49ea462d1785"
+    },
+    {
+      "path": "src/project.godot",
+      "sha256": "c1b0d73a263fbfaea40c4bde4d78a287bcdcc0272c3e54829c7db630acbf7564"
+    },
+    {
+      "path": "src/qa/smoke.gd",
+      "sha256": "8b8a497f079850d20b41db3ee0f1b5a9012f84bb428306f05cee954a7c436aaf"
+    },
+    {
+      "path": "src/qa/smoke.gd.uid",
+      "sha256": "6f1ebeb50983b6d6bb83b201ced74f12a72ed7e422f395f615702271bf235d6b"
+    },
+    {
+      "path": "src/README.md",
+      "sha256": "4fff16f6f50735c5702272d0b4474fa0723e141e9e7220c53d705a8965f867d0"
+    },
+    {
+      "path": "src/scenes/main.tscn",
+      "sha256": "0fc9bc6dc4bced837b6e9e18f56514d542bdfadb6cf6053767a35344137940a1"
+    },
+    {
+      "path": "src/scripts/main.gd",
+      "sha256": "21b4507e63c4ea4448a408adc25e20753f410d5717224dbc7bf5459e0e039bf1"
+    },
+    {
+      "path": "src/scripts/main.gd.uid",
+      "sha256": "d3f7ba3f0b360ab2345d0120c48bed886eee1863af25d95fd2b13bbb50994a48"
+    }
+  ],
+  "id": "local04.godot.windows-gdscript",
+  "kind": "engineering-template",
+  "license": {
+    "attribution": "Local 04 project template, adapted from skyoxu/newrouge 47c8e1f0",
+    "license": "Project-supplied source"
+  },
+  "maturity": "reference-implementation",
+  "provenance": {
+    "path": "local-04-godot-project-template-v0.1.1.zip",
+    "revision": "01e3892fb4af8f63ef6461b35940d577fc4237ec06d2c39ed86864d7a8a34994",
+    "source": "Local 04 PRD 1.3"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "Godot 4.5 工程、输入与计数反馈、Windows Desktop x86_64 导出预设。",
+  "title": "Windows 单机 GDScript 通用工程",
+  "version": "0.1.1"
+}
