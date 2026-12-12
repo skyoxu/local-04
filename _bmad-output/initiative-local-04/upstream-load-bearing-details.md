@@ -117,7 +117,7 @@ source: local-04-knowledge-prd-v0.1.md
 
 | OQ | 处置 | 去向 |
 | --- | --- | --- |
-| OQ-1 | 已决定（无人值守）：沿用 0.1.1，0.1.0 登记缺失 | initiative Notes |
+| OQ-1 | 已决定（无人值守）：保留原版 0.1.1，0.1.0 先登记缺失再按 ADR-0036 补档 | initiative Notes |
 | OQ-2 | 已关闭：并列顶层 `kb/`，复制 `kb/` 分发 | ADR-0034、spine AD-1/AD-2 |
 | OQ-3 | 已决定（无人值守）：首轮全部 candidate，发布只由管理员决定记录 | initiative Notes |
 | OQ-4 | 已关闭：新契约族 `local-kb.*.v1`，不建在 `knowledge-publish` 之上 | ADR-0033、spine AD-6 |

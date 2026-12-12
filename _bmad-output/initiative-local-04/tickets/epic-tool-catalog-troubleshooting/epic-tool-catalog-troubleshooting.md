@@ -48,7 +48,7 @@ Local 02 按“创建场景”与环境筛选工具时看到兼容性诊断（Go
 - **E06-REQ-01 — 工具卡字段:** 每个 `tool` 条目 shall 提供操作、Godot 版本、语言、运行方式、桌面条件与固定提交。
 - **E06-REQ-02 (UAC-13) — 适用诊断:** WHEN 按“创建场景”且 Godot 4.6+、Python 3.13+ 查询，`local-kb query` shall 把 aigengame/godot-agent 标为 `applicable`。
 - **E06-REQ-03 (UAC-13) — 版本限制:** WHEN 同一查询给 Godot 4.5，`local-kb query` shall 把该候选标为 `unmet_conditions` 并给出版本限制。
-- **E06-REQ-04 — 待核验:** IF 调用方未提交某环境条件，THEN `local-kb query` shall 把相关候选标为 `needs_verification` 并附原因。
+- **E06-REQ-04 — 待核验:** IF 无已知不满足项且所请求操作缺少必要环境条件，THEN `local-kb query` shall 把相关候选标为 `needs_verification` 并附原因。
 - **E06-REQ-05 — 可读可装已装:** WHEN 调用方提交已安装工具，`local-kb query` shall 区分可读指导、可安装工具与已安装工具。
 - **E06-REQ-06 — 证据层级:** 工具结果 shall 区分上游声明、本机已安装与项目已验证三种证据层级。
 - **E06-REQ-07 — 不安装:** `local-kb` shall 不触发任何工具安装。
@@ -64,7 +64,7 @@ Local 02 按“创建场景”与环境筛选工具时看到兼容性诊断（Go
 
 | Story | Chunky Vertical Slice | Requirements Covered | Binding Invariants | OKRs Moved | UAC owned (④侧) |
 | --- | --- | --- | --- | --- | --- |
-| **S1** | ②按操作与环境筛选工具并看到兼容性诊断 | E06-REQ-01 至 08、13、14 | INV-10、INV-11、INV-12 | OKR-1、OKR-2 | UAC-13 |
+| **S1** | ②按操作与环境筛选工具并看到兼容性诊断 | E06-REQ-01 至 08、14 | INV-10、INV-11、INV-12 | OKR-1、OKR-2 | UAC-13 |
 | **S2** | ②按中文症状查到官方排错条目与复测办法 | E06-REQ-09 至 14 | INV-5、INV-10、INV-11 | OKR-1、OKR-2 | UAC-13 |
 
 ## Done when

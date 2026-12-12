@@ -10,7 +10,7 @@ context:
   - docs/adr/ADR-0033-local-kb-catalog-and-readonly-query-contract.md
   - docs/adr/ADR-0034-local-kb-repository-layout-and-tooling.md
   - docs/adr/ADR-0035-gdscript-template-packaging-and-windows-verification.md
-after: [1, "1.3"]
+after: [1, "1.3", "2.2"]
 refined: true
 hitl: false
 risk: medium
@@ -62,3 +62,5 @@ Verify: Restore template 0.1.0 in a temporary kb root once (second attempt rejec
 ## Notes
 
 - Decision: 2026-12-12 按父 Epic 的职责划分验收，项目接线、签认与升级决定保留在消费方。
+
+- Decision: 按 ADR-0036 核验原件摘要并显式补档，旧快照保持不可用，新快照能重开，不发布。

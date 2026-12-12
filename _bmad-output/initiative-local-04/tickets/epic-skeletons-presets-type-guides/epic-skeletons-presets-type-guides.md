@@ -68,7 +68,7 @@ Local 02 在 H2 可查询候选骨架、轻预设与类型指南，得到默认�
 
 | Story | Chunky Vertical Slice | Requirements Covered | Binding Invariants | OKRs Moved | UAC owned (④侧) |
 | --- | --- | --- | --- | --- | --- |
-| **S1** | ②查到 24 份带出处与已知缺口的类型指南 | E05-REQ-01 至 04、13 | INV-11 | OKR-2 | — |
+| **S1** | ②查到 24 份带出处与已知缺口的类型指南 | E05-REQ-01 至 04 | INV-11 | OKR-2 | — |
 | **S2** | ②查询两个候选骨架与轻预设的默认值、冲突与作用域 | E05-REQ-05 至 09、11、13、14 | INV-11 | OKR-1、OKR-2 | UAC-18 |
 | **S3** | ②用 H2 夹具快照复现主次骨架判定 | E05-REQ-10 至 12、14 | INV-2、INV-3（含 3a）、INV-8、INV-9、INV-16 | OKR-1 | UAC-05 |
 

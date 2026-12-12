@@ -22,7 +22,7 @@ risk: high
 
 ## Description
 
-The rebuilt GDScript project under kb/entries imports on Windows Godot 4.5.1 and its smoke counts 1, 1, 2 for space press, space release and left click, while a release-trigger mutation fails at the press step. The root project stays isolated from kb/.
+The original GDScript project (ADR-0036) under kb/entries imports on Windows Godot 4.5.1 and its smoke counts 1, 1, 2 for space press, space release and left click, while a release-trigger mutation fails at the press step. The root project stays isolated from kb/.
 
 ## Requirements
 
@@ -32,7 +32,7 @@ The rebuilt GDScript project under kb/entries imports on Windows Godot 4.5.1 and
 - **E02-REQ-04 — 输入日志:** WHEN `project_confirm` 输入被接受，`scripts/main.gd` shall 向 `user://logs/godot.log` 追加一行 `[input]` 日志。
 - **E02-REQ-05 (UAC-14a) — 变异失败:** IF 输入触发被改为“释放触发”，THEN 冒烟 shall 在按下步骤失败。
 - **E02-REQ-06 — GDScript 纯净:** 模板 `project.godot` shall 不含 `C#` 特性、`[dotnet]` 节、Chapter 编排或网络调用。
-- **E02-REQ-07 — 挂点:** 模板 `scenes/main.tscn` shall 提供全屏锚点的 `Control` 直属子节点 `GameMount`。
+- **E02-REQ-07 — 挂点:** 模板 `scenes/main.tscn` shall 提供原版 `Node` 直属子节点 `GameMount`。
 - **E02-REQ-08 — 根工程隔离:** 根 Godot 工程 shall 不导入 `kb/` 下任何资源。
 - **E02-REQ-09 — 根预设排除:** 根 `export_presets.cfg` shall 在 `exclude_filter` 中包含 `res://kb/**`。
 - **E02-REQ-27 (OKR-1) — 验收证据:** 本 epic 负责的每个 UAC shall 至少有一个名称含该 UAC ID 的自动化测试或 `kb/verifications/` 记录。
@@ -57,7 +57,7 @@ The rebuilt GDScript project under kb/entries imports on Windows Godot 4.5.1 and
 | E02-REQ-04 | WHEN `project_confirm` 输入被接受 | `scripts/main.gd` 向 `user://logs/godot.log` 追加一行 `[input]` 日志。 | Godot + unittest / 2.1 |
 | E02-REQ-05 | IF 输入触发被改为“释放触发” | 冒烟 在按下步骤失败。 | Godot + unittest / 2.1 |
 | E02-REQ-06 | GDScript 纯净 | 模板 `project.godot` 不含 `C#` 特性、`[dotnet]` 节、Chapter 编排或网络调用。 | Godot + unittest / 2.1 |
-| E02-REQ-07 | 挂点 | 模板 `scenes/main.tscn` 提供全屏锚点的 `Control` 直属子节点 `GameMount`。 | Godot + unittest / 2.1 |
+| E02-REQ-07 | 挂点 | 模板 `scenes/main.tscn` 提供原版 `Node` 直属子节点 `GameMount`。 | Godot + unittest / 2.1 |
 | E02-REQ-08 | 根工程隔离 | 根 Godot 工程 不导入 `kb/` 下任何资源。 | Godot + unittest / 2.1 |
 | E02-REQ-09 | 根预设排除 | 根 `export_presets.cfg` 在 `exclude_filter` 中包含 `res://kb/**`。 | Godot + unittest / 2.1 |
 | E02-REQ-27 | 验收证据 | 本 epic 负责的每个 UAC 至少有一个名称含该 UAC ID 的自动化测试或 `kb/verifications/` 记录。 | Godot + unittest / 2.1 |
@@ -76,3 +76,5 @@ Verify: Run Godot 4.5.1 headless import and qa/smoke.gd on a copy of src/ under 
 ## Notes
 
 - Decision: 2026-12-12 按父 Epic 的职责划分验收，项目接线、签认与升级决定保留在消费方。
+
+- Decision: 2026-12-12 按 ADR-0036 保存 0.1.1 原始 ZIP，源树与原件对应，确定性 ZIP 独立生成。0.1.0 登记预期摘要，补档归 Story 7.2。

@@ -23,7 +23,7 @@ risk: high
 
 ## Description
 
-在 `kb/entries/engineering-template/local04.godot.windows-gdscript/0.1.1/src/` 重建静态 GDScript 工程，确定性打包为 ZIP 并登记为条目；在 Windows Godot 4.5.1 mono 上完成导入、冒烟、变异与导出验证；另登记只读建仓与单项目 GDD 指引 `local04.setup_guide@0.1.0`。规范见 [ADR-0035](../../../../docs/adr/ADR-0035-gdscript-template-packaging-and-windows-verification.md) 与骨干 AD-2、AD-12 至 AD-14。
+在 `kb/entries/engineering-template/local04.godot.windows-gdscript/0.1.1/src/` 从原始归档取得静态 GDScript 工程（ADR-0036），确定性打包为 ZIP 并登记为条目；在 Windows Godot 4.5.1 mono 上完成导入、冒烟、变异与导出验证；另登记只读建仓与单项目 GDD 指引 `local04.setup_guide@0.1.0`。规范见 [ADR-0035](../../../../docs/adr/ADR-0035-gdscript-template-packaging-and-windows-verification.md) 与骨干 AD-2、AD-12 至 AD-14。
 
 ## Outcome
 
@@ -56,7 +56,7 @@ INV-7 在本 epic 以其后缀规则 INV-7b（版本不可变）起作用：已�
 - **E02-REQ-04 — 输入日志:** WHEN `project_confirm` 输入被接受，`scripts/main.gd` shall 向 `user://logs/godot.log` 追加一行 `[input]` 日志。
 - **E02-REQ-05 (UAC-14a) — 变异失败:** IF 输入触发被改为“释放触发”，THEN 冒烟 shall 在按下步骤失败。
 - **E02-REQ-06 — GDScript 纯净:** 模板 `project.godot` shall 不含 `C#` 特性、`[dotnet]` 节、Chapter 编排或网络调用。
-- **E02-REQ-07 — 挂点:** 模板 `scenes/main.tscn` shall 提供全屏锚点的 `Control` 直属子节点 `GameMount`。
+- **E02-REQ-07 — 挂点:** 模板 `scenes/main.tscn` shall 提供原版 `Node` 直属子节点 `GameMount`。
 - **E02-REQ-08 — 根工程隔离:** 根 Godot 工程 shall 不导入 `kb/` 下任何资源。
 - **E02-REQ-09 — 根预设排除:** 根 `export_presets.cfg` shall 在 `exclude_filter` 中包含 `res://kb/**`。
 - **E02-REQ-10 — 确定性 ZIP:** WHEN 管理员两次运行 `build-template`，维护入口 shall 产出逐字节相同的 ZIP。
@@ -64,7 +64,7 @@ INV-7 在本 epic 以其后缀规则 INV-7b（版本不可变）起作用：已�
 - **E02-REQ-12 — 漂移拒绝:** IF 源树重建的 ZIP 与已登记 ZIP 不一致，THEN 维护入口 shall 拒绝该版本。
 - **E02-REQ-13 — 换行拒绝:** IF `src/` 文本文件含 CRLF、`..` 或软链接，THEN 维护入口 shall 拒绝构建。
 - **E02-REQ-14 (UAC-01, OKR-2) — 模板重开:** WHEN 模板 0.1.1 已入快照，`local-kb open` shall 返回 `ok` 与 ZIP 相对路径及摘要。
-- **E02-REQ-15 — 0.1.0 缺失:** WHEN 请求 `local04.godot.windows-gdscript@0.1.0`，`local-kb open` shall 返回 `unavailable`。
+- **E02-REQ-15 — 0.1.0 缺失:** WHEN 从补档前快照请求 `local04.godot.windows-gdscript@0.1.0`，`local-kb open` shall 返回 `unavailable`。
 - **E02-REQ-16 — 隔离副本:** 维护入口 `verify-template` shall 只在 `logs/kb/verify/<run-id>/` 下的解压副本中导入、冒烟与变异。
 - **E02-REQ-17 (OKR-4) — 验证记录:** WHEN `verify-template` 完成，维护入口 shall 写一条分记引擎版本、操作系统与 `run_mode` 的 `VR-*.json`。
 - **E02-REQ-18 — 最小边界检查:** IF 模板源含 `res://` 与 `user://` 之外路径、`http://` 或 `OS.execute`，THEN 维护入口 shall 拒绝构建。
@@ -83,7 +83,7 @@ INV-7 在本 epic 以其后缀规则 INV-7b（版本不可变）起作用：已�
 | Story | Chunky Vertical Slice | Requirements Covered | Binding Invariants | OKRs Moved | UAC owned (④侧) |
 | --- | --- | --- | --- | --- | --- |
 | **S1** | 模板源树在 Windows Godot 4.5.1 上导入并冒烟 1、1、2，变异失败 | E02-REQ-01 至 09、27 | INV-12、INV-15 | OKR-1、OKR-4 | UAC-14a |
-| **S2** | 维护者确定性打包、实测并登记模板，0.1.1 可重开、0.1.0 报缺 | E02-REQ-10 至 18、27 | INV-3、INV-7（含 7b）、INV-11、INV-12、INV-15 | OKR-1、OKR-2、OKR-4 | UAC-01 |
+| **S2** | 维护者确定性打包、实测并登记模板，0.1.1 可重开、0.1.0 在补档前快照报缺 | E02-REQ-10 至 18、27 | INV-3、INV-7（含 7b）、INV-11、INV-12、INV-15 | OKR-1、OKR-2、OKR-4 | UAC-01 |
 | **S3** | 安装导出模板后两同级工程与样例既有游戏导出并启动 | E02-REQ-19 至 23、27 | INV-12、INV-15 | OKR-1、OKR-4 | UAC-14b、UAC-15 |
 | **S4** | 开发者只读打开建仓与单项目 GDD 指引 | E02-REQ-24 至 27 | INV-1、INV-11 | OKR-1 | UAC-02、UAC-03 |
 
@@ -92,7 +92,7 @@ INV-7 在本 epic 以其后缀规则 INV-7b（版本不可变）起作用：已�
 - `verify-template` 在 Windows Godot 4.5.1 mono 上记录导入与冒烟计数 1、1、2，变异在按下步骤失败，验证记录入 `kb/verifications/`、原始日志入 `logs/kb/verify/`（OKR-4 Passable；INV-12）。
 - 两次 `build-template` 产出逐字节相同 ZIP，内嵌清单哈希与文件一致（INV-7b）。
 - 导出模板安装记录存在，两个同级工程 PCK 在空目录启动可辨认；未安装前 UAC-14b、UAC-15 导出步骤单列为“受阻”（OKR-4 Good）。
-- `local-kb open` 对模板 0.1.1 返回 `ok`、对 0.1.0 返回 `unavailable`，对指引返回 `ok`（OKR-1、OKR-2）。
+- `local-kb open` 对模板 0.1.1 返回 `ok`、对补档前快照的 0.1.0 返回 `unavailable`，对指引返回 `ok`（OKR-1、OKR-2）。
 - 根工程 headless 导入后 `.godot/` 不含 `kb/` 资源；`run-local-hard-checks` 保持绿色。
 
 ## Boundaries
@@ -118,3 +118,5 @@ INV-7 在本 epic 以其后缀规则 INV-7b（版本不可变）起作用：已�
 - Decision: 2026-12-11 导出模板联网安装由编排方授权的构建代理在沙箱外执行（`BypassSandbox`），故 S3 `hitl = false`；网络不可用时 S3 停在“受阻”并单列 UAC-14b、UAC-15 导出步骤（ADR-0035 Consequences）。
 - Assumption: 模板内部文件写法、渲染器选择与 `qa/smoke.gd` 写法在 S1 决定（spine Explicitly deferred decisions）。
 - Decision: 2026-12-11 S3 的导出验证以独立维护子命令与独立模块实现（不改 S2 的 `verify-template` 核心），E04 S1 扩展 `verify-template` 以支持模块最小宿主；两者只在维护入口的子命令注册处相邻，按 E01 的可插拔约定新增注册项即可，不设互相 `after`，避免 E04 等待联网的导出故事。
+
+- Decision: 2026-12-12 按 ADR-0036 保存 0.1.1 原始 ZIP，源树与原件对应，确定性 ZIP 独立生成。0.1.0 登记预期摘要，补档归 Story 7.2。

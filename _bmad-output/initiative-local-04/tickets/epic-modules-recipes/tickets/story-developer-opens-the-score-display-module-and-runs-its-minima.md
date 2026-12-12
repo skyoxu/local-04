@@ -3,7 +3,7 @@ id: 1
 type: story
 title: "Developer opens the score display module and runs its minimal host"
 parent: epic-modules-recipes
-covers: [E04-REQ-01, E04-REQ-02, E04-REQ-03, E04-REQ-04, E04-REQ-05, E04-REQ-06, E04-REQ-07, E04-REQ-08, E04-REQ-09, E04-REQ-10, E04-REQ-23, E04-REQ-24, E04-REQ-25]
+covers: [E04-REQ-01, E04-REQ-02, E04-REQ-03, E04-REQ-04, E04-REQ-05, E04-REQ-06, E04-REQ-07, E04-REQ-08, E04-REQ-09, E04-REQ-10, E04-REQ-24, E04-REQ-25]
 okrs: [OKR-1, OKR-2, OKR-4]
 invariants: [INV-11, INV-12, INV-14, INV-15]
 context:
@@ -34,7 +34,6 @@ ui.score_display@0.1.0 is split from Dodge the Creeps 14fcc0e with a six-questio
 - **E04-REQ-08 (OKR-4) — 模块实测:** WHEN 模块最小宿主在 Windows 4.5.1 headless 通过，维护入口 shall 写分记环境的验证记录。
 - **E04-REQ-09 — 本版实拍:** WHEN 最小宿主显示 `SCORE  7`，维护入口 shall 保存本版画面为 `visual-capture` 验证记录附件。
 - **E04-REQ-10 (UAC-16) — 两宿主互不影响:** WHEN 一个宿主夹具改参数，另一宿主夹具的显示 shall 保持不变。
-- **E04-REQ-23 (OKR-2) — 规模:** WHEN 管理员运行 `stats`，维护入口 shall 统计至少 1 个 `module` 与 1 个 `recipe` 条目。
 - **E04-REQ-24 — 宿主边界:** 模块最小宿主与配方参考场景 shall 通过 INV-15 最小静态检查。
 - **E04-REQ-25 (OKR-1) — 验收证据:** 本 epic 负责的每个 UAC shall 至少有一个名称含该 UAC ID 的自动化测试或 `kb/verifications/` 记录。
 
@@ -64,7 +63,6 @@ ui.score_display@0.1.0 is split from Dodge the Creeps 14fcc0e with a six-questio
 | E04-REQ-08 | WHEN 模块最小宿主在 Windows 4.5.1 headless 通过 | 维护入口 写分记环境的验证记录。 | Godot + unittest / 4.1 |
 | E04-REQ-09 | WHEN 最小宿主显示 `SCORE  7` | 维护入口 保存本版画面为 `visual-capture` 验证记录附件。 | Godot + unittest / 4.1 |
 | E04-REQ-10 | WHEN 一个宿主夹具改参数 | 另一宿主夹具的显示 保持不变。 | Godot + unittest / 4.1 |
-| E04-REQ-23 | WHEN 管理员运行 `stats` | 维护入口 统计至少 1 个 `module` 与 1 个 `recipe` 条目。 | Godot + unittest / 4.1 |
 | E04-REQ-24 | 宿主边界 | 模块最小宿主与配方参考场景 通过 INV-15 最小静态检查。 | Godot + unittest / 4.1 |
 | E04-REQ-25 | 验收证据 | 本 epic 负责的每个 UAC 至少有一个名称含该 UAC ID 的自动化测试或 `kb/verifications/` 记录。 | Godot + unittest / 4.1 |
 

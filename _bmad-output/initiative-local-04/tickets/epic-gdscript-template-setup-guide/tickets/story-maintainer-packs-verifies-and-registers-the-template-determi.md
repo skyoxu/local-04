@@ -20,7 +20,7 @@ risk: high
 
 ## Description
 
-build-template packs src/ into a byte-reproducible ZIP with an embedded manifest, verify-template reruns the smoke in an isolated copy and writes a verification record, and the template is registered so open returns 0.1.1 ok and 0.1.0 unavailable. Needs the entry envelope, snapshot and admin scaffold from E01 story 1.
+build-template packs src/ into a byte-reproducible ZIP with an embedded manifest, verify-template reruns the smoke in an isolated copy and writes a verification record, and the template is registered so open returns 0.1.1 ok and 0.1.0 unavailable before restoration. Needs the entry envelope, snapshot and admin scaffold from E01 story 1.
 
 ## Requirements
 
@@ -29,7 +29,7 @@ build-template packs src/ into a byte-reproducible ZIP with an embedded manifest
 - **E02-REQ-12 — 漂移拒绝:** IF 源树重建的 ZIP 与已登记 ZIP 不一致，THEN 维护入口 shall 拒绝该版本。
 - **E02-REQ-13 — 换行拒绝:** IF `src/` 文本文件含 CRLF、`..` 或软链接，THEN 维护入口 shall 拒绝构建。
 - **E02-REQ-14 (UAC-01, OKR-2) — 模板重开:** WHEN 模板 0.1.1 已入快照，`local-kb open` shall 返回 `ok` 与 ZIP 相对路径及摘要。
-- **E02-REQ-15 — 0.1.0 缺失:** WHEN 请求 `local04.godot.windows-gdscript@0.1.0`，`local-kb open` shall 返回 `unavailable`。
+- **E02-REQ-15 — 0.1.0 缺失:** WHEN 从补档前快照请求 `local04.godot.windows-gdscript@0.1.0`，`local-kb open` shall 返回 `unavailable`。
 - **E02-REQ-16 — 隔离副本:** 维护入口 `verify-template` shall 只在 `logs/kb/verify/<run-id>/` 下的解压副本中导入、冒烟与变异。
 - **E02-REQ-17 (OKR-4) — 验证记录:** WHEN `verify-template` 完成，维护入口 shall 写一条分记引擎版本、操作系统与 `run_mode` 的 `VR-*.json`。
 - **E02-REQ-18 — 最小边界检查:** IF 模板源含 `res://` 与 `user://` 之外路径、`http://` 或 `OS.execute`，THEN 维护入口 shall 拒绝构建。
@@ -57,13 +57,13 @@ build-template packs src/ into a byte-reproducible ZIP with an embedded manifest
 | E02-REQ-12 | IF 源树重建的 ZIP 与已登记 ZIP 不一致 | 维护入口 拒绝该版本。 | Godot + unittest / 2.2 |
 | E02-REQ-13 | IF `src/` 文本文件含 CRLF、`..` 或软链接 | 维护入口 拒绝构建。 | Godot + unittest / 2.2 |
 | E02-REQ-14 | WHEN 模板 0.1.1 已入快照 | `local-kb open` 返回 `ok` 与 ZIP 相对路径及摘要。 | Godot + unittest / 2.2 |
-| E02-REQ-15 | WHEN 请求 `local04.godot.windows-gdscript@0.1.0` | `local-kb open` 返回 `unavailable`。 | Godot + unittest / 2.2 |
+| E02-REQ-15 | WHEN 从补档前快照请求 `local04.godot.windows-gdscript@0.1.0` | `local-kb open` 返回 `unavailable`。 | Godot + unittest / 2.2 |
 | E02-REQ-16 | 隔离副本 | 维护入口 `verify-template` 只在 `logs/kb/verify/<run-id>/` 下的解压副本中导入、冒烟与变异。 | Godot + unittest / 2.2 |
 | E02-REQ-17 | WHEN `verify-template` 完成 | 维护入口 写一条分记引擎版本、操作系统与 `run_mode` 的 `VR-*.json`。 | Godot + unittest / 2.2 |
 | E02-REQ-18 | IF 模板源含 `res://` 与 `user://` 之外路径、`http://` 或 `OS.execute` | 维护入口 拒绝构建。 | Godot + unittest / 2.2 |
 | E02-REQ-27 | 验收证据 | 本 epic 负责的每个 UAC 至少有一个名称含该 UAC ID 的自动化测试或 `kb/verifications/` 记录。 | Godot + unittest / 2.2 |
 
-Verify: Two build-template runs give identical ZIP bytes; verify-template writes a VR record naming 4.5.1 mono, windows and headless; local-kb open returns ok for 0.1.1 and unavailable for 0.1.0.
+Verify: Two build-template runs give identical ZIP bytes; verify-template writes a VR record naming 4.5.1 mono, windows and headless; local-kb open returns ok for 0.1.1 and unavailable for 0.1.0 before restoration.
 
 ## References
 
@@ -75,3 +75,5 @@ Verify: Two build-template runs give identical ZIP bytes; verify-template writes
 ## Notes
 
 - Decision: 2026-12-12 按父 Epic 的职责划分验收，项目接线、签认与升级决定保留在消费方。
+
+- Decision: 2026-12-12 按 ADR-0036 保存 0.1.1 原始 ZIP，源树与原件对应，确定性 ZIP 独立生成。0.1.0 登记预期摘要，补档归 Story 7.2。

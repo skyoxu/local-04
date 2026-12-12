@@ -21,7 +21,7 @@ impact-scope:
   - export_presets.cfg
 tech-tags: [godot, gdscript, template, zip, sha256, export, windows, verification]
 depends-on: [ADR-0018, ADR-0019, ADR-0031, ADR-0033, ADR-0034]
-depended-by: []
+depended-by: [ADR-0036]
 supersedes: []
 ---
 
@@ -51,7 +51,7 @@ Local 04（简称 ④）需求母文档 `local-04-knowledge-prd-v0.1.md` §1.3 �
 - **确定性 ZIP 构建规则**：由 `local_kb_admin.py build-template` 生成。采用 `ZIP_STORED`（不压缩，避免 zlib 版本差异）、固定时间戳 `1980-01-01 00:00:00`、按 POSIX 路径分段（`path.split("/")`）升序排列、仅写入文件条目（不写入目录项）、固定属性（`create_system=3`、文件 `external_attr = 0o100644 << 16`）、文件名限 ASCII（`validate` 拒绝非 ASCII 路径）、根目录即工程根。排除 `.godot/`、`__pycache__/`、`artifacts/` 以及源树中误放的 `template-manifest.json`；这一排除列表与 ADR-0033 §1 的游离文件豁免列表统一为 `.godot/`、`__pycache__/`、`artifacts/`（误放的 `src/template-manifest.json` 由 `validate` 拒绝）。`.import` 侧车文件与 `.gitkeep` 等点文件作为普通文件入包。
 - **行尾与哈希一致性**：依赖 `.gitattributes` 保持 `.gd`、`.tscn`、`.tres`、`.json`、`.md`、`.cfg` 为 `LF`（E02 增补 `*.uid text eol=lf`）；`build-template` 与 `validate` 拒绝 `src/` 文本文件（固定扩展名集合 `.gd`、`.tscn`、`.tres`、`.cfg`、`.godot`、`.json`、`.md`、`.uid`、`.import`、`.txt`；其余视为二进制，不做换行检查）中的 `CRLF`、`..` 与软链接/重解析点。ZIP 内嵌 `template-manifest.json`（UTF-8 无 BOM、`LF`、`sort_keys=True`、`ensure_ascii=False`、两空格缩进、结尾单个 `\n`），记录除自身外每个文件的相对路径与 SHA-256 哈希。版本目录 `entry.json` 列出 `src/`（排除项外）全部文件、`body.md`（若有）与 `.zip` 的 SHA-256 哈希。维护入口重建 ZIP 后必须与已登记 ZIP 逐字节一致（INV-7b）。
 - **`0.1.0` 缺失条目与引导条目区分**：模板 `0.1.0`（`local04.godot.windows-gdscript@0.1.0`）仅登记 `entry.json`，设 `archive_state: "missing"` 与 `files: []`，`open` 返回 `unavailable`，直到管理员执行单次补档恢复（spec OQ-1，ADR-0033）。建仓指引 `local04.setup_guide@0.1.0` 作为 `kind: engineering-template`、`maturity: guidance` 独立条目登记，设 `archive_state: "present"` 且仅含 `entry.json` 与 `body.md`，不要求 `src/` 与 `.zip`。
-- **GDScript 纯净性与 `GameMount` 跨 Epic 约定**：模板 `project.godot` 的 `config/features` 不得包含 `"C#"`，不得含 `[dotnet]` 节、Chapter 编排、商业配置或网络调用。`scenes/main.tscn` 必须提供直属子节点 `GameMount`（类型 `Control`、全屏锚点、节点路径 `GameMount`）供 E04 模块最小宿主挂载，`scripts/main.gd` 不硬编码与宿主冲突的计分状态。
+- **GDScript 纯净性与 `GameMount` 跨 Epic 约定**：模板 `project.godot` 的 `config/features` 不得包含 `"C#"`，不得含 `[dotnet]` 节、Chapter 编排、商业配置或网络调用。`scenes/main.tscn` 必须提供直属子节点 `GameMount`（按 ADR-0036 保留原件的 `Node`，节点路径 `GameMount`）供 E04 模块最小宿主挂载，`scripts/main.gd` 不硬编码与宿主冲突的计分状态。
 
 ### 2) 宿主边界静态检查规则（INV-15）
 

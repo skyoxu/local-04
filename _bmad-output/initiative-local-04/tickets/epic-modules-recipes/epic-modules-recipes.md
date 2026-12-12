@@ -78,7 +78,7 @@ Local 02 与独立开发者可打开模块卡与配方的固定版本、运行�
 
 | Story | Chunky Vertical Slice | Requirements Covered | Binding Invariants | OKRs Moved | UAC owned (④侧) |
 | --- | --- | --- | --- | --- | --- |
-| **S1** | 开发者打开计分模块卡并运行最小宿主，看到本版实测 | E04-REQ-01 至 10、23 至 25 | INV-11、INV-12、INV-14、INV-15 | OKR-1、OKR-2、OKR-4 | UAC-01、UAC-06、UAC-09、UAC-16、UAC-17 |
+| **S1** | 开发者打开计分模块卡并运行最小宿主，看到本版实测 | E04-REQ-01 至 10、24 至 25 | INV-11、INV-12、INV-14、INV-15 | OKR-1、OKR-2、OKR-4 | UAC-01、UAC-06、UAC-09、UAC-16、UAC-17 |
 | **S2** | 开发者重开组合配方，②用配方夹具校验 | E04-REQ-11 至 18、23 至 25 | INV-3、INV-11、INV-15、INV-16 | OKR-1、OKR-2 | UAC-07、UAC-08、UAC-09、UAC-10、UAC-11 |
 | **S3** | 最小反馈模块以时钟采样动画与静音可辨的提示入库并实测 | E04-REQ-08、19 至 22、24、25 | INV-11、INV-12、INV-15 | OKR-1、OKR-2、OKR-4 | UAC-12 |
 

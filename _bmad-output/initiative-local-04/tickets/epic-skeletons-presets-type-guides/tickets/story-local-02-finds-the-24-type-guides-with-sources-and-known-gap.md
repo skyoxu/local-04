@@ -3,7 +3,7 @@ id: 1
 type: story
 title: "Local 02 finds the 24 type guides with sources and known gaps"
 parent: epic-skeletons-presets-type-guides
-covers: [E05-REQ-01, E05-REQ-02, E05-REQ-03, E05-REQ-04, E05-REQ-13]
+covers: [E05-REQ-01, E05-REQ-02, E05-REQ-03, E05-REQ-04]
 okrs: [OKR-2]
 invariants: [INV-11]
 context:
@@ -29,7 +29,6 @@ The 24 game-type guides are imported as type-guide entries with source path and 
 - **E05-REQ-02 — 原件不动:** 导入流程 shall 不修改 `docs/game-type-guides/` 下任何文件。
 - **E05-REQ-03 — 已知缺口:** IF 指南含未决问题或占位符，THEN 对应条目 shall 把它列为已知缺口。
 - **E05-REQ-04 — 指南不占骨架:** 类型指南与模块条目 shall 不占主骨架名额。
-- **E05-REQ-13 (OKR-2) — 规模:** WHEN 管理员运行 `stats`，维护入口 shall 统计 24 个 `type-guide` 与 2 个候选骨架。
 
 ## Invariants & Boundaries
 
@@ -48,9 +47,8 @@ The 24 game-type guides are imported as type-guide entries with source path and 
 | E05-REQ-02 | 原件不动 | 导入流程 不修改 `docs/game-type-guides/` 下任何文件。 | unittest / 5.1 |
 | E05-REQ-03 | IF 指南含未决问题或占位符 | 对应条目 把它列为已知缺口。 | unittest / 5.1 |
 | E05-REQ-04 | 指南不占骨架 | 类型指南与模块条目 不占主骨架名额。 | unittest / 5.1 |
-| E05-REQ-13 | WHEN 管理员运行 `stats` | 维护入口 统计 24 个 `type-guide` 与 2 个候选骨架。 | unittest / 5.1 |
 
-Verify: stats counts 24 type-guide entries; local-kb query --kind type-guide --text action-platformer returns hit with source path and commit; git diff on docs/game-type-guides is empty.
+Verify: The source inventory contains 24 type-guide entries; local-kb query --kind type-guide --text action-platformer returns hit with source path and commit; git diff on docs/game-type-guides is empty.
 
 ## References
 
