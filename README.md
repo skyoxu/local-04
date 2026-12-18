@@ -8,6 +8,7 @@ python kb/tool/local_kb.py open ui.score_display@0.1.0
 ```
 
 - [上游需求](local-04-knowledge-prd-v0.1.md)与[工作流程图](local-04-knowledge-flows.pdf)
+- [Local 01 联调契约与复验步骤](docs/workflows/local-01-kb-contract.md) · H1 可零引用，唯一已发布主骨架由 Local 02 在 H2 确认
 - [逐项需求对账](_bmad-output/initiative-local-04/requirements-reconciliation.md)与[实施验证记录](_bmad-output/initiative-local-04/delivery-report.md)
 - [仓库维护约定](AGENTS.md)与[只读契约](docs/adr/ADR-0033-local-kb-catalog-and-readonly-query-contract.md)
 

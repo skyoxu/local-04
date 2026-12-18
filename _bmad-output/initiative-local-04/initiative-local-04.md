@@ -5,7 +5,7 @@ okrs: [OKR-1, OKR-2, OKR-3, OKR-4]
 sources:
   - local-04-knowledge-prd-v0.1.md
   - _bmad-output/initiative-local-04/prd-local-04/prd-local-04.md
-  - local-01-design-prd-v0.1.md
+  - docs/workflows/local-01-kb-contract.md
 companions:
   - _bmad-output/initiative-local-04/prd-local-04/prd-local-04.md
   - _bmad-output/initiative-local-04/upstream-load-bearing-details.md
@@ -114,7 +114,7 @@ risk: high
 - upstream — local-04-knowledge-prd-v0.1.md（全文，SSoT）
 - prd — _bmad-output/initiative-local-04/prd-local-04/prd-local-04.md, section Capabilities Matrix / Epic map / Acceptance traceability / Upstream coverage check
 - companion — _bmad-output/initiative-local-04/upstream-load-bearing-details.md
-- sibling — local-01-design-prd-v0.1.md（跨仓契约与 H1 冲突）
+- sibling — [Local 01 联调契约](../../docs/workflows/local-01-kb-contract.md)（按最新本地实现核对 H1）
 - architecture — _bmad-output/initiative-local-04/arch-spine-local-04/arch-spine-local-04.md, section Invariants and decisions（AD-1 至 AD-15）/ Contract index / Capability map
 - adr — docs/adr/ADR-0033-local-kb-catalog-and-readonly-query-contract.md（条目、生命周期、快照、结果契约）
 - adr — docs/adr/ADR-0034-local-kb-repository-layout-and-tooling.md（`kb/` 布局、工具栈、入口与分期）
@@ -124,7 +124,7 @@ risk: high
 ## Notes
 
 - Decision: 2026-12-10 编排方指示采纳 `status: draft` 的 PRD 作为本 spec 来源；PRD 内 John 的无人值守假设随之继承，用户回来后可推翻。
-- Decision: 2026-12-10 H1 冲突按 Local 04 上游执行（编排方裁定）：①可零条④引用签认 H1，主次骨架由②在 H2 从④已发布固定版本中选定；④不提供 H1 主机制锁定校验。Local 01 需修订其 H1 条件（OQ-6）。
+- Decision: 2026-12-10 按 Local 04 上游，①可零条④引用签认 H1。②在 H2 从④已发布固定版本中选定主次骨架。④不提供 H1 主机制锁定校验。
 - Decision: 2026-12-10（无人值守，OQ-1）重建模板沿用 `local04.godot.windows-gdscript@0.1.1`（上游 §1.3 明确“本次模板为 0.1.1”），条目来源标注“本仓重建”；0.1.0 在目录中登记，归档缺失，`open` 返回 `unavailable`，直至管理员补回原件。
 - Decision: 2026-12-10（无人值守，OQ-3）首轮正式目录全部条目以 candidate 登记；任何 `published` 只由 GitHub 版管理员（用户）以决定记录发布（INV-7），不作为任何 epic 关闭条件；②的 H2 一致性测试只用夹具快照（INV-16）。依据上游 §3 第 2 步与 §5“样例不作为已在 GitHub 发布的主机制条目”。
 - Decision: 2026-12-10（无人值守，OQ-8 政策部分）外部材料只在许可允许再分发时入库原文或素材，并在条目中写明许可与署名（godot-docs 摘录按 CC BY 3.0 署名）；许可不明或不允许再分发的来源只登记固定链接、修订与本仓自写摘要。逐源许可核验在对应 epic 登记条目前完成。
@@ -143,7 +143,7 @@ risk: high
 - Decision: 2026-12-11 跨仓说明给 Local 01/02——以子进程调用 `local-kb`，按字节读 stdout 并以 UTF-8 解码 JSON；退出码 0 = `hit`/`multiple`/`zero_hit`/`ok`，2 = `invalid_request`，3 = `no_catalog`/`snapshot_missing`，4 = `id_missing`/`version_missing`/`unavailable`，5 = 运行环境不可用（不属结果契约）；`kb/tool/local_kb/` 的 Python 接口不作跨仓契约（spine AD-6、AD-11、AD-15）。
 - Open question: `catalog_version` 命名由管理员（用户）确定，E07 前暂用 `2026.12.0`；不阻塞 E01（spine Open questions）。
 - Open question: Local 01 调用 `local-kb.cmd` 还是直接 `python kb/tool/local_kb.py`。owner: Local 01 维护方，两仓联调前（spine Open questions）。
-- Open question: OQ-6 Local 01 PRD 的 H1 主机制锁定条件需按本 initiative 修订。owner: Local 01 维护方，两仓联调前。
+- Decision: 2026-12-18 OQ-6 已关闭。Local 01 本地实现锁定一份完整提取结果，可含多条机制。历史 PRD 副本不参与验收。只读查询接入与采纳持久化另行联调。
 - Decision: 2026-12-12 OQ-8 已核实。E03、E04、E06 已按本次实际入库范围核实外部材料来源与许可，逐条见 entry.json 及随附许可文件。新增材料需单独核实。
 
 - Decision: 2026-12-12 更新 OQ-1，三份原件已核验。采用 ADR-0036 保留原 ZIP 和 Node 挂点，0.1.0 从已知摘要的缺档快照显式补回。正式快照按 Story 串行生成。

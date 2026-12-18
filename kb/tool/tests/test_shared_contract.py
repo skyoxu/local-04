@@ -1,4 +1,5 @@
 """Portable Local 01 / 02 CLI contracts, ADR-0033 and ADR-0034."""
+from hashlib import sha256
 import json
 import os
 from pathlib import Path
@@ -21,6 +22,20 @@ class SharedContractTests(unittest.TestCase):
     def setUpClass(cls):
         cls.manifest = read(FIXTURE / "cases.json")
         cls.cases = cls.manifest["cases"]
+
+    def test_consumer_v1_frozen_inputs_and_results(self):
+        """ADR-0033, ADR-0037. Detect coordinated changes to reader and goldens."""
+        lock = FIXTURES / "contract-l01.v1.lock.json"
+        self.assertEqual(sha256(lock.read_bytes()).hexdigest(),
+                         "0a8003df13e089381087f655c2a57be3d9a0b146b1f8b4f8d816e223a29df093")
+        self.assertEqual(len(self.cases), 18)
+        inputs = [TOOL.parent / "contracts" / f"local-kb-{name}.v1.schema.json"
+                  for name in ("request", "result")]
+        inputs.extend(p for p in FIXTURE.rglob("*") if p.is_file())
+        actual = {p.relative_to(TOOL.parent).as_posix(): sha256(p.read_bytes()).hexdigest()
+                  for p in inputs}
+        self.maxDiff = None
+        self.assertEqual(actual, read(lock))
 
     def test_uac_04_shared_contract_coverage(self):
         schema = read(TOOL.parent / "contracts/local-kb-result.v1.schema.json")

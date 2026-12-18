@@ -69,7 +69,7 @@ BMAD 7.2.1 的 7 个 Epic 下共 20 张 Story，均为 `built`。没有阻塞、
 
 ## 联调边界
 
-- Local 01 和 Local 02 使用同一离线 CLI。可从 [共享契约](../../kb/fixtures/contract-l01/cases.json)、[装配夹具](../../kb/fixtures/recipe-l02/cases.json) 和 [H2 夹具](../../kb/fixtures/h2-l02/cases.json) 开始。若使用过旧草稿，先同步本仓首版模式。未修改兄弟仓或进行实仓联调。
-- Local 04 按上游 §2.3 只为 H2 提供一个主机制和零到多个次机制的对照依据。Local 01 设计文档中 H1 对主机制唯一性的要求仍须跨仓确认。知识库不阻断 H1。
+- Local 04 为 Local 01 和 Local 02 提供同一离线 CLI。可从 [18 个共享样例](../../kb/fixtures/contract-l01/cases.json)、[装配夹具](../../kb/fixtures/recipe-l02/cases.json) 和 [H2 夹具](../../kb/fixtures/h2-l02/cases.json) 开始。消费方接入与端到端验收另行跟踪。
+- 2026-12-18 更新。按 Local 01 本地实现核对后关闭 OQ-6。H1 零引用合法。Local 02 在 H2 确认唯一已发布主骨架。见[联调基线与复验](../../docs/workflows/local-01-kb-contract.md)。
 - Godot 验证限 Windows 4.5.1 mono。桌面回放采用自动输入，音频用 Dummy 驱动，实际扬声器听感和其他平台未验。模板的导出结果不代表每个模块或新游戏的导出结果。工具卡的安装状态由调用者声明。
 - 候选参考和项目实测分别记录。任何项目端采用、重新签认、重导或升级仍由对应项目决定。

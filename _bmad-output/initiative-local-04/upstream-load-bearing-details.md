@@ -122,7 +122,7 @@ source: local-04-knowledge-prd-v0.1.md
 | OQ-3 | 已决定（无人值守）：首轮全部 candidate，发布只由管理员决定记录 | initiative Notes |
 | OQ-4 | 已关闭：新契约族 `local-kb.*.v1`，不建在 `knowledge-publish` 之上 | ADR-0033、spine AD-6 |
 | OQ-5 | 已关闭：4.5.1 mono 导出模板，E02 联网安装（编排方授权） | ADR-0035 §4 |
-| OQ-6 | 跨仓待办 | Local 01 维护方 |
+| OQ-6 | 已关闭。H1 可零引用，唯一已发布主骨架仅约束 H2 | [Local 01 联调契约](../../docs/workflows/local-01-kb-contract.md) |
 | OQ-7 | 已关闭：独立入口 `kb/tool/local_kb.py` + `local-kb.cmd`，别名同目录 | ADR-0034 §3 |
 | OQ-8 | 政策已决定（无人值守）；逐源核验留在 E03、E04、E06 | initiative Notes |
 | OQ-9 | 已决定（无人值守）：UAC-12 留在首轮，E04 增加最小反馈模块 | initiative Notes |

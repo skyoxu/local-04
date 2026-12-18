@@ -6,12 +6,12 @@ version: 1.5.0
 initiative: initiative-local-04
 status: draft
 created: "2026-12-10"
-updated: "2026-12-10"
+updated: "2026-12-18"
 view: offer
 mode: freeform
 sources:
   - local-04-knowledge-prd-v0.1.md
-  - local-01-design-prd-v0.1.md
+  - docs/workflows/local-01-kb-contract.md
   - AGENTS.md
   - docs/game-type-guides/
   - knowledge/contracts/
@@ -26,7 +26,7 @@ sources:
 - [OKRs](#okrs) -- 首轮交付如何分级评判
 - [Scope and non-goals](#scope-and-non-goals) -- 本仓做什么、交给①/②什么、暂缓什么（含范围决定表）
 - [Invariants](#invariants) -- 每个 epic 都不得打破的规则
-- [Shared nouns and seams](#shared-nouns-and-seams) -- 共享名词、与①/②的跨仓契约、H1 冲突处理
+- [Shared nouns and seams](#shared-nouns-and-seams) -- 共享名词、跨仓契约与 H1/H2 分工
 - [Journeys](#journeys) -- 流程 A-G 与管理员流程
 - [Capabilities Matrix](#capabilities-matrix) -- CAP 与上游章节、epic、OKR 的对应
 - [Epic map](#epic-map) -- E01-E07 切分与首个 epic
@@ -37,7 +37,7 @@ sources:
 
 ## Problem and users
 
-读者：本仓后续的 PO（Sofia）、架构（Winston）、实施 Agent。唯一需求来源是 [local-04-knowledge-prd-v0.1.md](../../../local-04-knowledge-prd-v0.1.md)（下称“上游”，2026-12-10 修订）；兄弟仓需求见 [local-01-design-prd-v0.1.md](../../../local-01-design-prd-v0.1.md)。
+本文件供 Local 04 规划、架构与实施使用。需求来源是 [Local 04 上游](../../../local-04-knowledge-prd-v0.1.md)。Local 01 的行为以最新本地实现为准，见[联调契约](../../../docs/workflows/local-01-kb-contract.md)。
 
 **问题。** 本地游戏创作链路（① 设计工作台、② 工程实施）需要一个固定版本、可离线、可追溯出处的公共知识源。没有它时，①核对设计措辞只能凭模型记忆，②选机制骨架、复用 Godot 行为、接线、选工具、排错时没有可复核的固定引用，换项目后无法重开当时采用的内容。已从上游链接取回样例包与模板 ZIP，保真规则见 ADR-0036。
 
@@ -207,30 +207,30 @@ stateDiagram-v2
 | open | `id_missing` | ID 未登记，附已查范围 | INV-2 |
 | open | `version_missing` | ID 已登记但该版本未登记，附已查范围 | INV-2 |
 | open | `unavailable` | 版本已登记，但归档缺失、校验失败或固定依赖缺失 | INV-3 |
-| 两者 | `no_catalog` | 本机无任何可用快照 | INV-6 |
-| 两者 | `snapshot_missing` | 指定快照不存在，不回退 | INV-3a |
+| 两者 | `no_catalog` | 当前目录不存在或不可读，检查损坏原因 | INV-6 |
+| 两者 | `snapshot_missing` | 指定快照缺失或不可读，不回退 | INV-3a |
 | 两者 | `invalid_request` | 缺 `kind`、`kind` 未知或与条目种类不符、`open` 缺 `@version` 或引用格式错误 | INV-2 |
 
 “待核验”（工具条件未知）与“无媒体”“视觉待验证”是单个候选的字段，不是结果状态。
 
 ### 跨仓契约：Local 01 与 Local 04
 
-源: 上游 §2.2、§3 第 2-3 步、§7.1-7.2；Local 01 PRD §2.6 附近“怎样查④”。
+依据上游 §2.2、§3 第 2–3 步、§7.1–7.2。接口和复验步骤见[首轮联调契约](../../../docs/workflows/local-01-kb-contract.md)。
 
 | 契约项 | ①发送 | ④返回 | 失败状态 |
 | --- | --- | --- | --- |
 | 查词条 | `kind=capability`、原句或别称或玩法关键词、可选快照与筛选 | 建议用语、别称、行为含义、适用范围、近义差别、来源、`id@version`、匹配理由 | `zero_hit`、`no_catalog`、`snapshot_missing`、`invalid_request` |
 | 查视觉参考 | `kind=visual-ref`、关键词、媒体筛选 | 可打开的截图/短录像/示例、原始出处、“玩家通过哪种线索获知何种状态”、视觉验证状态 | 同上；缺媒体由候选字段标明（INV-14） |
-| 重开 | `id@version`、可选快照 | 采用时的原内容、来源、随附示例、已知退役标记 | `id_missing`、`version_missing`、`unavailable`、`no_catalog`、`snapshot_missing`、`invalid_request` |
+| 重开已采用原件 | `id@version` 和采用时的固定快照 | 当时的原件定位信息、来源与退役标记 | `id_missing`、`version_missing`、`unavailable`、`no_catalog`、`snapshot_missing`、`invalid_request` |
 | 并列候选 | 同查词条 | `multiple`：并列与差异，不自动选择 | 同查词条 |
 
 ①与②使用同一只读 CLI 与同一结果结构（源: §4 第 4 行、§8.2 首段）。
 
-### H1 冲突处理记录（给 Local 01 的跨仓说明）
+### H1 与 H2 的职责
 
-- **冲突。** Local 01 PRD（第 3、41、196、255 行附近）要求①在签认 H1 前从④已发布骨架锁定唯一主机制。上游 Local 04 PRD（2026-12-10，本仓 SSoT）规定①可在零条④引用、零命中或无目录时签认 H1，主次骨架由②在 H2 选定（§1、§2.3、§4 第 5 行、§7.1 A5）。
-- **处理。** 本仓按 Local 04 PRD 执行（编排方已裁定）。④的契约不提供“H1 主机制锁定”校验；骨架查询与 H2 一致性夹具面向②。
-- **对 Local 01 的影响。** Local 01 需修订其 H1 签认条件与验收（其 §4“融合游戏签认与离线重开”行）。本条作为跨仓待办，见 OQ-6。
+- ①按 GDD 与设计证据选择一份完整机制提取结果，可含多个机制 ID。H1 允许零条④引用。零命中、并列、无目录或无快照不阻断原有预审和人工签认。
+- ②接收有效 H1 和 ADR 后，在 H2 确认恰好一个已发布、可解析的固定主骨架和零至多个次骨架。选型未决时保留 H2 草稿，改变已签玩法时另签 H1 新修订。
+- ④提供只读查询与重开。①重导已签 H1 不调用④。历史缺字段按零引用处理，外部原件缺口另列。
 
 ### 外部接缝
 
@@ -480,7 +480,7 @@ Saved for this epic:
 | **OQ-3 — 已决** | 首轮候选，发布权保留给管理员。 | Local 04 | 见 initiative 与 delivery-report.md |
 | **OQ-4 — 已决** | 采用 ADR-0033 至 ADR-0038，维护入口独立。 | Local 04 | 见 initiative 与 delivery-report.md |
 | **OQ-5 — 已决** | 采用 4.5.1 mono 编辑器与同版本 mono 导出模板 | E02 | ADR-0035 |
-| **OQ-6 — Local 01 修订** | Local 01 PRD 的 H1 主机制锁定条件需按本 PRD 修订 | Local 01 维护方 | 两仓联调前 |
+| **OQ-6 — H1 与 H2** | 已按 Local 01 实现核对。H1 不锁定工程主骨架 | Local 04 | 2026-12-18 已关闭 |
 | **OQ-7 — 已决** | Python 入口、Windows 包装和两个别名已交付。 | Local 04 | 见 initiative 与 delivery-report.md |
 | **OQ-8 — 已决** | E03、E04、E06 已按本次实际入库范围核实外部材料来源与许可，逐条见 entry.json 及随附许可文件。新增材料需单独核实。 | Local 04 | 见 initiative 与 delivery-report.md |
 | **OQ-9 — UAC-12 已决** | 按 initiative 决定纳入首轮实测 | E04 | S3 |
@@ -493,17 +493,17 @@ Saved for this epic:
 | **RSK-2 — 原料需联网** | 官方 Demo、godot-docs、数据集、工具 README 的固定修订需联网抓取 | 抓取一次后存入固定归档，查询全程离线（INV-10） |
 | **RSK-3 — 已解除** | 原始 ZIP 已取得 | 三个文件的固定摘要见 ADR-0036 |
 | **RSK-4 — 仓库形态冲突** | 本仓根是 C# Godot 工程，④交付物是 GDScript 模板与数据 | OQ-2 由架构决定隔离方式 |
-| **RSK-5 — 跨仓规则不一致** | Local 01 仍按旧 H1 规则实施会与④契约冲突 | OQ-6；契约文档写明 H1 不依赖④ |
+| **RSK-5 — 跨仓规则不一致** | 接入时将设计机制 ID 当成了工程骨架 | 按 UAC-05 分别验证 H1 零引用和 H2 唯一主骨架 |
 | **RSK-6 — 复用 locator 前提** | 上游 §6 K2 记录正式 CLI 因受管来源变化返回阻塞；现有 locator-result v3 可能无法表达 `id_missing`/`unavailable`/`no_catalog` | E01 只复用内核，结果契约由 OQ-4 的 ADR 定版（新版本或扩展） |
 
-**切分前的签认门槛。** PO 切分前用户须确认：OKR 分档、以 E01 为首、H1 裁定、OQ-10 的部署解释。未确认前本文保持 `status: draft`；无人值守编排可以按本文假设继续，但需在产物中引用这些假设。
+**切分前的签认门槛。** PO 切分前仍需用户确认 OKR 分档、以 E01 为首和 OQ-10 的部署解释。未确认前本文保持 `status: draft`。无人值守编排可以按本文假设继续，但需在产物中引用这些假设。H1 与 H2 的职责见 OQ-6。
 
 ## Assumptions and decisions made unattended
 
 用户离开，以下由 John 依据上游决定并记录：
 
 1. **范围：** 四个 `local02-*` skill 与 `local02 mechanics/recipe` CLI 不在本仓建设；本仓交付其依赖的 `local-kb`、契约与一致性夹具（依据 §8.2、§3.3、§3.5）。
-2. **H1 冲突：** 按 Local 04 PRD，①可零引用签认 H1（编排方裁定），见跨仓说明。
+2. **H1 与 H2 分工**见跨仓说明。①可零引用签认 H1，②在 H2 确认工程骨架。
 3. **ID 规则：** 模板禁止 `FR`/`REQ` 前缀并把细粒度需求留给各 epic 的 `prd-epic`。本 PRD 以 `CAP-N`（能力，带“源”）与 `UAC-N`（上游 §4 验收）作稳定追溯 ID；细粒度条目以“源”标注存于各 epic 的 Saved for this epic。
 4. **OKR 分档** 全部为提议，未经用户审阅。
 5. **不变式写法：** 中文正文加 EARS 关键字。
