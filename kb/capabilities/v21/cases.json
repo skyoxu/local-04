@@ -1,0 +1,74 @@
+[
+  [
+    "T04a",
+    "L1",
+    "手牌管理",
+    "Hand management",
+    "card.hand@0.1.0",
+    "identity"
+  ],
+  [
+    "T04a",
+    "L1",
+    "卡组构筑",
+    "Deck building",
+    "card.deck@0.1.0",
+    "identity"
+  ],
+  [
+    "T04a",
+    "L1",
+    "格挡",
+    "",
+    null,
+    "multiple"
+  ],
+  [
+    "T04a",
+    "L1",
+    "原创异星借贷时钟",
+    "",
+    null,
+    "zero_hit"
+  ],
+  [
+    "T04b",
+    "L2",
+    "冷却时间",
+    "Cooldown",
+    "definition.o:cooldown_time@0.1.0",
+    "general"
+  ],
+  [
+    "T04b",
+    "L2",
+    "单座炮塔开火不影响其他炮塔的冷却",
+    "Firing one turret does not put the others on cooldown",
+    "task.atom_attack_cooldown@0.2.0",
+    "equivalent"
+  ],
+  [
+    "T04c",
+    "L3",
+    "每座炮塔独立冷却",
+    "Each turret recovers independently",
+    "claim.atom_attack_cooldown.recovery@0.2.0",
+    "equivalent"
+  ],
+  [
+    "T04c",
+    "L3",
+    "任一炮塔开火会使所有炮塔冷却",
+    "Each turret recovers independently",
+    "claim.atom_attack_cooldown.recovery@0.2.0",
+    "different_effect"
+  ],
+  [
+    "T04c",
+    "L3",
+    "炮塔存在冷却",
+    "Each turret recovers independently",
+    "claim.atom_attack_cooldown.recovery@0.2.0",
+    "insufficient"
+  ]
+]

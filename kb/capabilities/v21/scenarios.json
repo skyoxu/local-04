@@ -1,0 +1,138 @@
+{
+  "T06b": {
+    "schema": "local-scope.request.v1",
+    "settings": [
+      {
+        "source": "design.real",
+        "object": "game",
+        "property": "progression",
+        "scope": {},
+        "value": "real",
+        "authority": "confirmed"
+      },
+      {
+        "source": "design.battle",
+        "object": "game",
+        "property": "progression",
+        "scope": {
+          "scene": [
+            "battle"
+          ]
+        },
+        "value": "turn",
+        "authority": "override"
+      },
+      {
+        "source": "design.event",
+        "object": "game",
+        "property": "countdown",
+        "scope": {
+          "scene": [
+            "battle"
+          ],
+          "phase": [
+            "event"
+          ]
+        },
+        "value": "real",
+        "authority": "override"
+      },
+      {
+        "source": "preset.opposite",
+        "object": "game",
+        "property": "progression",
+        "scope": {
+          "scene": [
+            "battle"
+          ],
+          "phase": [
+            "event"
+          ]
+        },
+        "value": "real",
+        "authority": "preset"
+      }
+    ],
+    "points": [
+      {
+        "scene": "town",
+        "phase": "ordinary"
+      },
+      {
+        "scene": "battle",
+        "phase": "ordinary"
+      },
+      {
+        "scene": "battle",
+        "phase": "event"
+      },
+      {
+        "scene": "battle",
+        "phase": "ordinary"
+      },
+      {
+        "scene": "town",
+        "phase": "ordinary"
+      },
+      {
+        "scene": "town",
+        "phase": "event"
+      }
+    ]
+  },
+  "T06c": {
+    "schema": "local-scope.request.v1",
+    "settings": [
+      {
+        "source": "preset.combat_turn@0.1.0",
+        "object": "game",
+        "property": "progression",
+        "scope": {
+          "scene": [
+            "battle"
+          ]
+        },
+        "value": "turn",
+        "authority": "preset"
+      },
+      {
+        "source": "example.event",
+        "object": "game",
+        "property": "progression",
+        "scope": {
+          "phase": [
+            "event"
+          ]
+        },
+        "value": "real",
+        "authority": "preset"
+      }
+    ],
+    "points": [
+      {
+        "scene": "town",
+        "phase": "ordinary"
+      },
+      {
+        "scene": "battle",
+        "phase": "ordinary"
+      },
+      {
+        "scene": "battle",
+        "phase": "event"
+      },
+      {
+        "scene": "battle",
+        "phase": "ordinary"
+      },
+      {
+        "scene": "town",
+        "phase": "ordinary"
+      },
+      {
+        "scene": "town",
+        "phase": "event"
+      }
+    ]
+  }
+}

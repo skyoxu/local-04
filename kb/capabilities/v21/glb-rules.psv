@@ -1,0 +1,11 @@
+atom_attack_cooldown|21|25|debit|A grant spends shot_cost immediately from the common bank. Later requests in that frame see the reduced charge.
+atom_attack_cooldown|26|27|recovery|After firing, only the firing turret must wait turret_cooldown seconds of game time to fire again. Other turrets retain their own recovery states.
+atom_attack_cooldown|29|31|grant|Grant exactly when the shared bank can pay and the requesting turret has recovered. Otherwise refuse.
+atom_active_frames|23|27|windup|After attack starts the locked windup does not hit.
+atom_active_frames|23|28|range|During active frames a hit counts if the target is within atk_range on any such frame.
+atom_active_frames|31|31|once|Count at most one hit per swing.
+atom_active_frames|31|31|busy|Ignore attack requests while the unit is not idle.
+combo_boss|21|24|switch|Keep the current lock through small threat wobbles and switch only on a clear lead.
+combo_boss|28|30|range|Striking outside attack_range fails the run.
+combo_boss|28|30|recovery|After a strike the weapon needs cooldown seconds to recover. An earlier strike fails the run.
+combo_boss|31|33|stagger|The boss must not act while staggered, including when the stagger is refreshed.

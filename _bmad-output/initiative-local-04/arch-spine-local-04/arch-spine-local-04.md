@@ -464,3 +464,5 @@ Schema 只用一个受限关键字子集（`type`、`required`、`properties`、
 9. **首轮 `catalog_version`** 暂用 `2026.12.0` `[ASSUMPTION: 管理员可改]`。
 10. **审查与修复**：2026-12-11 以 `bmad-review` 的 adversarial 与 edge-case-hunter 两个镜头审查本骨干与三份 ADR（编辑类镜头 structure/prose 未运行，优先实质问题）。必修项已修：骨干与 ADR 矛盾（`--snapshot` 格式错为 `invalid_request`、快照哈希字节形式、决定记录编号与日期、依赖菱形、INV-15 扫描范围、ZIP 属性、零命中 `candidates: []`）以及实现分叉点（可见范围归属字段、请求互斥与筛选语义、整数评分、单次补档与快照台账、异常映射、`.cmd` 换行、`user://` 隔离、路径长度预算）。规范性细节集中在 ADR-0033 “Review clarifications” 一节。
 11. **导出模板安装方式**：不直接调用 `install_export_templates.ps1`（PowerShell 5.1 的 `Expand-Archive` 不接受 `.tpz`），改用 `curl.exe` + Python `zipfile`；联网下载已获编排方授权，在构建阶段执行。
+
+[ADR-0041](../../../docs/adr/ADR-0041-granularity-and-scope.md) 在独立完整视图上拆分证据层次。local-scope v1 单独比较项目提供的范围，不进入候选索引或持久化。

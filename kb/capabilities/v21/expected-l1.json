@@ -1,0 +1,12 @@
+[
+  "card.hand@0.1.0",
+  "card.deck@0.1.0",
+  "map.route@0.1.0",
+  "run.relic@0.1.0",
+  "access.assist@0.1.0",
+  "combat.active@0.1.0",
+  "economy.pool@0.1.0",
+  "time.cooldown@0.1.0",
+  "combat.target@0.1.0",
+  "access.difficulty@0.1.0"
+]

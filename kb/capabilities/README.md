@@ -1,5 +1,7 @@
 # Local 04 分层能力目录 V2
 
+> 以下记录 v2.0 的交付。T04 与 T06 新口径、完整包与启动入口见 [v2.1 增量交接](v21/README.md)。原快照、原回执和旧版命令供历史重开。
+
 Local 01 请先看[联调交接与验收矩阵](HANDOFF.md)。
 
 Local 01 首次提取并保存原稿后，按需读取一份固定视图。保留原创内容和未决问题，不能自动改稿或代签。H1 可以零引用，H2 仍由工程侧处理。[ADR-0040](../../docs/adr/ADR-0040-capability-views.md) 新增独立协议，原 [local-kb v1](../README.md)、[local-gdd v1](../gdd/README.md)、旧六项和发布规则均不变。

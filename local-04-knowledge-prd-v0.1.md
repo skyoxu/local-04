@@ -2,6 +2,8 @@
 
 2026-12-19 [能力目录 V2 增量](_bmad-output/initiative-local-04/capability-v2.md) 允许继续整理新候选并通过独立只读入口查询四层资料。旧目录、签认和 H2 装配边界保持原样。
 
+[联调 v2.1](kb/capabilities/v21/README.md) v2.1 以来源容器、可辨认玩法、独立规则分别计数。按稳定能力、机制语境、条件与结果核对双语。项目确认与明确范围覆盖优先于预设，交叠冲突保持未决。
+
 Local 04（④）为本地游戏项目提供固定版本的通用工程模板、Capability 词条、视觉参考、机制类别骨架、Godot 原子模块、组合配方及工具目录。Local 01（①）按需查词义和玩家反馈参考。Local 02（②）接收已签设计，查询类型指南与轻机制预设，在 H2 选主次机制骨架，在游戏仓内采用模板、生成接线和验证。GitHub 版管理员维护公共数据，项目保存自己的决定。
 
 本次修订于 2026-12-10。首轮面向 Windows 单机、Godot 4.x、GDScript，以 2D 为主。下文注明每项示例的上游版本、实测环境和待验证范围。[下载首轮样例包](https://chatgpt.com/library?file_id=libfile_fde3_f-0246c8b12e04819192e8e933ae733335_99dc2bf617d481918ff03b43eb6a0f8d&account_id=personal)

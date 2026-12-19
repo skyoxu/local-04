@@ -1,0 +1,72 @@
+atom_active_frames|15|31|Time the strike to hit a moving target in the active window
+atom_attack_cooldown|19|31|Arbitrate turret shots with shared charge and individual recovery
+atom_boids|3|18|Steer neighboring units together as a flock
+atom_death_trigger|3|18|Acknowledge boss death after its health is depleted
+atom_dice_read|3|18|Read the upward face of a settled die
+atom_dodge_hold|3|18|Dash out of the path of an incoming ball
+atom_group_avoidance|3|18|Steer units toward goals while avoiding each other
+atom_hitbox|3|18|Resolve weapon hitboxes against targets
+atom_hitstun_recovery|3|18|Recover control after hit stun
+atom_jump_landing|3|18|Jump across the gap and land on the goal platform
+atom_keeper_arc|3|18|Position the goalkeeper to intercept shots
+atom_light_occlusion|3|18|Determine which surfaces remain lit behind obstacles
+atom_move_navigation|3|18|Navigate an enemy around barriers
+atom_move_navigation_3d|3|18|Route a 3D agent around obstacles
+atom_move_slide_3d|3|18|Slide a moving character along contact surfaces
+atom_patrol_edge|3|18|Reverse patrol at platform edges
+atom_plan_orchestrator|3|18|Plan survival actions as conditions change
+atom_platform_ride|3|18|Ride the moving platform to reach the goal
+atom_production_queue|3|18|Process a factory production queue
+atom_root_motion_3d|3|18|Move a 3D character with animation displacement
+atom_target_selection|3|18|Choose an opponent by threat
+combo_alert_escalation_loop|3|18|Escalate a guard response to intruder evidence
+combo_anim_events|3|18|Dispatch combat events as animation frames advance
+combo_boss|17|37|Lock a threatening opponent and approach before striking
+combo_chaser|3|18|Chase intruders and return to the guard post
+combo_corridor_deadlock|3|18|Coordinate passage through a crowded corridor
+combo_crew_slots|3|18|Assign crew members to available stations
+combo_dualgrid_terrain|3|18|Update terrain boundaries after excavation
+combo_duelist|3|18|Time attacks and reactions in a fencing duel
+combo_escort_tow|3|18|Guide an escorted unit while navigating obstacles
+combo_formation_commit|3|18|Commit units to formation positions
+combo_harvest_gate|3|18|Carry ore from the mine through a gate to the base
+combo_interest_ledger|3|18|Track interest as the balance changes
+combo_jump_reach_graph|3|18|Choose reachable platforms for a jump route
+combo_jump_x_platform_phase|3|18|Time a jump to board a moving platform
+combo_kite|3|18|Keep an enemy at range while attacking
+combo_lane_deny|3|18|Intercept passes by moving into a passing lane
+combo_magnus_roll_3d|3|18|Simulate a ball through flight and ground contact
+combo_platform_guard|3|18|Guard a platform and pursue visitors
+combo_push_commit|3|18|Commit a push to move a warehouse object
+combo_reverse_dock|3|18|Maneuver into a dock in reverse
+combo_search_last_known|3|18|Search the last known location of a lost intruder
+combo_snake_forage|3|18|Navigate a snake toward food
+combo_squad|3|18|Move a squad into engagement range
+combo_supply_lines|3|18|Route supplies to maintain connected positions
+combo_sweep_collision|3|18|Sweep a moving body against obstacles
+combo_tactics_turn|3|18|Move and act within a tactical turn
+combo_throw_tech|3|18|Respond to a grapple within its timing window
+combo_wolfpack|3|18|Coordinate pack movement during a hunt
+repo_abyssal_enemy_engine|3|18|Select enemy actions in combat
+repo_amsg_movement_engine|3|18|Resolve movement of a third-person character
+repo_damage_control|3|18|Assign crew to contain damage
+repo_dothop_move_engine|3|18|Hop between grid positions
+repo_euwar_conquest_engine|3|18|Capture territory on a hex map
+repo_factory_grid_lifeline|3|18|Connect factory production and supply
+repo_ftl_weapon_charge|3|18|Charge weapons before firing
+repo_openrpg_battle_ai|3|18|Choose battle actions for a party
+repo_openrpg_status_engine|3|18|Apply status effects to combatants
+repo_rts_engagement_chain|3|18|Engage a target with an RTS unit
+repo_rts_harvest_engine|3|18|Collect and deliver resources to the base
+repo_slayrobot_action_stack|3|18|Resolve combat actions from a stack
+repo_slayrobot_deck_ledger|3|18|Move cards between piles and hand
+repo_slayrobot_interceptor_chain|3|18|Intercept combat actions before resolution
+repo_td_income|3|18|Aim towers and produce ammunition
+repo_turbofat_piece_phase|3|18|Settle falling pieces on the board
+repo_valley_day_engine|3|18|Advance a homestead through a day
+repo_watch_rotation|3|18|Rotate guards between two posts
+repo_worldwarii_conquest|3|18|Capture territory during a campaign
+repo_wwii_battle_doctrine|3|18|Select tactical engagements on a hex grid
+repo_youtd2_attack_cycle|3|18|Select a tower target and repeat attacks
+repo_youtd2_buff_aura_engine|3|18|Apply buffs within an aura
+repo_youtd2_projectile_engine|3|18|Advance projectiles toward their targets

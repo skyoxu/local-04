@@ -1,0 +1,125 @@
+bin_bit|48|49|deadline|For the current icon, press the matching direction before item time reaches 1.50 s.
+bin_bit|49|50|timeout|If no directional input arrives before the item deadline, resolve the icon as Timeout.
+bin_bit|51|51|feedback|After classification show feedback for 0.12 s.
+bin_bit|51|51|advance|After the feedback, advance the sequence index to present the next icon.
+bin_bit|52|52|end|Stop the classification loop when session time reaches 0.00 s.
+bin_bit|53|53|retry|At session totals either directional action starts a fresh identical session.
+bin_bit|55|55|running|Session time advances during Active and Resolve.
+bin_bit|55|55|paused|Session time does not advance on Title, Countdown or Results.
+bin_bit|55|56|priority|In the same update session expiry outranks input, item timeout and resolve completion.
+abyssal_chain|786|790|continue|Choosing Descend Deeper after the floor 15 victory leads to floor 16.
+abyssal_chain|786|790|surface|Choosing Surface after the floor 15 victory leads to Drydock.
+abyssal_chain|27|32|cascade|Initiating the reaction causes a cascade through reactive nodes.
+bin_bit|253|253|reset|At GO reset correct, wrong, timeout and cleared to zero.
+bin_bit|254|254|total|Count cleared as correct plus wrong plus timeout.
+bin_bit|255|255|accuracy|When cleared is zero the accuracy value is zero. Otherwise divide correct by cleared.
+bin_bit|256|257|display|With no cleared items, display a dash for accuracy. Otherwise display the percentage rounded half up to one decimal.
+three_switches|117|117|remaining|Compute remaining moves as max(DBT-06, DBT-05 minus moves_used).
+afterglow|213|213|dash|An enemy hit during the dash invulnerability window deals no damage.
+afterglow|216|216|void|A bottomless fall or crush causes instant death regardless of Integrity.
+afterglow_network|35|37|capacity|Each base accepts two different facilities from the four-item roster.
+backwalker_camp|382|382|steps|When capture is imminent both sets of footsteps overlap on the same beat.
+beat_reroute|22|24|slot|A route slot owns one audio fragment and one world command.
+chameleon_slide|63|63|slide|A movement key starts a slide until the RT-STOP condition.
+chameleon_slide|64|64|response|After a slide the world steps once before detection resolves.
+chroma_bastion|61|63|queued|During the Painter to Gunner fade, inputs are queued instead of applied.
+cold_case_archive|61|61|cost|Reviewing the stacks consumes one action slot.
+cold_case_archive|63|63|submit|A hypothesis can be submitted with three to six white lines and zero red lines.
+fable_knot|5|7|strip|Each active strip establishes a directed relationship between two characters.
+grand_atelier_2d|313|313|undo|After R-CUT4, undo no longer affects cut pieces.
+harukaze_student_council_casebook|29|31|swap|When new information emerges, the player can swap or cancel blocks not yet begun.
+hell_casino|98|100|support|After placing a dealer, drag the left or right support arrow to assign direction.
+last_announcement|60|62|skip|If there is no chase after a main puzzle, skip CL-5.
+magma_arc|129|131|arrow|Only one player arrow may be in flight at a time.
+rhythm_of_response|77|79|finish|At zero time finish the current phrase response before final settlement.
+the_librarians_hook|78|80|retract|At maximum length without a valid anchor, retract at 2400 px/s.
+toybox_rider|46|48|anchor|During stable ordinary riding, clamp the bike screen origin to the DBT-01 camera anchor.
+u001_toyfit|197|199|mismatch|If a color mismatch rejects a drop, include that anchor in the RT-DROP R1 red set.
+wham_bam_logistics|21|23|late|After the deadline ASN-R2 still permits a valid late itinerary at reduced payment.
+blackout_dispatch|224|224|zeros|If corruption makes multiple bars reach zero, E1 records all of them.
+blink_count|25|27|finish|After feedback for the final round ends, show results.
+centerline|5|7|grade|Grade a press as Perfect, Good or Miss by distance from the exact centerline.
+chalk_escape|227|227|cancel|During pointer capture, leaving the window cancels the trace and resets the line.
+chord_snap|52|54|tie|When the two key events share a timestamp, the measured delta is zero milliseconds.
+clue_lock|21|23|feedback|After submission report only exact-position and symbol-only match counts.
+echo_three|88|90|cue|At any instant only one panel is cued.
+equal_slice|19|21|finish|Immediately show overall results after all three shapes are processed.
+half_beat_bell|23|25|interval|A judgment interval runs from one reference tone to the next.
+hidden_spot|32|34|display|After the session only successCount appears on the results screen.
+last_match|48|48|start|Each round starts with nine matches.
+last_match|48|48|order|The player moves first in all three rounds.
+last_match|49|49|limit|With one match left, disable the two-match action.
+lighthouse_mirrors|29|31|back|A beam hitting the back of a mirror is absorbed.
+lighthouse_mirrors|29|31|front|A beam hitting the reflecting face of a mirror is reflected.
+magnet_dock|7|9|toggle|Each fresh Space press switches polarity between Attract and Repel.
+mobile_balance|103|105|empty|During candidate evaluation, treat the dragged weight's original hook as empty.
+one_fold_letter|23|23|start|Start the DBT-05 decision timer when the puzzle begins.
+one_segment_equation|16|18|advance|Advance when moving the selected segment produces a correct single-digit equation.
+orbit|55|56|duration|A ring hop takes 0.12 s.
+orbit|55|56|invulnerable|The dot is invulnerable during the ring hop tween.
+rooftop_rumble|59|59|defense|On Defense, advance to the next authored pulse.
+rooftop_rumble|59|59|failure|An invalid or absent response ends in Failure.
+same_or_shift|52|52|finish|Upon completion of trial 20 feedback, end the session and open Results.
+shadow_pair|148|150|gauge|While holding a passing match, fill the hold gauge left to right.
+stamp_register|35|35|place|On left button release or active time expiry RT-PLACE selects one confirmed coordinate.
+still_cursor|53|55|finish|Transition to results after the final round.
+three_letter_delivery|92|92|tick|After events each INPUT fixed tick increments inputTicks by one.
+three_switches|38|38|switch|A valid activation tentatively XORs the lamp mask with the selected DBT-04 mask. O1 through O3 commit and O4 rolls back.
+three_switches|38|38|moves|On valid activation tentatively add DBT-07 to moves used in the same frame. O1 through O3 commit and O4 rolls back.
+tile_merge|78|80|direction|On directional input in PLAY_IDLE all tiles use the same SM-RT vector.
+traces_left|11|13|lock|After Run, sensor placement is locked until Retry begins an identical session.
+warm_ascent|133|133|grip|If committed Grip is zero after RISE, disarm rising on the next tick.
+wheel_steps|155|155|invalid|A non-finite or zero deltaY gives a detent count of zero.
+whisper_compass|19|21|resume|After pause, resume only the remaining portion after the interrupted sample.
+afterglow|31|31|trail|Moving into unlit space leaves trails that reveal terrain.
+alias_alchemy_shop|38|38|offline|Leaving the tab or closing the browser starts offline accumulation.
+anomaly_factory|58|59|transport|With the construction tool selected, left-drag on the grid to place or reconnect a transport line.
+ashen_citadel|46|46|order|Committing an order displays a faction-colored marker at the target.
+beatstorm|112|117|hit|Each Lumi V-SHOT bullet disappears on the first enemy struck.
+borrowed_faces_2d|65|65|withdraw|After choosing a mission closing action, return to a safehouse.
+chromashade|67|69|clear|On the final cycle landing on or beside the Color Shard triggers Stage Clear.
+cloud_cast|72|74|recast|Dismiss step five immediately to recast.
+dh001_echo_gate_guild|59|61|aim|In the field control step, aim with the mouse.
+fogfall_delivery|31|31|sail|Advancing one node in auto-sail increments the turn counter once.
+four_of_the_depths|221|223|mitigation|Apply no more than one removable status mitigation to an individual attack.
+gateline_2d|38|38|exit|On the final floor the exit leads to the boss battle.
+golem_workshop|58|58|run|A run consists of five battles.
+last_catch|39|39|set|Repeat exchanges until a team loses all six court athletes or the clock reaches 05:00.
+linkbound|32|32|cursor|Each menu retains the previous round cursor position until the battle ends.
+neon_spray|54|56|clear|Igniting all zones triggers the Neon Bloom stage clear presentation.
+night_shift_rx|35|35|drain|Other patients continue draining while the current patient is being processed.
+pixel_pennant|56|56|upgrade|After a four-match series raise one rating of one eligible athlete by one grade.
+rainbow_hoof|32|32|tame|Trigger RT-TAME at gauge 100.
+rainwright|36|36|respawn|Death returns the player to the last checkpoint streetlamp.
+reef_bistro|28|28|combo|Trigger combo tier bursts at combo counts 5, 10 and 20.
+seamline|38|38|buff|Answer an enemy telegraph with Haewon parry or Sion phase-dodge to gain a follow-up buff.
+siege_deck_2d|56|57|refill|Before the sequence after turn one, refill the hand to five.
+snowfall_draw|60|60|depth|The deepest point reached becomes the score.
+ssitgim|52|52|boss|Complete the Drowned Mother Soul objective by reducing boss vigor to zero.
+strata_keepers|76|76|lift|Lifting the artifact into the transport crate makes zone state permanent.
+todays_best_spot|58|58|clock|The Sun Clock stops on the results screen.
+turning_keep|52|52|rotation|A room shaft or grand shaft rotates the room by 90 degrees.
+u003_acting_human_again|60|62|retry|On failure restart the current scene.
+whispers_of_the_wild|62|62|approach|Hold Sneak while closing to the edge of the flee radius.
+wind_winter_camp|51|51|dusk|Dusk starts at 19:00 on the day clock.
+xl001_edens_debt|58|58|pause|Time is paused without a limit while inspecting the layers for bottlenecks.
+beat_bistro|61|62|wrong|A Wrong Press does not remove a card.
+bloom_or_weed|54|54|timer|The 45 second timer runs continuously through every phase.
+color_flood|28|28|thinking|Color selection imposes no limit on thinking time.
+crate_corner|56|57|skip|Do not replay already cleared puzzles within the run.
+cursor_pursuit|37|37|pause|Only an automatic RT-PAUSE condition can pause tracking.
+greedy_die|38|38|bank|The Bank action is available when T is positive.
+key_under_cups|45|45|choice|An early selection locks the choice without advancing the round boundary.
+mini_nonogram|44|44|repeat|The reasoning flow may be repeated without an enforced target time.
+no_response_test|74|75|focus|Returning from FOCUS_HOLD restarts at ARM_WAIT with zero active progress.
+odd_even_flash|51|51|order|When expiry and input share a frame without a focus notification, process RT-TIME.T2 first.
+odd_patch|51|51|finish|After round 15 the session proceeds to Results.
+ooga_ooga_tower|106|106|resolve|On entry to RESOLVE evaluate RT-RESOLVE once before any further tick.
+ozone_dash|57|58|retry|Retry from Result resets the same lane to tick zero.
+pancake_prefix|43|43|session|The reference input tempo does not limit the session.
+peg_garden|33|33|select|Click a peg to submit the starting peg selection to RT-SEL, which may reject it.
+pocket_curling|64|65|esc|During MOVING and terminal holds ignore Esc.
+reaction_test|47|47|early|Any press during ARMING fails that attempt.
+safe_dial|45|45|pace|The total checkpoint time budget is a target pace and imposes no time limit.
+tiny_moving_van|73|73|finish|When the third piece lands with no empty cells on placement three, end the session.
+untangled_cords|36|36|session|Enforce the session limit without timing individual substeps.
