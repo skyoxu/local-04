@@ -1,0 +1,107 @@
+{
+  "catalog_version": "2026.12.0",
+  "filter_sha256": "e840abfcf5ffa7b7f1125a3ec489a43dc7236e187281ba47cf697cb875d62b73",
+  "id": "mixed",
+  "index_sha256": "adf27438664fcb64db6cf3e3ed4702fdfa563ebed0898f5969412098799c0b5d",
+  "items": [
+    {
+      "candidates": [],
+      "id": "sort",
+      "searched": 5,
+      "status": "zero_hit",
+      "truncated": false
+    },
+    {
+      "candidates": [
+        {
+          "aliases": [
+            "容量不足",
+            "满包拒收",
+            "背包满时不入包",
+            "背包满时，多余奖励不入包"
+          ],
+          "comparison": "equivalent",
+          "difference": "等义改写。只约束背包数量，不决定溢出奖励的去向。",
+          "example_text": "背包满时不入包",
+          "key": "inventory.reject_full@0.1.0",
+          "kind": "capability",
+          "lifecycle": "candidate",
+          "locator": "entries/capability/inventory.reject_full/0.1.0/body.md",
+          "matched": [
+            "背包满时不入包",
+            "背包",
+            "包满",
+            "满时",
+            "时不",
+            "不入",
+            "入包"
+          ],
+          "question": "部分容量足够时，按整批拒绝还是只接收放得下的数量？",
+          "reasons": [
+            "alias",
+            "tokens"
+          ],
+          "relation": "equivalent",
+          "revision": "da3b1ce634613f3f5580205e9e6abdbd074d6cca",
+          "scope": "背包接收奖励",
+          "score": 400,
+          "sha256": "6d65c3fe23ff785804c37b6e6241120035d3a07fba784f2986b90fbad39f8e2c",
+          "source": "ogm",
+          "summary": "收到奖励且剩余容量为零时，不增加背包内的物品数量。",
+          "title": "容量已满时拒绝入包"
+        }
+      ],
+      "id": "pack",
+      "searched": 5,
+      "status": "multiple",
+      "truncated": true
+    },
+    {
+      "candidates": [],
+      "id": "novel",
+      "searched": 2282,
+      "status": "zero_hit",
+      "truncated": false
+    },
+    {
+      "id": "bad",
+      "status": "invalid_request"
+    },
+    {
+      "id": "reopen",
+      "status": "id_missing"
+    },
+    {
+      "body": "# 容量已满时拒绝入包\n\n收到奖励且剩余容量为零时，不增加背包内的物品数量。\n\n等义改写。只约束背包数量，不决定溢出奖励的去向。\n\n部分容量足够时，按整批拒绝还是只接收放得下的数量？\n\n公共参考，项目行为以本项目 GDD 和创作者决定为准。\n",
+      "entry": {
+        "aliases": [
+          "容量不足",
+          "满包拒收",
+          "背包满时不入包",
+          "背包满时，多余奖励不入包"
+        ],
+        "difference": "等义改写。只约束背包数量，不决定溢出奖励的去向。",
+        "example_text": "背包满时不入包",
+        "key": "inventory.reject_full@0.1.0",
+        "kind": "capability",
+        "lifecycle": "candidate",
+        "locator": "entries/capability/inventory.reject_full/0.1.0/body.md",
+        "question": "部分容量足够时，按整批拒绝还是只接收放得下的数量？",
+        "relation": "equivalent",
+        "revision": "da3b1ce634613f3f5580205e9e6abdbd074d6cca",
+        "scope": "背包接收奖励",
+        "sha256": "6d65c3fe23ff785804c37b6e6241120035d3a07fba784f2986b90fbad39f8e2c",
+        "source": "ogm",
+        "summary": "收到奖励且剩余容量为零时，不增加背包内的物品数量。",
+        "title": "容量已满时拒绝入包"
+      },
+      "id": "allowed",
+      "status": "ok"
+    }
+  ],
+  "mode": "evaluation",
+  "schema": "local-gdd.result.v1",
+  "snapshot_id": "kbs-07b076cddbbd05bd",
+  "sources_sha256": "4c96466ea3268b21184fe89d329d7e29caae0c4d845b00a16668d9ea60f6a903",
+  "status": "batch"
+}

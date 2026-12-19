@@ -1,0 +1,17 @@
+{
+  "github": {
+    "gdi": "8629a706f17653793bc4fb02ec933f87b314d47135812bf6bd22f3021946f067",
+    "glb": "69c2994d8ef3f19729a5d421b4e42310ffc55118a6c56e4a150253138783faae",
+    "ogm": "96c21b5cc202714a006098182f7beab3c0f24101659422b200a38fcb9a71f7b7"
+  },
+  "lock_sha256": "0a3a5c5665ca8a73b2e716c13eca0ddc67ebc4ec0b8f750530a62300d23218e3",
+  "other": {
+    "a2z.json": "92cea10ba3df9bff2f9bd25dfc16fefd356a2b3db047bfd7ff30154a248f31b3",
+    "genre-directory.html": "b2d55b5a1f970aca628f7573f1ca5c2611c9249b95d236f3229a1862c4f06ff5",
+    "genres.html": "796d08f2651e0abe0694a4bd0384e3f2fde21b6dbf4128aecde1ecc7c0cdec72",
+    "hf-license.txt": "f41faa7d60a3233c64da6eaefb4455deeb07fff983b6bc2d1fa1ca9eab6f0222",
+    "hf-manifest.json": "bfbfb0ba46e3cb48071fae4faa07469b19f5868d4f8d8bd3fda7e878893f1273"
+  },
+  "policy_sha256": "b519dbbb9a6d7a486a76f64cc46bd453279574fa99c54f2c90e23f3e51ae6a17",
+  "records_sha256": "62fdbeac0a24b7a77d415944efb468a4180bed8131ce07e7ed18d97e6dc7d6be"
+}

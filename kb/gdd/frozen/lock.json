@@ -1,0 +1,210 @@
+{
+  "catalog_version": "2026.12.0",
+  "counts": {
+    "a2z": {
+      "duplicate": 0,
+      "locator": 0,
+      "searchable": 700,
+      "total": 700,
+      "unfinished": 0
+    },
+    "gdi": {
+      "duplicate": 0,
+      "locator": 0,
+      "searchable": 1749,
+      "total": 1749,
+      "unfinished": 0
+    },
+    "genres": {
+      "duplicate": 0,
+      "locator": 134,
+      "searchable": 0,
+      "total": 134,
+      "unfinished": 0
+    },
+    "glb": {
+      "duplicate": 2,
+      "locator": 112,
+      "searchable": 502,
+      "total": 616,
+      "unfinished": 0
+    },
+    "ogm": {
+      "duplicate": 0,
+      "locator": 0,
+      "searchable": 223,
+      "total": 223,
+      "unfinished": 0
+    }
+  },
+  "history_reviewed": false,
+  "incomplete": false,
+  "inventory_sha256": "928366b672e32c97ad0917fff760b4e9d92756bd2fab32e5b68b6abfceba5631",
+  "schema": "local-gdd.inventory.v1",
+  "snapshot_id": "kbs-07b076cddbbd05bd",
+  "sources": {
+    "a2z": {
+      "conversion": "gdd-import-1",
+      "evidence": {
+        "manifest_sha256": "bfbfb0ba46e3cb48071fae4faa07469b19f5868d4f8d8bd3fda7e878893f1273"
+      },
+      "license": "MIT / KRAFTON, Inc.",
+      "notice_sha256": "f41faa7d60a3233c64da6eaefb4455deeb07fff983b6bc2d1fa1ca9eab6f0222",
+      "revision": "74343b5fa8522b4167a355bedbe8c004cb7450e2",
+      "url": "https://huggingface.co/datasets/KRAFTON/A2Z-GameSpec-Bench/tree/74343b5fa8522b4167a355bedbe8c004cb7450e2"
+    },
+    "gdi": {
+      "conversion": "gdd-import-1",
+      "evidence": {
+        "commit": "98b5c2d77cb94b3cec0dffb8acce934bb1530f30",
+        "paths_sha256": "a846b91c988bdf045847271a53948026e29d0da14893871cb233c800bba4d127"
+      },
+      "license": "MIT / Blazium Games",
+      "notice_sha256": "23fee0743b0e81e55c3374bd96fec7f748b2918eef6880f3e9a218082a4767d6",
+      "revision": "98b5c2d77cb94b3cec0dffb8acce934bb1530f30",
+      "url": "https://github.com/blazium-games/game-design-index/tree/98b5c2d77cb94b3cec0dffb8acce934bb1530f30"
+    },
+    "genres": {
+      "conversion": "gdd-import-1",
+      "evidence": {
+        "date": "2026-12-19",
+        "listing_sha256": "b2d55b5a1f970aca628f7573f1ca5c2611c9249b95d236f3229a1862c4f06ff5"
+      },
+      "license": "Lab TecnoSocial / metadata and links only, no text or assets",
+      "notice_sha256": "71747c1273b89ffaa8e31124d4ea1c580bbb776fd8ac4b8b9cbf7fc8149f19cf",
+      "revision": "796d08f2651e0abe0694a4bd0384e3f2fde21b6dbf4128aecde1ecc7c0cdec72",
+      "url": "https://gamegenres.labtecnosocial.org/en/"
+    },
+    "glb": {
+      "conversion": "gdd-import-1",
+      "evidence": {
+        "commit": "fcc0b01fcc2fd2d95998478152222e6ab916fcdf",
+        "paths_sha256": "b9b668f0eabd3ace11cb19f2674971b0c0a3a817c2b9b0cf92fb4d6fe69fc414"
+      },
+      "license": "NJU-LINK / CC BY 4.0 task documents, MIT original code, no third-party assets",
+      "notice_sha256": "32876f01679a3d708869f47ba49d3b0361a2cb3bf6672d31c8c01f72de180a91",
+      "revision": "fcc0b01fcc2fd2d95998478152222e6ab916fcdf",
+      "url": "https://github.com/NJU-LINK/GameLogicBench-Tasks/tree/fcc0b01fcc2fd2d95998478152222e6ab916fcdf"
+    },
+    "ogm": {
+      "conversion": "gdd-import-1",
+      "evidence": {
+        "commit": "da3b1ce634613f3f5580205e9e6abdbd074d6cca",
+        "paths_sha256": "61caa0f7c9a7aacae85ee5c9604969eb1961bb05c558ec72eecf945dfa23c89b"
+      },
+      "license": "CC0-1.0 / Thaelith",
+      "notice_sha256": "3ce4b85813f15bd01792a2c90ac10b66a34494c07425cc18ea7c07b230eca7d0",
+      "revision": "da3b1ce634613f3f5580205e9e6abdbd074d6cca",
+      "url": "https://github.com/Thaelith/open-game-mechanics-dataset/tree/da3b1ce634613f3f5580205e9e6abdbd074d6cca"
+    }
+  },
+  "sources_sha256": "4c96466ea3268b21184fe89d329d7e29caae0c4d845b00a16668d9ea60f6a903",
+  "splits": {
+    "blind": [],
+    "dev": [],
+    "regression": [
+      "a2z:abyssal_chain",
+      "a2z:afterglow",
+      "a2z:afterglow_network",
+      "a2z:alias_alchemy_shop",
+      "a2z:anomaly_factory",
+      "a2z:ashen_citadel",
+      "a2z:backwalker_camp",
+      "a2z:beat_bistro",
+      "a2z:beat_reroute",
+      "a2z:beatstorm",
+      "a2z:bin_bit",
+      "a2z:blackout_dispatch",
+      "a2z:blink_count",
+      "a2z:bloom_or_weed",
+      "a2z:borrowed_faces_2d",
+      "a2z:centerline",
+      "a2z:chalk_escape",
+      "a2z:chameleon_slide",
+      "a2z:chord_snap",
+      "a2z:chroma_bastion",
+      "a2z:chromashade",
+      "a2z:cloud_cast",
+      "a2z:clue_lock",
+      "a2z:cold_case_archive",
+      "a2z:color_flood",
+      "a2z:crate_corner",
+      "a2z:cursor_pursuit",
+      "a2z:dh001_echo_gate_guild",
+      "a2z:echo_three",
+      "a2z:equal_slice",
+      "a2z:fable_knot",
+      "a2z:fogfall_delivery",
+      "a2z:four_of_the_depths",
+      "a2z:gateline_2d",
+      "a2z:golem_workshop",
+      "a2z:grand_atelier_2d",
+      "a2z:greedy_die",
+      "a2z:half_beat_bell",
+      "a2z:harukaze_student_council_casebook",
+      "a2z:hell_casino",
+      "a2z:hidden_spot",
+      "a2z:key_under_cups",
+      "a2z:last_announcement",
+      "a2z:last_catch",
+      "a2z:last_match",
+      "a2z:lighthouse_mirrors",
+      "a2z:linkbound",
+      "a2z:magma_arc",
+      "a2z:magnet_dock",
+      "a2z:mini_nonogram",
+      "a2z:mobile_balance",
+      "a2z:neon_spray",
+      "a2z:night_shift_rx",
+      "a2z:no_response_test",
+      "a2z:odd_even_flash",
+      "a2z:odd_patch",
+      "a2z:one_fold_letter",
+      "a2z:one_segment_equation",
+      "a2z:ooga_ooga_tower",
+      "a2z:orbit",
+      "a2z:ozone_dash",
+      "a2z:pancake_prefix",
+      "a2z:peg_garden",
+      "a2z:pixel_pennant",
+      "a2z:pocket_curling",
+      "a2z:rainbow_hoof",
+      "a2z:rainwright",
+      "a2z:reaction_test",
+      "a2z:reef_bistro",
+      "a2z:rhythm_of_response",
+      "a2z:rooftop_rumble",
+      "a2z:safe_dial",
+      "a2z:same_or_shift",
+      "a2z:seamline",
+      "a2z:shadow_pair",
+      "a2z:siege_deck_2d",
+      "a2z:snowfall_draw",
+      "a2z:ssitgim",
+      "a2z:stamp_register",
+      "a2z:still_cursor",
+      "a2z:strata_keepers",
+      "a2z:the_librarians_hook",
+      "a2z:three_letter_delivery",
+      "a2z:three_switches",
+      "a2z:tile_merge",
+      "a2z:tiny_moving_van",
+      "a2z:todays_best_spot",
+      "a2z:toybox_rider",
+      "a2z:traces_left",
+      "a2z:turning_keep",
+      "a2z:u001_toyfit",
+      "a2z:u003_acting_human_again",
+      "a2z:untangled_cords",
+      "a2z:warm_ascent",
+      "a2z:wham_bam_logistics",
+      "a2z:wheel_steps",
+      "a2z:whisper_compass",
+      "a2z:whispers_of_the_wild",
+      "a2z:wind_winter_camp",
+      "a2z:xl001_edens_debt"
+    ],
+    "train": []
+  },
+  "splits_sha256": "cb31440f2a7dcaa2b9db6e891a4b86e375b4432dd3b01a165c195b0feb8d3915"
+}

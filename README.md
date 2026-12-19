@@ -14,6 +14,10 @@ python kb/tool/local_kb.py open ui.score_display@0.1.0
 
 本仓保留原有 Godot + C# 根工程及其质量检查。下方的上游工程说明保留了原有徽章。可供游戏采用的 GDScript 工程包在知识库条目内。
 
+## GDD 提取后检索
+
+[独立离线读取与复验](kb/gdd/README.md) · [五源清点和验收记录](_bmad-output/initiative-local-04/gdd-integration.md)。本轮沿用六个 Capability。隔离演练与独立盲测分别记录，现有样本只作回归。
+
 ## Local 04 维护与复验
 
 以下命令从仓库根执行。只读分发副本不带维护入口。维护工具、条目、快照及契约归 `kb/`。模板工程本身的 `knowledge/` 目录仍沿用原有职责。

@@ -1,0 +1,158 @@
+{
+  "catalog_version": "2026.12.0",
+  "filter_sha256": "aca1442875f6f0b234bcdb945f8f09c7579494bde43366747ac1f18262304e98",
+  "id": "mixed",
+  "index_sha256": "0b436b6886f747cd5a08c297573d6716b61e844a049425c334944c73d978e683",
+  "items": [
+    {
+      "candidates": [
+        {
+          "aliases": [
+            "bin_bit",
+            "左右分类",
+            "限时分类"
+          ],
+          "comparison": "related",
+          "difference": "方向输入与正确判定分开表述，超时不等于选错。",
+          "key": "input.sort_side@0.1.0",
+          "kind": "capability",
+          "lifecycle": "candidate",
+          "locator": "entries/capability/input.sort_side/0.1.0/body.md",
+          "matched": [
+            "bin_bit"
+          ],
+          "question": "计时结束的同一刻收到方向输入，先处理哪一个？",
+          "reasons": [
+            "alias",
+            "tokens"
+          ],
+          "relation": "question",
+          "revision": "74343b5fa8522b4167a355bedbe8c004cb7450e2",
+          "scope": "限时分类回合",
+          "score": 400,
+          "sha256": "674e81bd38ecbfa1f217b4c924de7b7d946f253a05548787fc5782080a194b5e",
+          "source": "a2z",
+          "summary": "一次有效方向输入将当前对象分到对应侧，分别记录判定结果和剩余时间。",
+          "title": "按左右输入分类"
+        }
+      ],
+      "id": "sort",
+      "searched": 6,
+      "status": "hit",
+      "truncated": false
+    },
+    {
+      "candidates": [
+        {
+          "aliases": [
+            "容量不足",
+            "满包拒收",
+            "背包满时不入包",
+            "背包满时，多余奖励不入包"
+          ],
+          "comparison": "equivalent",
+          "difference": "等义改写。只约束背包数量，不决定溢出奖励的去向。",
+          "example_text": "背包满时不入包",
+          "key": "inventory.reject_full@0.1.0",
+          "kind": "capability",
+          "lifecycle": "candidate",
+          "locator": "entries/capability/inventory.reject_full/0.1.0/body.md",
+          "matched": [
+            "背包满时不入包",
+            "背包",
+            "包满",
+            "满时",
+            "时不",
+            "不入",
+            "入包"
+          ],
+          "question": "部分容量足够时，按整批拒绝还是只接收放得下的数量？",
+          "reasons": [
+            "alias",
+            "tokens"
+          ],
+          "relation": "equivalent",
+          "revision": "da3b1ce634613f3f5580205e9e6abdbd074d6cca",
+          "scope": "背包接收奖励",
+          "score": 400,
+          "sha256": "6d65c3fe23ff785804c37b6e6241120035d3a07fba784f2986b90fbad39f8e2c",
+          "source": "ogm",
+          "summary": "收到奖励且剩余容量为零时，不增加背包内的物品数量。",
+          "title": "容量已满时拒绝入包"
+        }
+      ],
+      "id": "pack",
+      "searched": 6,
+      "status": "multiple",
+      "truncated": true
+    },
+    {
+      "candidates": [],
+      "id": "novel",
+      "searched": 2284,
+      "status": "zero_hit",
+      "truncated": false
+    },
+    {
+      "id": "bad",
+      "status": "invalid_request"
+    },
+    {
+      "body": "# 按左右输入分类\n\n一次有效方向输入将当前对象分到对应侧，分别记录判定结果和剩余时间。\n\n方向输入与正确判定分开表述，超时不等于选错。\n\n计时结束的同一刻收到方向输入，先处理哪一个？\n\n公共参考，项目行为以本项目 GDD 和创作者决定为准。\n",
+      "entry": {
+        "aliases": [
+          "bin_bit",
+          "左右分类",
+          "限时分类"
+        ],
+        "difference": "方向输入与正确判定分开表述，超时不等于选错。",
+        "key": "input.sort_side@0.1.0",
+        "kind": "capability",
+        "lifecycle": "candidate",
+        "locator": "entries/capability/input.sort_side/0.1.0/body.md",
+        "question": "计时结束的同一刻收到方向输入，先处理哪一个？",
+        "relation": "question",
+        "revision": "74343b5fa8522b4167a355bedbe8c004cb7450e2",
+        "scope": "限时分类回合",
+        "sha256": "674e81bd38ecbfa1f217b4c924de7b7d946f253a05548787fc5782080a194b5e",
+        "source": "a2z",
+        "summary": "一次有效方向输入将当前对象分到对应侧，分别记录判定结果和剩余时间。",
+        "title": "按左右输入分类"
+      },
+      "id": "reopen",
+      "status": "ok"
+    },
+    {
+      "body": "# 容量已满时拒绝入包\n\n收到奖励且剩余容量为零时，不增加背包内的物品数量。\n\n等义改写。只约束背包数量，不决定溢出奖励的去向。\n\n部分容量足够时，按整批拒绝还是只接收放得下的数量？\n\n公共参考，项目行为以本项目 GDD 和创作者决定为准。\n",
+      "entry": {
+        "aliases": [
+          "容量不足",
+          "满包拒收",
+          "背包满时不入包",
+          "背包满时，多余奖励不入包"
+        ],
+        "difference": "等义改写。只约束背包数量，不决定溢出奖励的去向。",
+        "example_text": "背包满时不入包",
+        "key": "inventory.reject_full@0.1.0",
+        "kind": "capability",
+        "lifecycle": "candidate",
+        "locator": "entries/capability/inventory.reject_full/0.1.0/body.md",
+        "question": "部分容量足够时，按整批拒绝还是只接收放得下的数量？",
+        "relation": "equivalent",
+        "revision": "da3b1ce634613f3f5580205e9e6abdbd074d6cca",
+        "scope": "背包接收奖励",
+        "sha256": "6d65c3fe23ff785804c37b6e6241120035d3a07fba784f2986b90fbad39f8e2c",
+        "source": "ogm",
+        "summary": "收到奖励且剩余容量为零时，不增加背包内的物品数量。",
+        "title": "容量已满时拒绝入包"
+      },
+      "id": "allowed",
+      "status": "ok"
+    }
+  ],
+  "mode": "author",
+  "schema": "local-gdd.result.v1",
+  "snapshot_id": "kbs-07b076cddbbd05bd",
+  "sources_sha256": "4c96466ea3268b21184fe89d329d7e29caae0c4d845b00a16668d9ea60f6a903",
+  "status": "batch"
+}

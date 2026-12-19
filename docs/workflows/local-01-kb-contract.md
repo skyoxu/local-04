@@ -48,6 +48,10 @@ python -B -m unittest discover -s kb/tool/tests -t kb/tool -p test_result_contra
 | `id_missing` / `version_missing` / `unavailable` | 分别提示 ID 未登记、该版本未登记、原件或依赖不可用。列出请求的 ID、版本、已查快照和返回的缺失明细。保留原引用，不自动替换。 |
 | 补档或升级 | 原件恢复后按原固定引用重试。按 [ADR-0038](../adr/ADR-0038-local-kb-archive-recovery.md) 新登记的补档只在相应新快照体现，旧快照仍按当时记录返回。查看新版与采用新版分开，显式升级另建草稿并重新审阅。 |
 
+## 2026-12-19 提取后检索增量
+
+既有 v1 和 18 个用例继续冻结。五源检索、评测排除与批量回放使用[独立 GDD 读取入口](../../kb/gdd/README.md)。在首次提取完成并保存后调用。无法证明隔离时停止评测，禁止退回通用查询。联合验收进度见[增量记录](../../_bmad-output/initiative-local-04/gdd-integration.md)。
+
 ## 下一阶段联合验收
 
 以下用例待消费方接入后在网页和 CLI 对照执行。提供方的样例回放不能代替端到端验收。

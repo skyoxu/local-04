@@ -1,0 +1,44 @@
+{
+  "command": "batch",
+  "filter_sha256": "aca1442875f6f0b234bcdb945f8f09c7579494bde43366747ac1f18262304e98",
+  "id": "mixed",
+  "items": [
+    {
+      "command": "query",
+      "id": "sort",
+      "kind": "capability",
+      "text": "bin_bit"
+    },
+    {
+      "command": "query",
+      "id": "pack",
+      "kind": "capability",
+      "limit": 1,
+      "text": "背包满时不入包"
+    },
+    {
+      "command": "query",
+      "id": "novel",
+      "text": "zxunseen477123"
+    },
+    {
+      "command": "query",
+      "id": "bad",
+      "kind": "capability",
+      "text": ""
+    },
+    {
+      "command": "open",
+      "id": "reopen",
+      "key": "input.sort_side@0.1.0"
+    },
+    {
+      "command": "open",
+      "id": "allowed",
+      "key": "inventory.reject_full@0.1.0"
+    }
+  ],
+  "mode": "author",
+  "schema": "local-gdd.request.v1",
+  "snapshot_id": "kbs-07b076cddbbd05bd"
+}

@@ -1,0 +1,10 @@
+{
+  "catalog_version": "2026.12.0",
+  "filter_sha256": "9867ef9b536e1aa5648b1e6eed2bb9cfe989052d703e97d0c020d0d3f06852c7",
+  "index_sha256": "17747a05eb5435e69f247e1e505718872ca11b0a369b37f74ec07a512aa9261c",
+  "mode": "scoring",
+  "snapshot_id": "kbs-07b076cddbbd05bd",
+  "sources_sha256": "4c96466ea3268b21184fe89d329d7e29caae0c4d845b00a16668d9ea60f6a903",
+  "view_sha256": "2cf5e05bd45226f0dc0790cfa3480318fb71b8172ed19fa5f26b572e8e64c749",
+  "zip_sha256": "fc269773e0ec4be11cd4a576ff35598c893a07dda6e48fc696410b3d1d521b4e"
+}

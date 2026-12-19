@@ -6,7 +6,7 @@ version: 1.5.0
 initiative: initiative-local-04
 status: draft
 created: "2026-12-10"
-updated: "2026-12-18"
+updated: "2026-12-19"
 view: offer
 mode: freeform
 sources:
@@ -117,6 +117,8 @@ sources:
 
 ### 现在做
 
+- 2026-12-19 CAP-6 / E03 增量按 Local 01 交接文档纳入五源清点、GDD 首提后检索、固定重开和独立评测隔离。保持六个既有词条，不自动采纳。范围、原始 ID 与验收见[五源对账](../gdd-integration.md)。
+
 - 上表“本仓建设”各行，首轮面向 Windows 单机、Godot 4.x、GDScript、2D（源: 上游开篇）。
 - 本机已有 Godot 4.5.1 mono（Windows），上游标为“待目标环境验证”的 Windows 4.5.x 导入、冒烟、导出与桌面交互纳入计划（OKR-4）。导出依赖匹配的导出模板，本机当前未安装（见 RSK-1）。
 
@@ -125,7 +127,6 @@ sources:
 - 交付后反馈与经验回收：上游后续版本取消“暂缓”时再议。
 - 3D 条目：有对应模块或工具在 3D 下实测通过时纳入（源: §2.3 末段）。
 - 更多官方 Demo 模块、含动画/声音的视觉模块：OKR-2 Excellent 档，E04 之后按需追加。
-- Capability 来源批量导入（四个数据源与 A2Z 全量）：种子条目验证结构后再按需扩充。
 
 ### 永不
 

@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:local-gdd:exclusions:1",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": "local-gdd.exclusions.v1"
+    },
+    "purpose": {
+      "enum": [
+        "drill",
+        "independent"
+      ]
+    },
+    "snapshot_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "inventory_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "splits_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "blind": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "tasks": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "samples": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "required": [
+    "schema",
+    "purpose",
+    "snapshot_id",
+    "inventory_sha256",
+    "splits_sha256",
+    "blind",
+    "sources",
+    "tasks",
+    "samples"
+  ],
+  "additionalProperties": false
+}

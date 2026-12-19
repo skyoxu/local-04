@@ -1,0 +1,530 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:local-gdd:result:1",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "status": {
+      "enum": [
+        "ok",
+        "hit",
+        "multiple",
+        "zero_hit",
+        "invalid_request",
+        "no_catalog",
+        "snapshot_missing",
+        "snapshot_corrupt",
+        "id_missing",
+        "version_missing",
+        "unavailable",
+        "isolation_failed",
+        "reader_error",
+        "batch"
+      ]
+    },
+    "entry": {
+      "type": "object",
+      "properties": {
+        "key": {
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "enum": [
+            "material",
+            "capability"
+          ]
+        },
+        "title": {
+          "type": "string"
+        },
+        "summary": {
+          "type": "string"
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "source": {
+          "enum": [
+            "a2z",
+            "glb",
+            "ogm",
+            "gdi",
+            "genres"
+          ]
+        },
+        "revision": {
+          "type": "string",
+          "minLength": 1
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "relation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "difference": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scope": {
+          "type": "string",
+          "minLength": 1
+        },
+        "question": {
+          "type": "string",
+          "minLength": 1
+        },
+        "lifecycle": {
+          "type": "string",
+          "minLength": 1
+        },
+        "example_text": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "key",
+        "kind",
+        "title",
+        "summary",
+        "aliases",
+        "source",
+        "revision",
+        "locator",
+        "sha256"
+      ],
+      "additionalProperties": false
+    },
+    "body": {
+      "type": "string"
+    },
+    "candidates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "key": {
+            "type": "string",
+            "minLength": 1
+          },
+          "kind": {
+            "enum": [
+              "material",
+              "capability"
+            ]
+          },
+          "title": {
+            "type": "string"
+          },
+          "summary": {
+            "type": "string"
+          },
+          "aliases": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "source": {
+            "enum": [
+              "a2z",
+              "glb",
+              "ogm",
+              "gdi",
+              "genres"
+            ]
+          },
+          "revision": {
+            "type": "string",
+            "minLength": 1
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "relation": {
+            "type": "string",
+            "minLength": 1
+          },
+          "difference": {
+            "type": "string",
+            "minLength": 1
+          },
+          "scope": {
+            "type": "string",
+            "minLength": 1
+          },
+          "question": {
+            "type": "string",
+            "minLength": 1
+          },
+          "lifecycle": {
+            "type": "string",
+            "minLength": 1
+          },
+          "example_text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "score": {
+            "type": "integer"
+          },
+          "matched": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "reasons": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "comparison": {
+            "enum": [
+              "equivalent",
+              "different_effect",
+              "related",
+              "insufficient"
+            ]
+          }
+        },
+        "required": [
+          "key",
+          "kind",
+          "title",
+          "summary",
+          "aliases",
+          "source",
+          "revision",
+          "locator",
+          "sha256",
+          "score",
+          "matched",
+          "reasons",
+          "comparison"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "truncated": {
+      "type": "boolean"
+    },
+    "searched": {
+      "type": "integer"
+    },
+    "schema": {
+      "const": "local-gdd.result.v1"
+    },
+    "mode": {
+      "enum": [
+        "author",
+        "evaluation",
+        "scoring"
+      ]
+    },
+    "elapsed_us": {
+      "type": "integer"
+    },
+    "snapshot_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "filter_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "sources_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "index_sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "catalog_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "status": {
+            "enum": [
+              "ok",
+              "hit",
+              "multiple",
+              "zero_hit",
+              "invalid_request",
+              "no_catalog",
+              "snapshot_missing",
+              "snapshot_corrupt",
+              "id_missing",
+              "version_missing",
+              "unavailable",
+              "isolation_failed",
+              "reader_error"
+            ]
+          },
+          "entry": {
+            "type": "object",
+            "properties": {
+              "key": {
+                "type": "string",
+                "minLength": 1
+              },
+              "kind": {
+                "enum": [
+                  "material",
+                  "capability"
+                ]
+              },
+              "title": {
+                "type": "string"
+              },
+              "summary": {
+                "type": "string"
+              },
+              "aliases": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "source": {
+                "enum": [
+                  "a2z",
+                  "glb",
+                  "ogm",
+                  "gdi",
+                  "genres"
+                ]
+              },
+              "revision": {
+                "type": "string",
+                "minLength": 1
+              },
+              "locator": {
+                "type": "string",
+                "minLength": 1
+              },
+              "sha256": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              },
+              "relation": {
+                "type": "string",
+                "minLength": 1
+              },
+              "difference": {
+                "type": "string",
+                "minLength": 1
+              },
+              "scope": {
+                "type": "string",
+                "minLength": 1
+              },
+              "question": {
+                "type": "string",
+                "minLength": 1
+              },
+              "lifecycle": {
+                "type": "string",
+                "minLength": 1
+              },
+              "example_text": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "key",
+              "kind",
+              "title",
+              "summary",
+              "aliases",
+              "source",
+              "revision",
+              "locator",
+              "sha256"
+            ],
+            "additionalProperties": false
+          },
+          "body": {
+            "type": "string"
+          },
+          "candidates": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "key": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "kind": {
+                  "enum": [
+                    "material",
+                    "capability"
+                  ]
+                },
+                "title": {
+                  "type": "string"
+                },
+                "summary": {
+                  "type": "string"
+                },
+                "aliases": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "source": {
+                  "enum": [
+                    "a2z",
+                    "glb",
+                    "ogm",
+                    "gdi",
+                    "genres"
+                  ]
+                },
+                "revision": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "locator": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "sha256": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                },
+                "relation": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "difference": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "scope": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "question": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "lifecycle": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "example_text": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "score": {
+                  "type": "integer"
+                },
+                "matched": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "reasons": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "comparison": {
+                  "enum": [
+                    "equivalent",
+                    "different_effect",
+                    "related",
+                    "insufficient"
+                  ]
+                }
+              },
+              "required": [
+                "key",
+                "kind",
+                "title",
+                "summary",
+                "aliases",
+                "source",
+                "revision",
+                "locator",
+                "sha256",
+                "score",
+                "matched",
+                "reasons",
+                "comparison"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "truncated": {
+            "type": "boolean"
+          },
+          "searched": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "id",
+          "status"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schema",
+    "id",
+    "mode",
+    "status",
+    "elapsed_us"
+  ],
+  "additionalProperties": false
+}

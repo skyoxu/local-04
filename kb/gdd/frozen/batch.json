@@ -1,0 +1,36 @@
+[
+  {
+    "id": "sort",
+    "command": "query",
+    "text": "bin_bit",
+    "kind": "capability"
+  },
+  {
+    "id": "pack",
+    "command": "query",
+    "text": "背包满时不入包",
+    "kind": "capability",
+    "limit": 1
+  },
+  {
+    "id": "novel",
+    "command": "query",
+    "text": "zxunseen477123"
+  },
+  {
+    "id": "bad",
+    "command": "query",
+    "text": "",
+    "kind": "capability"
+  },
+  {
+    "id": "reopen",
+    "command": "open",
+    "key": "input.sort_side@0.1.0"
+  },
+  {
+    "id": "allowed",
+    "command": "open",
+    "key": "inventory.reject_full@0.1.0"
+  }
+]

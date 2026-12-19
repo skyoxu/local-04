@@ -1,0 +1,157 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:local-gdd:request:1",
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {
+        "schema": {
+          "const": "local-gdd.request.v1"
+        },
+        "mode": {
+          "enum": [
+            "author",
+            "evaluation",
+            "scoring"
+          ]
+        },
+        "snapshot_id": {
+          "type": "string",
+          "pattern": "^kbs-[0-9a-f]{16}$"
+        },
+        "filter_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "command": {
+          "const": "query"
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1024
+        },
+        "kind": {
+          "enum": [
+            "material",
+            "capability",
+            "all"
+          ]
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 50
+        }
+      },
+      "required": [
+        "schema",
+        "mode",
+        "snapshot_id",
+        "filter_sha256",
+        "id",
+        "command",
+        "text"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "schema": {
+          "const": "local-gdd.request.v1"
+        },
+        "mode": {
+          "enum": [
+            "author",
+            "evaluation",
+            "scoring"
+          ]
+        },
+        "snapshot_id": {
+          "type": "string",
+          "pattern": "^kbs-[0-9a-f]{16}$"
+        },
+        "filter_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "command": {
+          "const": "open"
+        },
+        "key": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 512
+        }
+      },
+      "required": [
+        "schema",
+        "mode",
+        "snapshot_id",
+        "filter_sha256",
+        "id",
+        "command",
+        "key"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "schema": {
+          "const": "local-gdd.request.v1"
+        },
+        "mode": {
+          "enum": [
+            "author",
+            "evaluation",
+            "scoring"
+          ]
+        },
+        "snapshot_id": {
+          "type": "string",
+          "pattern": "^kbs-[0-9a-f]{16}$"
+        },
+        "filter_sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "command": {
+          "const": "batch"
+        },
+        "items": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 32,
+          "description": "Each item supplies id, command and query/open parameters only. Invalid items fail individually."
+        }
+      },
+      "required": [
+        "schema",
+        "mode",
+        "snapshot_id",
+        "filter_sha256",
+        "id",
+        "command",
+        "items"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}

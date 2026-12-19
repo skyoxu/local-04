@@ -198,6 +198,8 @@ flowchart TD
 
 ### AD-6 — 只读结果契约 `local-kb.result.v1`
 
+2026-12-19 增量遵循 [ADR-0039](../../../docs/adr/ADR-0039-local-gdd-isolated-views.md)。AD-6 和 AD-11 的既有接口不变。GDD 维护端先冻结来源、依赖和排除策略，再导出分离的只读目录。消费进程只见选定目录，按外部固定摘要校验后查询或精确重开。评分资料独立存放，禁止回退创作目录。详见[数据流与复验](../../../kb/gdd/README.md)。
+
 - **Binds:** E01、E03-E06；Local 01、Local 02
 - **Prevents:** ①与②对同一输入得到不同形状的结果，或把失败误读为零命中。
 - **Rule:**
