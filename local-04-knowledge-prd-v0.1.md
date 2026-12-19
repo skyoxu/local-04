@@ -508,3 +508,9 @@ flowchart TD
 [jmaint]: https://github.com/skyoxu/ji-mu-yun/blob/4cabe16027bef1d474d89a4180fa31606f3f0520/.agents/skills/maintain-knowledge-base/SKILL.md
 [codex]: https://developers.openai.com/codex/noninteractive/
 [godotcli]: https://docs.godotengine.org/en/4.5/tutorials/editor/command_line_tutorial.html
+
+## 能力资料专项 v2.2
+
+从 v2.1 创作包固定 424 条原资料键，复审每条定义并记录行为边界。优先关联已有能力，按独立责任新增带出处的双语候选。保留原定义、历史签认、部分覆盖与未决原因。实例仅采用有本地证据或满足继承条件的关联。按固定分母分别报告直接、有效继承与去重并集。数量和覆盖率不设门槛。八类模板字段继续暂缓。
+
+见 [v2.2 复审、回执与联调矩阵](kb/capabilities/v22/README.md)和 [ADR-0042](docs/adr/ADR-0042-material-review.md)。

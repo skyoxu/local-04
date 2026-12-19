@@ -28,6 +28,7 @@
 - ADR-0039 独立的 GDD 资料索引与隔离读取 — `docs/adr/ADR-0039-local-gdd-isolated-views.md`
 - ADR-0040 分层能力目录与只读关系查询 — `docs/adr/ADR-0040-capability-views.md`
 - ADR-0041 原文证据粒度与范围比较 — `docs/adr/ADR-0041-granularity-and-scope.md`
+- ADR-0042 定义与实例的适用范围 — `docs/adr/ADR-0042-material-review.md`
 
 ## 附录（Addenda）
 - ADR-0005 Addendum: Godot+C# 质量门禁补充 — `docs/adr/addenda/ADR-0005-godot-quality-gates-addendum.md`

@@ -1,5 +1,7 @@
 # 交给 Local 01 的联调说明
 
+> 当前完整交付见 [v2.2 专项交接](./v22/README.md)。以下内容保留为历史基线。
+
 > 以下记录 v2.0 的交付。T04 与 T06 新口径、完整包与启动入口见 [v2.1 增量交接](v21/README.md)。原快照、原回执和旧版命令供历史重开。
 
 本次仅改 Local 04。协议 local-capability v2 与 local-gdd v1、local-kb v1 并存。旧六项仍在 kbs-07b076cddbbd05bd。新候选仅在独立目录 2026.12.1 中可用，不改变旧默认目录。参见[接口与示例](README.md)、[决策](../../docs/adr/ADR-0040-capability-views.md)和[增量规格](../../_bmad-output/initiative-local-04/capability-v2.md)。在本仓运行 `git log -1 --format=%H -- kb/capabilities/receipts.json` 定位交付提交。

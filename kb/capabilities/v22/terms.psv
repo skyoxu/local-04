@@ -1,0 +1,187 @@
+threat.cue|威胁预告|Threat telegraph|Signal an incoming attack before resolution. No dodge or hit follows automatically.
+boss.pattern|首领行为循环|Boss action cycle|Cycle through learnable actions. A warning alone does not establish a cycle.
+terrain.hazard|环境危险规避|Hazard navigation|Constrain traversal using dangerous obstacles. Damage and avoidance inputs vary.
+retry.stock|重试次数管理|Limited retries|Limit retries using a stock of lives. Checkpoint recovery is independent.
+explore.secret|隐藏内容探索|Secret discovery|Find off-route rooms or rewards by investigating the environment, not by revealing adjacent grid cells.
+save.mark|保存检查点|Checkpoint recording|Record progress for a later restart. Applying it is a distinct operation.
+save.restore|检查点恢复|Checkpoint respawn|Restore a previously recorded position or state on failure. Life cost remains separate.
+progress.gate|条件解锁|Conditional unlock|Permit access once a specified condition holds. Boss defeat, item ownership and completion thresholds are local predicates.
+motion.direct|即时移动响应|Direct movement response|Respond immediately to direction with little or no inertia. Precision alone is insufficient.
+boss.phase|首领阶段切换|Boss phase transition|Change the behavior set during a boss encounter. Thresholds, events and resulting attacks vary.
+attack.instant|即时攻击|Instant attack|Execute an attack immediately on input. Stock and fire rate are separate.
+progress.upgrade|永久强化|Persistent upgrade|Improve attributes or equipment beyond a single purchase action. Consumables alone do not qualify.
+attack.contact|旋转接触攻击|Spinning contact attack|Spin state defeats on contact. Keep spin duration and bounce effects local.
+progress.sequence|线性关卡推进|Sequential stages|Advance through a fixed order of stages or chapters. Free selection is separate.
+resource.budget|稀缺资源分配|Scarce resource allocation|Allocate finite supplies or funds under scarcity. Ownership and replenishment are separate.
+attack.melee|近战攻击|Melee attack|Deliver a close attack. It need not use a swinging weapon or a particular hit volume.
+attack.pattern|弹幕编排|Bullet pattern emission|Emit a spatial projectile formation. Individual flight and collision are separate.
+actor.transform|角色变形|Character transformation|Change the active form and available abilities. Triggers and duration vary.
+gear.equip|装备生效|Equipment modifiers|Slot equipment to change stats or abilities. An inventory grid alone is insufficient.
+loot.collect|拾取物品|Item pickup|Pick up placed or dropped supplies. Selection of the drop table is separate.
+actor.switch|切换角色|Character switching|Transfer player control between characters with different abilities.
+world.switch|机关联动|Triggered switch|Operate a fixed element to change a linked state. A generic puzzle gate does not prove a switch.
+progress.xp|积累经验|Experience gain|Accumulate experience from play. Applying attribute gains is separate.
+match.round|回合胜负累计|Round wins|Resolve a match by accumulating round wins. Health is tracked separately.
+input.sequence|指令序列识别|Command sequence|Recognize an ordered control sequence. Direction, timing and resulting move are local.
+motion.glide|滑翔|Gliding|Sustain controlled airborne descent. A powered ascent need not be gliding.
+motion.jump_height|可变跳跃高度|Variable jump height|Vary the jump apex through input timing. Whether another launch is allowed is separate.
+progress.select|自由选择关卡|Stage selection|Select a mission in flexible order. Difficulty ratings are metadata.
+gear.swap|战中换装|Loadout switching|Switch already available gear or abilities. Choosing equipment before play is distinct.
+motion.momentum|惯性移动|Momentum movement|Accumulate velocity through sustained input or terrain. This differs from immediate response.
+story.branch|剧情分支|Narrative branching|Advance story state according to a choice. Simply presenting an option is insufficient.
+resource.spend|消耗资源|Resource spending|Deduct a resource when an action or transaction consumes it. Resource type and cost vary.
+attack.aim_axis|独立瞄准|Independent aiming|Point attacks independently of motion or facing. Optical zoom is not required.
+resource.refill|资源补充|Resource refill|Replenish depleted reserves including health. Respawning is independent.
+attack.free|无限弹药|Unlimited ammunition|Primary fire consumes no stock. This does not guarantee zero windup.
+actor.mount|驾乘控制|Mount control|Transfer into a mount or vehicle to use its actions. Seat permissions are local.
+run.end|单局终止|Run termination|Terminate an attempt and clear transient state on defeat. Persistent unlocks are optional.
+puzzle.infer|线索推理|Clue deduction|Infer an answer from constrained clues. Evidence acquisition is a separate step.
+combat.punish|后摇惩罚|Recovery punish|A faster counter exploits the recovery interval, distinct from a timed parry.
+resource.charge|战斗蓄能|Combat meter gain|Build a combat meter through play. The threshold action is separate.
+puzzle.fall_rate|落块加速|Falling piece acceleration|Increase falling piece speed over play. Faster enemies are not falling pieces.
+combat.layer|高度交互限制|Height based contact|Height restricts contact or eligibility. No target ranking follows.
+attack.facing|朝向攻击|Facing based aim|Lock aim to avatar facing, opposite to independent vector control.
+wave.advance|阵列逼近|Formation advance|Advance a formation toward a loss line. A stationary firing pattern would not suffice.
+session.local|本地多人|Local multiplayer|Participants share local play. Competition rules and network topology remain variants.
+actor.possess|附身控制|Possession|Temporarily take control of an object or enemy. Not the same as a roster swap.
+wave.push|兵线推进|Lane push|Advance a minion lane toward structures. Unit production and victory are separate.
+quest.log|任务记录|Quest tracking|Track quests through a persistent log. Markers alone are insufficient.
+progress.meta|跨局成长|Meta progression|Persist structural changes across attempts. One run's inventory need not carry over.
+roster.loss|成员永久损失|Permanent roster loss|Remove a fallen member permanently. Other members may continue the campaign.
+world.zone|土地分区|Land zoning|Assign land use. Balancing funds is independent.
+world.crop|作物培育|Crop growth|Care for and harvest crops. Time scheduling is separate.
+rhythm.judge|节拍判定|Beat matching|Evaluate input timing against scheduled beats or musical cues. Judgment bands vary.
+social.affinity|关系值变化|Affinity change|Update social standing after interactions. Unlocking access is separate.
+action.ready|行动就绪计时|Timed action readiness|Timer readiness governs combat commands. No strict alternating round or prior use required.
+attack.hold|蓄力攻击|Charged attack|Modify an attack by holding input. The charge window and release effect are local.
+session.roles|非对称职责|Asymmetric roles|Give asymmetric responsibilities within a match. Winning conditions differ by role.
+resource.exert|体力限制|Stamina gating|Use available stamina to gate strenuous actions. Exhaustion and regeneration rules vary.
+score.multiple|多行消除奖励|Multi clear bonus|Award a nonlinear simultaneous-clear bonus, not a successive trick chain.
+puzzle.arrange|图形排列|Pattern arrangement|Arrange elements to match a target pattern. Shape and board constraints vary.
+puzzle.clear|整行消除|Line clearing|Remove completed rows. Bonus conditions vary.
+score.chain|连击计分|Score multiplier chain|Consecutive successes increase a scoring factor without implying extra attacks.
+world.rotate|环境旋转|World rotation|Rotate the environment to align paths. Camera rotation alone is insufficient.
+world.shrink|可玩区域收缩|Shrinking play area|Contract the playable boundary over time. Damage outside is not established.
+physics.force|外力施加|External force|Apply a force to affected bodies. Direction and magnitude are local.
+world.network|线路连接|Network construction|Connect locations with links. Delivery and passenger demand remain separate.
+motion.grapple|抓钩移动|Grappling hook|Attach and pull or swing across space. Climbing a static ladder has a different trigger.
+motion.climb|攀爬|Climbing|Ascend and descend along climbable surfaces. Speed varies with the surface.
+motion.blink|瞬移|Teleport blink|Relocate immediately without traversing the intervening path. Destination limits vary.
+reward.credit|击杀归属|Last hit credit|Credit a reward to the killing blow. The drop itself is not the credit condition.
+strategy.command|群体指挥|Group command|Select and direct multiple units during combat, not turn scheduling.
+progress.count|动作计数|Repetition counting|Count physical repetitions toward advancement. No rhythm timing implied.
+world.portal|传送门映射|Portal transfer|Transfer between linked spaces. Position and momentum mapping vary.
+motion.flight|飞行控制|Controlled flight|Control aerial position. Evasion timing is unspecified.
+roster.recruit|成员招募|Roster recruitment|Acquire members for the roster. Assignment is independent.
+action.bank|行动储存|Action banking|Exchange skipped actions for future actions. Limits vary.
+progress.catalog|收藏登记|Collection log|Record discoveries for later lookup. Scope and completion criteria vary.
+actor.copy|复制能力|Ability absorption|Gain temporary powers from defeated rivals. Duration stays local.
+action.dice|分配骰面|Dice allocation|Allocate rolled results to abilities. No physical die simulation required.
+wave.direct|动态调节敌群|Encounter director|Vary enemy deployment in response to encounter pressure. Stress measures and budgets vary.
+actor.disguise|身份伪装|Disguise|Change perceived identity to blend in. Access rules remain separate.
+physics.vacuum|吸附目标|Vacuum capture|Pull targets toward a suction device. Stun is separate.
+actor.class|职业切换|Class switching|Replace class abilities on the same character, without transferring control.
+world.rotate_content|限时内容轮换|Scheduled content rotation|Rotate available content on a schedule. Cadence and rewards vary.
+puzzle.match|相邻交换配对|Match three swap|Exchange neighbors to form matching lines. Removal unstated.
+roster.capture|捕捉生物|Creature capture|Catch creatures to add them to a roster. Experience and evolution are separate.
+motion.rail|自动沿轨行进|Rail movement|Advance along a scripted route automatically. Combat independent.
+combat.part|部位破坏|Part destruction|Destroy a part to change enemy attacks. Selection is separate.
+world.generate|生成地图|Layout generation|Generate a spatial layout or its contents under rules. Distribution and topology vary.
+world.clock|现实时间同步|Real clock synchronization|Advance game time from external clock. Timezone policy local.
+score.best|刷新最佳成绩|Personal best|Replay to improve recorded result. Rating thresholds local.
+terrain.dig|地形挖掘|Terrain digging|Dig to extend route. Blade rebound remains a separate local rule.
+action.check|属性检定|Stat check|Roll against stats to resolve a choice. Dialogue text independent.
+combat.launch|伤害增幅击飞|Damage scaled launch|Use damage to set launch force. Ring-out boundary local.
+match.deploy|选择部署点|Drop zone selection|Choose entry location then insert squad. Flight path local.
+input.trace|绘制手势|Gesture drawing|Recognize drawn symbols or paths as actions. Gesture set local.
+combat.matchup|类型克制|Type matchup|Determine relative advantage by paired types. No universal multiplier.
+input.hold|持续输入切换|Hold toggle|Interpret continuous input as held or toggled without altering underlying action.
+ai.pursue|追击|Target pursuit|Maintain pursuit until contact or loss. Searching after loss is separate.
+ai.follow|同伴跟随|Companion follow|Maintain proximity to an ally without obstructing it. No hostile chase.
+ai.cover|选择掩体|Cover selection|Select protective position against threats. Route planning separate.
+ai.escape|逃离威胁|Threat escape|Choose a safer destination away from danger. Route method varies.
+ai.inspect|调查声源|Noise investigation|Move to investigate a disturbance. No confirmed target required.
+ai.utility|效用评分|Utility scoring|Score alternatives and commit to the best. Unlike goal planning this requires ranking.
+attack.area|范围攻击|Area attack|Apply effects within a shape. Geometry varies.
+combat.critical|暴击|Critical hit|Resolve elevated hit outcome. Trigger and multiplier local.
+combat.break_guard|破防|Guard break|Defeat an active guard to expose defender. Ordinary blocking separate.
+combat.immune|短暂无敌|Invincibility frames|Ignore eligible hits temporarily. No counter required.
+combat.push|击退|Knockback|Displace on impact. Direction and distance local.
+combat.reflect|反射投射物|Projectile reflection|Redirect a projectile. Distinct from denying a sports pass.
+attack.ranged|远程攻击|Ranged attack|Apply attack at distance. Flight optional so no projectile requirement.
+gear.reload|装填弹药|Reload|Transfer ammunition to a weapon. Capacity local.
+attack.ambush|伏击|Ambush attack|Use concealment or surprise to qualify a strike. No guaranteed kill.
+economy.craft|配方制作|Recipe crafting|Consume ingredients for recipe output. No market needed.
+economy.price|动态定价|Dynamic pricing|Vary prices with context. Formula and trade execution separate.
+reward.draw|随机奖励抽取|Random reward draw|Draw from a random pool. Payment and duplicate policies local.
+reward.accrue|周期收益|Recurring income|Grant recurring income over elapsed intervals. Offline cap local.
+gear.repair|修复耐久|Durability repair|Restore lost condition. Payment is separate.
+economy.convert|资源兑换|Resource conversion|Transform a balance at a rate. No priced offer or recipe required.
+economy.trade|交易|Trading|Exchange assets through an offer. Negotiation optional.
+actor.hide|隐蔽|Hiding|Enter concealment to evade detection. Disguise does not require concealment.
+world.safe|安全区保护|Safe zone|Reduce danger within protected area. Saving is optional.
+resource.stress|精神压力|Mental pressure|Adjust mental pressure from threats and recovery. Not a health pool.
+motion.stance|姿态切换|Stance change|Lower profile and change collision or actions. Height local.
+motion.evade|闪避动作|Evasive movement|Commit to evasive movement with recovery. Immunity optional.
+motion.slide|滑行动作|Momentum slide|Carry momentum in low profile with friction. Passage height local.
+motion.sprint|冲刺奔跑|Sprint|Trade extra cost or risk for faster travel. Stamina optional.
+motion.swim|游泳|Swimming|Change locomotion inside water. Breath rules separate.
+combat.friendly|友军影响|Friendly fire|Resolve effects against teammates. Penalty policy local.
+session.lobby|大厅就绪|Lobby readiness|Admit participants and start after readiness checks. Slot rules local.
+session.online|在线协作|Online cooperation|Synchronize shared cooperative state across devices. Transport local.
+session.ping|队友标记|Team ping|Place contextual signals for peers. Voice independent.
+session.revive|救起队友|Teammate revival|Return a downed teammate to action. No checkpoint needed.
+session.swap|互换职责|Role exchange|Exchange assigned roles between participants. Not solo character switching.
+session.objective|团队目标计量|Team objective|Aggregate team contributions toward completion. Scoring varies.
+world.break|物体破坏|Object destruction|Change or remove a damaged object or part of a level. Drops and route changes are local.
+physics.float|浮力响应|Buoyancy|React to immersion through lift or sink response. Medium local.
+terrain.oneway|单向通行|One way platform|Allow passage from selected directions only. Surface rules vary.
+physics.swing|绕点摆动|Pendulum swing|Constrain movement to an arc about an anchor. Input optional.
+physics.drag|推拉物体|Object manipulation|Move held or pushed bodies with contact checks. Grip model local.
+physics.ragdoll|布娃娃物理|Ragdoll|Switch to jointed rigid body simulation. Trigger local.
+motion.drop|主动穿台|Platform drop|Intentionally pass through support. Not passive directional filtering.
+input.buffer|输入缓冲|Input buffering|Hold early input until jump is legal. Expiration local.
+motion.mantle|翻上边缘|Mantling|Move from edge onto upper surface. Clearances local.
+motion.hang|边缘悬挂|Ledge grab|Catch ledge and wait for an action. No automatic climb.
+motion.wall_slide|贴墙缓降|Wall slide|Slow descent on wall contact. Exit rule local.
+quest.generate|生成任务|Quest generation|Assemble objectives from templates and world state. Not layout generation.
+wave.encounter|遭遇生成|Encounter placement|Select and place encounters from context. Not necessarily timed waves.
+world.seed|种子复现|Seeded generation|Reproduce generation from fixed seed and version. Not specific to rooms.
+wave.spawn|波次生成|Wave generation|Form successive waves of challenges. Timing, composition and budgets are local.
+progress.milestone|成就记录|Achievement tracking|Record achievements upon qualifying actions. Rewards optional.
+progress.level|等级提升|Level up|Increase level at threshold and apply rewards. Counter type local.
+progress.reset|重置换取成长|Prestige reset|Reset current progression for a future benefit. Reward persistence is separate.
+progress.refund|重置加点|Respec|Return and reassign spent progression. Refund limits local.
+puzzle.reflect|反射光路|Light reflection|Redirect light to receivers. Not an incoming projectile.
+world.plate|压力触发|Pressure plate|Activate on sufficient occupancy. Body filter local.
+input.recall|复现序列|Sequence recall|Observe and reproduce ordered cues. Not necessarily a combo.
+world.relock|到期重新锁定|Timed relock|Open on trigger then close on expiry. Reset condition local.
+rhythm.lane|音轨输入映射|Note lane|Route charted notes to input channels. Grading separate.
+run.modifier|局内负面修正|Run curse|Apply temporary adverse run changes. Removal conditions local.
+run.pick|局内奖励单选|Upgrade choice|Commit one offered upgrade. Pool generation separate.
+run.accumulate|局内累积|Run accumulation|Build temporary state within an attempt. End conversion local.
+resource.need|需求值演化|Needs simulation|Update needs over ticks and react at thresholds. Rates local.
+world.population|人口变化|Population dynamics|Change population by flows under capacity. Group type local.
+world.weather|天气变化|Weather transition|Transition weather and alter simulation. Exact effects local.
+world.traffic|交通流量|Traffic flow|Model traffic occupancy and congestion. Route selection is independent.
+ai.hear|听觉感知|Audibility|Evaluate sound propagation and audibility. Reaction separate.
+ai.detect|可察觉度评估|Detectability|Evaluate detectability from actor and environment state. No alert required.
+world.build|建造结构|Structure placement|Place functional structures. Later upgrades are independent.
+gear.wear|耐久损耗|Durability loss|Lose condition through use or damage. Repair separate.
+resource.breath|呼吸消耗|Breath depletion|Deplete breath in unsafe media. Recovery rules vary.
+resource.exposure|环境热暴露|Thermal exposure|Sample surroundings for thermal penalties. Protection weights local.
+time.scale|时间减速|Slow motion|Slow selected simulation channels. Exemptions local.
+time.freeze|时间冻结|Time freeze|Suspend channels entirely. Not a nonzero slowdown.
+time.rewind|时间回溯|Time rewind|Return to previously recorded states. No failure or checkpoint required.
+motion.vault|翻越障碍|Vaulting|Cross a low obstacle after clearance checks. Does not end atop a ledge.
+motion.wall_run|沿墙奔跑|Wall run|Run along a wall temporarily. Gravity adjustment local.
+motion.cable|滑索移动|Zipline|Attach and travel along a fixed cable. Detach local.
+input.remap|输入重映射|Control remapping|Rebind actions and persist mapping. Device conflict policy local.
+story.choose|选择对话回应|Dialogue selection|Select a dialogue response. No branch effect guaranteed.
+input.radial|径向选择|Radial selection|Choose an option by direction. Does not execute selection.
+vehicle.drift|车辆漂移|Drifting|Retain steering during intentional loss of grip. Traction local.
+vehicle.suspension|悬挂响应|Suspension response|Convert terrain compression to vehicle response. Wheel type local.
+vehicle.throttle|油门驱动|Vehicle acceleration|Convert throttle to forward motion. Traction curve local.
+vehicle.boost|临时加速|Vehicle boost|Temporarily increase acceleration. Source of boost varies.
+vehicle.brake|车辆制动|Vehicle braking|Reduce forward velocity on brake input. Reverse optional.
+motion.lane|切换车道|Lane switching|Move between lanes on a bounded course. Surface shape varies.

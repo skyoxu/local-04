@@ -1,0 +1,435 @@
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Enemy attacks telegraph before striking.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Wind-ups and pattern cycles create learnable dodge windows.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Audio and visual tells signal danger.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Boss charge attacks telegraph with visible wind-up.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Nightmare enemies telegraph before charging.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Gruntilda's spells telegraph before area-wide attacks.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Sentinel charge attacks telegraph with a brief glow before impact.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Bomb fuse timers telegraph explosion windows.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Large craft flash before launching missile salvos.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|Boss encounters follow learnable attack cycles.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|Bosses cycle through dream-themed attack patterns.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|World bosses like Conga follow learnable attack cycles.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|Bosses follow bomb-dodge attack cycles.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|End-of-stage bosses repeat learnable attack cycles.
+gdi:mechanics/environmental-hazard-navigation|terrain.hazard|Spikes, pits, and moving hazards demand exact routes.
+gdi:mechanics/environmental-hazard-navigation|terrain.hazard|Nightmare hazards and moving platforms test timing.
+gdi:mechanics/life-based-retry-system|retry.stock|Limited lives or continues cap run length and raise stakes.
+gdi:mechanics/life-based-retry-system|retry.stock|Night caps act as lives for stage retries.
+gdi:mechanics/life-based-retry-system|retry.stock|Golden feathers act as extra lives for stage attempts.
+gdi:mechanics/life-based-retry-system|retry.stock|Limited health and lives gate retries.
+gdi:mechanics/life-based-retry-system|retry.stock|Limited retries per stage attempt.
+gdi:mechanics/life-based-retry-system|retry.stock|Lives from wumpa fruit gate retries on death.
+gdi:mechanics/life-based-retry-system|retry.stock|Lives from wumpa fruit gate retries.
+gdi:mechanics/life-based-retry-system|retry.stock|Gummi savers and lives gate retries.
+gdi:mechanics/life-based-retry-system|retry.stock|Extra lives from bananas and bonus games gate retries.
+gdi:mechanics/life-based-retry-system|retry.stock|Three lives per credit; restart stage on death.
+gdi:mechanics/life-based-retry-system|retry.stock|Lives gate stage retries.
+gdi:mechanics/life-based-retry-system|retry.stock|Limited health and lives gate stage retries.
+gdi:mechanics/life-based-retry-system|retry.stock|Three lives per stage attempt; continue with password on game over.
+gdi:mechanics/life-based-retry-system|retry.stock|Limited lives per stage with continue on depletion.
+gdi:mechanics/life-based-retry-system|retry.stock|Extra lives earned at score milestones.
+gdi:mechanics/life-based-retry-system|retry.stock|Limited lives restart the current stage.
+gdi:mechanics/life-based-retry-system|retry.stock|Lives from fruit bonuses gate retries.
+gdi:mechanics/life-based-retry-system|retry.stock|Three lives per credit with extra lives at point thresholds.
+gdi:mechanics/life-based-retry-system|retry.stock|Limited retries or continues per setlist.
+gdi:mechanics/life-based-retry-system|retry.stock|Limited continues per mission attempt.
+gdi:mechanics/life-based-retry-system|retry.stock|Lives and continues gate retries on hazard death.
+gdi:mechanics/life-based-retry-system|retry.stock|Lives counter decrements on death; continue when depleted.
+gdi:mechanics/life-based-retry-system|retry.stock|Three bases/lives per credit with continue on game over.
+gdi:mechanics/life-based-retry-system|retry.stock|Limited continues restart the current sector from the beginning.
+gdi:mechanics/life-based-retry-system|retry.stock|Limited lives per stage attempt.
+gdi:mechanics/life-based-retry-system|retry.stock|Lives counter decrements on death; game over when lives reach zero.
+gdi:mechanics/life-based-retry-system|retry.stock|Lives counter with continue on game over.
+gdi:mechanics/life-based-retry-system|retry.stock|Limited lives with restart at sector beginning.
+gdi:mechanics/life-based-retry-system|save.restore|Death restarts from last checkpoint.
+gdi:mechanics/life-based-retry-system|combat.vitality|Health pie depletes on hazard hits; stars persist on death.
+gdi:mechanics/life-based-retry-system|combat.vitality|Health wedges deplete on hazard hits; stars remain collected.
+gdi:mechanics/life-based-retry-system|combat.vitality|Health wedges deplete on hazard hits; moons remain collected.
+gdi:mechanics/optional-content-layering|explore.secret|Hidden collectibles reward thorough exploration.
+gdi:mechanics/optional-content-layering|explore.secret|Hidden winks and bonus rooms reward exploration.
+gdi:mechanics/optional-content-layering|explore.secret|Hidden cards and routes reward thorough exploration.
+gdi:mechanics/optional-content-layering|explore.secret|Breakable walls, hidden rooms, and optional boss encounters reward exploration.
+gdi:mechanics/mid-level-checkpoint|save.mark|Checkpoints and stage boundaries save progress between attempts.
+gdi:mechanics/mid-level-checkpoint|save.mark|Stage portals checkpoint between attempts.
+gdi:mechanics/mid-level-checkpoint|save.mark save.restore|Checkpoint beds respawn Tim mid-stage.
+gdi:mechanics/mid-level-checkpoint|save.mark|World entrances checkpoint progress between sessions.
+gdi:mechanics/mid-level-checkpoint|save.mark|Stage entrances checkpoint progress.
+gdi:mechanics/mid-level-checkpoint|save.mark|Checkpoint crates activate respawn points.
+gdi:mechanics/mid-level-checkpoint|save.mark save.restore|Checkpoint crates activate mid-stage respawn.
+gdi:mechanics/mid-level-checkpoint|save.mark save.restore|Gummi saver checkpoints respawn Croc after death.
+gdi:mechanics/mid-level-checkpoint|save.mark|Buddy barrels and level flags checkpoint progress.
+gdi:mechanics/mid-level-checkpoint|save.mark|Round completion saves progress within the ten-round set.
+gdi:mechanics/mid-level-checkpoint|save.mark save.restore|Checkpoint flags respawn Jim mid-stage.
+gdi:mechanics/mid-level-checkpoint|save.mark|Mognet saves and world map access checkpoint runs.
+gdi:mechanics/mid-level-checkpoint|save.mark|Save points and world map access checkpoint progress.
+gdi:mechanics/mid-level-checkpoint|save.mark|Some missions checkpoint after completing sub-objectives.
+gdi:mechanics/mid-level-checkpoint|save.restore|Mission retry from last checkpoint on failure.
+gdi:mechanics/mid-level-checkpoint|save.mark|Auto checkpoints between encounter waves.
+gdi:mechanics/mid-level-checkpoint|save.mark|Stage boundaries checkpoint progress between attempts.
+gdi:mechanics/mid-level-checkpoint|save.mark save.restore|Checkpoint flags respawn Pac-Man mid-stage.
+gdi:mechanics/mid-level-checkpoint|save.mark|Pagie gates save world state between sessions.
+gdi:mechanics/mid-level-checkpoint|save.mark|Owl statues and dungeon entrances save progress.
+gdi:mechanics/boss-gated-progression|progress.gate|Story bosses gate new regions or abilities.
+gdi:mechanics/boss-gated-progression|progress.gate|Major bosses guard ability unlocks and story milestones.
+gdi:mechanics/boss-gated-progression|progress.gate|Nightmare bosses guard dream keys for next worlds.
+gdi:mechanics/boss-gated-progression|progress.gate|Gruntilda's quiz and final fight gate story completion.
+gdi:mechanics/boss-gated-progression|progress.gate|Major bosses and story events unlock new castle wings and the inverted map.
+gdi:mechanics/boss-gated-progression|progress.gate|World bosses unlock subsequent hub branches.
+gdi:mechanics/multi-phase-boss-battle|boss.phase|Late-game bosses introduce phase shifts and new abilities.
+gdi:mechanics/multi-phase-boss-battle|boss.phase|Some bosses transform attack patterns after taking damage.
+gdi:mechanics/multi-phase-boss-battle|boss.phase|Dracula and several bosses shift forms and attack patterns across phases.
+gdi:mechanics/collectathon-token-gating|progress.gate|40 winks per stage gate completion and world progress.
+gdi:mechanics/collectathon-token-gating|progress.gate|Jiggies expand Gruntilda's lair; notes gate move tutorials and 100-note doors.
+gdi:mechanics/collectathon-token-gating|progress.gate|Five gold cards per stage gate completion and secrets.
+gdi:mechanics/collectathon-token-gating|progress.gate|Gems and crystals gate optional paths and story progress.
+gdi:mechanics/collectathon-token-gating|progress.gate|Crystals gate hub progression; gems and relics drive completion.
+gdi:mechanics/collectathon-token-gating|progress.gate|Collectibles gate stage completion and hub progression.
+gdi:mechanics/collectathon-token-gating|progress.gate|Pellets, fruit, and letters gate bonus content.
+gdi:mechanics/collectathon-token-gating|progress.gate|Missing pieces and collectibles gate zone completion.
+gdi:mechanics/collectathon-token-gating|progress.gate|Kinstone fusions gate NPC events, chests, and heart pieces.
+gdi:mechanics/purchase-gated-upgrade|economy.trade|Shops convert currency into gear and consumables.
+gdi:mechanics/purchase-gated-upgrade|progress.gate|New attractions or zones unlock via spending milestones.
+gdi:mechanics/purchase-gated-upgrade|economy.trade progress.upgrade|Tool and farm upgrades purchased with earned currency.
+gdi:mechanics/purchase-gated-upgrade|economy.trade|Gold spent at merchants for consumables, equipment, and spell books.
+gdi:mechanics/purchase-gated-upgrade|economy.trade|Shops sell arrows, bombs, and bottles.
+gdi:mechanics/linear-stage-gauntlet|progress.sequence|Sequential stages escalate pattern complexity.
+gdi:mechanics/resource-scarcity-management|resource.budget|Ammo, healing, and keys are deliberately scarce.
+gdi:mechanics/resource-scarcity-management|resource.budget|Budget, staff, and space are limited build resources.
+gdi:mechanics/projectile-pattern-enemy-design|attack.pattern|Enemies emit readable but dense bullet curtains.
+gdi:mechanics/ability-gated-exploration|progress.gate|Hallmark spatial locks requiring specific movement or combat abilities.
+gdi:mechanics/equipment-loadout|gear.equip|Weapons, armor, and accessories customize party roles.
+gdi:mechanics/environmental-trigger-switch|world.switch|Inspectable objects and triggers reveal lore and unlock paths.
+gdi:mechanics/environmental-trigger-switch|progress.gate|Puzzles gate progression through locked areas.
+gdi:mechanics/environmental-trigger-switch|world.switch|Switches and triggers open paths and solve puzzles.
+gdi:mechanics/environmental-trigger-switch|world.switch|Springs, bumpers, and switches launch Sonic and alter stage routes.
+gdi:mechanics/rpg-stat-progression|progress.level|Level-ups and stat curves define long-term power growth.
+gdi:mechanics/rpg-stat-progression|progress.level|Level-ups between missions.
+gdi:mechanics/round-based-health-duel|match.round|Best-of rounds with discrete health pools per round.
+gdi:mechanics/special-move-command-input|input.sequence|Directional or button sequences unlock special attacks.
+gdi:mechanics/ability-driven-backtracking|progress.gate|Revisiting prior areas with new tools reveals secrets and shortcuts.
+gdi:mechanics/turn-based-party-combat|strategy.turn|Party members act in turns selecting skills and targets.
+gdi:mechanics/turn-based-party-combat|strategy.turn|Side or phase turns for each unit.
+gdi:mechanics/turn-based-party-combat|strategy.turn combat.matchup|Six-Pokémon party battles resolve in turn order with type effectiveness tables.
+gdi:mechanics/dialogue-choice-consequences|story.branch social.affinity|Branching conversations alter relationships and outcomes.
+gdi:mechanics/bench-checkpoint|save.mark resource.refill|Safe rooms save and heal between tense zones.
+gdi:mechanics/bench-checkpoint|save.mark save.restore resource.refill|Safe rest points for save, heal, and respawn anchoring.
+gdi:mechanics/bench-checkpoint|save.mark save.restore resource.refill|Benches save progress, refill health and soul, and serve as respawn points on death.
+gdi:mechanics/bench-checkpoint|save.mark resource.refill|Bonfire-style checkpoints heal, respawn enemies, and save progress.
+gdi:mechanics/frame-punish-engagement|combat.punish|Punish unsafe moves during recovery frames.
+gdi:mechanics/super-meter-resource|resource.charge|Meter builds toward super or EX moves.
+gdi:mechanics/stealth-detection-loop|ai.alert|Light, sound, and vision cones drive detection states.
+gdi:mechanics/escalating-drop-speed|puzzle.fall_rate|Fall speed increases with each level, compressing decision time.
+gdi:mechanics/narrative-chapter-progression|progress.sequence|Story advances through discrete chapters or acts.
+gdi:mechanics/permadeath-unit-loss|roster.loss|Fallen units may be lost permanently.
+gdi:mechanics/city-building-simulation|world.build|Core loop of placing and connecting functional buildings or rides.
+gdi:mechanics/farming-crop-cycle|world.crop world.schedule|Plant, water, harvest cycles drive daily rhythm.
+gdi:mechanics/social-relationship-meter|social.affinity progress.gate|Friendship meters unlock gifts and story.
+gdi:mechanics/aim-down-sights-shooting|combat.aim|ADS, recoil, and TTK gunplay.
+gdi:mechanics/assist-mode-accessibility|access.assist|Optional assists broaden audience without removing core challenge.
+gdi:mechanics/card-draw-hand-management|card.hand|Draw, play, and discard with hand size limits.
+gdi:mechanics/combo-chain-system|combat.chain|Link attacks into escalating combo routes.
+gdi:mechanics/combo-chain-system|combat.chain|Juggle and link combos extend damage off launchers.
+gdi:mechanics/combo-chain-system|combat.chain|Link and cancel systems enable multi-hit punish and pressure sequences.
+gdi:mechanics/combo-chain-system|combat.chain|Normals and specials link into cancel chains and juggle combos for extended damage.
+gdi:mechanics/day-night-schedule-loop|world.schedule|Calendar days structure activities and events.
+gdi:mechanics/day-night-schedule-loop|world.schedule|Day cycles for traffic and events.
+gdi:mechanics/deck-composition-roguelike|card.deck|Add and remove cards to shape each run build.
+gdi:mechanics/depletable-health-pool|combat.vitality|Health depletes on hazard and enemy contact.
+gdi:mechanics/depletable-health-pool|combat.vitality|Health depletion creates tension between checkpoints.
+gdi:mechanics/depletable-health-pool|combat.vitality|Health depletes from blocked and unblocked hits.
+gdi:mechanics/depletable-health-pool|combat.vitality|Health depletes from enemy contact and bomb self-damage.
+gdi:mechanics/depletable-health-pool|combat.vitality resource.spend|HP depletes on damage; MP fuels spells and sub-weapons.
+gdi:mechanics/depletable-health-pool|retry.stock|Hit from enemy or hazard costs a life unless Aku Aku shields.
+gdi:mechanics/depletable-health-pool|retry.stock|One hit costs a life unless invincibility pickup active.
+gdi:mechanics/depletable-health-pool|combat.vitality|Three HP by default; damage removes a point; zero HP fails the attempt.
+gdi:mechanics/depletable-health-pool|retry.stock|Contact with enemies or hazards costs a life; no health bar.
+gdi:mechanics/depletable-health-pool|combat.vitality|HP and MP pools deplete in combat requiring rest and items.
+gdi:mechanics/depletable-health-pool|combat.vitality resource.refill|Armor and health deplete from enemy fire; medkits restore pools.
+gdi:mechanics/depletable-health-pool|combat.vitality resource.refill|Health depletes from gunfire; rest and food restore pools.
+gdi:mechanics/depletable-health-pool|combat.vitality|Mask shards extend HP; damage depletes masks until death.
+gdi:mechanics/depletable-health-pool|combat.vitality|Life energy depletes on contact and enemy hits; zero health triggers death.
+gdi:mechanics/depletable-health-pool|combat.vitality|Life energy depletes on damage; sub-tanks extend survival.
+gdi:mechanics/depletable-health-pool|combat.vitality|Life bar depletes from gunfire and boss hits.
+gdi:mechanics/depletable-health-pool|combat.vitality|Energy tanks expand health depleted by enemy and hazard hits.
+gdi:mechanics/depletable-health-pool|combat.vitality save.restore|Health depletes on hits; death resets to checkpoint.
+gdi:mechanics/depletable-health-pool|combat.vitality|Health depletes on enemy hits and falls.
+gdi:mechanics/depletable-health-pool|combat.vitality|Health depletes on ghost contact unless power pellet active.
+gdi:mechanics/depletable-health-pool|retry.stock|One hit from a ghost costs a life unless powered up.
+gdi:mechanics/depletable-health-pool|combat.vitality|HP pools deplete in battle; fainted Pokémon require healing.
+gdi:mechanics/depletable-health-pool|combat.vitality|Squad health depletes from enemy fire; zero triggers mission failure.
+gdi:mechanics/depletable-health-pool|combat.vitality|Health bar depletes on hits; zero HP loses the round.
+gdi:mechanics/depletable-health-pool|combat.vitality|Heart containers deplete from contact and enemy hits.
+gdi:mechanics/difficulty-accessibility-mode|access.difficulty|Simple Mode reduces boss HP and simplifies patterns for players who want to finish the story.
+gdi:mechanics/parry-counter-attack|combat.parry|Pink objects can be parried for super meter buildup and aerial repositioning; core skill expression.
+gdi:mechanics/relic-passive-synergy|run.relic|Passive relics define run synergies.
+gdi:mechanics/roguelike-map-routing|map.route|Branching path selection between combat, rest, shop, and event nodes.
+gdi:mechanics/tactics-grid-movement|strategy.grid|Tile grid constrains movement and range.
+gdi:mechanics/boss-gated-progression|progress.gate|Boss victories and key objectives unlock subsequent content. (A Hat in Time)
+gdi:mechanics/boss-gated-progression|progress.gate|Boss victories and key objectives unlock subsequent content. (Ape Escape 2)
+gdi:mechanics/boss-gated-progression|progress.gate|Boss victories and key objectives unlock subsequent content. (Ape Escape 3)
+gdi:mechanics/boss-gated-progression|progress.gate|Boss victories and key objectives unlock subsequent content. (Ape Escape)
+gdi:mechanics/boss-gated-progression|progress.gate|Boss victories and key objectives unlock subsequent content. (Banjo-Tooie)
+gdi:mechanics/boss-gated-progression|progress.gate|Boss victories and key objectives unlock subsequent content. (Billy Hatcher and the Giant Egg)
+gdi:mechanics/boss-gated-progression|progress.gate|Boss victories and key objectives unlock subsequent content. (Conker's Bad Fur Day)
+gdi:mechanics/boss-gated-progression|progress.gate|Boss victories and key objectives unlock subsequent content. (Daxter)
+gdi:mechanics/boss-gated-progression|progress.gate|Boss victories and key objectives unlock subsequent content. (Donkey Kong 64)
+gdi:mechanics/boss-gated-progression|progress.gate|Boss victories and key objectives unlock subsequent content. (Gex: Enter the Gecko)
+gdi:mechanics/boss-gated-progression|progress.gate|Boss victories and key objectives unlock subsequent content. (Jersey Devil)
+gdi:mechanics/boss-gated-progression|progress.gate|Boss victories and key objectives unlock subsequent content. (Maximo: Ghosts to Glory)
+gdi:mechanics/boss-gated-progression|progress.gate|Boss victories and key objectives unlock subsequent content. (Mystical Ninja Starring Goemon)
+gdi:mechanics/boss-gated-progression|progress.gate|Boss victories and key objectives unlock subsequent content. (Nights into Dreams)
+gdi:mechanics/boss-gated-progression|progress.gate|Boss victories and key objectives unlock subsequent content. (Rayman 3: Hoodlum Havoc)
+gdi:mechanics/boss-gated-progression|progress.gate|Boss victories and key objectives unlock subsequent content. (Rocket: Robot on Wheels)
+gdi:mechanics/boss-gated-progression|progress.gate|Boss victories and key objectives unlock subsequent content. (Sly Cooper and the Thievius Raccoonus)
+gdi:mechanics/boss-gated-progression|progress.gate|Boss victories and key objectives unlock subsequent content. (Sonic Adventure 2)
+gdi:mechanics/boss-gated-progression|progress.gate|Boss victories and key objectives unlock subsequent content. (Sonic Adventure)
+gdi:mechanics/boss-gated-progression|progress.gate|Boss victories and key objectives unlock subsequent content. (Sonic Colors)
+gdi:mechanics/boss-gated-progression|progress.gate|Boss victories and key objectives unlock subsequent content. (Sonic Generations)
+gdi:mechanics/boss-gated-progression|progress.gate|Boss victories and key objectives unlock subsequent content. (Sonic Heroes)
+gdi:mechanics/boss-gated-progression|progress.gate|Boss victories and key objectives unlock subsequent content. (Spyro the Dragon)
+gdi:mechanics/boss-gated-progression|progress.gate|Boss victories and key objectives unlock subsequent content. (Super Mario 3D Land)
+gdi:mechanics/boss-gated-progression|progress.gate|Boss victories and key objectives unlock subsequent content. (Super Mario 3D World)
+gdi:mechanics/boss-gated-progression|progress.gate|Boss victories and key objectives unlock subsequent content. (Super Mario Galaxy 2)
+gdi:mechanics/boss-gated-progression|progress.gate|Boss victories and key objectives unlock subsequent content. (Super Mario Sunshine)
+gdi:mechanics/boss-gated-progression|progress.gate|Boss victories and key objectives unlock subsequent content. (Tonic Trouble)
+gdi:mechanics/boss-gated-progression|progress.gate|Boss victories and key objectives unlock subsequent content. (Voodoo Vince)
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Boss wind-ups and enemy attack animations signal incoming damage.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Boss lunges telegraph before tongue-counter windows.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Hazard enemies telegraph before lunging.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Enemy wind-up telegraphs before lunging.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Boss wind-ups and color-coded projectiles telegraph attack timing.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Kremling wind-up telegraphs before charge attacks.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Boss charge attacks display visible wind-up frames.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Boss charge attacks display visible wind-up animations.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Guards pause to aim before firing visible tracer rounds.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Enemy aim-down-sights telegraphs incoming fire.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Dive-bombing enemies telegraph with a brief pause before charging.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Elite sword lunge telegraphs with audio and animation wind-up.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Enemy and boss wind-ups clearly signal incoming attacks.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Metal head wind-ups telegraph before lunging.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Bosses wind up attacks visibly before launching projectiles or charges.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Enemy and boss attacks telegraph before resolving.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Bosses like Psycho Mantis and Sniper Wolf telegraph attack windows.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Boss charge attacks telegraph with audio and visual wind-up.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Visual cues before enemy and boss attacks.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Normals and specials telegraph via startup animation.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Censors and enemies telegraph before PSI counter windows.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Pirate wind-ups telegraph before cannon fire.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Large turrets wind up before releasing laser sweeps.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Crushers, flamethrowers, and boss wind-ups signal before activating.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Enemy wind-ups must be read and punished or avoided.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Large enemies wind up beam sweeps before firing.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Large enemies wind up before charge attacks.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Jump-ins and sweeps telegraph via startup animation frames.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Jump-ins, fireballs, and special wind-ups telegraph before resolving.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Metal enemies telegraph before magnetic counter windows.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Bowser's fire breath telegraphs with visible inhale animation.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Thwomps, Boo circles, and boss wind-ups telegraph before striking.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Bowser's fireball waves telegraph with audio cues.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Boss charge attacks telegraph with visible wind-up frames.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Charging enemies and boss wind-ups signal incoming attacks.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Fuseballs pulse before homing along lane edges.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Large turrets charge visible beam sweeps before firing.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Missile launches preceded by brief targeting flashes.
+gdi:mechanics/telegraphed-threat-loop|threat.cue|Darknuts telegraph sword swings before striking.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|Sector sentinels follow fixed movement and firing loops.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|Bosses follow learnable attack sequences and vulnerability windows.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|Bosses follow learnable tongue-counter patterns.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|Cortex and Ripper Roo follow learnable attack cycles.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|N. Tropy and Cortex follow learnable attack cycles.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|Boss attack sequences are deterministic and learnable through repetition.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|Bosses follow learnable jump-and-stomp cycles.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|Bosses follow absurd but learnable patterns.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|Bosses like Beatrix and Hades follow phase-based patterns.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|Boss fights like Trevelyan follow arena-specific patterns.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|Planet bosses follow repeating orbit-and-volley cycles.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|Bosses like Gol follow learnable eco-interaction patterns.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|Bosses follow learnable aerial attack patterns.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|Chamber guardians cycle predictable orbit-and-fire loops.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|Each Robot Master follows learnable attack cycles and movement patterns.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|Deterministic maverick attack cycles to learn.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|Bosses like Ridley and Meta Ridley follow phase patterns.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|Learnable boss attack sequences.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|Sector guardians follow repeating dive-bomb cycles.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|Shao Kahn follows difficulty-scaled pattern loops.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|End-stage bosses follow simple repeating patterns.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|Ghost bosses follow arena-specific attack loops.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|Bosses like Grolgoth follow learnable sphere-counter patterns.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|Capital ship bosses expose weak points during learnable attack cycles.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|Robotnik machines follow zone-specific attack patterns.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|Robotnik machines follow predictable movement and attack cycles.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|Bosses teach learnable attack patterns over repeated attempts.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|Bosses cycle through learnable volley and dive patterns.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|Bosses like Gnasty Gnorc follow learnable attack cycles.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|Bosses follow learnable jump-stomp patterns.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|Bowser cycles through jump-stomp, bomb throw, and tail grab patterns.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|Koopalings and Boom Boom follow learnable attack and movement cycles.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|Bosses like King Kaliente follow learnable attack cycles.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|Broodals and RoboBrood follow learnable attack cycles.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|Reznor, Koopalings, and Bowser follow learnable attack patterns.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|End-of-level cosmic bosses follow learnable assault cycles.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|Area guardians reuse iconic Xevious boss movement loops in 3D.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|Bosses follow arena-specific learnable cycles.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|Zaxxon robot repeats a learnable sweep-and-fire pattern.
+gdi:mechanics/patterned-boss-encounter|boss.pattern|Bosses like Gyorg Pair follow learnable attack cycles.
+gdi:mechanics/patterned-boss-encounter|boss.pattern threat.cue|All major bosses follow learnable telegraphed attack cycles.
+gdi:mechanics/patterned-boss-encounter|boss.pattern boss.phase|Bosses cycle polarity-vulnerable attack phases.
+gdi:mechanics/environmental-hazard-navigation|terrain.hazard|Spikes, poison water, and crushing hazards throughout the castle.
+gdi:mechanics/environmental-hazard-navigation|terrain.hazard|Bottomless pits and moving platforms constrain routes.
+gdi:mechanics/environmental-hazard-navigation|terrain.hazard|Pits, logs, and chase sequences punish imprecise jumps.
+gdi:mechanics/environmental-hazard-navigation|terrain.hazard|Medieval traps, jetski courses, and tiger mounts vary hazards.
+gdi:mechanics/environmental-hazard-navigation|terrain.hazard|Lava, ice, and stomp pads test jump timing.
+gdi:mechanics/environmental-hazard-navigation|terrain.hazard|Run-and-gun stages include platform hazards alongside enemy fire.
+gdi:mechanics/environmental-hazard-navigation|terrain.hazard|Falling coconuts, electric sparks, birds, and crumbling platforms.
+gdi:mechanics/environmental-hazard-navigation|terrain.hazard|Surreal hazards and marble mazes test adaptability.
+gdi:mechanics/environmental-hazard-navigation|terrain.hazard|Dungeon traps and timed escapes test traversal under pressure.
+gdi:mechanics/environmental-hazard-navigation|terrain.hazard|Turret lanes, mines, and timed escapes constrain routes.
+gdi:mechanics/environmental-hazard-navigation|terrain.hazard|Traffic, water, and fall damage constrain traversal choices.
+gdi:mechanics/environmental-hazard-navigation|terrain.hazard|Plasma pools, lifts, and zero-g sections alter traversal.
+gdi:mechanics/environmental-hazard-navigation|terrain.hazard|Spikes, acid, saw blades, and environmental damage zones throughout Hallownest.
+gdi:mechanics/environmental-hazard-navigation|terrain.hazard|Dark eco, lava, and bottomless pits punish mis-timed jumps.
+gdi:mechanics/environmental-hazard-navigation|terrain.hazard|Falling off rooftops ends attempts instantly.
+gdi:mechanics/environmental-hazard-navigation|terrain.hazard|Spikes, pits, lava, and stage-specific traps like Air Man's wind currents.
+gdi:mechanics/environmental-hazard-navigation|terrain.hazard|Spikes, pits, and stage-specific hazards throughout levels.
+gdi:mechanics/environmental-hazard-navigation|terrain.hazard|Infrared floors, gas chambers, and timed escapes constrain routes.
+gdi:mechanics/environmental-hazard-navigation|terrain.hazard|Lava, dark worlds, and Phazon corruption alter traversal rules.
+gdi:mechanics/environmental-hazard-navigation|terrain.hazard|Environmental damage zones in exploration spaces.
+gdi:mechanics/environmental-hazard-navigation|terrain.hazard|Pits and enemy contact punish misjudged jumps.
+gdi:mechanics/environmental-hazard-navigation|terrain.hazard|Water, crushers, and mine carts test timing.
+gdi:mechanics/environmental-hazard-navigation|terrain.hazard|Meat circus and watery minds alter hazard rules per level.
+gdi:mechanics/environmental-hazard-navigation|terrain.hazard|Asteroid fields and debris constrain safe movement corridors.
+gdi:mechanics/environmental-hazard-navigation|terrain.hazard|Spikes, crushers, and drowning timers punish mistakes.
+gdi:mechanics/environmental-hazard-navigation|terrain.hazard|Spikes, crushers, underwater drowning timers, and bottomless pits.
+gdi:mechanics/environmental-hazard-navigation|terrain.hazard|Lava, water, and cliff edges punish mis-timed glides.
+gdi:mechanics/environmental-hazard-navigation|terrain.hazard|Spikes, crushers, and moving platforms test reflexes.
+gdi:mechanics/environmental-hazard-navigation|terrain.hazard|Magnetic surfaces and pits constrain safe polarity use.
+gdi:mechanics/environmental-hazard-navigation|terrain.hazard|Lava, ice, and toxic clouds test movement mastery.
+gdi:mechanics/environmental-hazard-navigation|terrain.hazard|Pits, lava, spikes, and autoscroll sections test traversal skill.
+gdi:mechanics/environmental-hazard-navigation|terrain.hazard|Black holes, lava oceans, and electric rails test adaptation.
+gdi:mechanics/environmental-hazard-navigation|terrain.hazard|Lava, poison, and electric kingdoms test capture-specific traversal.
+gdi:mechanics/environmental-hazard-navigation|terrain.hazard|Pits, lava, spikes, and autoscroll levels throughout Dinosaur Land.
+gdi:mechanics/environmental-hazard-navigation|terrain.hazard|Toxic pools and moving platforms test upgraded moves.
+gdi:mechanics/environmental-hazard-navigation|terrain.hazard|Minish-scale hazards like water droplets and boots test precision.
+gdi:mechanics/environmental-hazard-navigation|progress.gate|Caves and water routes require HM tools and item management.
+gdi:mechanics/mid-level-checkpoint|save.mark|Save stations with codec frequency checkpoint progress.
+gdi:mechanics/mid-level-checkpoint|save.mark|Save stations and shuttle rides checkpoint progress.
+gdi:mechanics/mid-level-checkpoint|save.mark|Clearing a sector saves rescue progress for the next attempt.
+gdi:mechanics/mid-level-checkpoint|save.mark|Mind portals save progress; death respawns at level entrance.
+gdi:mechanics/mid-level-checkpoint|save.mark|Cage breaks save Teensie progress; death respawns at level start.
+gdi:mechanics/mid-level-checkpoint|save.mark|Checkpoints activate after passing lamppost markers.
+gdi:mechanics/mid-level-checkpoint|save.mark|Lamppost checkpoints save position within multi-act zones.
+gdi:mechanics/mid-level-checkpoint|save.mark|Some sectors offer mid-mission save points between wave groups.
+gdi:mechanics/mid-level-checkpoint|save.mark|Stage flags checkpoint progress.
+gdi:mechanics/mid-level-checkpoint|save.mark|Stars save progress; death respawns at course entrance.
+gdi:mechanics/mid-level-checkpoint|save.mark|Fortress mid-bosses and certain stage markers act as progress anchors.
+gdi:mechanics/mid-level-checkpoint|save.mark|Sector boundaries act as implicit checkpoints between fortresses.
+gdi:mechanics/mid-level-checkpoint|save.mark save.restore|Fairy checkpoints respawn Spyro after death.
+gdi:mechanics/mid-level-checkpoint|save.mark save.restore|Checkpoint flags respawn Lucky mid-stage.
+gdi:mechanics/mid-level-checkpoint|save.mark resource.refill|Pokémon Centers heal and save progress between routes.
+gdi:mechanics/mid-level-checkpoint|progress.sequence|Each maze completion advances to the next board layout.
+gdi:mechanics/boss-gated-progression|progress.gate|Dark Bomber lieutenants guard planet progression.
+gdi:mechanics/boss-gated-progression|progress.gate|Bosses like Tiny Tiger gate time hub expansion.
+gdi:mechanics/boss-gated-progression|progress.gate|Boss defeats unlock subsequent island areas.
+gdi:mechanics/boss-gated-progression|progress.gate|Area bosses like Very Gnawty gate map progression.
+gdi:mechanics/boss-gated-progression|progress.gate|All four keys in a stage must be delivered before the next stage unlocks.
+gdi:mechanics/boss-gated-progression|progress.gate|Psy-Crow encounters gate planet progression.
+gdi:mechanics/boss-gated-progression|progress.gate|Story bosses unlock airships, continents, and narrative chapters.
+gdi:mechanics/boss-gated-progression|progress.gate|Story bosses and key events unlock new regions and vehicles.
+gdi:mechanics/boss-gated-progression|progress.gate|Major bosses like False Knight and Hornet gate story and ability progression.
+gdi:mechanics/boss-gated-progression|progress.gate|Guardian bosses and Maia's citadel gate story milestones.
+gdi:mechanics/boss-gated-progression|progress.gate|Ghost bosses unlock subsequent world hubs.
+gdi:mechanics/boss-gated-progression|progress.gate|All eight Robot Masters must be cleared before Wily Castle stages unlock.
+gdi:mechanics/boss-gated-progression|progress.gate|Sigma stages unlock after clearing maverick stages.
+gdi:mechanics/boss-gated-progression|progress.gate|Defeating FOXHOUND members unlocks subsequent story areas.
+gdi:mechanics/boss-gated-progression|progress.gate|Major bosses grant artifacts and abilities gating story progress.
+gdi:mechanics/boss-gated-progression|progress.gate|Dungeon and area bosses unlock subsequent content.
+gdi:mechanics/boss-gated-progression|progress.gate|Boss clears unlock the next hub portal.
+gdi:mechanics/boss-gated-progression|progress.gate|Ghost bosses and family rescues unlock subsequent worlds.
+gdi:mechanics/boss-gated-progression|progress.gate|Nevada and Oleander confrontations gate camp story milestones.
+gdi:mechanics/boss-gated-progression|progress.gate|Guardian bosses and Razorbeard gate story milestones.
+gdi:mechanics/boss-gated-progression|progress.gate|Each zone boss must be defeated to unlock the next zone.
+gdi:mechanics/boss-gated-progression|progress.gate|Balloonists and portals require defeating realm bosses.
+gdi:mechanics/boss-gated-progression|progress.gate|Tournament ladder requires defeating each opponent to reach M. Bison.
+gdi:mechanics/boss-gated-progression|progress.gate|Jinx boss encounters gate story chapters.
+gdi:mechanics/boss-gated-progression|progress.gate|Bandit bosses unlock new hub regions.
+gdi:mechanics/boss-gated-progression|progress.gate|Bowser keys from three Bowser fights unlock upper castle floors.
+gdi:mechanics/boss-gated-progression|progress.gate|Airship fortresses and Koopalings gate kingdom completion and king restoration.
+gdi:mechanics/boss-gated-progression|progress.gate|Bowser encounters gate observatory story milestones.
+gdi:mechanics/boss-gated-progression|progress.gate|Multi-kingdom Bowser encounters gate wedding arc milestones.
+gdi:mechanics/boss-gated-progression|progress.gate|Koopalings guard fortresses that unlock further overworld regions.
+gdi:mechanics/boss-gated-progression|progress.gate|World bosses and Capital B gate story progress.
+gdi:mechanics/boss-gated-progression|progress.gate|Element sanctuary bosses grant elements required for later dungeons.
+gdi:mechanics/multi-phase-boss-battle|boss.phase|Final sector sentinel requires multiple destruction phases.
+gdi:mechanics/multi-phase-boss-battle|boss.phase|Final Dark Bomber fight spans multiple forms.
+gdi:mechanics/multi-phase-boss-battle|boss.phase|Boss fights shift arenas across multiple attack phases.
+gdi:mechanics/multi-phase-boss-battle|boss.phase|Every boss transitions through multiple distinct attack phases.
+gdi:mechanics/multi-phase-boss-battle|boss.phase|Trance and boss transformations shift combat mid-fight.
+gdi:mechanics/multi-phase-boss-battle|boss.phase|Sephiroth and Weapon fights span multiple forms and arenas.
+gdi:mechanics/multi-phase-boss-battle|boss.phase|Late-planet bosses accelerate pattern speed across phases.
+gdi:mechanics/multi-phase-boss-battle|boss.phase|Bosses like the Mantis Lords and Radiance shift attack patterns across phases.
+gdi:mechanics/multi-phase-boss-battle|boss.phase|Final parasite core shifts between spawn and direct assault phases.
+gdi:mechanics/multi-phase-boss-battle|boss.phase|Major encounters shift behavior across multiple phases. (Maximo: Ghosts to Glory)
+gdi:mechanics/multi-phase-boss-battle|boss.phase|Wily battles span multiple forms across separate rooms.
+gdi:mechanics/multi-phase-boss-battle|boss.phase|Many mavericks change behavior at half health.
+gdi:mechanics/multi-phase-boss-battle|boss.phase|Prime and Dark Samus fights span multiple arena forms.
+gdi:mechanics/multi-phase-boss-battle|boss.phase|Bosses shift patterns across health phases.
+gdi:mechanics/multi-phase-boss-battle|boss.phase|Major encounters shift behavior across multiple phases. (Pac-Man World 2)
+gdi:mechanics/multi-phase-boss-battle|boss.phase|Final brain tank fight spans multiple psychic arena phases.
+gdi:mechanics/multi-phase-boss-battle|boss.phase|Boss ships shed armor layers revealing new attack patterns.
+gdi:mechanics/multi-phase-boss-battle|boss.phase|Zone bosses pilot machines with distinct attack phases and weak points.
+gdi:mechanics/multi-phase-boss-battle|boss.phase|Late bosses shift patterns across health thresholds.
+gdi:mechanics/multi-phase-boss-battle|boss.phase|Stage bosses shift attack patterns after losing armor segments.
+gdi:mechanics/multi-phase-boss-battle|boss.phase|Late-game bosses shift arenas and attack patterns.
+gdi:mechanics/multi-phase-boss-battle|boss.phase|Major encounters shift behavior across multiple phases. (Super Mario 3D Land)
+gdi:mechanics/multi-phase-boss-battle|boss.phase|Each Bowser fight adds grab-throw and hazard phase mechanics.
+gdi:mechanics/multi-phase-boss-battle|boss.phase|Bowser and several Koopalings shift attack patterns across phases.
+gdi:mechanics/multi-phase-boss-battle|boss.phase|Bowser fights span gravity-flipping arena phases.
+gdi:mechanics/multi-phase-boss-battle|boss.phase|Bowser fights in Cloud, Luncheon, and Moon kingdoms span multi-phase arenas.
+gdi:mechanics/multi-phase-boss-battle|boss.phase|Bosses shift geometry and enemy spawn rates between phases.
+gdi:mechanics/multi-phase-boss-battle|boss.phase|Final bosses transition between aerial and ground assault modes.
+gdi:mechanics/multi-phase-boss-battle|boss.phase|Vaati fight spans multiple forms and arenas.
+gdi:mechanics/multi-phase-boss-battle|progress.sequence|Final tower chains multiple boss fights consecutively.
+gdi:mechanics/multi-phase-boss-battle|progress.sequence|Elite Four gauntlet chains six consecutive boss-level battles.
+gdi:mechanics/multi-phase-boss-battle|progress.sequence|Final four boss gauntlet chains consecutive fights.
+gdi:mechanics/collectathon-token-gating|progress.gate|K-O-N-G letters, bananas, and bonus rooms gate completion.
+gdi:mechanics/collectathon-token-gating|progress.gate|Golden udders and collectibles gate completion.
+gdi:mechanics/collectathon-token-gating|progress.gate|Precursor orbs and power cells gate fly-through rings and hub expansion.
+gdi:mechanics/collectathon-token-gating|progress.gate|Four MuuMuus per stage gate completion and world progress.
+gdi:mechanics/collectathon-token-gating|progress.gate|Figments, cobwebs, and mental baggage gate rank advancement.
+gdi:mechanics/collectathon-token-gating|progress.gate|Lums and Teensies gate world progress and secret levels.
+gdi:mechanics/collectathon-token-gating|progress.gate|Gems, dragons, and eggs gate realm access and completion percentage.
+gdi:mechanics/collectathon-token-gating|progress.gate|Clovers and coins gate world completion and secret exits.
+gdi:mechanics/collectathon-token-gating|progress.gate|Power Stars gate castle doors, cap blocks, and Bowser encounters.
+gdi:mechanics/collectathon-token-gating|progress.gate|Power Stars and Luigi stars gate dome access and ending requirements.
+gdi:mechanics/collectathon-token-gating|progress.gate|Power Moons gate kingdom progression and Odyssey ship upgrades.
+gdi:mechanics/collectathon-token-gating|progress.gate|S-K-A-T-E letters and video tapes gate completionist goals.
+gdi:mechanics/collectathon-token-gating|progress.gate economy.trade progress.upgrade|Pagies gate world expansion; quills purchase ability upgrades.
+gdi:mechanics/instant-fire-attack|attack.instant|Laser fires on button press with no charge time.
+gdi:mechanics/instant-fire-attack|attack.instant|Ship weapons fire immediately on input.
+gdi:mechanics/instant-fire-attack|attack.instant|Primary sword swings execute immediately on button press.
+gdi:mechanics/instant-fire-attack|attack.instant|Primary weapon fires immediately on button press.
+gdi:mechanics/instant-fire-attack|attack.instant|Zapper trigger fires immediately at screen coordinates.
+gdi:mechanics/instant-fire-attack|attack.instant|Blaster fires immediately on trigger pull.
+gdi:mechanics/instant-fire-attack|attack.instant|Dual cannons fire immediately while rotating.
+gdi:mechanics/instant-fire-attack|attack.instant|Robbit's laser fires immediately on trigger pull.
+gdi:mechanics/instant-fire-attack|attack.instant|Mega Buster and weapons fire immediately on button press.
+gdi:mechanics/instant-fire-attack|attack.instant|Beams fire immediately with lock-on assist.
+gdi:mechanics/instant-fire-attack|attack.instant|Primary fire executes immediately on input.
+gdi:mechanics/instant-fire-attack|attack.instant|Magic fist fires immediately while platforming.
+gdi:mechanics/instant-fire-attack|attack.instant|Primary weapons fire immediately without charge delay.
+gdi:mechanics/instant-fire-attack|attack.instant|Light, medium, and heavy normals execute immediately on button press.
+gdi:mechanics/instant-fire-attack|attack.instant|Fire Flower grants immediate fireball projectiles on button press.
+gdi:mechanics/instant-fire-attack|attack.instant|Fire Flower grants immediate fireball attacks.
+gdi:mechanics/instant-fire-attack|attack.instant|Air and ground weapons fire on separate instant triggers.
+gdi:mechanics/instant-fire-attack|attack.instant attack.facing|Omni-laser fires immediately in the facing direction.
+gdi:mechanics/purchase-gated-upgrade|economy.trade|Coins buy new weapons, charms, and super arts from Porkrind's shop.
+gdi:mechanics/purchase-gated-upgrade|economy.trade|Shops sell gear that gates ability learning speed.
+gdi:mechanics/purchase-gated-upgrade|economy.trade|Poké Marts sell balls, potions, and TMs expanding capture and battle options.
+gdi:mechanics/purchase-gated-upgrade|economy.trade progress.upgrade|Parts shop upgrades suspension, gearing, and power.
+gdi:mechanics/purchase-gated-upgrade|economy.trade progress.upgrade|Geo spent at shops for charms, maps, pins, and nail upgrades.
+gdi:mechanics/purchase-gated-upgrade|economy.trade progress.upgrade|Currency spent at vendors for permanent upgrades.
+gdi:mechanics/purchase-gated-upgrade|economy.trade progress.upgrade|Shops convert run currency into deck improvements.
+gdi:mechanics/purchase-gated-upgrade|economy.trade progress.gate|Psychic badges purchased with arrowheads unlock new powers.
+gdi:mechanics/purchase-gated-upgrade|economy.trade progress.gate|Trowzer sells moves like buddy slam and air dash gating new areas.
+gdi:mechanics/purchase-gated-upgrade|resource.spend progress.upgrade|Stat points buy improved air, hangtime, and balance attributes.

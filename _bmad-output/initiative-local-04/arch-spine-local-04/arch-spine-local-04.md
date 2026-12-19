@@ -466,3 +466,9 @@ Schema 只用一个受限关键字子集（`type`、`required`、`properties`、
 11. **导出模板安装方式**：不直接调用 `install_export_templates.ps1`（PowerShell 5.1 的 `Expand-Archive` 不接受 `.tpz`），改用 `curl.exe` + Python `zipfile`；联网下载已获编排方授权，在构建阶段执行。
 
 [ADR-0041](../../../docs/adr/ADR-0041-granularity-and-scope.md) 在独立完整视图上拆分证据层次。local-scope v1 单独比较项目提供的范围，不进入候选索引或持久化。
+
+## 2026.12.3 关系投影
+
+每种模式独立从 2026.12.2 的同模式可信包派生。区分术语原始依据和实例适用证据。已生效的 supports 正反共用一条边，新增 basis、scope、definition、revision 和理由。保留旧引用、depends_on、uses_definition 和 v2 报文。检索词按当前可见关联展开，不能用于反推证据。
+
+见 [v2.2 复审、回执与联调矩阵](../../../kb/capabilities/v22/README.md)和 [ADR-0042](../../../docs/adr/ADR-0042-material-review.md)。

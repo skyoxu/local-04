@@ -1,0 +1,424 @@
+gdi:mechanics/telegraphed-threat-loop|*threat.cue|Signal an incoming attack before resolution. No dodge or hit follows automatically.
+gdi:mechanics/patterned-boss-encounter|*boss.pattern threat.cue|Cycle through learnable actions. A warning alone does not establish a cycle.
+gdi:mechanics/environmental-hazard-navigation|*terrain.hazard|Traversal encounters damaging obstacles. Exact damage and avoidance inputs stay local.
+gdi:mechanics/life-based-retry-system|*retry.stock save.restore|Spend a life on failure and resume at the previous checkpoint. Saving it is a separate operation.
+gdi:mechanics/optional-content-layering|*explore.secret|Find off-route rooms or rewards by investigating the environment, not by revealing adjacent grid cells.
+gdi:mechanics/mid-level-checkpoint|*save.mark *save.restore|Remember an in-stage point and restore there on death. No life cost is stated.
+gdi:mechanics/boss-gated-progression|*progress.gate|Boss defeat is the access predicate. The boss combat routine is not part of the gate.
+gdi:mechanics/precision-platforming|*motion.direct|Map input directly to movement without acceleration. Precise landing alone is insufficient.
+gdi:mechanics/multi-phase-boss-battle|*boss.phase|A threshold changes the encounter behavior set. Multiple attacks alone are not a phase change.
+gdi:mechanics/collectathon-token-gating|progress.gate|Token count gates stage access. Do not substitute a boss defeat predicate.
+gdi:mechanics/instant-fire-attack|*attack.instant|Respond immediately to input. Infinite ammunition does not establish instant execution.
+gdi:mechanics/hub-world-stage-gates|progress.gate|Tokens or boss wins unlock hub exits. Hub navigation remains local.
+gdi:mechanics/purchase-gated-upgrade|economy.trade *progress.upgrade|Exchange currency for durable improvements. Buying a consumable covers only trade.
+gdi:mechanics/spin-attack-combat|*attack.contact|Spin state defeats on contact. Keep spin duration and bounce effects local.
+gdi:mechanics/linear-stage-gauntlet|*progress.sequence|Advance through fixed stages. A hub with free selection has different semantics.
+gdi:mechanics/resource-scarcity-management|*resource.budget|Allocate finite supplies under scarcity. No shared ownership or refill rule is assumed.
+gdi:mechanics/melee-primary-combat|*attack.melee|Deliver a close attack. It need not use a swinging weapon or a particular hit volume.
+gdi:mechanics/projectile-pattern-enemy-design|*attack.pattern|Emit a spatial projectile formation. Individual flight and collision are separate.
+gdi:mechanics/ability-gated-exploration|progress.gate|Equipment or abilities permit entry to blocked space. No consumption implied.
+gdi:mechanics/power-up-transformation-states|*actor.transform|A pickup changes the active ability set. Persistence belongs to the power-up.
+gdi:mechanics/equipment-loadout|*gear.equip|Slot equipment to change stats or abilities. An inventory grid alone is insufficient.
+gdi:mechanics/fill-reward-progression-loop|progress.gate|Threshold progress enables a reward. No choice of upgrade follows from filling a bar.
+gdi:mechanics/loot-based-economy|*loot.collect|Pick up placed or dropped supplies. Selection of the drop table is separate.
+gdi:mechanics/character-swap-abilities|*actor.switch progress.gate|Switch the controlled character for obstacle-specific powers. Distinct from changing equipment.
+gdi:mechanics/open-world-exploration|explore.secret|Discovery of secrets only. A large space and sparse UI do not imply a reveal radius.
+gdi:mechanics/environmental-trigger-switch|*world.switch|Operate a fixed element to change a linked state. A generic puzzle gate does not prove a switch.
+gdi:mechanics/rpg-stat-progression|*progress.xp progress.upgrade|Earn experience and increase attributes. A numeric level threshold is optional here.
+gdi:mechanics/round-based-health-duel|*match.round combat.vitality|Track separate round health and a win count. Win threshold remains local.
+gdi:mechanics/sector-clear-progression|progress.gate|Kill quota or sector boss unlocks the next zone, not merely reaching the exit.
+gdi:mechanics/free-camera-3d-movement|motion.body|Player travel only. Camera adjustment is not established as a required follow algorithm.
+gdi:mechanics/puzzle-room-exploration|explore.secret|Explore connected rooms for hidden keys and switches. No specific switch effect given.
+gdi:mechanics/special-move-command-input|*input.sequence|Recognize ordered directions within a window. Keep special move effects independent.
+gdi:mechanics/glide-traversal|*motion.glide|Sustain controlled airborne descent. A powered ascent need not be gliding.
+gdi:mechanics/jump-cutoff|*motion.jump_height|Release cuts ascent. This is one way to vary height, not jump eligibility.
+gdi:mechanics/mission-select-structure|*progress.select|Select a mission in flexible order. Difficulty ratings are metadata.
+gdi:mechanics/ability-driven-backtracking|progress.gate|A new ability opens an old route. Revisiting that route is optional.
+gdi:mechanics/ability-loadout-switching|*gear.swap|Switch already available gear or abilities. Choosing equipment before play is distinct.
+gdi:mechanics/turn-based-party-combat|strategy.turn|Party command turns only. No grid or formation is required by the menu.
+gdi:mechanics/momentum-based-speed|*motion.momentum|Accumulate velocity through sustained input or terrain. This differs from immediate response.
+gdi:mechanics/exploration-gated-upgrades|progress.upgrade|An exploration reward gives a permanent improvement. No purchase is necessary.
+gdi:mechanics/dialogue-choice-consequences|*story.branch social.affinity|Conversation changes downstream flags or relationships. Showing choices alone is insufficient.
+gdi:mechanics/resource-gated-weapon|*resource.spend|Deduct ammo or energy on use. Recovery time and shared ownership are separate.
+gdi:mechanics/decoupled-aim-control|*attack.aim_axis|Point attacks independently of motion or facing. Optical zoom is not required.
+gdi:mechanics/bench-checkpoint|save.mark save.restore *resource.refill|A rest point saves, replenishes and provides a respawn anchor. Restoring health alone is not respawning.
+gdi:mechanics/unrestricted-primary-fire|*attack.free|Primary fire consumes no stock. This does not guarantee zero windup.
+gdi:mechanics/mount-companion-control|*actor.mount|Mount access adds movement or attack options. It does not transfer ownership of the creature.
+gdi:mechanics/real-time-action-combat|-|Real-time control combines attacks and evasion without specifying a particular dodge or chain rule.
+gdi:mechanics/permadeath-run-structure|*run.end progress.meta|Death terminates a run. Separate any retained unlocks from player knowledge.
+gdi:mechanics/evidence-deduction-puzzle|*puzzle.infer|Infer an answer from constrained clues. Evidence acquisition is a separate step.
+gdi:mechanics/map-resource-monster-groups|loot.collect progress.xp|Camp defeat yields item and experience rewards. Spawn placement and respawn are not implied.
+gdi:mechanics/overworld-map-stage-selection|progress.select|Map nodes choose the next stage. No risk comparison required as in run routing.
+gdi:mechanics/frame-punish-engagement|combat.active *combat.punish|A faster counter exploits the recovery interval, distinct from a timed parry.
+gdi:mechanics/super-meter-resource|*resource.charge progress.gate|Combat success builds a meter whose full state enables a super action.
+gdi:mechanics/stealth-detection-loop|ai.alert|Enemy awareness escalates toward combat. Failure or detection thresholds stay local.
+gdi:mechanics/escalating-drop-speed|*puzzle.fall_rate|Increase falling piece speed over play. Faster enemies are not falling pieces.
+gdi:mechanics/physics-ragdoll-puzzle|?|Floppy puzzle bodies do not guarantee a switch to joint simulation.
+gdi:mechanics/height-plane-shooting|*combat.layer|Height restricts contact or eligibility. No target ranking follows.
+gdi:mechanics/pseudo-3d-scroll-shooter|-|Simulated depth describes presentation without a particular trajectory or targeting rule.
+gdi:mechanics/remaster-collection-format|-|A bundled release and menu wrapper do not define transferable gameplay.
+gdi:mechanics/encounter-containment|progress.gate|Exit is blocked until encounter resolution. Arena shape is local.
+gdi:mechanics/facing-locked-shooting|*attack.facing|Lock aim to avatar facing, opposite to independent vector control.
+gdi:mechanics/license-progression-gates|progress.gate|Certification opens classes and events. Passing criteria remain local.
+gdi:mechanics/fixed-formation-shooter|*wave.advance|Advance a formation toward a loss line. A stationary firing pattern would not suffice.
+gdi:mechanics/local-multiplayer-competition|*session.local|Participants share local play. Competition rules and network topology remain variants.
+gdi:mechanics/companion-possession-control|*actor.possess|Temporarily take control of an object or enemy. Not the same as a roster swap.
+gdi:mechanics/first-person-platforming|-|First-person perspective does not define the jump physics or an independent platform rule.
+gdi:mechanics/lane-push-moba|*wave.push|Advance a minion lane toward structures. Unit production and victory are separate.
+gdi:mechanics/open-world-quest-log|*quest.log|Track quests through a persistent log. Markers alone are insufficient.
+gdi:mechanics/metaprogression|*progress.meta|Persist structural changes across attempts. One run's inventory need not carry over.
+gdi:mechanics/narrative-chapter-progression|progress.sequence|Advance by authored chapter. No escalation function can be inferred.
+gdi:mechanics/input-aligned-movement|motion.direct|Immediate directional response is shared. Minimal inertia is not necessarily zero.
+gdi:mechanics/permadeath-unit-loss|*roster.loss|Remove a fallen member permanently. Other members may continue the campaign.
+gdi:mechanics/loop-geometry-traversal|motion.momentum|Momentum is required for loop traversal. Curvature and minimum speed stay local.
+gdi:mechanics/city-building-economy|resource.budget world.zone|Allocate district budgets and land. Citizen simulation remains distinct.
+gdi:mechanics/city-building-simulation|*world.zone resource.budget|Assign land use and balance funds. Infrastructure placement remains local.
+gdi:mechanics/microgame-rapid-challenges|?|Timed minigames do not establish a visible deadline and expiration condition.
+gdi:mechanics/farming-crop-cycle|*world.crop world.schedule|Grow a crop through care and harvest on a daily schedule. Season rules vary.
+gdi:mechanics/rhythm-tap-timing|*rhythm.judge|Compare hit timing to music. Tap, hold and slide are separate input forms.
+gdi:mechanics/social-relationship-meter|*social.affinity progress.gate|Track affinity and unlock conversations by standing. Gift rules are separate.
+gdi:mechanics/arcade-cabinet-timing|?|A lean cue and speed gate lack a clear timing reference for musical beat judgment.
+gdi:mechanics/active-time-battle|*action.ready|Timer readiness governs combat commands. No strict alternating round or prior use required.
+gdi:mechanics/boss-gated-abilities|progress.gate|A boss victory grants a persistent skill. Actual skill behavior is independent.
+gdi:mechanics/boss-weakness-network|combat.matchup|Exploit a weakness with another boss weapon. Keep the weapon acquisition rule distinct.
+gdi:mechanics/dual-layer-air-ground-targeting|combat.layer|Choose attacks by air or ground eligibility. No universal altitude threshold.
+gdi:mechanics/non-linear-boss-selection|progress.select|The player determines the boss order. No route graph required.
+gdi:mechanics/planet-gravity-platforming|motion.gravity|Apply local gravity on small planets. Direction is scoped to the planetoid.
+gdi:mechanics/rescue-objective-stages|progress.gate|Extraction is the completion condition. No escort AI is implied.
+gdi:mechanics/spell-resource-meter|resource.spend resource.refill|Spell use is limited by a meter restored at rest or through combat.
+gdi:mechanics/time-charged-attack|*attack.hold|Holding raises attack effect until release. This is not post-use recovery.
+gdi:mechanics/tube-lane-rotation|*motion.lane|Switch between lanes on a bounded course. Tube geometry is local.
+gdi:mechanics/asymmetric-multiplayer|*session.roles|Give asymmetric responsibilities within a match. Winning conditions differ by role.
+gdi:mechanics/stamina-resource-management|*resource.exert|Finite exertion limits sustained movement. No currency or shared pool involved.
+gdi:mechanics/crafting-economy-loop|economy.harvest economy.craft economy.trade|Gather, craft and sell are separate steps. A recipe does not define a sale.
+gdi:mechanics/combo-trick-scoring|score.chain|Trick sequences increase score under a timer. Combat cancels are not required.
+gdi:mechanics/vehicle-tuning-economy|economy.trade progress.upgrade|Race earnings buy parts that alter performance. Keep tuning parameters local.
+gdi:mechanics/health-capacity-upgrade|progress.upgrade|Raise maximum health permanently. Restoring current health has another effect.
+gdi:mechanics/multi-line-scoring-multiplier|*score.multiple|Award a nonlinear simultaneous-clear bonus, not a successive trick chain.
+gdi:mechanics/hard-drop-placement|puzzle.piece|Instant placement locks at the current column. Distinct from soft drop.
+gdi:mechanics/lock-delay-placement|puzzle.piece|Final positioning remains legal during landing grace. Delay is a variant.
+gdi:mechanics/next-piece-preview|-|Next-piece display exposes future information without committing placement.
+gdi:mechanics/soft-drop-control|puzzle.piece|Faster descent without automatic lock. No inference of hard drop.
+gdi:mechanics/tetromino-rotation|puzzle.piece|Rotate before settlement. Angle and collision adjustments are variant rules.
+gdi:mechanics/grid-placement-puzzle|*puzzle.arrange|Arrange discrete shapes against grid goals. Falling motion is not specified.
+gdi:mechanics/line-clear-scoring|*puzzle.clear score.multiple|Clear full rows for points. Multi-clear bonus is optional, not intrinsic.
+gdi:mechanics/sandbox-assassination-puzzle|?|Alternative kill routes lack an explicit method to associate with a specific attack.
+gdi:mechanics/progress-gated-dungeon-completion|progress.gate|Dungeon completion unlocks areas or skills. Specific dungeon challenges remain local.
+gdi:mechanics/secret-exit-branching|progress.gate|Secret exits enable alternate paths. Map topology is not a trigger.
+gdi:mechanics/finishing-move-execution|input.sequence|Command sequence for a finisher only. Low-health condition remains local.
+gdi:mechanics/score-chain-multiplier|*score.chain|Consecutive successes increase a scoring factor without implying extra attacks.
+gdi:mechanics/perspective-rotation-puzzle|*world.rotate|Rotate the environment to align paths. Camera rotation alone is insufficient.
+gdi:mechanics/battle-royale-zone-shrink|*world.shrink|Contract the playable boundary over time. Damage outside is not established.
+gdi:mechanics/grid-deduction-mines|puzzle.infer|Numeric adjacency constrains hidden mines. No automatic cell reveal inferred.
+gdi:mechanics/sandbox-goal-optional|-|Optional creative goals give no checkable completion predicate.
+gdi:mechanics/boss-rush-progression|progress.select|Applies to the selectable boss-order variant only, not fixed sequences.
+gdi:mechanics/co-op-horde-survival|wave.spawn|Escalating waves only. Extraction and cooperation remain separate.
+gdi:mechanics/directional-burst-movement|motion.blink|Instant relocation bypasses ordinary motion. Direction limits remain local.
+gdi:mechanics/document-inspection-stamping|puzzle.infer|Cross-check paperwork against rules. Approval cost and moral response remain local.
+gdi:mechanics/egg-roll-puzzle-platforming|progress.gate|Solving the egg traversal puzzle opens paths. Rolling an egg is not ball flight.
+gdi:mechanics/insurance-investigation-deduction|puzzle.infer|Reconstruct an incident from testimony. No courtroom interaction implied.
+gdi:mechanics/key-collect-rescue-objective|progress.gate loot.collect|Collect and deliver keys in order. Collection alone does not unlock rescue.
+gdi:mechanics/magnetic-field-combat|*physics.force|Magnetic attraction and repulsion apply force. Do not imply a hit.
+gdi:mechanics/maze-chase-high-score|loot.collect|Maze item collection only. Pursuer routing and score formula remain local.
+gdi:mechanics/mirror-world-expansion|progress.gate|A story milestone opens an inverted map. Actual geometry is a separate concern.
+gdi:mechanics/network-routing-puzzle|*world.network|Connect stations with limited links. Passenger demand is outside the connection rule.
+gdi:mechanics/panic-button-burst|attack.area|Radial effect on nearby entities. Destroying projectiles is not reflection.
+gdi:mechanics/possession-hat-mechanic|actor.possess|Capture tool grants target control in the possession variant. Interaction alone is insufficient.
+gdi:mechanics/stealth-platforming-hybrid|-|Alternating stealth and platforming specifies no detection or jumping rule.
+gdi:mechanics/time-piece-objectives|progress.gate|Optional token objectives contribute to hub access. No fixed token count inferred.
+gdi:mechanics/tongue-grapple-traversal|*motion.grapple|Attach and pull or swing across space. Climbing a static ladder has a different trigger.
+gdi:mechanics/vine-rope-climbing|*motion.climb|Ascend and descend along climbable surfaces. Speed varies with the surface.
+gdi:mechanics/warp-escape-ability|*motion.blink|Instant relocation. A jump avoiding a hazard is not proof of a warp.
+gdi:mechanics/last-hit-farming|*reward.credit|Credit a reward to the killing blow. The drop itself is not the credit condition.
+gdi:mechanics/open-world-boss-gating|progress.gate|Major encounter completion gates progression despite open terrain.
+gdi:mechanics/rhythm-foot-panel|rhythm.judge|Compare directional steps to music. Stamina consequences are local.
+gdi:mechanics/vehicle-physics-racing|vehicle.drift|Controlled drifting only. Boost and surface handling require separate evidence.
+gdi:mechanics/real-time-unit-command|*strategy.command|Select and direct multiple units during combat, not turn scheduling.
+gdi:mechanics/resource-gathering-base-build|economy.harvest world.build|Harvest for construction. No ordered unit production queue is specified.
+gdi:mechanics/tech-tree-unlocks|progress.gate|Research or prerequisites unlock units. Tree order is local.
+gdi:mechanics/branching-investigation-scenes|story.branch|Clues and dialogue alter investigative scenes. Do not infer a specific answer.
+gdi:mechanics/courtroom-cross-examination|puzzle.infer|Compare testimony against evidence for contradictions. Witness UI is local.
+gdi:mechanics/narrative-evidence-presentation|progress.gate|Presenting evidence unlocks dialogue or areas. Possession alone does not suffice.
+gdi:mechanics/first-person-dungeon-grid|strategy.grid|Grid-constrained movement only. Viewpoint does not imply turns.
+gdi:mechanics/physics-puzzle-gating|progress.gate|Solving the chamber allows progress. A portal is one possible tool.
+gdi:mechanics/song-stage-progression|progress.sequence|Play an ordered track list. No particular unlock predicate stated.
+gdi:mechanics/co-op-couch-chaos|session.local|Shared local play only. Interference does not prove teammate damage.
+gdi:mechanics/exergaming-rep-tracking|*progress.count|Count physical repetitions toward advancement. No rhythm timing implied.
+gdi:mechanics/gulag-revival-duel|progress.gate|Duel victory enables a single redeploy. No checkpoint state is restored.
+gdi:mechanics/kart-item-race-combat|loot.collect|Item pickup only. Catch-up distribution remains local.
+gdi:mechanics/loadout-customization|gear.equip|Choose gear before play. No mid-match swapping inferred.
+gdi:mechanics/logic-puzzle-gating|progress.gate|Puzzle completion enables story progression. No puzzle algorithm given.
+gdi:mechanics/portal-spatial-reasoning|*world.portal|Traverse linked spaces with mapped momentum. Distinct from a free destination blink.
+gdi:mechanics/puzzle-infiltration-combat|actor.possess|Transfer control to a robot. Guard combat is separate.
+gdi:mechanics/swipe-note-battle-system|rhythm.judge|Match swipes to musical prompts. Combat results remain local.
+gdi:mechanics/aeon-flux-puzzle-chains|story.branch|Choices select endings. Puzzle dependencies remain per room.
+gdi:mechanics/aerial-combat-traversal|*motion.flight|Control aerial position. Evasion timing is unspecified.
+gdi:mechanics/base-management-recruitment|*roster.recruit strategy.assign|Acquire characters and assign base roles. War effects are local.
+gdi:mechanics/brave-default-resource|*action.bank|Exchange skipped actions for future actions. Limits vary.
+gdi:mechanics/building-fortification-combat|economy.harvest world.build|Gather materials then construct cover. Geometry stays local.
+gdi:mechanics/character-switch-combos|actor.switch|Change controlled hero. No timing window established for chain resolution.
+gdi:mechanics/city-trial-exploration|loot.collect|Gather power-ups. Showdown scoring unspecified.
+gdi:mechanics/collection-completion-pokedex|*progress.catalog|Register discovered entities. Completion criteria depend on roster.
+gdi:mechanics/colossus-climb-combat|motion.climb resource.exert|Climb the enemy subject to grip cost. Weak spot effects differ.
+gdi:mechanics/copy-ability-absorption|*actor.copy|Gain temporary powers from defeated rivals. Duration stays local.
+gdi:mechanics/daily-routine-simulation|world.schedule|Schedule daily activities. Fishing interactions unspecified.
+gdi:mechanics/dice-party-combat|*action.dice|Allocate rolled results to abilities. No physical die simulation required.
+gdi:mechanics/director-ai-pacing|*wave.direct|Vary encounter pressure with player stress. Thresholds local.
+gdi:mechanics/disguise-infiltration|*actor.disguise progress.gate|Change perceived identity to obtain access. Suspicion unspecified.
+gdi:mechanics/dual-screen-combat-sync|-|Two screens combine input but synchronization rule is missing.
+gdi:mechanics/dual-screen-interface|-|Display allocation alone establishes no puzzle transition.
+gdi:mechanics/dungeon-crawl-exploration|resource.budget|Manage attrition across floors. Fixed layouts also allowed.
+gdi:mechanics/evolution-body-modification|resource.spend actor.transform|Pay to mutate form. Stat formulas vary.
+gdi:mechanics/fashion-stat-build|gear.equip|Apply worn modifiers. No slot count assumed.
+gdi:mechanics/free-flight-space-combat|motion.flight motion.momentum|Fly with inertia. Target selection policy unspecified.
+gdi:mechanics/ghost-vacuum-combat|*physics.vacuum combat.stun|Pull ghosts and interrupt action. Slam damage local.
+gdi:mechanics/guest-satisfaction-metrics|-|Names guest metrics without specifying how they evolve.
+gdi:mechanics/humor-destructible-environment|world.break|Smash props. Comedy does not define damage.
+gdi:mechanics/insult-sword-fighting|?|Learned replies resolve duels but no response mapping supplied.
+gdi:mechanics/investigation-dungeon-loop|progress.gate|Use collected clues to open floors. Day split stays local.
+gdi:mechanics/job-system-combat|*actor.class|Replace class abilities on the same character, without transferring control.
+gdi:mechanics/live-service-battle-pass|*world.rotate_content|Rotate seasonal content. Tier thresholds unstated.
+gdi:mechanics/live-service-events|world.rotate_content|Rotate time-limited modes and rewards. Dates are data.
+gdi:mechanics/location-based-ar|progress.gate|Location enables events. Coordinate validation local.
+gdi:mechanics/machine-part-loot-crafting|economy.harvest economy.craft|Collect parts and convert them into gear. Recipes local.
+gdi:mechanics/mask-transformation-abilities|gear.equip|Wear a mask to grant skills. Physical form change not guaranteed.
+gdi:mechanics/match-three-grid|*puzzle.match|Exchange neighbors to form matching lines. Removal unstated.
+gdi:mechanics/minimalist-narrative-pacing|-|Presentation style alone gives no state rule.
+gdi:mechanics/minimalist-system-design|-|Design economy supplies no specific player action.
+gdi:mechanics/monster-capture-evolution|*roster.capture progress.xp|Capture creatures and advance by experience. Evolution details local.
+gdi:mechanics/multi-scenario-campaign|-|Shared campaign data identified but carryover policy unspecified.
+gdi:mechanics/musou-horde-combat|?|Crowd size and meters do not establish chain timing or charge rules.
+gdi:mechanics/non-linear-notebook|progress.catalog|Record discoveries out of sequence. Link logic varies.
+gdi:mechanics/on-rails-auto-scroll|*motion.rail|Advance along a scripted route automatically. Combat independent.
+gdi:mechanics/on-rails-photography|motion.rail|Follow guided route. Photo score formula absent.
+gdi:mechanics/open-world-trading-economy|economy.trade|Buy and sell across markets. Dynamic pricing rule unspecified.
+gdi:mechanics/over-shoulder-camera-combat|-|Framing does not specify combo windows.
+gdi:mechanics/overworld-side-scroll|progress.gate|Power-ups grant stage access. Viewpoint independent.
+gdi:mechanics/part-destruction-targeting|*combat.part|Destroy a part to change enemy attacks. Selection is separate.
+gdi:mechanics/permadeath-squad-tension|roster.loss|Persist soldier loss. Emotional effect not a rule.
+gdi:mechanics/point-and-click-adventure|story.branch|Dialogue branches only. Item puzzle solutions unspecified.
+gdi:mechanics/procedural-dungeon-generation|*world.generate|Generate floor contents for a run. Distribution local.
+gdi:mechanics/real-time-calendar-sync|*world.clock|Advance game time from external clock. Timezone policy local.
+gdi:mechanics/relationship-social-system|social.affinity|Gifts and activity raise affinity. Weights vary.
+gdi:mechanics/remaster-enhancement-mode|-|Edition comparison without an executable enhancement.
+gdi:mechanics/rhythm-battle-system|rhythm.judge|Beat alignment changes damage. Combo timing unspecified.
+gdi:mechanics/score-challenge-replay|*score.best|Replay to improve recorded result. Rating thresholds local.
+gdi:mechanics/shovel-dig-mechanics|*terrain.dig|Dig to extend route. Blade rebound remains a separate local rule.
+gdi:mechanics/skill-check-dialogue|*action.check|Roll against stats to resolve a choice. Dialogue text independent.
+gdi:mechanics/smash-brothers-knockback|*combat.launch|Use damage to set launch force. Ring-out boundary local.
+gdi:mechanics/social-link-calendar|world.schedule social.affinity|Schedule social time and build relationships. Opportunity costs local.
+gdi:mechanics/social-relationship-gifts|social.affinity|Update friendship from gifts and events. Timing local.
+gdi:mechanics/special-infected-roles|-|Role taxonomy gives no specific coordination rule.
+gdi:mechanics/squad-drop-deployment|*match.deploy|Choose entry location then insert squad. Flight path local.
+gdi:mechanics/stereoscopic-depth-platforming|-|Depth display implies no altered traversal rule.
+gdi:mechanics/story-battle-ladder|progress.sequence|Advance through scripted duels. Narrative arcs local.
+gdi:mechanics/tactical-loot-scavenge|loot.collect|Acquire gear from defeated players. No precise timer evidenced.
+gdi:mechanics/territory-paint-shooter|strategy.territory|Claim space via team ink. Victory threshold local.
+gdi:mechanics/theme-park-economy|?|Pricing and satisfaction mentioned without profit or demand behavior.
+gdi:mechanics/time-limited-objectives|time.deadline|Countdown constrains objectives. Expiry outcome local.
+gdi:mechanics/time-travel-narrative|story.branch|Past choices change present branches. Causality mapping local.
+gdi:mechanics/touchscreen-drawing-mechanics|*input.trace|Recognize drawn symbols or paths as actions. Gesture set local.
+gdi:mechanics/track-design-sandbox|world.build|Construct track layout. Test criteria unspecified.
+gdi:mechanics/train-routing-puzzle|world.network economy.supply|Connect rail segments and deliver goods. Timetable local.
+gdi:mechanics/turn-based-grid-strategy|strategy.turn strategy.grid|Alternate actions and select grid destinations. Terrain costs vary.
+gdi:mechanics/type-matchup-combat|*combat.matchup|Determine relative advantage by paired types. No universal multiplier.
+gdi:mechanics/vacuum-ghost-combat|physics.vacuum|Pull spirits. Light interaction lacks a specific rule.
+gdi:mechanics/virtual-pet-care|world.schedule|Schedule daily pet activities. Need decay unspecified.
+gdi:mechanics/wall-merge-traversal|actor.transform|Flatten to traverse cracks. Geometry local.
+gdi:mechanics/weapon-triangle-tactics|combat.matchup|Resolve circular weapon advantage as a type table variant.
+ogm:data/accessibility/colorblind_modes.json|-|Palette and contrast options specify presentation only.
+ogm:data/accessibility/text_scaling.json|-|Text layout scaling does not alter simulation.
+ogm:data/accessibility/toggle_hold_option.json|*input.hold|Interpret continuous input as held or toggled without altering underlying action.
+ogm:data/ai/boss_phase_transition.json|+boss.phase|Swap behavior sets on a boss transition. Thresholds local.
+ogm:data/ai/chase.json|*ai.pursue|Maintain pursuit until contact or loss. Searching after loss is separate.
+ogm:data/ai/companion_follow.json|*ai.follow|Maintain proximity to an ally without obstructing it. No hostile chase.
+ogm:data/ai/cover_seeking.json|*ai.cover|Select protective position against threats. Route planning separate.
+ogm:data/ai/enemy_spawn_director.json|+wave.direct|Adjust enemy deployment to pressure and budget. Spawn coordinates local.
+ogm:data/ai/flee.json|*ai.escape|Choose a safer destination away from danger. Route method varies.
+ogm:data/ai/investigate_noise.json|*ai.inspect|Move to investigate a disturbance. No confirmed target required.
+ogm:data/ai/utility_scoring.json|*ai.utility|Score alternatives and commit to the best. Unlike goal planning this requires ranking.
+ogm:data/camera/camera_zoom.json|-|Camera magnification alone changes framing.
+ogm:data/camera/cinematic_camera.json|?|Shot sequence may lock controls but timing or authority unspecified here.
+ogm:data/camera/dynamic_fov.json|-|State-dependent lens projection does not implement sprinting.
+ogm:data/camera/first_person_camera.json|-|Eye placement specifies viewpoint only.
+ogm:data/camera/screen_shake.json|-|Camera impulse presents impact without causing it.
+ogm:data/camera/smooth_follow_camera.json|-|Camera smoothing concerns display tracking only.
+ogm:data/camera/split_screen.json|-|Viewport ownership does not establish shared play rules.
+ogm:data/camera/third_person_camera.json|-|Avatar framing alone implies no movement changes.
+ogm:data/camera/top_down_camera.json|-|Overhead projection does not govern target movement.
+ogm:data/combat/area_of_effect_attack.json|*attack.area|Apply effects within a shape. Geometry varies.
+ogm:data/combat/charged_attack.json|+attack.hold|Holding changes attack outcome. Charge curve local.
+ogm:data/combat/critical_hit.json|*combat.critical|Resolve elevated hit outcome. Trigger and multiplier local.
+ogm:data/combat/damage_over_time.json|combat.status combat.vitality|Apply repeated health loss as a status. Tick cadence local.
+ogm:data/combat/guard_break.json|*combat.break_guard|Defeat an active guard to expose defender. Ordinary blocking separate.
+ogm:data/combat/hit_stun.json|combat.stun|Restrict action after impact until recovery. Duration local.
+ogm:data/combat/invincibility_frames.json|*combat.immune|Ignore eligible hits temporarily. No counter required.
+ogm:data/combat/knockback.json|*combat.push|Displace on impact. Direction and distance local.
+ogm:data/combat/melee_attack.json|+attack.melee combat.hit|Execute close attack and determine contact. Arc shape local.
+ogm:data/combat/projectile_reflection.json|*combat.reflect|Redirect a projectile. Distinct from denying a sports pass.
+ogm:data/combat/ranged_attack.json|*attack.ranged|Apply attack at distance. Flight optional so no projectile requirement.
+ogm:data/combat/reload.json|*gear.reload|Transfer ammunition to a weapon. Capacity local.
+ogm:data/combat/shield.json|combat.block|Blocking or absorbing branch only. Regeneration and redirection differ.
+ogm:data/combat/stealth_kill.json|*attack.ambush|Use concealment or surprise to qualify a strike. No guaranteed kill.
+ogm:data/crafting/crafting_queue.json|economy.queue|Order and complete jobs. Station and recipe checks local.
+ogm:data/crafting/ingredient_quality.json|?|Grade may affect several different rules. No single consequence fixed.
+ogm:data/crafting/recipe_crafting.json|*economy.craft|Consume ingredients for recipe output. No market needed.
+ogm:data/crafting/workbench.json|progress.gate|Station grants access by tier or location. No job execution implied.
+ogm:data/economy/coins.json|-|Currency denomination names a balance without selecting a transaction.
+ogm:data/economy/crafting_materials.json|resource.spend|Consume materials in item operations. Acquisition separate.
+ogm:data/economy/dynamic_pricing.json|*economy.price|Vary prices with context. Formula and trade execution separate.
+ogm:data/economy/gacha_pull.json|*reward.draw|Draw from a random pool. Payment and duplicate policies local.
+ogm:data/economy/idle_income.json|*reward.accrue|Grant recurring income over elapsed intervals. Offline cap local.
+ogm:data/economy/loot_table.json|reward.draw|Select eligible weighted rewards. Delivery separate.
+ogm:data/economy/repair_cost.json|resource.spend *gear.repair|Pay to restore condition. Repair quantities local.
+ogm:data/economy/resource_conversion.json|*economy.convert|Transform a balance at a rate. No priced offer or recipe required.
+ogm:data/economy/shop.json|*economy.trade|Exchange assets through an offer. Negotiation optional.
+ogm:data/economy/trading.json|economy.trade|Transfer assets by agreed exchange. Counterparty varies.
+ogm:data/horror/hiding.json|*actor.hide|Enter concealment to evade detection. Disguise does not require concealment.
+ogm:data/horror/jump_scare_trigger.json|-|Scare presentation specifies no necessary change to simulation.
+ogm:data/horror/light_resource.json|resource.spend|Consume fuel to sustain illumination. Visibility benefit varies.
+ogm:data/horror/limited_visibility.json|-|Perceptual constraints vary. No observer detection test established.
+ogm:data/horror/monster_patrol.json|ai.patrol ai.alert ai.pursue|Patrol then escalate to pursuit. Search origin not specified.
+ogm:data/horror/safe_room.json|*world.safe|Reduce danger within protected area. Saving is optional.
+ogm:data/horror/sanity_meter.json|*resource.stress|Adjust mental pressure from threats and recovery. Not a health pool.
+ogm:data/horror/sound_lure.json|ai.alert|Auditory cue changes awareness. Movement toward source optional.
+ogm:data/meta/collection_log.json|+progress.catalog|Register discoveries across sessions. Account scope local.
+ogm:data/meta/daily_challenge.json|world.rotate_content|Rotate challenges on cadence. Modifiers optional.
+ogm:data/meta/new_game_plus.json|progress.meta|Carry selected completion state to later play. Eligibility varies.
+ogm:data/meta/player_profile_stats.json|-|List of aggregate statistics lacks any specific update rule.
+ogm:data/movement/air_dash.json|motion.dash|Short burst while airborne. Eligibility is a variant.
+ogm:data/movement/climbing.json|+motion.climb|Traverse validated climbable surfaces. Alignment local.
+ogm:data/movement/crouch.json|*motion.stance|Lower profile and change collision or actions. Height local.
+ogm:data/movement/dodge_roll.json|*motion.evade|Commit to evasive movement with recovery. Immunity optional.
+ogm:data/movement/prone.json|motion.stance|Lower collider for prone traversal. Stand-up conditions local.
+ogm:data/movement/run.json|motion.body|Sustain ground movement under contact constraints. Speed local.
+ogm:data/movement/slide.json|*motion.slide|Carry momentum in low profile with friction. Passage height local.
+ogm:data/movement/sprint.json|*motion.sprint|Trade extra cost or risk for faster travel. Stamina optional.
+ogm:data/movement/stamina_movement.json|resource.exert|Spend and recover stamina to permit movement. Rates local.
+ogm:data/movement/swimming.json|*motion.swim|Change locomotion inside water. Breath rules separate.
+ogm:data/movement/walk.json|motion.body|Precision movement under ground constraints. Input range local.
+ogm:data/multiplayer/asymmetric_roles.json|+session.roles|Assign unequal player responsibilities. Permissions vary.
+ogm:data/multiplayer/friendly_fire.json|*combat.friendly|Resolve effects against teammates. Penalty policy local.
+ogm:data/multiplayer/local_coop.json|+session.local|Share a device for cooperative play. Camera policy local.
+ogm:data/multiplayer/matchmaking_lobby.json|*session.lobby|Admit participants and start after readiness checks. Slot rules local.
+ogm:data/multiplayer/online_coop.json|*session.online|Synchronize shared cooperative state across devices. Transport local.
+ogm:data/multiplayer/ping_system.json|*session.ping|Place contextual signals for peers. Voice independent.
+ogm:data/multiplayer/revive_teammate.json|*session.revive|Return a downed teammate to action. No checkpoint needed.
+ogm:data/multiplayer/role_swap.json|*session.swap|Exchange assigned roles between participants. Not solo character switching.
+ogm:data/multiplayer/team_objective.json|*session.objective|Aggregate team contributions toward completion. Scoring varies.
+ogm:data/narrative/branching_dialogue.json|+story.branch|Choices advance authored narrative states. Specific conditions local.
+ogm:data/narrative/codex_journal.json|progress.catalog|Unlock and revisit recorded information. Read flags local.
+ogm:data/narrative/environmental_storytelling.json|-|Environmental composition communicates story without an explicit action rule.
+ogm:data/narrative/reputation_choice.json|social.affinity|Change standing after choice. Further consequences unspecified.
+ogm:data/narrative/reputation_gating.json|progress.gate|Use existing standing to regulate access. No increase implied.
+ogm:data/physics/breakable_object.json|*world.break|Damage changes or removes a prop. Drops optional.
+ogm:data/physics/buoyancy.json|*physics.float|React to immersion through lift or sink response. Medium local.
+ogm:data/physics/destructible_environment.json|world.break|Destroy level parts. Resulting route changes depend on geometry.
+ogm:data/physics/low_gravity_zone.json|motion.gravity|Reduce acceleration in a region. Selection local.
+ogm:data/physics/one_way_platform.json|*terrain.oneway|Allow passage from selected directions only. Surface rules vary.
+ogm:data/physics/pendulum_swing.json|*physics.swing|Constrain movement to an arc about an anchor. Input optional.
+ogm:data/physics/physics_push_pull.json|*physics.drag|Move held or pushed bodies with contact checks. Grip model local.
+ogm:data/physics/ragdoll.json|*physics.ragdoll|Switch to jointed rigid body simulation. Trigger local.
+ogm:data/physics/wind_force.json|physics.force|Apply airflow to affected bodies. Response varies.
+ogm:data/platforming/coyote_time.json|motion.jump|Permit launch briefly after ground loss. Grace window local.
+ogm:data/platforming/double_jump.json|motion.jump|Permit an extra airborne launch. Count local.
+ogm:data/platforming/drop_through_platform.json|*motion.drop|Intentionally pass through support. Not passive directional filtering.
+ogm:data/platforming/jump_buffering.json|*input.buffer|Hold early input until jump is legal. Expiration local.
+ogm:data/platforming/ledge_climb.json|*motion.mantle|Move from edge onto upper surface. Clearances local.
+ogm:data/platforming/ledge_grab.json|*motion.hang|Catch ledge and wait for an action. No automatic climb.
+ogm:data/platforming/variable_jump_height.json|+motion.jump_height|Release timing changes apex. Implementation varies.
+ogm:data/platforming/wall_jump.json|motion.jump|Launch from wall contact. Vector local.
+ogm:data/platforming/wall_slide.json|*motion.wall_slide|Slow descent on wall contact. Exit rule local.
+ogm:data/procedural_generation/biome_generation.json|world.generate|Generate regional layout and content. Biome rules local.
+ogm:data/procedural_generation/loot_generation.json|reward.draw|Roll eligible loot. Filtering and distribution local.
+ogm:data/procedural_generation/procedural_level_rooms.json|world.generate|Place selected rooms in layout. Socket validation local.
+ogm:data/procedural_generation/procedural_quests.json|*quest.generate|Assemble objectives from templates and world state. Not layout generation.
+ogm:data/procedural_generation/procedural_terrain.json|world.generate|Build playable terrain. Noise model local.
+ogm:data/procedural_generation/random_encounters.json|*wave.encounter|Select and place encounters from context. Not necessarily timed waves.
+ogm:data/procedural_generation/room_connection_graph.json|world.generate|Generate room topology. Connection tests local.
+ogm:data/procedural_generation/seeded_generation.json|*world.seed|Reproduce generation from fixed seed and version. Not specific to rooms.
+ogm:data/procedural_generation/wave_generation.json|*wave.spawn|Compose timed groups of challenges. Budgets local.
+ogm:data/progression/achievement_system.json|*progress.milestone|Record achievements upon qualifying actions. Rewards optional.
+ogm:data/progression/crafting_unlocks.json|progress.gate|Permit crafting options after progression. Actual crafting separate.
+ogm:data/progression/equipment_rarity.json|-|Rarity classification alone does not specify an upgrade or roll.
+ogm:data/progression/experience_points.json|+progress.xp|Accumulate earned experience. Level change is a separate event.
+ogm:data/progression/level_up.json|*progress.level|Increase level at threshold and apply rewards. Counter type local.
+ogm:data/progression/meta_progression.json|+progress.meta|Persist changes across attempts. Retained subset local.
+ogm:data/progression/prestige_reset.json|progress.meta *progress.reset|Discard current progress for persistent gains. Multiplier local.
+ogm:data/progression/respec.json|*progress.refund|Return and reassign spent progression. Refund limits local.
+ogm:data/progression/skill_tree.json|resource.spend progress.gate|Spend resources for branch access. Graph topology local.
+ogm:data/progression/unlockable_abilities.json|progress.gate|Grant abilities after requirements. Effect behavior local.
+ogm:data/progression/upgrade_shop.json|resource.spend progress.upgrade|Pay for improvements. Cost curve local.
+ogm:data/puzzle/color_matching.json|puzzle.arrange|Align colors to a target arrangement. No removal implied.
+ogm:data/puzzle/key_and_lock.json|progress.gate|Require proof of key. Consumption optional.
+ogm:data/puzzle/lever_switch.json|+world.switch|Toggle linked targets. Target effects local.
+ogm:data/puzzle/mirror_light_reflection.json|*puzzle.reflect|Redirect light to receivers. Not an incoming projectile.
+ogm:data/puzzle/physics_weight_puzzle.json|?|Alternative mass and placement rules supplied without a definite predicate.
+ogm:data/puzzle/portal_pair.json|+world.portal|Remap across linked endpoints. Velocity handling local.
+ogm:data/puzzle/pressure_plate.json|*world.plate|Activate on sufficient occupancy. Body filter local.
+ogm:data/puzzle/sequence_memory.json|*input.recall|Observe and reproduce ordered cues. Not necessarily a combo.
+ogm:data/puzzle/sliding_block.json|puzzle.arrange|Move blocks to a solved layout. Movement constraints local.
+ogm:data/puzzle/timed_door.json|progress.gate *world.relock|Open on trigger then close on expiry. Reset condition local.
+ogm:data/rhythm/beat_matching.json|+rhythm.judge|Evaluate timing against beats. Latency offsets local.
+ogm:data/rhythm/note_lane.json|*rhythm.lane|Route charted notes to input channels. Grading separate.
+ogm:data/rhythm/sync_window.json|rhythm.judge|Classify offset into timing bands. Band sizes local.
+ogm:data/roguelike/curse_modifier.json|*run.modifier|Apply temporary adverse run changes. Removal conditions local.
+ogm:data/roguelike/permadeath.json|+run.end|End attempt and lose transient progress. Retained subset local.
+ogm:data/roguelike/pick_one_upgrade_choice.json|*run.pick|Commit one offered upgrade. Pool generation separate.
+ogm:data/roguelike/procedural_floor.json|world.generate|Construct a run floor. Persistence policy local.
+ogm:data/roguelike/random_powerups.json|reward.draw|Choose powerups from weighted pools. Run duration local.
+ogm:data/roguelike/risk_reward_room.json|-|Risk and reward framing alone does not specify a branch or cost rule.
+ogm:data/roguelike/run_based_progression.json|*run.accumulate|Build temporary state within an attempt. End conversion local.
+ogm:data/roguelike/shop_between_levels.json|economy.trade|Spend run currency in inter-floor shop. Product effects local.
+ogm:data/simulation/needs_simulation.json|*resource.need|Update needs over ticks and react at thresholds. Rates local.
+ogm:data/simulation/population_model.json|*world.population|Change population by flows under capacity. Group type local.
+ogm:data/simulation/systemic_weather.json|*world.weather|Transition weather and alter simulation. Exact effects local.
+ogm:data/simulation/traffic_flow.json|motion.route *world.traffic|Route agents through lanes with congestion. Signal policy local.
+ogm:data/stealth/distraction_throw.json|ai.inspect|Inspect a distraction location. Throw physics separate.
+ogm:data/stealth/noise_meter.json|*ai.hear|Evaluate sound propagation and audibility. Reaction separate.
+ogm:data/stealth/shadow_cover.json|ai.vision|Use darkness or cover to modify detection. Sampling local.
+ogm:data/stealth/visibility_meter.json|*ai.detect|Evaluate detectability from actor and environment state. No alert required.
+ogm:data/strategy/tech_tree.json|resource.spend progress.gate|Spend resources and meet prerequisites for research. Benefits local.
+ogm:data/strategy/unit_counter_system.json|+combat.matchup|Resolve pairwise unit counters. Category table local.
+ogm:data/survival/base_building.json|*world.build progress.upgrade|Place and improve structures. Storage effects separate.
+ogm:data/survival/durability.json|*gear.wear|Lose condition through use or damage. Repair separate.
+ogm:data/survival/health.json|combat.vitality resource.refill|Track health depletion and healing. Downed transitions local.
+ogm:data/survival/hunger.json|resource.need resource.refill|Hunger depletes and is replenished by food. Penalties local.
+ogm:data/survival/oxygen.json|resource.refill *resource.breath|Deplete breath in unsafe media and recover in safe zones. Rate local.
+ogm:data/survival/stamina.json|+resource.exert|Gate exertion through a recovering pool. Lockout local.
+ogm:data/survival/temperature.json|*resource.exposure|Sample surroundings for thermal penalties. Protection weights local.
+ogm:data/survival/thirst.json|resource.need resource.refill|Track hydration decay and drinking. Heat multiplier local.
+ogm:data/time/rhythm_timing.json|+rhythm.judge|Grade cue offset. Schedule local.
+ogm:data/time/slow_motion.json|*time.scale|Slow selected simulation channels. Exemptions local.
+ogm:data/time/time_freeze.json|*time.freeze|Suspend channels entirely. Not a nonzero slowdown.
+ogm:data/time/time_rewind.json|*time.rewind|Return to previously recorded states. No failure or checkpoint required.
+ogm:data/traversal/gliding.json|+motion.glide|Control descent to extend flight. Lift model local.
+ogm:data/traversal/grappling_hook.json|+motion.grapple|Attach to a distant anchor for travel. Swing optional.
+ogm:data/traversal/jetpack.json|motion.flight resource.spend|Consume fuel for controllable lift. Thrust local.
+ogm:data/traversal/ladder_climb.json|motion.climb|Traverse ladder with constrained input. Rung alignment local.
+ogm:data/traversal/mantling.json|motion.mantle|Transition over an edge to its top. Hanging optional.
+ogm:data/traversal/parkour_vault.json|*motion.vault|Cross a low obstacle after clearance checks. Does not end atop a ledge.
+ogm:data/traversal/rope_swing.json|physics.swing|Move on a tethered arc. Player steering local.
+ogm:data/traversal/teleport_blink.json|+motion.blink|Relocate instantly to eligible destination. Range local.
+ogm:data/traversal/vehicle_mount.json|+actor.mount|Transfer into vehicle seat. Permissions local.
+ogm:data/traversal/wall_run.json|*motion.wall_run|Run along a wall temporarily. Gravity adjustment local.
+ogm:data/traversal/zipline.json|*motion.cable|Attach and travel along a fixed cable. Detach local.
+ogm:data/ui_ux/accessibility_remap_controls.json|*input.remap|Rebind actions and persist mapping. Device conflict policy local.
+ogm:data/ui_ux/checkpoint_notification.json|-|Reports save result without committing progress.
+ogm:data/ui_ux/cooldown_indicator.json|-|Displays cooldown state without enforcing reuse delay.
+ogm:data/ui_ux/damage_numbers.json|-|Displays resolved values without applying damage.
+ogm:data/ui_ux/dialogue_choice.json|*story.choose|Select a dialogue response. No branch effect guaranteed.
+ogm:data/ui_ux/hit_marker.json|-|Reports an existing hit without resolving contact.
+ogm:data/ui_ux/interaction_prompt.json|-|Shows availability without executing the action.
+ogm:data/ui_ux/minimap.json|-|Summarizes nearby content without revealing new cells.
+ogm:data/ui_ux/quest_marker.json|-|Projects a target without changing objective state.
+ogm:data/ui_ux/radial_menu.json|*input.radial|Choose an option by direction. Does not execute selection.
+ogm:data/ui_ux/tutorial_prompt.json|-|Contextual teaching does not itself change rules.
+ogm:data/vehicles/drifting.json|*vehicle.drift|Retain steering during intentional loss of grip. Traction local.
+ogm:data/vehicles/fuel.json|resource.spend|Consume fuel for operation. Empty behavior local.
+ogm:data/vehicles/suspension_physics.json|*vehicle.suspension|Convert terrain compression to vehicle response. Wheel type local.
+ogm:data/vehicles/upgradeable_vehicle.json|progress.upgrade gear.equip|Install compatible parts for improvement. Effects local.
+ogm:data/vehicles/vehicle_acceleration.json|*vehicle.throttle|Convert throttle to forward motion. Traction curve local.
+ogm:data/vehicles/vehicle_boost.json|*vehicle.boost|Temporarily increase acceleration. Source of boost varies.
+ogm:data/vehicles/vehicle_braking.json|*vehicle.brake|Reduce forward velocity on brake input. Reverse optional.
+ogm:data/vehicles/vehicle_damage.json|gear.wear|Reduce vehicle condition after damage. Part consequences local.

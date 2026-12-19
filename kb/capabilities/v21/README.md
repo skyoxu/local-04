@@ -1,5 +1,7 @@
 # 能力目录 v2.1 增量交接
 
+> 当前完整交付见 [v2.2 专项交接](../v22/README.md)。以下内容保留为历史基线。
+
 本次依据 Local 01 `main@aad088507c4c6c09f880aacddfc3cf4a70559d76` 的 `execution-plans/2026-12-19-local04-capability-integration-v2.md`，原文件 SHA-256 为 `b73001f7927edb8c17ca78dcd3357914bbb2ed9df14f0b5ade5a943a4f675b7f`。基线为 Local 04 `73495386b762f45d239eaae00fd18ca2d48aef84`。本次提交用 `git log -1 --format=%H -- kb/capabilities/v21/receipts.json` 定位。按 [ADR-0041](../../../docs/adr/ADR-0041-granularity-and-scope.md) 仅增补 T04、T06 和关联回归。首批样例、第二批目录、旧完整包及旧签认历史保留在[原交接](../HANDOFF.md)所列位置。
 
 ## 交付与兼容
