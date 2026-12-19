@@ -103,6 +103,7 @@ risk: high
 - Non-goal: 以“通用/自定义”临时条目、候选首项或 Agent 生成条目充当已发布骨架（上游 §2.3）。
 - Non-goal: 删除或扩展本仓继承的 Chapter 3-7、Taskmaster、Serena、旧 prototype lane、OpenAI bootstrap；④指引不引用它们（上游 §1.1）。
 - 2026-12-19 CAP-6 增量纳入[五源检索与隔离](gdd-integration.md)。首次提取后只读，普通资料不得自动转为 Capability。评测按固定分组及派生关系先隔离再检索，无法证明时停止评测。v1 兼容性与 H1 规则不变。
+- CAP-6 / E03 增补[能力目录与机制查询 V2](capability-v2.md)。新快照按版本、出处、关系和摘要验证，旧快照独立重开。
 - Non-goal: 3D 条目、带对照场景的完整镜头/物理资源配方（以后做，见 PRD Scope）。
 - Non-goal: newrouge K3 C# 控件入模块目录；旧包断开回调 Debug 卡（上游 §6）。
 - Touch point: Local 01 — 以子进程调用 `python kb/tool/local_kb.py query/open`（或 `kb/tool/local-kb.cmd`），读 stdout UTF-8 JSON（`local-kb.result.v1`）与退出码，不依赖④签认 H1；owner: E01。

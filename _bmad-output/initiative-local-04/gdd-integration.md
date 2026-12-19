@@ -1,5 +1,7 @@
 # 五源 GDD 增量需求与验收记录
 
+> 本文记录旧版事实。后续新增候选以[能力目录 V2](capability-v2.md) 为准，八类行为模板字段仍暂缓。
+
 2026-12-19 · 依据 Local 01 `execution-plans/2026-12-19-local04-gdd-integration.md`，文件 SHA-256 为 `8a661b8dddc836ce5d18d59f80673504fa48d8576507742d0b8f695f49e5fc56`。Local 01 从交接基线 `bc698b9` 到 `0183cdc` 只增加交接文档。复核期间前移至 `a78e4be`，新增签认 ZIP 下载入口不影响本轮协议。Local 04 从 `28b85269` 开始。未修改 Local 01。
 
 ## 范围变化和交付顺序

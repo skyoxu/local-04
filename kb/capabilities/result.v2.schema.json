@@ -1,0 +1,456 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Local Capability v2 result",
+  "$defs": {
+    "node": {
+      "type": "object",
+      "required": [
+        "id",
+        "ref",
+        "version",
+        "level",
+        "sha256",
+        "parents",
+        "provenance",
+        "scope",
+        "title",
+        "summary",
+        "linked"
+      ]
+    }
+  },
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": "local-capability.result.v2"
+    },
+    "mode": {
+      "enum": [
+        "author",
+        "evaluation"
+      ]
+    },
+    "snapshot_id": {
+      "type": "string",
+      "pattern": "^kbc-[0-9a-f]{24}$"
+    },
+    "filter_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "catalog_version": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 256,
+      "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
+    },
+    "id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "status": {
+      "enum": [
+        "ok",
+        "hit",
+        "multiple",
+        "zero_hit",
+        "batch",
+        "invalid_request",
+        "no_catalog",
+        "snapshot_missing",
+        "snapshot_corrupt",
+        "id_missing",
+        "version_missing",
+        "unavailable",
+        "isolation_failed",
+        "reader_error"
+      ]
+    },
+    "total": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "level": {
+      "enum": [
+        "L0",
+        "L1",
+        "L2",
+        "L3",
+        "material"
+      ]
+    },
+    "text": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1024,
+      "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
+    },
+    "profile": {
+      "enum": [
+        "C",
+        "D"
+      ]
+    },
+    "matches": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "node": {
+            "$ref": "#/$defs/node"
+          },
+          "matched": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 1024,
+            "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
+          },
+          "comparison": {
+            "type": "object",
+            "required": [
+              "relation",
+              "reason"
+            ],
+            "properties": {
+              "relation": {
+                "enum": [
+                  "equivalent",
+                  "related",
+                  "different_effect",
+                  "insufficient"
+                ]
+              }
+            }
+          },
+          "override": {
+            "type": "object"
+          }
+        },
+        "required": [
+          "node",
+          "matched",
+          "comparison"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "unresolved": {
+      "enum": [
+        "unknown",
+        "review"
+      ]
+    },
+    "comparison": {
+      "type": "string"
+    },
+    "node": {
+      "$ref": "#/$defs/node"
+    },
+    "originals": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "key": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 256,
+            "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
+          },
+          "text": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "key",
+          "text"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "edges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "from",
+          "to",
+          "kind",
+          "key",
+          "pointer",
+          "direction",
+          "node"
+        ]
+      },
+      "maxItems": 512
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "status": {
+            "enum": [
+              "ok",
+              "hit",
+              "multiple",
+              "zero_hit",
+              "batch",
+              "invalid_request",
+              "no_catalog",
+              "snapshot_missing",
+              "snapshot_corrupt",
+              "id_missing",
+              "version_missing",
+              "unavailable",
+              "isolation_failed",
+              "reader_error"
+            ]
+          },
+          "total": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "level": {
+            "enum": [
+              "L0",
+              "L1",
+              "L2",
+              "L3",
+              "material"
+            ]
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 1024,
+            "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
+          },
+          "profile": {
+            "enum": [
+              "C",
+              "D"
+            ]
+          },
+          "matches": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "node": {
+                  "$ref": "#/$defs/node"
+                },
+                "matched": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 1024,
+                  "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
+                },
+                "comparison": {
+                  "type": "object",
+                  "required": [
+                    "relation",
+                    "reason"
+                  ],
+                  "properties": {
+                    "relation": {
+                      "enum": [
+                        "equivalent",
+                        "related",
+                        "different_effect",
+                        "insufficient"
+                      ]
+                    }
+                  }
+                },
+                "override": {
+                  "type": "object"
+                }
+              },
+              "required": [
+                "node",
+                "matched",
+                "comparison"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "unresolved": {
+            "enum": [
+              "unknown",
+              "review"
+            ]
+          },
+          "comparison": {
+            "type": "string"
+          },
+          "node": {
+            "$ref": "#/$defs/node"
+          },
+          "originals": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "key": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 256,
+                  "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
+                },
+                "text": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "key",
+                "text"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "edges": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "from",
+                "to",
+                "kind",
+                "key",
+                "pointer",
+                "direction",
+                "node"
+              ]
+            },
+            "maxItems": 512
+          },
+          "source": {
+            "enum": [
+              "all",
+              "gdi",
+              "ogm",
+              "glb",
+              "genres",
+              "a2z"
+            ]
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 50
+          },
+          "offset": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 1024
+          }
+        },
+        "required": [
+          "id",
+          "status"
+        ],
+        "additionalProperties": false,
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "status": {
+                  "enum": [
+                    "hit",
+                    "multiple",
+                    "zero_hit"
+                  ]
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "matches",
+                "text",
+                "level",
+                "profile",
+                "total",
+                "source",
+                "limit"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "source": {
+      "enum": [
+        "all",
+        "gdi",
+        "ogm",
+        "glb",
+        "genres",
+        "a2z"
+      ]
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50
+    },
+    "offset": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1024
+    }
+  },
+  "required": [
+    "schema",
+    "status"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "batch"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "items"
+        ]
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "enum": [
+              "hit",
+              "multiple",
+              "zero_hit"
+            ]
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "matches",
+          "text",
+          "level",
+          "profile",
+          "total",
+          "source",
+          "limit"
+        ]
+      }
+    }
+  ]
+}

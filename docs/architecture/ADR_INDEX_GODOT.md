@@ -26,6 +26,7 @@
 - ADR-0037 首次联调的结果模式与证据核验 — `docs/adr/ADR-0037-local-kb-consumer-baseline.md`
 - ADR-0038 补档记录与只读分发范围 — `docs/adr/ADR-0038-local-kb-archive-recovery.md`
 - ADR-0039 独立的 GDD 资料索引与隔离读取 — `docs/adr/ADR-0039-local-gdd-isolated-views.md`
+- ADR-0040 分层能力目录与只读关系查询 — `docs/adr/ADR-0040-capability-views.md`
 
 ## 附录（Addenda）
 - ADR-0005 Addendum: Godot+C# 质量门禁补充 — `docs/adr/addenda/ADR-0005-godot-quality-gates-addendum.md`

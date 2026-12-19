@@ -1,0 +1,707 @@
+[
+  {
+    "catalog_version": "2026.12.1",
+    "filter_sha256": "9a187ec1f5036018c2f4e60c5f5f5273693fb7c6fe9f75b8785216e74aeaa639",
+    "mode": "author",
+    "snapshot_id": "kbc-fd3635ec7f8e555524d51f12",
+    "sources": {
+      "a2z": {
+        "conversion": "gdd-import-1",
+        "evidence": {
+          "manifest_sha256": "bfbfb0ba46e3cb48071fae4faa07469b19f5868d4f8d8bd3fda7e878893f1273"
+        },
+        "license": "MIT / KRAFTON, Inc.",
+        "notice_sha256": "f41faa7d60a3233c64da6eaefb4455deeb07fff983b6bc2d1fa1ca9eab6f0222",
+        "revision": "74343b5fa8522b4167a355bedbe8c004cb7450e2",
+        "url": "https://huggingface.co/datasets/KRAFTON/A2Z-GameSpec-Bench/tree/74343b5fa8522b4167a355bedbe8c004cb7450e2"
+      },
+      "gdi": {
+        "conversion": "gdd-import-1",
+        "evidence": {
+          "commit": "98b5c2d77cb94b3cec0dffb8acce934bb1530f30",
+          "paths_sha256": "a846b91c988bdf045847271a53948026e29d0da14893871cb233c800bba4d127"
+        },
+        "license": "MIT / Blazium Games",
+        "notice_sha256": "23fee0743b0e81e55c3374bd96fec7f748b2918eef6880f3e9a218082a4767d6",
+        "revision": "98b5c2d77cb94b3cec0dffb8acce934bb1530f30",
+        "url": "https://github.com/blazium-games/game-design-index/tree/98b5c2d77cb94b3cec0dffb8acce934bb1530f30"
+      },
+      "genres": {
+        "conversion": "gdd-import-1",
+        "evidence": {
+          "date": "2026-12-19",
+          "listing_sha256": "b2d55b5a1f970aca628f7573f1ca5c2611c9249b95d236f3229a1862c4f06ff5"
+        },
+        "license": "Lab TecnoSocial / metadata and links only, no text or assets",
+        "notice_sha256": "71747c1273b89ffaa8e31124d4ea1c580bbb776fd8ac4b8b9cbf7fc8149f19cf",
+        "revision": "796d08f2651e0abe0694a4bd0384e3f2fde21b6dbf4128aecde1ecc7c0cdec72",
+        "url": "https://gamegenres.labtecnosocial.org/en/"
+      },
+      "glb": {
+        "conversion": "gdd-import-1",
+        "evidence": {
+          "commit": "fcc0b01fcc2fd2d95998478152222e6ab916fcdf",
+          "paths_sha256": "b9b668f0eabd3ace11cb19f2674971b0c0a3a817c2b9b0cf92fb4d6fe69fc414"
+        },
+        "license": "NJU-LINK / CC BY 4.0 task documents, MIT original code, no third-party assets",
+        "notice_sha256": "32876f01679a3d708869f47ba49d3b0361a2cb3bf6672d31c8c01f72de180a91",
+        "revision": "fcc0b01fcc2fd2d95998478152222e6ab916fcdf",
+        "url": "https://github.com/NJU-LINK/GameLogicBench-Tasks/tree/fcc0b01fcc2fd2d95998478152222e6ab916fcdf"
+      },
+      "ogm": {
+        "conversion": "gdd-import-1",
+        "evidence": {
+          "commit": "da3b1ce634613f3f5580205e9e6abdbd074d6cca",
+          "paths_sha256": "61caa0f7c9a7aacae85ee5c9604969eb1961bb05c558ec72eecf945dfa23c89b"
+        },
+        "license": "CC0-1.0 / Thaelith",
+        "notice_sha256": "3ce4b85813f15bd01792a2c90ac10b66a34494c07425cc18ea7c07b230eca7d0",
+        "revision": "da3b1ce634613f3f5580205e9e6abdbd074d6cca",
+        "url": "https://github.com/Thaelith/open-game-mechanics-dataset/tree/da3b1ce634613f3f5580205e9e6abdbd074d6cca"
+      }
+    },
+    "stage": "sample",
+    "stats": {
+      "bilingual": 8,
+      "decisions": {
+        "gdi": {
+          "added": 3,
+          "material": 1,
+          "merged": 1
+        },
+        "ogm": {
+          "added": 2,
+          "merged": 1
+        }
+      },
+      "dependencies": {
+        "curated": 5
+      },
+      "dependent_maps": 1,
+      "documents": {
+        "a2z": 2,
+        "gdi": 7,
+        "genres": 1,
+        "glb": 1,
+        "ogm": 5
+      },
+      "genres": 0,
+      "levels": {
+        "L0": 3,
+        "L1": 14,
+        "L2": 27,
+        "L3": 73,
+        "material": 10
+      },
+      "lifecycle": {
+        "candidate": 14,
+        "published": 0,
+        "retired": 0
+      },
+      "manuscripts": 1,
+      "map_types": {
+        "game": 1
+      },
+      "maps": {
+        "curated": 1
+      },
+      "max_degree": 64,
+      "max_supports": 3,
+      "references": {
+        "curated": 5
+      },
+      "slugs": 5,
+      "tasks": {}
+    },
+    "view_sha256": "9ca0f7e4045e41e6ce7421de049cd7597d21fb08fa2cfac7706e3ee8eba0dab8",
+    "zip_sha256": "0f82ce9c77da65b2b73b55d9c484f6b6298a2a2b9dd99cea45a68ac6973021f5"
+  },
+  {
+    "catalog_version": "2026.12.1",
+    "filter_sha256": "47cb0c687e0cb66eb6674008167171096c29cf61dbea7c53bfc3cb0e4a784509",
+    "mode": "evaluation",
+    "snapshot_id": "kbc-5c81cbef181c87c350fd0e62",
+    "sources": {
+      "gdi": {
+        "conversion": "gdd-import-1",
+        "evidence": {
+          "commit": "98b5c2d77cb94b3cec0dffb8acce934bb1530f30",
+          "paths_sha256": "a846b91c988bdf045847271a53948026e29d0da14893871cb233c800bba4d127"
+        },
+        "license": "MIT / Blazium Games",
+        "notice_sha256": "23fee0743b0e81e55c3374bd96fec7f748b2918eef6880f3e9a218082a4767d6",
+        "revision": "98b5c2d77cb94b3cec0dffb8acce934bb1530f30",
+        "url": "https://github.com/blazium-games/game-design-index/tree/98b5c2d77cb94b3cec0dffb8acce934bb1530f30"
+      },
+      "genres": {
+        "conversion": "gdd-import-1",
+        "evidence": {
+          "date": "2026-12-19",
+          "listing_sha256": "b2d55b5a1f970aca628f7573f1ca5c2611c9249b95d236f3229a1862c4f06ff5"
+        },
+        "license": "Lab TecnoSocial / metadata and links only, no text or assets",
+        "notice_sha256": "71747c1273b89ffaa8e31124d4ea1c580bbb776fd8ac4b8b9cbf7fc8149f19cf",
+        "revision": "796d08f2651e0abe0694a4bd0384e3f2fde21b6dbf4128aecde1ecc7c0cdec72",
+        "url": "https://gamegenres.labtecnosocial.org/en/"
+      },
+      "glb": {
+        "conversion": "gdd-import-1",
+        "evidence": {
+          "commit": "fcc0b01fcc2fd2d95998478152222e6ab916fcdf",
+          "paths_sha256": "b9b668f0eabd3ace11cb19f2674971b0c0a3a817c2b9b0cf92fb4d6fe69fc414"
+        },
+        "license": "NJU-LINK / CC BY 4.0 task documents, MIT original code, no third-party assets",
+        "notice_sha256": "32876f01679a3d708869f47ba49d3b0361a2cb3bf6672d31c8c01f72de180a91",
+        "revision": "fcc0b01fcc2fd2d95998478152222e6ab916fcdf",
+        "url": "https://github.com/NJU-LINK/GameLogicBench-Tasks/tree/fcc0b01fcc2fd2d95998478152222e6ab916fcdf"
+      },
+      "ogm": {
+        "conversion": "gdd-import-1",
+        "evidence": {
+          "commit": "da3b1ce634613f3f5580205e9e6abdbd074d6cca",
+          "paths_sha256": "61caa0f7c9a7aacae85ee5c9604969eb1961bb05c558ec72eecf945dfa23c89b"
+        },
+        "license": "CC0-1.0 / Thaelith",
+        "notice_sha256": "3ce4b85813f15bd01792a2c90ac10b66a34494c07425cc18ea7c07b230eca7d0",
+        "revision": "da3b1ce634613f3f5580205e9e6abdbd074d6cca",
+        "url": "https://github.com/Thaelith/open-game-mechanics-dataset/tree/da3b1ce634613f3f5580205e9e6abdbd074d6cca"
+      }
+    },
+    "stage": "sample",
+    "stats": {
+      "bilingual": 6,
+      "decisions": {
+        "gdi": {
+          "added": 3,
+          "material": 1,
+          "merged": 1
+        },
+        "ogm": {
+          "added": 2,
+          "merged": 1
+        }
+      },
+      "dependencies": {
+        "curated": 5
+      },
+      "dependent_maps": 1,
+      "documents": {
+        "gdi": 7,
+        "genres": 1,
+        "glb": 1,
+        "ogm": 5
+      },
+      "genres": 0,
+      "levels": {
+        "L1": 11,
+        "L2": 15,
+        "L3": 15,
+        "material": 9
+      },
+      "lifecycle": {
+        "candidate": 11,
+        "published": 0,
+        "retired": 0
+      },
+      "manuscripts": 0,
+      "map_types": {
+        "game": 1
+      },
+      "maps": {
+        "curated": 1
+      },
+      "max_degree": 13,
+      "max_supports": 3,
+      "references": {
+        "curated": 5
+      },
+      "slugs": 5,
+      "tasks": {}
+    },
+    "view_sha256": "6cf69745d4815fc6f676398daaf5bb8718ccc1119a1911929ebddfa45f780216",
+    "zip_sha256": "6bb4f142f71b2e210d0974768b062f37c6613b52fbdeb84101558a9cd0613d75"
+  },
+  {
+    "catalog_version": "2026.12.1",
+    "filter_sha256": "a8257c35b32e4d7f331e55a2055afb2ed0f19cd7a5539b77646b9a44f1f5d860",
+    "mode": "author",
+    "snapshot_id": "kbc-aae59ba4aa91f92c5f4eb275",
+    "sources": {
+      "a2z": {
+        "conversion": "gdd-import-1",
+        "evidence": {
+          "manifest_sha256": "bfbfb0ba46e3cb48071fae4faa07469b19f5868d4f8d8bd3fda7e878893f1273"
+        },
+        "license": "MIT / KRAFTON, Inc.",
+        "notice_sha256": "f41faa7d60a3233c64da6eaefb4455deeb07fff983b6bc2d1fa1ca9eab6f0222",
+        "revision": "74343b5fa8522b4167a355bedbe8c004cb7450e2",
+        "url": "https://huggingface.co/datasets/KRAFTON/A2Z-GameSpec-Bench/tree/74343b5fa8522b4167a355bedbe8c004cb7450e2"
+      },
+      "gdi": {
+        "conversion": "gdd-import-1",
+        "evidence": {
+          "commit": "98b5c2d77cb94b3cec0dffb8acce934bb1530f30",
+          "paths_sha256": "a846b91c988bdf045847271a53948026e29d0da14893871cb233c800bba4d127"
+        },
+        "license": "MIT / Blazium Games",
+        "notice_sha256": "23fee0743b0e81e55c3374bd96fec7f748b2918eef6880f3e9a218082a4767d6",
+        "revision": "98b5c2d77cb94b3cec0dffb8acce934bb1530f30",
+        "url": "https://github.com/blazium-games/game-design-index/tree/98b5c2d77cb94b3cec0dffb8acce934bb1530f30"
+      },
+      "genres": {
+        "conversion": "gdd-import-1",
+        "evidence": {
+          "date": "2026-12-19",
+          "listing_sha256": "b2d55b5a1f970aca628f7573f1ca5c2611c9249b95d236f3229a1862c4f06ff5"
+        },
+        "license": "Lab TecnoSocial / metadata and links only, no text or assets",
+        "notice_sha256": "71747c1273b89ffaa8e31124d4ea1c580bbb776fd8ac4b8b9cbf7fc8149f19cf",
+        "revision": "796d08f2651e0abe0694a4bd0384e3f2fde21b6dbf4128aecde1ecc7c0cdec72",
+        "url": "https://gamegenres.labtecnosocial.org/en/"
+      },
+      "glb": {
+        "conversion": "gdd-import-1",
+        "evidence": {
+          "commit": "fcc0b01fcc2fd2d95998478152222e6ab916fcdf",
+          "paths_sha256": "b9b668f0eabd3ace11cb19f2674971b0c0a3a817c2b9b0cf92fb4d6fe69fc414"
+        },
+        "license": "NJU-LINK / CC BY 4.0 task documents, MIT original code, no third-party assets",
+        "notice_sha256": "32876f01679a3d708869f47ba49d3b0361a2cb3bf6672d31c8c01f72de180a91",
+        "revision": "fcc0b01fcc2fd2d95998478152222e6ab916fcdf",
+        "url": "https://github.com/NJU-LINK/GameLogicBench-Tasks/tree/fcc0b01fcc2fd2d95998478152222e6ab916fcdf"
+      },
+      "ogm": {
+        "conversion": "gdd-import-1",
+        "evidence": {
+          "commit": "da3b1ce634613f3f5580205e9e6abdbd074d6cca",
+          "paths_sha256": "61caa0f7c9a7aacae85ee5c9604969eb1961bb05c558ec72eecf945dfa23c89b"
+        },
+        "license": "CC0-1.0 / Thaelith",
+        "notice_sha256": "3ce4b85813f15bd01792a2c90ac10b66a34494c07425cc18ea7c07b230eca7d0",
+        "revision": "da3b1ce634613f3f5580205e9e6abdbd074d6cca",
+        "url": "https://github.com/Thaelith/open-game-mechanics-dataset/tree/da3b1ce634613f3f5580205e9e6abdbd074d6cca"
+      }
+    },
+    "stage": "catalog",
+    "stats": {
+      "bilingual": 31,
+      "decisions": {
+        "gdi": {
+          "added": 8,
+          "material": 228,
+          "merged": 7,
+          "pending": 5
+        },
+        "ogm": {
+          "added": 14,
+          "material": 196,
+          "merged": 7,
+          "pending": 6
+        }
+      },
+      "dependencies": {
+        "curated": 1618,
+        "template": 6477
+      },
+      "dependent_maps": 836,
+      "documents": {
+        "a2z": 2,
+        "gdi": 1750,
+        "genres": 1,
+        "glb": 1,
+        "ogm": 225
+      },
+      "genres": 0,
+      "levels": {
+        "L0": 3,
+        "L1": 37,
+        "L2": 10454,
+        "L3": 10500,
+        "material": 1973
+      },
+      "lifecycle": {
+        "candidate": 37,
+        "published": 0,
+        "retired": 0
+      },
+      "manuscripts": 1,
+      "map_types": {
+        "game": 1373,
+        "genre": 28
+      },
+      "maps": {
+        "curated": 155,
+        "template": 1246
+      },
+      "max_degree": 625,
+      "max_supports": 365,
+      "references": {
+        "curated": 1516,
+        "template": 8453
+      },
+      "slugs": 168,
+      "tasks": {}
+    },
+    "view_sha256": "4c7e8467f6a3328c9a3d241ede091c7dab35c1ba59784c1a15db794a6c1c8388",
+    "zip_sha256": "3048c23856e8a5954cd587fa4182d710875c71665f36086d352ca7f59cbca75e"
+  },
+  {
+    "catalog_version": "2026.12.1",
+    "filter_sha256": "d9010534e836bc3f9c42159e88e967f36b9475646d962804096f6cfbf97736c9",
+    "mode": "evaluation",
+    "snapshot_id": "kbc-a9f6fb699fa99e9326ebdb1d",
+    "sources": {
+      "gdi": {
+        "conversion": "gdd-import-1",
+        "evidence": {
+          "commit": "98b5c2d77cb94b3cec0dffb8acce934bb1530f30",
+          "paths_sha256": "a846b91c988bdf045847271a53948026e29d0da14893871cb233c800bba4d127"
+        },
+        "license": "MIT / Blazium Games",
+        "notice_sha256": "23fee0743b0e81e55c3374bd96fec7f748b2918eef6880f3e9a218082a4767d6",
+        "revision": "98b5c2d77cb94b3cec0dffb8acce934bb1530f30",
+        "url": "https://github.com/blazium-games/game-design-index/tree/98b5c2d77cb94b3cec0dffb8acce934bb1530f30"
+      },
+      "genres": {
+        "conversion": "gdd-import-1",
+        "evidence": {
+          "date": "2026-12-19",
+          "listing_sha256": "b2d55b5a1f970aca628f7573f1ca5c2611c9249b95d236f3229a1862c4f06ff5"
+        },
+        "license": "Lab TecnoSocial / metadata and links only, no text or assets",
+        "notice_sha256": "71747c1273b89ffaa8e31124d4ea1c580bbb776fd8ac4b8b9cbf7fc8149f19cf",
+        "revision": "796d08f2651e0abe0694a4bd0384e3f2fde21b6dbf4128aecde1ecc7c0cdec72",
+        "url": "https://gamegenres.labtecnosocial.org/en/"
+      },
+      "glb": {
+        "conversion": "gdd-import-1",
+        "evidence": {
+          "commit": "fcc0b01fcc2fd2d95998478152222e6ab916fcdf",
+          "paths_sha256": "b9b668f0eabd3ace11cb19f2674971b0c0a3a817c2b9b0cf92fb4d6fe69fc414"
+        },
+        "license": "NJU-LINK / CC BY 4.0 task documents, MIT original code, no third-party assets",
+        "notice_sha256": "32876f01679a3d708869f47ba49d3b0361a2cb3bf6672d31c8c01f72de180a91",
+        "revision": "fcc0b01fcc2fd2d95998478152222e6ab916fcdf",
+        "url": "https://github.com/NJU-LINK/GameLogicBench-Tasks/tree/fcc0b01fcc2fd2d95998478152222e6ab916fcdf"
+      },
+      "ogm": {
+        "conversion": "gdd-import-1",
+        "evidence": {
+          "commit": "da3b1ce634613f3f5580205e9e6abdbd074d6cca",
+          "paths_sha256": "61caa0f7c9a7aacae85ee5c9604969eb1961bb05c558ec72eecf945dfa23c89b"
+        },
+        "license": "CC0-1.0 / Thaelith",
+        "notice_sha256": "3ce4b85813f15bd01792a2c90ac10b66a34494c07425cc18ea7c07b230eca7d0",
+        "revision": "da3b1ce634613f3f5580205e9e6abdbd074d6cca",
+        "url": "https://github.com/Thaelith/open-game-mechanics-dataset/tree/da3b1ce634613f3f5580205e9e6abdbd074d6cca"
+      }
+    },
+    "stage": "catalog",
+    "stats": {
+      "bilingual": 29,
+      "decisions": {
+        "gdi": {
+          "added": 8,
+          "material": 228,
+          "merged": 7,
+          "pending": 5
+        },
+        "ogm": {
+          "added": 14,
+          "material": 196,
+          "merged": 7,
+          "pending": 6
+        }
+      },
+      "dependencies": {
+        "curated": 1618,
+        "template": 6477
+      },
+      "dependent_maps": 836,
+      "documents": {
+        "gdi": 1750,
+        "genres": 1,
+        "glb": 1,
+        "ogm": 225
+      },
+      "genres": 0,
+      "levels": {
+        "L1": 34,
+        "L2": 10442,
+        "L3": 10442,
+        "material": 1972
+      },
+      "lifecycle": {
+        "candidate": 34,
+        "published": 0,
+        "retired": 0
+      },
+      "manuscripts": 0,
+      "map_types": {
+        "game": 1373,
+        "genre": 28
+      },
+      "maps": {
+        "curated": 155,
+        "template": 1246
+      },
+      "max_degree": 625,
+      "max_supports": 365,
+      "references": {
+        "curated": 1516,
+        "template": 8453
+      },
+      "slugs": 168,
+      "tasks": {}
+    },
+    "view_sha256": "ba771d2462a9a5e9221b95500f0f5edcead1e77e87128719480e1b725b91ea02",
+    "zip_sha256": "928f55b43e50eee3d984454277e05983617290be11634914685272eefcdbea65"
+  },
+  {
+    "catalog_version": "2026.12.1",
+    "filter_sha256": "69cc7a81f68fdc1b592e2a6503d6e653ebac6196175180f725d9f363a1d77da6",
+    "mode": "author",
+    "snapshot_id": "kbc-7a2b60bcef53696af25d244a",
+    "sources": {
+      "a2z": {
+        "conversion": "gdd-import-1",
+        "evidence": {
+          "manifest_sha256": "bfbfb0ba46e3cb48071fae4faa07469b19f5868d4f8d8bd3fda7e878893f1273"
+        },
+        "license": "MIT / KRAFTON, Inc.",
+        "notice_sha256": "f41faa7d60a3233c64da6eaefb4455deeb07fff983b6bc2d1fa1ca9eab6f0222",
+        "revision": "74343b5fa8522b4167a355bedbe8c004cb7450e2",
+        "url": "https://huggingface.co/datasets/KRAFTON/A2Z-GameSpec-Bench/tree/74343b5fa8522b4167a355bedbe8c004cb7450e2"
+      },
+      "gdi": {
+        "conversion": "gdd-import-1",
+        "evidence": {
+          "commit": "98b5c2d77cb94b3cec0dffb8acce934bb1530f30",
+          "paths_sha256": "a846b91c988bdf045847271a53948026e29d0da14893871cb233c800bba4d127"
+        },
+        "license": "MIT / Blazium Games",
+        "notice_sha256": "23fee0743b0e81e55c3374bd96fec7f748b2918eef6880f3e9a218082a4767d6",
+        "revision": "98b5c2d77cb94b3cec0dffb8acce934bb1530f30",
+        "url": "https://github.com/blazium-games/game-design-index/tree/98b5c2d77cb94b3cec0dffb8acce934bb1530f30"
+      },
+      "genres": {
+        "conversion": "gdd-import-1",
+        "evidence": {
+          "date": "2026-12-19",
+          "listing_sha256": "b2d55b5a1f970aca628f7573f1ca5c2611c9249b95d236f3229a1862c4f06ff5"
+        },
+        "license": "Lab TecnoSocial / metadata and links only, no text or assets",
+        "notice_sha256": "71747c1273b89ffaa8e31124d4ea1c580bbb776fd8ac4b8b9cbf7fc8149f19cf",
+        "revision": "796d08f2651e0abe0694a4bd0384e3f2fde21b6dbf4128aecde1ecc7c0cdec72",
+        "url": "https://gamegenres.labtecnosocial.org/en/"
+      },
+      "glb": {
+        "conversion": "gdd-import-1",
+        "evidence": {
+          "commit": "fcc0b01fcc2fd2d95998478152222e6ab916fcdf",
+          "paths_sha256": "b9b668f0eabd3ace11cb19f2674971b0c0a3a817c2b9b0cf92fb4d6fe69fc414"
+        },
+        "license": "NJU-LINK / CC BY 4.0 task documents, MIT original code, no third-party assets",
+        "notice_sha256": "32876f01679a3d708869f47ba49d3b0361a2cb3bf6672d31c8c01f72de180a91",
+        "revision": "fcc0b01fcc2fd2d95998478152222e6ab916fcdf",
+        "url": "https://github.com/NJU-LINK/GameLogicBench-Tasks/tree/fcc0b01fcc2fd2d95998478152222e6ab916fcdf"
+      },
+      "ogm": {
+        "conversion": "gdd-import-1",
+        "evidence": {
+          "commit": "da3b1ce634613f3f5580205e9e6abdbd074d6cca",
+          "paths_sha256": "61caa0f7c9a7aacae85ee5c9604969eb1961bb05c558ec72eecf945dfa23c89b"
+        },
+        "license": "CC0-1.0 / Thaelith",
+        "notice_sha256": "3ce4b85813f15bd01792a2c90ac10b66a34494c07425cc18ea7c07b230eca7d0",
+        "revision": "da3b1ce634613f3f5580205e9e6abdbd074d6cca",
+        "url": "https://github.com/Thaelith/open-game-mechanics-dataset/tree/da3b1ce634613f3f5580205e9e6abdbd074d6cca"
+      }
+    },
+    "stage": "full",
+    "stats": {
+      "bilingual": 51,
+      "decisions": {
+        "gdi": {
+          "added": 8,
+          "material": 228,
+          "merged": 7,
+          "pending": 5
+        },
+        "ogm": {
+          "added": 14,
+          "material": 196,
+          "merged": 7,
+          "pending": 6
+        }
+      },
+      "dependencies": {
+        "curated": 1618,
+        "template": 6477
+      },
+      "dependent_maps": 836,
+      "documents": {
+        "a2z": 101,
+        "gdi": 1750,
+        "genres": 135,
+        "glb": 73,
+        "ogm": 225
+      },
+      "genres": 134,
+      "grouped_manuscripts": 100,
+      "levels": {
+        "L0": 141,
+        "L1": 57,
+        "L2": 11061,
+        "L3": 17091,
+        "material": 2278
+      },
+      "lifecycle": {
+        "candidate": 57,
+        "published": 0,
+        "retired": 0
+      },
+      "manuscripts": 100,
+      "map_types": {
+        "game": 1373,
+        "genre": 28
+      },
+      "maps": {
+        "curated": 155,
+        "template": 1246
+      },
+      "max_degree": 625,
+      "max_supports": 366,
+      "references": {
+        "curated": 1516,
+        "template": 8453
+      },
+      "slugs": 168,
+      "tasks": {
+        "atom": 21,
+        "combo": 28,
+        "repo": 23
+      }
+    },
+    "view_sha256": "d4c7ca43c8addf2b5a9af7c0b39718bcf0ef6bb72f68c49d038e89ed519a310a",
+    "zip_sha256": "686052f2b2e8ccab88b77b86148c780024564f012d9cc552dfa8f19192298bc4"
+  },
+  {
+    "catalog_version": "2026.12.1",
+    "filter_sha256": "18b50135c53f24fc7a6229247e6c595d782838a9222ff04fe28dca37a1efce0e",
+    "mode": "evaluation",
+    "snapshot_id": "kbc-d4055b2e5db0e6379452b88c",
+    "sources": {
+      "gdi": {
+        "conversion": "gdd-import-1",
+        "evidence": {
+          "commit": "98b5c2d77cb94b3cec0dffb8acce934bb1530f30",
+          "paths_sha256": "a846b91c988bdf045847271a53948026e29d0da14893871cb233c800bba4d127"
+        },
+        "license": "MIT / Blazium Games",
+        "notice_sha256": "23fee0743b0e81e55c3374bd96fec7f748b2918eef6880f3e9a218082a4767d6",
+        "revision": "98b5c2d77cb94b3cec0dffb8acce934bb1530f30",
+        "url": "https://github.com/blazium-games/game-design-index/tree/98b5c2d77cb94b3cec0dffb8acce934bb1530f30"
+      },
+      "genres": {
+        "conversion": "gdd-import-1",
+        "evidence": {
+          "date": "2026-12-19",
+          "listing_sha256": "b2d55b5a1f970aca628f7573f1ca5c2611c9249b95d236f3229a1862c4f06ff5"
+        },
+        "license": "Lab TecnoSocial / metadata and links only, no text or assets",
+        "notice_sha256": "71747c1273b89ffaa8e31124d4ea1c580bbb776fd8ac4b8b9cbf7fc8149f19cf",
+        "revision": "796d08f2651e0abe0694a4bd0384e3f2fde21b6dbf4128aecde1ecc7c0cdec72",
+        "url": "https://gamegenres.labtecnosocial.org/en/"
+      },
+      "glb": {
+        "conversion": "gdd-import-1",
+        "evidence": {
+          "commit": "fcc0b01fcc2fd2d95998478152222e6ab916fcdf",
+          "paths_sha256": "b9b668f0eabd3ace11cb19f2674971b0c0a3a817c2b9b0cf92fb4d6fe69fc414"
+        },
+        "license": "NJU-LINK / CC BY 4.0 task documents, MIT original code, no third-party assets",
+        "notice_sha256": "32876f01679a3d708869f47ba49d3b0361a2cb3bf6672d31c8c01f72de180a91",
+        "revision": "fcc0b01fcc2fd2d95998478152222e6ab916fcdf",
+        "url": "https://github.com/NJU-LINK/GameLogicBench-Tasks/tree/fcc0b01fcc2fd2d95998478152222e6ab916fcdf"
+      },
+      "ogm": {
+        "conversion": "gdd-import-1",
+        "evidence": {
+          "commit": "da3b1ce634613f3f5580205e9e6abdbd074d6cca",
+          "paths_sha256": "61caa0f7c9a7aacae85ee5c9604969eb1961bb05c558ec72eecf945dfa23c89b"
+        },
+        "license": "CC0-1.0 / Thaelith",
+        "notice_sha256": "3ce4b85813f15bd01792a2c90ac10b66a34494c07425cc18ea7c07b230eca7d0",
+        "revision": "da3b1ce634613f3f5580205e9e6abdbd074d6cca",
+        "url": "https://github.com/Thaelith/open-game-mechanics-dataset/tree/da3b1ce634613f3f5580205e9e6abdbd074d6cca"
+      }
+    },
+    "stage": "full",
+    "stats": {
+      "bilingual": 49,
+      "decisions": {
+        "gdi": {
+          "added": 8,
+          "material": 228,
+          "merged": 7,
+          "pending": 5
+        },
+        "ogm": {
+          "added": 14,
+          "material": 196,
+          "merged": 7,
+          "pending": 6
+        }
+      },
+      "dependencies": {
+        "curated": 1618,
+        "template": 6477
+      },
+      "dependent_maps": 836,
+      "documents": {
+        "gdi": 1750,
+        "genres": 135,
+        "glb": 73,
+        "ogm": 225
+      },
+      "genres": 134,
+      "grouped_manuscripts": 0,
+      "levels": {
+        "L0": 138,
+        "L1": 54,
+        "L2": 10514,
+        "L3": 10835,
+        "material": 2178
+      },
+      "lifecycle": {
+        "candidate": 54,
+        "published": 0,
+        "retired": 0
+      },
+      "manuscripts": 0,
+      "map_types": {
+        "game": 1373,
+        "genre": 28
+      },
+      "maps": {
+        "curated": 155,
+        "template": 1246
+      },
+      "max_degree": 625,
+      "max_supports": 366,
+      "references": {
+        "curated": 1516,
+        "template": 8453
+      },
+      "slugs": 168,
+      "tasks": {
+        "atom": 21,
+        "combo": 28,
+        "repo": 23
+      }
+    },
+    "view_sha256": "b98255a71b93a8387cdabab3720def310c11d3ff3dcba4dc0824d251260cca54",
+    "zip_sha256": "6be2b1d92d42d8815bfafd3a32b78d1bf94debf1a68d0f048a68be99127294b3"
+  }
+]

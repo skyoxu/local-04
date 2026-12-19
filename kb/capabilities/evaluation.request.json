@@ -1,0 +1,44 @@
+{
+  "filter_sha256": "47cb0c687e0cb66eb6674008167171096c29cf61dbea7c53bfc3cb0e4a784509",
+  "items": [
+    {
+      "command": "query",
+      "id": "zh",
+      "level": "L1",
+      "text": "手牌管理"
+    },
+    {
+      "command": "query",
+      "id": "en",
+      "level": "L1",
+      "text": "Hand management"
+    },
+    {
+      "command": "relations",
+      "direction": "out",
+      "id": "graph",
+      "kind": "depends_on",
+      "ref": "map.slay-the-spire/deck-composition-roguelike@0.1.0"
+    },
+    {
+      "command": "query",
+      "id": "ogm",
+      "level": "L1",
+      "source": "ogm",
+      "text": "Relic synergy"
+    },
+    {
+      "command": "open",
+      "id": "pin",
+      "ref": "card.hand@0.1.0"
+    },
+    {
+      "command": "open",
+      "id": "isolation",
+      "ref": "input.sort_side@0.1.0"
+    }
+  ],
+  "mode": "evaluation",
+  "schema": "local-capability.request.v2",
+  "snapshot_id": "kbc-5c81cbef181c87c350fd0e62"
+}

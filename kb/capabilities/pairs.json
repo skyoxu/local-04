@@ -1,0 +1,54 @@
+{
+  "C": {
+    "profile": "C",
+    "level": "L2",
+    "limit": 10
+  },
+  "D": {
+    "profile": "D",
+    "level": "L2",
+    "limit": 10
+  },
+  "pairs": [
+    [
+      "手牌管理",
+      "Hand management"
+    ],
+    [
+      "卡组构筑",
+      "Deck building"
+    ],
+    [
+      "路线选择",
+      "Map routing"
+    ],
+    [
+      "遗物协同",
+      "Relic synergy"
+    ],
+    [
+      "辅助模式",
+      "Assist mode"
+    ],
+    [
+      "有效帧",
+      "Active frames"
+    ],
+    [
+      "共享资源池",
+      "Shared resource pool"
+    ],
+    [
+      "冷却时间",
+      "Cooldown"
+    ],
+    [
+      "目标选择",
+      "Target selection"
+    ],
+    [
+      "难度调节",
+      "Adjustable difficulty"
+    ]
+  ]
+}

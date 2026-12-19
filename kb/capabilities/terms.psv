@@ -1,0 +1,51 @@
+card.hand|手牌管理|Hand management|g:card-draw-hand-management|Draw into a limited hand and discard or exhaust cards each turn. Deck composition stays separate.|抽牌与手牌管理,Card draw and hand management
+card.deck|卡组构筑|Deck building|g:deck-composition-roguelike|Change the run deck between encounters to shape later draws. Playing a card is separate.|构筑牌组,Deckbuilding
+map.route|路线选择|Map routing|g:roguelike-map-routing|Choose a branch on a run map by comparing the risk and reward of its nodes.|路径选择
+run.relic|遗物协同|Relic synergy|g:relic-passive-synergy o:relic_synergy|Both combine passive items with other systems to modify behavior. Keep item requirements local.|
+combat.chain|连击衔接|Combo chaining|g:combo-chain-system o:combo_chain|Both link attacks through timing or cancellation windows. Hit requirements vary by move.|连击
+combat.parry|招架|Parry|g:parry-counter-attack o:parry|Both time a defensive action against an incoming hit. Specific rewards and counters vary.|格挡,弹反
+combat.block|持续格挡|Block|o:block|Maintain defense to limit eligible damage without requiring a precisely timed counter.|格挡
+combat.aim|开镜瞄准|Aim down sights|g:aim-down-sights-shooting o:aim_down_sights|Both focus aim for precision. A movement penalty belongs to the shooting variant.|瞄准
+access.assist|辅助模式|Assist mode|g:assist-mode-accessibility o:assist_mode|Both enable optional help. The particular timing, navigation or penalty changes are local.|辅助
+access.difficulty|难度调节|Adjustable difficulty|g:difficulty-accessibility-mode o:adjustable_difficulty|Both let players change challenge pressure. The reduced difficulty variant only eases play.|难度设置
+world.schedule|昼夜日程|Day night schedule|g:day-night-schedule-loop o:day_night_schedule|Both schedule activities by time of day. Keep each game's gates and phase lengths local.|
+inventory.limit|背包容量|Inventory limit|o:inventory_limit|Bound carried items by space, slots or weight. This says nothing about excess item disposition.|背包已满,背包满,Inventory full,Full inventory
+time.cooldown|冷却时间|Cooldown|o:cooldown_time|Delay reuse of an action until its own recharge interval ends.|冷却,技能冷却
+time.deadline|限时挑战|Timed challenge|o:timed_challenge|Require success before a visible deadline after a trigger. Expiry consequences vary.|
+economy.pool|共享资源池|Shared resource pool|o:shared_resource_pool|Multiple participants contribute to or spend a common balance. Arbitration order is separate.|共享能量池,共享资源
+combat.active|有效帧|Active frames|t:atom_active_frames|Check range while the strike is active. Declaring a strike does not establish a hit.|攻击有效帧
+combat.target|目标选择|Target selection|t:atom_target_selection|Select a hostile target among alternatives. Selection does not fire a weapon.|锁定目标
+combat.hit|命中判定|Hit registration|t:atom_hitbox|Determine affected targets during a swing. Damage amount is separate.|
+combat.stun|受击硬直|Hit stun|t:atom_hitstun_recovery|Restrict actions during a control effect and track recovery.|
+combat.vitality|生命值管理|Health management|g:depletable-health-pool|Track depletion of a health pool. Death triggers are separate.|
+combat.status|状态结算|Status resolution|t:repo_openrpg_status_engine|Resolve status effects on combatants. Individual effect rules stay local.|
+combat.shot|投射物运动|Projectile motion|t:repo_youtd2_projectile_engine|Advance a projectile through flight and resolve contact independently of its launch.|
+motion.gravity|重力运动|Gravity|o:gravity|Apply acceleration to affected bodies. No universal vector is implied.|重力
+motion.route|寻路|Navigation|t:atom_move_navigation|Route an agent to a destination around obstacles. Avoidance between agents is separate.|路径规划
+motion.body|角色移动|Character movement|t:atom_move_slide_3d|Advance a character across terrain while respecting contact constraints.|
+motion.jump|跳跃落地|Jump landing|t:atom_jump_landing|Launch and land on a reachable platform. Platform motion is a separate constraint.|
+motion.platform|移动平台|Moving platform|o:moving_platform|Transport riders with a moving support. Timing and dismount vary.|
+motion.group|群体避让|Group avoidance|t:atom_group_avoidance|Coordinate unit movement to avoid each other while approaching assigned goals.|
+motion.flock|群体跟随|Flocking|o:flocking|Coordinate nearby agents to move as a group. Group objectives stay local.|
+motion.dash|冲刺|Dash|o:dash|Move rapidly over a short interval. No invulnerability is implied.|
+ai.patrol|巡逻|Patrol|o:patrol|Maintain a guard route or post between interruptions.|
+ai.alert|警戒状态|Alert state|o:alert_state|Change awareness and behavior in response to intruder evidence.|
+ai.vision|视线检测|Line of sight|o:line_of_sight_detection|Check visibility between observer and target subject to occlusion.|
+ai.plan|行动规划|Action planning|t:atom_plan_orchestrator|Choose actions toward goals as the world changes.|
+ai.search|末次位置搜索|Last known position search|o:last_known_position_search|Search around the last known position after losing contact.|
+economy.queue|生产队列|Production queue|t:atom_production_queue|Queue orders and track their progress to completion.|
+economy.harvest|资源采集|Resource gathering|t:repo_rts_harvest_engine|Collect resources and deliver them for use.|
+economy.supply|资源供应|Supply logistics|g:resource-chain-logistics|Move resources through a supply chain. Production rules vary.|
+strategy.grid|网格移动|Grid movement|g:tactics-grid-movement|Choose permitted destinations on a grid. Cell constraints depend on the board.|
+strategy.assign|单位分配|Unit assignment|g:unit-assignment-puzzle|Allocate units to positions or tasks under slot constraints.|
+strategy.territory|领地控制|Territory control|o:territory_control|Capture or retain regions on a contested map.|
+strategy.turn|战术回合|Tactics turn|t:combo_tactics_turn|Coordinate turns and permitted unit actions on a tactical board.|
+action.queue|动作调度|Action scheduling|t:repo_slayrobot_action_stack|Order queued actions for resolution. Individual actions define their own effects.|
+combat.deflect|拦截传球|Pass interception|t:combo_lane_deny|Position a defender to deny a pass between opponents.|
+motion.ball|球体运动|Ball motion|t:combo_magnus_roll_3d|Advance ball flight, bounce and roll. Surface response is local.|
+physics.dice|骰面读取|Dice readout|t:atom_dice_read|Read a die after its physical motion settles.|
+terrain.grid|网格地形|Grid terrain|t:combo_dualgrid_terrain|Represent occupied and empty terrain cells and derive their visible boundaries.|
+puzzle.piece|落块放置|Falling piece placement|g:block-placement-tetromino|Position falling pieces on a board for settlement.|
+input.expiry|分类超时判定|Classification timeout|a:bin_bit|Record a missed classification separately from a wrong direction when no input arrives before expiry.|未作答超时
+input.timed_sort|限时双向归类|Timed binary sorting|a:bin_bit o:timed_challenge|Specialize a visible deadline to a two-way choice with distinct wrong and missed responses.|双向限时判断
+terrain.light|光照遮挡|Light occlusion|t:atom_light_occlusion|Determine lit surfaces from a torch and wall layout. Guard awareness is independent.|
