@@ -1,0 +1,4 @@
+combo_alert_escalation_loop|4-7|ai.pursue|Visible intruders prompt a chase.
+combo_alert_escalation_loop|4-7|ai.search|Search where contact was lost.
+combo_search_last_known|20-23|ai.pursue|Close distance while the target is visible.
+repo_td_income|10-12|resource.spend|A tower shot consumes ammunition.

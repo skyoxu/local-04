@@ -1,0 +1,9 @@
+g:cover-based-positioning|terrain cover defense bonus|地形掩体防御加成|g:cover-based-shooting|The shooter leans out to fire.
+g:cover-based-shooting|blind fire from cover|依托掩体盲射|g:cover-based-positioning|站在石墙后只获得防御加成。
+g:lock-delay-placement|adjust a landed piece before locking|方块落地延迟锁定|g:hard-drop-placement|The piece instantly locks on impact.
+g:hard-drop-placement|instant drop and lock|方块硬降立即锁定|g:lock-delay-placement|落地后仍可左右调整。
+o:cover_seeking|seek shelter from hostile sightlines|受威胁时寻找掩体|g:cover-based-shooting|A stationary unit fires from its current shelter.
+o:last_known_position_search|investigate the last sighting after losing contact|失联后搜索最后目击位置|o:chase|敌人在视野内时一路紧追。
+o:crafting_queue|queue recipes at a crafting station|制作台配方排队|c:queue_refund|Cancel the factory head order for a refund.
+o:hit_stun|loss of control on hit|受击硬直|c:status_replace|A potion replaces an older speed bonus.
+o:shared_resource_pool|jointly spend a common reserve|多人共用同一余额|c:bond_return|A solo deposit earns interest.
