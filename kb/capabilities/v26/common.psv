@@ -1,0 +1,37 @@
+c:shield_absorb|different|刺客在长矛触身前翻滚避开。|The assassin rolls clear before the spear connects.|角色没有损失生命。|The actor loses no health.|未命中，不能证明消耗护盾容量。|A miss does not demonstrate shield expenditure.
+c:shield_absorb|insufficient|伤害面板显示零。|The damage panel reads zero.|护盾也可能让最终伤害归零。|A shield can also yield zero net damage.|需核对是否命中及护盾余量变化。|Check contact and the change in shield reserve.
+c:shield_absorb|coexists|格挡削减部分伤害，余量再扣屏障值。|A block reduces damage and the rest drains barrier points.|两层都减少生命损失。|Both layers reduce health loss.|分别核对格挡和屏障扣款，两者可同时成立。|Check mitigation and barrier spending separately. Both can occur.
+c:bank_debit|different|所有请求读帧初余额，到帧末才扣费。|Every request reads the opening balance and pays at frame end.|都共用一个账户。|All requests share an account.|后来的请求看不到本帧先前支出。|Later requests cannot see earlier spending within the frame.
+c:swing_limit|different|刀刃离开后再次接触同一人，原挥击再扣一次血。|A blade leaves and touches the same foe again in one swing, dealing another hit.|都是一次挥击里的接触。|Both contacts belong to one swing.|重入再次伤害同一对象，排除本次去重。|A repeat hit on the same subject rules out deduplication for that swing.
+c:swing_limit|coexists|长矛只在刺出时有效，此次每个敌人最多中一次。|A spear is active only during thrust and each foe can be hit once per thrust.|都限制命中。|Both constrain hits.|时窗和每对象次数可分别成立。|Timing and per-target limits can both apply.
+c:status_replace|different|第二次眩晕把新时长加到剩余时长上。|A second stun adds its duration to the remainder.|控制时间发生变化。|Control duration changes.|累加保留旧时长，覆盖则舍弃它。|Addition keeps remaining time, replacement discards it.
+c:queue_refund|insufficient|工厂从列表中撤下首个订单。|The factory removes the first order from its list.|队首消失了。|The head disappears.|无法判断预付款是否退回及退回比例。|Repayment and its fraction are unspecified.
+c:frame_events|different|拖动播放头略过挥刀动作，途经事件不触发。|Seeking past the slash skips intervening events.|播放位置都跨过事件标记。|The playhead crosses event markers.|定位跳转不同于连续播放。|A seek is distinct from continuous playback.
+c:cell_contest|different|两枚棋子分别走向对方脚下的格子，交换被拒。|Two pieces try to enter each other's cells and the exchange fails.|两者都停下。|Both remain in place.|目标格有两个，未争用同一格。|There are two destinations, not one contested cell.
+c:swap_denial|different|两个士兵同时争抢同一空位而被拒。|Two soldiers compete for a single free place and both moves fail.|双方都停步。|Both stay put.|没有相互进入对方原位。|Neither attempted to enter the other's origin.
+c:field_cap|different|阵容栏满后拒绝购买新成员。|A full roster prevents buying more members.|都有数量上限。|Both impose a cap.|购买被拒，不能推出持有后择优出战。|Refused acquisition does not imply ranking owned units.
+c:bond_return|different|每回合无条件增加一枚金币。|One coin is granted unconditionally each turn.|财富随时间增加。|Wealth grows over time.|没有先投入本金的行为。|No principal is committed first.
+c:kite_cycle|insufficient|弓手退到桥后。|An archer falls back behind a bridge.|远程角色拉开距离。|A ranged unit increases distance.|缺少射后恢复与重返射程的证据。|Recovery after firing and return to range are unconfirmed.
+c:lane_intercept|different|后卫在接球人控球后将球抢走。|A defender steals the ball after the receiver controls it.|都能夺回球权。|Both can regain possession.|传球已经完成，夺球发生在接球后。|The pass was complete when possession changed.
+c:reverse_dock|different|飞行器机头朝内慢速靠泊。|A craft docks slowly nose first.|都低速进入泊位。|Both enter a berth slowly.|接触端是机头。|Contact is made with the nose.
+c:throw_break|different|双方抓取在同一刻碰撞，没有人被抓住。|Two grabs clash at once and neither takes hold.|没有人被投出。|No fighter is thrown.|尚未被抓，不存在抓住后的挣脱。|An escape requires a prior hold.
+c:throw_clash|different|摔跤手被抱住后按键脱身。|A wrestler escapes by pressing a button after capture.|最终没有投掷。|No throw follows.|先发生了有效抓取，之后才解脱。|A valid grab preceded the escape.
+c:salvage_ore|different|怪物阵亡立即给队伍结算矿石。|The team instantly receives ore when a monster dies.|击败敌人带来资源。|Defeating an enemy yields resources.|直接奖励不涉及加工遗骸。|A direct reward does not process remains.
+c:discard_recycle|different|新战斗开始时洗混初始牌库。|Shuffle the starting deck at the start of a fight.|都洗牌。|Both shuffle cards.|未发生缺牌时从弃牌区补充。|No discard refill was triggered by a draw shortage.
+c:action_veto|different|灼烧使攻击只剩一半伤害，命中事件照常触发。|Burn halves attack damage and the hit event still fires.|状态改变攻击。|A status changes an attack.|行动仍结算，数值变化不是取消。|Execution still occurs despite the numeric change.
+c:aura_range|insufficient|爆炸圈内的单位掉血。|Units lose health inside a blast circle.|效果有半径。|The effect has a radius.|单次范围结算不能证明投射了持续状态。|One area hit does not establish a projected status.
+o:damage_over_time|different|踩中铁蒺藜只扣一次血，随后每秒播放提示音。|A caltrop hurts once, followed by a sound every second.|同时出现伤害和频率。|Damage and frequency appear together.|周期修饰声音，未修饰失血。|The cadence applies to sound, not health loss.
+o:damage_over_time|coexists|火球命中造成爆伤，烧伤随后反复扣血。|A fireball bursts on contact and the burn then drains health repeatedly.|两者都由一次命中引起。|One impact causes both.|初伤和后续伤害分别有据，可同时保留。|Both immediate and repeated losses are supported.
+o:gravity|insufficient|碎片朝圆心移动。|Fragments move toward the center.|运动方向与吸引一致。|Motion is consistent with attraction.|还需重力场或加速度依据，方向本身不足。|Direction alone lacks evidence of gravity or acceleration.
+o:gravity|different|箭头朝下，仅用于标出出口。|An arrow points down only to mark an exit.|都涉及向下。|Both involve a downward direction.|标识朝向不对物体施力。|A sign applies no force to bodies.
+o:friendly_fire|different|队长为队友加装甲以抵御敌箭。|A captain armors allies against enemy arrows.|同伴与攻击都出现。|Allies and attacks both appear.|己方提供保护，伤害来源是敌方。|The ally protects, and the enemy causes harm.
+o:stamina|insufficient|甲跑步消耗储备，乙休息恢复数值。|Runner A spends a reserve while B rests to recover a meter.|有消耗和恢复。|Spending and recovery both occur.|不能把乙的恢复归到甲的储备。|B's recovery cannot be assigned to A's reserve.
+o:run|different|失败后开始新一局，角色仍在起点。|A new run begins after failure with the actor still at spawn.|英文都可称为 run。|Both senses use the word run.|局次重启没有角色移动。|A session restart establishes no locomotion.
+o:cooldown_time|different|施法者首次施法前必须蓄力。|The caster charges before the first cast.|技能暂不可用。|The skill is temporarily unavailable.|首次发动前准备不同于发动后限制复用。|Preparation before first use differs from a reuse restriction.
+o:last_known_position_search|different|警卫始终看见闯入者并紧随其后。|The guard keeps the intruder in view and follows closely.|都追踪目标。|Both track a target.|未失去视野，仍在直接追逐。|Visibility persists throughout direct pursuit.
+o:cover_seeking|insufficient|单位出生在沙袋旁。|The unit spawns beside sandbags.|单位靠近掩护物。|The unit is near cover.|未出现基于威胁主动选择位置的行为。|Threat-driven position selection is unobserved.
+g:cover-based-shooting|different|盾墙后只能获得防御奖励，开火必须离开。|The wall grants defense but firing requires leaving it.|都使用遮蔽物。|Both use cover.|射击发生在掩体之外。|Firing occurs away from cover.
+g:cover-based-shooting|coexists|士兵靠墙获得减伤，还能伸枪盲射。|A soldier takes less damage by a wall and can fire blindly from it.|同一掩体支持两项操作。|One cover position supports both.|防御和射击有独立描述，两者都保留。|Defense and shooting are separately stated and both apply.
+g:cover-based-positioning|insufficient|角色从矮墙后探身发射。|The actor leans out from a low wall and fires.|都处于掩体附近。|Both occur near cover.|没有说明站位带来的防御加成。|A defensive positioning bonus is unspecified.
+g:hard-drop-placement|different|方块落地后仍能平移一格。|A landed piece can still shift one cell.|方块都已抵达底部。|Both pieces have landed.|落地后仍可调位，未立即锁定。|The piece is still adjustable after landing.
+g:lock-delay-placement|different|按下直落后方块立刻固定。|Pressing drop immediately fixes the piece.|方块都停止下落。|Both pieces stop falling.|没有落地后的调整时间。|No post-landing adjustment is available.

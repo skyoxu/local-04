@@ -1,0 +1,28 @@
+c:shield_absorb|positive|岗哨受击后屏障从七格降为两格，挡下五点冲击。
+c:shield_absorb|different|A grappling line hoists the scout out of the blast before impact.
+c:shield_absorb|insufficient|战斗记录只显示角色的生命仍是满值。
+c:shield_absorb|coexists|A barrier spends two points on the first bolt and the mage sidesteps the next.
+c:swing_limit|positive|A returning enemy is immune to another hit from that same slash.
+c:swing_limit|different|一记回旋斩往返经过守卫，两次都结算伤害。
+c:swing_limit|insufficient|This sword has a long follow through.
+c:swing_limit|coexists|有效期间可以击中三名不同敌人，每名敌人本次至多受击一次。
+c:cell_contest|positive|Both couriers stay put after trying to enter the empty plaza on the same tick.
+c:cell_contest|different|两支小队相向换位，系统同时拦下了两队。
+c:cell_contest|insufficient|单位行动阶段结束后仍留在原地。
+c:cell_contest|coexists|Contested tiles reject all movers and a separate rule prevents exchanges.
+o:damage_over_time|positive|Burning steadily drains the victim's health every three seconds.
+o:damage_over_time|different|落石砸下扣一次血，之后每秒显示剩余路程。
+o:damage_over_time|insufficient|A blue ring remains around the struck unit for a minute.
+o:damage_over_time|coexists|利刃划破护甲造成首伤，此后伤口每回合扣血。
+g:cover-based-shooting|positive|A crouched soldier can use blind fire from cover.
+g:cover-based-shooting|different|木箱只提供防御加成，守军离开木箱后才能开枪。
+g:cover-based-shooting|insufficient|A sniper is next to a sandbag.
+g:cover-based-shooting|coexists|机器人依托掩体盲射，同时受到的火力减半。
+o:friendly_fire|positive|Our rifle shots injure teammates caught in the crossfire.
+o:friendly_fire|different|队员给同伴加上减伤增益。
+o:friendly_fire|insufficient|An allied medic is down after the skirmish.
+o:friendly_fire|coexists|我军地雷伤及友军，但己方防护服可减轻爆炸伤害。
+o:gravity|positive|The field applies downward gravitational acceleration to the crate.
+o:gravity|different|导航线指向地面，物体仍停在空中。
+o:gravity|insufficient|A loose object moves toward a landmark.
+o:gravity|coexists|气球受到向下的重力和向上的浮力。
