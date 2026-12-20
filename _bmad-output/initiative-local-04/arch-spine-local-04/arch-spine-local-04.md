@@ -486,3 +486,13 @@ Schema 只用一个受限关键字子集（`type`、`required`、`properties`、
 版本 2026.12.5 继承同模式 v2.3 视图的资料与决策，入口 reader24.py。L2 读取增加 evidence.py，comparison 可增补 strength、candidate_only 和 lines。按模式独立固定回执，保留 v2.3 读取器和快照。隔离侧排除 A2Z 整源及其派生，评测材料不进入包内。
 
 未扩展 Capability 或八类模板字段。详见 [v2.4 交接与对照](../../../kb/capabilities/v24/README.md)和 [ADR-0044](../../../docs/adr/ADR-0044-bounded-evidence.md)。
+
+## 机制质量增量 v2.5 和 v2.6
+
+依据 Local 01 本地 e8ac0fc 更新本轮范围。v2.5 先复审五源，根据行为证据拆出可复用的 L2 候选并保留实例，补双语检索词和显式多对多关联。先冻结四源，再单独加入创作侧 A2Z 派生内容。不以新增数量、比例或覆盖率验收。
+
+v2.6 仅启用可选 counterexamples，按稳定 ID 和版本绑定具体描述、相似点、判别依据及来源或构造标记。分别处理行为不同、信息不足和可以共存。其余七项继续暂缓。没有反例时保持未知，不新增必填、空占位或预审门槛。旧读取入口、历史包及签认保持原样。
+
+两阶段同模式定义快照相同，第二阶段新增独立索引和读取工具。按过滤摘要、包摘要及完整 ref 隔离缓存，拒绝跨版本或跨模式回退。反例不改变检索排序。
+
+见 [定义增量](../../../kb/capabilities/v25/README.md)、[反例交接](../../../kb/capabilities/v26/README.md)和 [ADR-0045](../../../docs/adr/ADR-0045-definition-contrast.md)。
