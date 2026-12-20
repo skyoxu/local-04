@@ -1,0 +1,14 @@
+c:reaction_network|different|一次冲击同时点亮范围内所有灯，灯彼此不影响。|A pulse lights every nearby lamp at once, independently.|一次操作产生多个结果。|One action produces many outcomes.|缺少前一节点触发后一节点的传播。|No node triggers a subsequent one.
+c:slide_step|different|地板在角色滑行期间按实时时钟翻转。|Floor panels flip in real time while the character slides.|环境和移动都在变化。|The environment and motion both change.|时钟持续推进，不以滑停作为单步触发。|Time runs continuously instead of stepping on slide completion.
+c:symbol_feedback|different|答题后逐格标红放错的符号。|The puzzle marks each wrong symbol location in red.|都给出猜测反馈。|Both provide feedback on a guess.|明确指出错误位置，超出了仅反馈分类总数的范围。|Explicit locations exceed aggregate counts alone.
+c:mirror_face|insufficient|光束在一面镜子处转弯。|A beam changes direction at a mirror.|正面可以反射。|A front face can reflect.|没有背面入射结果，无法确定背面吸收。|The reverse face has not been tested for absorption.
+c:polarity_flip|different|推进器朝固定方向增加推力。|A thruster increases thrust in a fixed direction.|物体速度改变。|Velocity changes.|增强同向力并未颠倒吸斥方向。|Increasing a force does not reverse attraction and repulsion.
+c:origin_vacancy|different|拖动预览仍保留原插槽占用，放下才解除。|The origin remains occupied during preview until release.|都可拖放。|Both allow dragging.|试放时原位仍不可用。|The original slot is unavailable during preview.
+c:segment_equation|different|从库存添加一根火柴完成等式。|Add a spare match from inventory to complete the equation.|都修改了数字。|Both alter digits.|增加材料而非移动原有笔画。|A new segment is added instead of relocating one.
+c:prefix_reverse|different|交换序列最后两项，开头保持不变。|Exchange only the last two entries and preserve the beginning.|都改变顺序。|Both change order.|操作范围不含首项。|The changed segment excludes the first item.
+c:false_start|different|提示音前的按键被忽略，挑战继续。|An early key is ignored and the challenge continues.|都有过早输入。|Both include early input.|忽略输入没有立即判负。|Discarding input does not fail the attempt.
+c:target_dwell|coexists|光标必须先按时到达，再持续停留到读条结束。|The pointer must arrive on time and then remain until a gauge fills.|两个时段都约束光标。|Both intervals constrain the pointer.|进入期限与驻留时长可同时规定。|Arrival deadline and dwell duration can coexist.
+c:mask_toggle|different|一次操作把同组灯全部熄灭。|One command turns every linked lamp off.|一个开关影响多灯。|One switch affects several lights.|原本关闭的灯仍关闭，并未逐位取反。|Previously dark lamps stay dark rather than toggling.
+c:board_merge|different|拖动一个棋子叠到同值棋子上，其他棋子不动。|Drag one tile onto an equal tile while the rest stay put.|都能合并同值块。|Both merge equal tiles.|只移动选中块，未对全盘施加方向。|Only the selected tile moves, with no board-wide command.
+c:uncross|different|玩家剪断一根线使交叉消失。|A player cuts a cord to remove a crossing.|交叉数下降。|Crossings decrease.|通过断边而非移动顶点改变图形。|An edge is removed instead of repositioning a vertex.
+c:late_dispatch|insufficient|订单已过期但仍显示在列表中。|An expired order remains listed.|过期后记录仍存在。|A record persists after expiry.|无法据此确认是否可配送或有折价。|Late dispatch eligibility and reduced payment remain unknown.
