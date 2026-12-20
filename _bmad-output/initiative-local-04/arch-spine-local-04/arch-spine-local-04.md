@@ -478,3 +478,11 @@ Schema 只用一个受限关键字子集（`type`、`required`、`properties`、
 按同模式 v2.2 父包构建 2026.12.4，保留节点、边和原件。检索代码摘要参与快照。按作品、机制词、分句行为建立候选，先核对目标与效果再排序，query、open、relations 外层契约不变。新增匹配依据只进入 comparison。仅消费端执行同稿重放。
 
 见 [v2.3 回执、场景对照与消费约定](../../../kb/capabilities/v23/README.md)和 [ADR-0043](../../../docs/adr/ADR-0043-query-evidence.md)。
+
+## 同一对象的证据与弱相关参考 v2.4
+
+根据 Local 01 的 kb-cd23-results.md，保留作品消歧，按中英文动作、作用对象、效果、频率、单位及生命周期检索。只在同一对象和范围有明确承接时跨相邻两行。换主语、否定、例外、范围变化或空行应停止关联。保留单行可独立成立的参考。检索强度和规则等价分开，弱相关仅展示来源和依据。不得自动签认、拦截编辑或按候选总数验收。
+
+版本 2026.12.5 继承同模式 v2.3 视图的资料与决策，入口 reader24.py。L2 读取增加 evidence.py，comparison 可增补 strength、candidate_only 和 lines。按模式独立固定回执，保留 v2.3 读取器和快照。隔离侧排除 A2Z 整源及其派生，评测材料不进入包内。
+
+未扩展 Capability 或八类模板字段。详见 [v2.4 交接与对照](../../../kb/capabilities/v24/README.md)和 [ADR-0044](../../../docs/adr/ADR-0044-bounded-evidence.md)。

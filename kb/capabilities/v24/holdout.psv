@@ -1,0 +1,54 @@
+periodic|damage_over_time|strong|Venom saps four hit points from its victim at three second intervals.
+periodic|damage_over_time|strong|只要诅咒还没解除，勇士每过两秒便少一格血。
+periodic|damage_over_time|strong|站在酸池中的怪物每秒损失1.5%的生命值。
+periodic|damage_over_time|strong|The curse drains the knight's health each round until dispelled.
+contact|health|reference|A collision with a mine costs the pilot two hearts.
+contact|health|reference|撞上护栏的那一刻，玩家掉一格血。
+contact|!damage_over_time|-|Each new touch of the pad inflicts one wound. The glow pulses every 0.3 seconds.
+contact|!damage_over_time|-|刺球首次命中扣两点血，之后半秒不受伤害。
+gravity|gravity|reference|An invisible attraction pulls loose objects toward the core.
+gravity|gravity|reference|环形场地有朝向中心的吸力，把小球往内拉。
+gravity|gravity|strong|A gravity well bends the trajectory of falling debris toward its core.
+gravity|!gravity|-|箭头指着下方的落点，镜头跟着主角旋转。
+gravity|!gravity|-|The navigation dial points toward the center of the world.
+gravity|g:magnetic-field-combat|reference|通电的磁场把铁制物体推开。
+friendly|friendly_fire|strong|Stray arrows may wound members of your own team.
+friendly|friendly_fire|strong|爆炸范围内的同伴也可能被炸伤。
+friendly|friendly_fire|strong|我方发射的炮弹会误伤友军。
+friendly|!friendly_fire|-|While a squadmate holds the flag, nearby allies take less damage from attacks.
+friendly|!friendly_fire|-|屏障能替友军吸收飞来的炮弹伤害。
+motion|run|strong|The scout keeps jogging downhill past the ruins.
+motion|run|strong|玩家推住摇杆，人物就朝那个方向小跑。
+motion|!run|-|The runner logs the score from their last run.
+motion|!run|-|每局用不同的速度生成障碍。
+resource|oxygen|strong|While submerged the diver gradually loses oxygen.
+resource|reload|strong|猎人把剩余的子弹装入弹匣。
+resource|durability|strong|Using this tool costs one point of durability per hit.
+resource|fuel|strong|车辆加速时每秒消耗燃料。
+resource|!fuel|-|A fuel gauge is visible above the vehicle.
+resource|cooldown_time|strong|The archer must wait 1.25 seconds before the next shot.
+resource|stamina|strong|角色翻滚消耗体力，停止动作后体力逐渐恢复。
+resource|!cooldown_time|-|图标在技能发动后亮起三秒。
+adjacent|damage_over_time|joined|A curse damages the scout.\nThat effect recurs every two turns.
+adjacent|damage_over_time|joined|敌人灼烧后损失一点生命。\n同一名敌人每隔三秒结算一次。
+adjacent|damage_over_time|joined|Unit 27 loses 2 HP to venom.\nUnit 27 suffers that loss each round.
+adjacent|damage_over_time|joined|毒素让玩家每次扣一格血。\n此效果每500毫秒生效一次，直到解毒。
+adjacent|stamina|joined|Sprinting drains the hero's stamina.\nThat hero regenerates stamina at rest.
+adjacent|cooldown_time|joined|炮塔2发射导弹。\n炮塔2等待三秒才能再次发射。
+boundary|!damage_over_time|-|Unit 27 loses 2 HP to venom.\nUnit 28 suffers that loss each round.
+boundary|!damage_over_time|-|A venomous bite wounds the enemy.\nA bell tolls every turn.
+boundary|!damage_over_time|-|The guard suffers burn damage.\nThe same guard regains armor every second.
+boundary|!damage_over_time|-|A poison cloud damages the hero in battle.\nOutside battle that effect repeats every second.
+boundary|!damage_over_time|-|毒气让主角掉血。\n该效果不会每秒触发。
+boundary|!damage_over_time|-|敌方单位受到灼伤。\n该效果每秒只播放一次音效。
+boundary|!damage_over_time|-|怪物因酸液受伤。\n\n该效果每秒结算。
+boundary|!damage_over_time|-|敌人身上有层毒雾。\n此效果每两秒触发一次。
+boundary|!cooldown_time|-|The turret shoots at the door.\nThe guard waits four seconds before moving.
+boundary|!stamina|-|奔跑消耗角色体力。\n另一名角色休息后恢复体力。
+ordinary|-|-|A purchase control moves inside the receipt window.
+ordinary|-|-|The map marks a city with a purple dot.
+ordinary|-|-|若棋子落到棋盘内部，则换一种字体。
+ordinary|-|-|The lantern exchanges shadows with a folded moth.
+mixed|map.heavy-rain/dialogue-choice-consequences|any|《Heavy Rain》剧情分支
+reverse|everything|work|work:Everything
+reverse|heavy-rain|work|作品：Heavy Rain
