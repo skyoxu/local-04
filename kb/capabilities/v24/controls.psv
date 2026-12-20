@@ -1,0 +1,67 @@
+periodic|damage_over_time|strong|Acid eats away 3 HP from the enemy every 0.5 seconds.
+periodic|damage_over_time|strong|The victim loses two hit points per turn until cleansed.
+periodic|damage_over_time|strong|燃烧期间，目标每隔0.4秒受到2点伤害。
+periodic|damage_over_time|strong|没有额外奖励。\n中毒时角色每秒流失五点生命。
+periodic|damage_over_time|strong|毒雾让敌人持续掉血。
+contact|health|reference|On collision the player loses 4 HP once.
+contact|health|reference|触碰尖刺时角色一次扣除三点生命。
+contact|!damage_over_time|-|On contact take damage once. The shield recharges every second.
+contact|!damage_over_time|-|A trap hits once per contact, then waits two seconds before rearming.
+contact|!damage_over_time|-|敌人碰撞时只扣一次血，每秒刷新碰撞提示。
+contact|!damage_over_time|-|Damage numbers fade after two seconds.
+gravity|gravity|strong|A constant downward acceleration of 9.8 m/s² pulls the avatar toward the ground.
+gravity|gravity|strong|角色在重力作用下不断向地面加速。
+gravity|gravity|reference|A radial force pulls bodies toward the center of the sphere.
+gravity|gravity|reference|球面上的角色持续受到指向球心的吸力。
+gravity|!gravity|-|The compass points toward the gravity marker.
+gravity|!gravity|-|方向箭头始终指向球心。
+gravity|!gravity|-|The camera tilts down by 4 degrees every second.
+gravity|g:magnetic-field-combat|reference|A magnet draws the character toward a track.
+friendly|friendly_fire|strong|Your bullets can wound allied players.
+friendly|friendly_fire|strong|队员射出的箭矢也会伤及同伴。
+friendly|friendly_fire|strong|Projectiles hit teammates and reduce their health.
+friendly|!friendly_fire|-|A shield protects allies by reducing projectile damage by 20%.
+friendly|!friendly_fire|-|对友方开启护盾，子弹对队友造成的伤害降低一半。
+friendly|!friendly_fire|-|Enemy bullets injure your teammates.
+motion|run|strong|Holding a direction makes the character run continuously.
+motion|run|strong|角色一直朝着摇杆方向向前跑。
+motion|run|strong|The hero jogs along the road.
+motion|!run|-|A new run starts with the same loadout.
+motion|!run|-|Run the validation every frame as the player moves.
+motion|!run|-|这一局结束后重新抽取地图。
+resource|stamina|strong|Sprinting costs 5 stamina per second and it regenerates at rest.
+resource|stamina|strong|疾跑每秒消耗三点体力，停下时恢复。
+resource|cooldown_time|strong|After firing, the weapon cannot be used again for 3 seconds.
+resource|cooldown_time|strong|施法后必须等待两秒才能再次使用该技能。
+resource|!cooldown_time|-|The spell icon fades after three seconds.
+resource|!stamina|-|The status panel shows 25 stamina.
+adjacent|damage_over_time|joined|The poisoned enemy loses 4 HP.\nThe same enemy repeats this loss every second.
+adjacent|damage_over_time|joined|守卫中毒后扣除2点生命。\n该守卫每回合结算一次，直到解毒。
+adjacent|damage_over_time|joined|Burning deals 3 damage to the target.\nThis effect ticks every 500 ms until extinguished.
+adjacent|damage_over_time|joined|腐蚀对玩家造成5点伤害。\n该效果每隔一秒触发一次。
+adjacent|cooldown_time|joined|The cannon fires a shot.\nThe same cannon must wait 4 seconds before firing again.
+adjacent|stamina|joined|冲刺消耗角色体力。\n该角色的体力在休息时恢复。
+boundary|!damage_over_time|-|The poisoned enemy loses 4 HP.\nThe player gains one coin every second.
+boundary|!damage_over_time|-|Burning deals damage to the target.\nThe same target blinks every second.
+boundary|!damage_over_time|-|Burning deals damage to a guard.\n\nThis effect ticks every second.
+boundary|!damage_over_time|-|Poison damages the hero.\nThis effect never ticks every turn.
+boundary|!damage_over_time|-|In battle the poisoned player loses 1 HP.\nIn town the same player repeats this loss every second.
+boundary|!damage_over_time|-|The target takes damage.\nExcept during combat, this effect repeats every second.
+boundary|!damage_over_time|-|The enemy loses 3 HP.\nAn unrelated line.\nThe same enemy repeats this loss every turn.
+boundary|!damage_over_time|-|角色中毒后失去生命。\n该角色每秒获得积分。
+boundary|!damage_over_time|-|玩家受到伤害。\n该效果仅在战斗外每秒结算。
+boundary|!damage_over_time|-|玩家不会受到持续伤害。\n该效果每秒触发一次。
+boundary|!damage_over_time|-|英雄受到中毒伤害。\n怪物每秒行动一次。
+boundary|!friendly_fire|-|A player fires a shot.\nAnother team shields an ally.
+boundary|!gravity|-|The arrow shows a direction.\nThe player moves at 5 m/s.
+ordinary|-|-|An orange dot marks the position inside the grid.
+ordinary|-|-|Control
+ordinary|-|-|The weather forecast predicts heavy rain.
+ordinary|-|-|A browser tab hiding pauses the music.
+ordinary|-|-|The goalkeeper has possession of the ball.
+ordinary|-|-|青铜雾灯按诗句交换颜色。
+ordinary|-|-|《Inside》
+mixed|map.inside/dialogue-choice-consequences|any|《Inside》 剧情分支
+mixed|map.slay-the-spire/deck-composition-roguelike|any|Slay the Spire: deck building
+reverse|inside|work|work:Inside
+reverse|control|work|作品：Control

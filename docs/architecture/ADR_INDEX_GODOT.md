@@ -30,6 +30,7 @@
 - ADR-0041 原文证据粒度与范围比较 — `docs/adr/ADR-0041-granularity-and-scope.md`
 - ADR-0042 定义与实例的适用范围 — `docs/adr/ADR-0042-material-review.md`
 - ADR-0043 作品身份、机制词和语境证据 — `docs/adr/ADR-0043-query-evidence.md`
+- ADR-0044 有限的相邻行证据与参考强度 — `docs/adr/ADR-0044-bounded-evidence.md`
 
 ## 附录（Addenda）
 - ADR-0005 Addendum: Godot+C# 质量门禁补充 — `docs/adr/addenda/ADR-0005-godot-quality-gates-addendum.md`
