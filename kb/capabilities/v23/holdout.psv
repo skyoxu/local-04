@@ -1,0 +1,39 @@
+work-name|-|A purchase opens a new control inside the checkout panel.
+work-name|-|The ferry leaves during heavy rain at noon.
+work-name|-|《Inside》的发行年份留待确认。
+mixed|map.slay-the-spire/card-draw-hand-management|《Slay the Spire》 手牌管理
+mixed|map.control/dialogue-choice-consequences|《Control》不同回答导向不同结局。
+reverse|everything|work:Everything
+reverse|slay-the-spire|work:SLAY THE SPIRE
+motion|-|On each run the hero keeps a diary.
+motion|-|选择重新开局，上一局的统计清空。
+motion|definition.o:run|The scout runs along the ridge until the horn sounds.
+motion|definition.o:run|推着摇杆不放，人物一路朝前跑去。
+periodic|-|A tiny blue dot blinks every second.
+periodic|-|倒数时每秒点亮一个光点。
+periodic|definition.o:damage_over_time|A venomous bite drains health once a turn.
+periodic|definition.o:damage_over_time|火焰熄灭后，受害者仍会每隔两秒损失生命。
+hide|-|Hiding the sidebar lets the player inspect the patrol.
+hide|-|保安界面把离线队员的头像隐藏起来。
+hide|definition.o:hiding|The thief slips into a wardrobe to escape detection.
+hide|definition.o:hiding|为甩开追兵，小人缩进了墙边的木箱子。
+possession|-|Our team has possession beyond midfield.
+possession|-|双方争球成功后更换控球队员。
+possession|definition.g:companion-possession-control|A wandering spirit inhabits a robot and pilots it temporarily.
+possession|definition.g:companion-possession-control|冒险者夺舍一只怪兽，接管它的行动。
+branch|-|A dialogue window changes color.
+branch|-|回复按键改变了文字的颜色。
+branch|definition.o:branching_dialogue|What you say determines which cutscene plays next.
+branch|definition.o:branching_dialogue|玩家的答复左右下一章的剧情。
+direction|-|Body armor absorbs team damage before it reaches the wearer.
+direction|definition.o:friendly_fire|Stray projectiles can hurt allies too.
+pursuit|-|The orchestra performs a piece called Chase.
+pursuit|definition.o:chase|A monster pursues the survivor through the tunnel.
+other|-|The wax orchid dreams of a glass constellation.
+other|-|紫砂花瓣按倒影编号交换名字。
+other|definition.o:gravity|A weaker gravity field slows the fall.
+other|definition.o:screen_shake|爆破的瞬间，整个画面一阵震颤。
+negative|-|The thief never slips into the cupboard.
+negative|-|This spell does not inflict periodic damage.
+negative|-|发言不会影响后续情节。
+negative|-|行动者无法操控目标，也不能附体。

@@ -472,3 +472,9 @@ Schema 只用一个受限关键字子集（`type`、`required`、`properties`、
 每种模式独立从 2026.12.2 的同模式可信包派生。区分术语原始依据和实例适用证据。已生效的 supports 正反共用一条边，新增 basis、scope、definition、revision 和理由。保留旧引用、depends_on、uses_definition 和 v2 报文。检索词按当前可见关联展开，不能用于反推证据。
 
 见 [v2.2 复审、回执与联调矩阵](../../../kb/capabilities/v22/README.md)和 [ADR-0042](../../../docs/adr/ADR-0042-material-review.md)。
+
+## 作品与机制检索 v2.3
+
+按同模式 v2.2 父包构建 2026.12.4，保留节点、边和原件。检索代码摘要参与快照。按作品、机制词、分句行为建立候选，先核对目标与效果再排序，query、open、relations 外层契约不变。新增匹配依据只进入 comparison。仅消费端执行同稿重放。
+
+见 [v2.3 回执、场景对照与消费约定](../../../kb/capabilities/v23/README.md)和 [ADR-0043](../../../docs/adr/ADR-0043-query-evidence.md)。

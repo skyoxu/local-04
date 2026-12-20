@@ -1,0 +1,71 @@
+work-name|-|Inside
+work-name|-|Control
+work-name|-|Heavy Rain
+work-name|-|Everything
+work-name|-|Slay the Spire
+work-name|-|The selected cell is inside the board.
+work-name|-|The payment control accepts a purchase.
+work-name|-|The weather changes to heavy rain.
+work-name|-|棋盘内侧标为 inside。
+work-name|-|作品《Control》是参考资料。
+work-name|-|The editor is comparing 《Heavy Rain》 and 《Inside》.
+mixed|map.inside/dialogue-choice-consequences|《Inside》 剧情分支
+mixed|map.control/dialogue-choice-consequences|Control: Narrative branching
+mixed|map.slay-the-spire/deck-composition-roguelike|Slay the Spire deck building
+mixed|map.heavy-rain/dialogue-choice-consequences|《Heavy Rain》对话选项改变结局
+reverse|inside|work:Inside
+reverse|control|作品：Control
+reverse|heavy-rain|work:heavy-rain
+reverse|slay-the-spire|作品：Slay the Spire
+reverse|-|work:Uncatalogued Ochre Ark 907
+motion|-|Run a check before accepting the form.
+motion|-|The current run ends at dawn.
+motion|-|结束一局后显示用时。
+motion|-|The player runs diagnostics while moving forward.
+motion|definition.o:run|The hero keeps running forward.
+motion|definition.o:run|按住摇杆，主角持续向前奔跑。
+periodic|-|A red dot denotes the cursor.
+periodic|-|地图用圆点 dot 标出当前位置。
+periodic|definition.o:damage_over_time|The target loses 3 HP every 2 seconds.
+periodic|definition.o:damage_over_time|中毒后敌人每回合扣血。
+periodic|definition.o:damage_over_time|The poison applies DoT for five seconds.
+hide|-|Tab hiding pauses the browser.
+hide|-|The player is hiding a tab from an enemy.
+hide|-|后台标签页隐藏后不再刷新。
+hide|definition.o:hiding|When the player hides behind a crate, guards cannot see them.
+hide|definition.o:hiding|角色钻进衣柜躲开守卫。
+possession|-|The player takes possession of the ball from an enemy.
+possession|-|前锋控球时记录 possession。
+possession|definition.g:companion-possession-control|The avatar possesses a guard and controls its movements.
+possession|definition.g:companion-possession-control|角色附身敌人并操控它。
+branch|-|The branch on the pine tree snaps.
+branch|-|树木分支改变朝向。
+branch|definition.o:branching_dialogue|Dialogue choices lead to different endings.
+branch|definition.o:branching_dialogue|对话选项改变故事结局。
+direction|-|A shield reduces ally damage from attacks.
+direction|-|队友受到攻击时减伤。
+direction|definition.o:friendly_fire|The player shoots and damages a teammate.
+direction|definition.o:friendly_fire|子弹打中队友造成伤害。
+pursuit|-|Chase is the name of the second track.
+pursuit|definition.o:chase|The guard chases the player.
+pursuit|definition.o:chase|守卫追赶玩家。
+other|-|A compass points toward gravity.
+other|-|Origami gravity zqv torque alphabet
+other|definition.o:gravity|Gravity pulls bodies downward.
+other|definition.o:screen_shake|命中时镜头抖动。
+other|definition.o:cooldown_time|Cooldown after firing
+negative|-|The player cannot run forward.
+negative|-|The hero does not hide in a closet.
+negative|-|This effect never deals damage over time.
+negative|-|敌人不会持续掉血。
+negative|-|主角不能附身敌人。
+negative|-|对话选项不改变结局。
+uncertain|-|dot
+uncertain|-|possession
+uncertain|-|Run
+uncertain|-|是否会持续造成伤害？
+lookup|definition.o:run|mechanism:Run
+lookup|definition.o:run|机制：跑动
+lookup|definition.o:damage_over_time|mechanism:DoT
+lookup|definition.o:hiding|机制：躲藏
+lookup|definition.g:companion-possession-control|mechanism:Possession
