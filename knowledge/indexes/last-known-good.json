@@ -1,0 +1,8 @@
+{
+  "authority_ref": "refs/heads/main",
+  "generation_id": "64185452f735e79c89d8f97abe8f14ff9f6e1f9f57e983a9b95adafaf8975035",
+  "generation_sha256": "sha256:8632bbda7fdbfee15fbacfcfd59eac50cdea59ceb7f5e375d4b20857005d7a8f",
+  "main_commit": "6357670a76d04d4327e5f4a3c0011372d3edcef4",
+  "schema": "godot-project-knowledge.index-pointer.v1",
+  "source_snapshot_id": "2268aa3124ed9de2f96abecffca40629a6e2602988d7844dded72cf6568048b4"
+}
