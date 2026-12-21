@@ -104,3 +104,4 @@ _bmad/*
 !kb/**/*.uid
 kb/**/.godot/
 kb/**/artifacts/
+/artifacts/kb/

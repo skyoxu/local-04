@@ -11,10 +11,10 @@ from reader import REQUEST, MAX_RELATIONS, Reader, canonical, check, digest, fin
 
 HERE = Path(__file__).resolve().parent
 KB = HERE.parent
-LOG = KB.parent / "logs/kb"
-VAULT = LOG / "gdd-v1/verified"
+WORK = KB.parent / "artifacts/kb"
+VAULT = WORK / "gdd-v1/verified"
 FROZEN = KB / "gdd/frozen"
-OUT = LOG / "capability-v2"
+OUT = WORK / "capability-v2"
 STAGES = ("sample", "catalog", "full")
 
 sys.path[:0] = [str(KB / "gdd"), str(KB / "tool")]
@@ -218,7 +218,7 @@ def prepare(root):
     check(receipts == load(HERE / "receipts.json"))
     write(root / "receipts.json", receipts)
     scoring = load(FROZEN / "scoring.receipt.json")
-    check(digest((LOG / "gdd-v1/bundles/scoring.zip").read_bytes()) == scoring["zip_sha256"])
+    check(digest((WORK / "gdd-v1/bundles/scoring.zip").read_bytes()) == scoring["zip_sha256"])
     print("scoring (separate)", scoring["zip_sha256"])
 
 

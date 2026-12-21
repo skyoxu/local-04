@@ -117,7 +117,8 @@ def load_template(root):
 
 def run_directory(operation):
     parent = ROOT.parent
-    for part in ("logs", "kb", operation):
+    # ADR-0035: build outputs must survive evidence cleanup.
+    for part in ("artifacts" if operation == "build" else "logs", "kb", operation):
         parent /= part
         parent.mkdir(exist_ok=True)
         reject_link(parent)

@@ -60,6 +60,7 @@ class PackTests(unittest.TestCase):
             result = cli("build-template", root=self.root, script="local_kb_admin.py")
             self.assertEqual(result.returncode, 0, result.stderr)
             path = TOOL.parents[1] / parse(result.stdout)["path"]
+            self.assertTrue(path.is_relative_to(TOOL.parents[1] / "artifacts/kb/build"))
             return path.read_bytes()
 
         (self.project / "src/artifacts").mkdir()

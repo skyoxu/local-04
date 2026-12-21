@@ -10,7 +10,12 @@ from tempfile import TemporaryDirectory
 from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parent
-VERSIONS = ("gdd-v1", "v2.4", "v2.5", "v2.6")
+READERS = {
+    "v2.0/sample": "reader.py", "v2.0/catalog": "reader.py", "v2.0/full": "reader.py",
+    "v2.1": "reader21.py", "v2.2": "reader22.py", "v2.3": "reader23.py",
+    "v2.4": "reader24.py", "v2.5": "reader25.py", "v2.6": "reader25.py",
+}
+VERSIONS = ("gdd-v1", *READERS)
 MODES = ("author", "evaluation")
 
 
@@ -29,11 +34,13 @@ def probe(version, pin, directory):
             dict(id="o", command="open", key="inventory.reject_full@0.1.0"),
             dict(id="a", command="open", key="input.sort_side@0.1.0")])
     else:
-        entry = "reader24.py" if version == "v2.4" else "reader25.py"
+        entry = READERS[version]
+        early = version.startswith("v2.0/") or version == "v2.1"
         args.update(schema="local-capability.request.v2", items=[
-            dict(id="q", command="query", text="Checkpoint recording", level="L1", profile="C"),
-            dict(id="o", command="open", ref="save.mark@0.1.0"),
-            dict(id="a", command="open", ref="play.bin_bit@0.2.0")])
+            dict(id="q", command="query", text="Hand management" if early else "Checkpoint recording",
+                 level="L1", profile="C"),
+            dict(id="o", command="open", ref="card.hand@0.1.0" if early else "save.mark@0.1.0"),
+            dict(id="a", command="open", ref="input.sort_side@0.1.0" if entry == "reader.py" else "play.bin_bit@0.2.0")])
     command = [sys.executable, "-I", "-B", entry, "--mode", pin["mode"], "--view-sha256", pin["view_sha256"]]
     result = json.loads(subprocess.check_output(command, input=json.dumps(args).encode(), cwd=directory, timeout=180))
     query, opened, restricted = result["items"]
@@ -61,6 +68,8 @@ def verify(version, mode):
             has_source = any(r.get("source") == "a2z" for r in view["rows"])
         else:
             has_source = "a2z" in view["sources"]
+            if version.startswith("v2.0/"):
+                require(pin["stage"] == view["stage"] == version.split("/")[1], "wrong stage")
         require(has_source == ("author" == mode), "unexpected sources")
         archive.extractall(tmp)
         probe(version, pin, tmp)

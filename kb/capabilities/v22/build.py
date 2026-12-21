@@ -10,9 +10,9 @@ from review import HERE, KEYS, frozen, extend, decisions, instances
 
 BASE = HERE.parent
 PREV = BASE / "v21"
-LOG = BASE.parents[1] / "logs/kb"
-OLD = LOG / "capability-v2.1"
-OUT = LOG / "capability-v2.2"
+WORK = BASE.parents[1] / "artifacts/kb"
+OLD = WORK / "capability-v2.1"
+OUT = WORK / "capability-v2.2"
 sys.path.insert(0, str(PREV))
 from refine import load, store, stats
 
@@ -89,7 +89,7 @@ def parent(mode):
     folder = OLD / mode
     bundle = folder / "bundle.zip"
     check(pin == load(folder / "receipt.json") and digest(bundle.read_bytes()) == pin["zip_sha256"])
-    policy = load(LOG / "capability-v2/policy.json") if mode == "evaluation" else None
+    policy = load(BASE.parent / "releases/v2.0/policy.json") if mode == "evaluation" else None
     lock = load(BASE.parent / "gdd/frozen/lock.json")
     check(fingerprint([mode, "full", lock["inventory_sha256"], policy]) == pin["filter_sha256"])
     with ZipFile(bundle) as archive:
@@ -133,7 +133,8 @@ def build(mode, root):
 
 
 if __name__ == "__main__":
-    with TemporaryDirectory(dir=LOG) as temp:
+    WORK.mkdir(parents=True, exist_ok=True)
+    with TemporaryDirectory(dir=WORK) as temp:
         root = Path(temp) / "release"
         receipts = [build(mode, root) for mode in ("author", "evaluation")]
         if (HERE / "receipts.json").exists():

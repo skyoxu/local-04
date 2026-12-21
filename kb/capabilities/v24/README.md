@@ -11,7 +11,7 @@
 v2.4 沿用 v2 报文和 v2.3 的 basis 值。新入口 reader24.py，需更新启动器固定包校验和模块白名单，新增 evidence.py。原文按真实顺序用 LF 保留行界，跨出处、组、表头、非相邻原文之间必须分段或留空行。行号相对于当前请求，从 1 开始。comparison.strength 标识 strong、reference、work 或 reviewed，reference 只能展示。任何候选都不得自动签认或阻塞编辑。
 ## 交付与接入
 
-规则和固定回执提交为 `b36a496210824c2b2c271593f9426042f1c152a6`，固定对照提交为 `40b187b3bb4d42c43c0a45c791e7307cdfaefa46`。文档与评分脚本提交由 `git log -1 --format=%H -- kb/capabilities/v24/acceptance.json` 定位。完整包位于 `C:/kaifa/local04/logs/kb/capability-v2.4`。可信锚为仓库 [receipts.json](receipts.json)，不能从待检查的 ZIP 自取信任锚。
+规则和固定回执提交为 `b36a496210824c2b2c271593f9426042f1c152a6`，固定对照提交为 `40b187b3bb4d42c43c0a45c791e7307cdfaefa46`。文档与评分脚本提交由 `git log -1 --format=%H -- kb/capabilities/v24/acceptance.json` 定位。完整包位于 `kb/releases/v2.4`。可信锚为仓库 [receipts.json](receipts.json)，不能从待检查的 ZIP 自取信任锚。
 
 | 子目录 | 快照 | bundle.zip SHA-256 |
 |---|---|---|
@@ -20,7 +20,7 @@ v2.4 沿用 v2 报文和 v2.3 的 basis 值。新入口 reader24.py，需更新�
 
 **Local 01 需要更新以下接入点。**
 
-1. 工作台仍只接入 author。按现有 workbench/kb_capabilities.py 的常量，将 PACK 指向 `logs/kb/capability-v2.4/author/`，VERSION 改为 `2026.12.5`，SNAPSHOT 取上表。RECEIPT 是 author/receipt.json 文件摘要 `c9c58087b851944df7adf691908565d8cca0839d6a54664844d75b21eed8cb36`。隔离测试的 evaluation/receipt.json 摘要为 `a60192eea17fbb7600f224638762aca3828d55155520a7c85fc645b8f94ca630`。两者不得交换或回退。
+1. 工作台仍只接入 author。按现有 workbench/kb_capabilities.py 的常量，将 PACK 指向 `kb/releases/v2.4/author/`，VERSION 改为 `2026.12.5`，SNAPSHOT 取上表。RECEIPT 是 author/receipt.json 文件摘要 `c9c58087b851944df7adf691908565d8cca0839d6a54664844d75b21eed8cb36`。隔离测试的 evaluation/receipt.json 摘要为 `a60192eea17fbb7600f224638762aca3828d55155520a7c85fc645b8f94ca630`。两者不得交换或回退。
 2. 独立进程需校验并解出 reader.py、senses.py、ranking.py、evidence.py、reader24.py、view.json。ENTRY 改为 reader24.py，嵌入导入 `reader24.ScopedReader(view, root)`，调用实例的 run(payload)。open 还需对应 objects，范围比较独立使用 scopes.py。旧的 v2.3 进程、包和缓存只用于历史对照。按工作台原有摘要、封闭目录和子进程限制执行，不要把审核或对照文件提供给查询进程。
 3. 现有 _project 只留下 basis 和 relation 等字段。请额外传递 comparison.strength、candidate_only、lines、signals、reason，缺失的可选字段保持未知。basis 沿用原枚举。新增语义证据记为 behavior 或 context。strong 表示检索依据较明确，可能仅是准确查词。reference 是局部参考。work 只作作品反查。reviewed 限于原有已审比较。任何结果都不能作为自动修订或预审阻塞条件，弱相关不作等价判断。独立作用范围判断仍需核对证据。展示来源用 node.provenance 和固定 ref，关系只用已有显式边。
 4. 只允许同一对象、同一范围的真实相邻行用单个 LF 分隔。段首标题与正文、轮转后不相邻引文、不同角色或场景用空行或独立查询。保留请求行号到原文行号的映射，包含空行。未建立映射时逐行查询。不要把排序后相邻的片段当作原文相邻。可分别冻结原分段和保留真实行界的结果。跨段合并仍按同一候选预算，单独记录强证据、可展开参考及被挤出的候选。
@@ -96,7 +96,9 @@ python -I -B reader24.py --mode evaluation --view-sha256 d10be5965788fbc46a10cf0
 
 首次记录见 evaluation/timing.json，SHA-256 为 `7a13af33f82db7ce8e57c956306597a15cac439a56140deb527804820e86d75c`。读视图、校验、初始化和首查合计 1.715→1.770 秒。复用实例回放 231 条，三轮中位数 88.34→124.27 毫秒，约 0.38→0.54 毫秒／条。独立进程启动到三轮回放及读回响应合计 2.284→2.459 秒。第二次复验热查询为 87.37→120.90 毫秒。新增证据检查增加了耗时。两次运行环境有后台负载差异，未计前端、模型和整稿耗时。
 
-从 Local 04 根目录运行以下命令。依赖本地固定的 v2.3 同模式 ZIP 与回执、原冻结清单和隔离策略。生成器遇到已有文件时核对内容，不能覆盖不同版本。归档和日志只在本机，仓库内的 [acceptance.json](acceptance.json) 固定题集、逐项投影、比较报告和双方 verified.json 的摘要。验证器对固定结果漂移报错，保留的六项偏差仍计入报告。耗时只保留初测文件，复验另输出当次计时。
+从 Local 04 根目录运行以下命令。依赖本地固定的 v2.3 同模式 ZIP 与回执、原冻结清单和隔离策略。生成器遇到已有文件时核对内容，不能覆盖不同版本。已发布归档见 [发布目录](../../releases/v2.4/)，仓库内的 [acceptance.json](acceptance.json) 固定题集、逐项投影、比较报告和双方 verified.json 的摘要。验证器对固定结果漂移报错，保留的六项偏差仍计入报告。耗时只保留初测文件，复验另输出当次计时。
+
+新检出可直接执行 `python -B kb/capabilities/rebuild.py --through v2.4`，按顺序复建至本版。以下分步命令需要前一版的维护输出，当前结果写入 `artifacts/kb/capability-v2.4/`。
 
 ```powershell
 python -B -X utf8 kb/capabilities/v24/release24.py

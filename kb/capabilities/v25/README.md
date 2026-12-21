@@ -40,6 +40,8 @@
 
 固定回执 [receipts.json](receipts.json)，跨包摘要 [audit.json](audit.json)，[评测侧逐题摘要](evaluation.verified.json) 和 [创作侧逐题摘要](author.verified.json)。在本机仓库根运行，需要 v2.4 两个已验证归档。先生成评测并通过，再生成创作，最后只读比较双方原件。已有相同路径时逐项核对，不覆盖不一致的交付物。
 
+新检出可直接执行 `python -B kb/capabilities/rebuild.py --through v2.5`，按顺序复建至本版。以下分步命令需要前一版的维护输出，当前结果写入 `artifacts/kb/capability-v2.5/`。
+
 ```powershell
 python -B -X utf8 kb/capabilities/v25/build25.py
 python -B -X utf8 kb/capabilities/v25/check25.py
@@ -47,4 +49,4 @@ python -B -X utf8 kb/capabilities/v25/author25.py
 python -B -X utf8 kb/capabilities/v25/audit25.py
 ```
 
-本地 logs/kb/capability-v2.5 下按模式查看 ledger.json 的 records、changes、来源和显式目标。definitions.json 固定每个非地图 L2 的版本、摘要说明和出处。frozen.json 为两版投影，comparison.json 为逐题差异与未决项。smoke.request.json 和 smoke.expected.json 可直接复验。上述文件及审核记录都在 ZIP 外，不作为检索输入。
+本地 `artifacts/kb/capability-v2.5` 下按模式查看 ledger.json 的 records、changes、来源和显式目标。definitions.json 固定每个非地图 L2 的版本、摘要说明和出处。frozen.json 为两版投影，comparison.json 为逐题差异与未决项。smoke.request.json 和 smoke.expected.json 可直接复验。上述文件及审核记录都在 ZIP 外，不作为检索输入。

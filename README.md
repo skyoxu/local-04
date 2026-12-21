@@ -1,6 +1,6 @@
 # Local 04 · 模板内嵌知识库
 
-[离线发布包与校验命令](kb/releases/README.md) 包括 GDD v1 和 Capability v2.4、v2.5、v2.6，各自提供创作与隔离评测两种模式。
+[离线发布包与校验命令](kb/releases/README.md) 包括 GDD v1 和 Capability v2.0 至 v2.6，各自提供创作与隔离评测两种模式。
 
 在 Windows 上用 Python 3.11 或更高版本打开 [离线知识库](kb/README.md)。检索、重开和查看来源只需 Python 标准库。运行样例另需 Godot。模板和条目的采用由目标项目决定。
 
@@ -29,10 +29,10 @@ python kb/tool/local_kb_admin.py validate
 python kb/tool/local_kb_admin.py stats
 python -m unittest discover -s kb/tool/tests -t kb/tool
 python kb/tool/local_kb_admin.py build-template
-python kb/tool/local_kb_admin.py export-readonly --output logs/kb/readonly-example
+python kb/tool/local_kb_admin.py export-readonly --output artifacts/kb/readonly-example
 ```
 
-导出目录必须尚不存在。维护命令也支持 `--kb-root` 指向独立的维护副本。导出包含台账内快照以及它们引用的归档、验证附件和读取器。不会复制测试、夹具、决定文件或管理员代码。
+模板打包输出到 `artifacts/kb/build/`。导出目录必须尚不存在。维护命令也支持 `--kb-root` 指向独立的维护副本。导出包含台账内快照以及它们引用的归档、验证附件和读取器。不会复制测试、夹具、决定文件或管理员代码。
 
 需要复验时在 Windows 上设置当前终端的 `GODOT_BIN`，指向 Godot 4.5.1 mono 控制台程序，安装对应的 Windows Desktop x86_64 导出模板。以下操作会运行引擎并追加验证记录。截图需要图形桌面。建议先在独立维护副本上复验。
 

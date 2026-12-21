@@ -6,7 +6,7 @@
 
 ## 给 Local 01
 
-根目录 `C:/kaifa/local04/logs/kb/capability-v2.2/`。每个模式提供 `bundle.zip` 和 `receipt.json`，信任锚是仓内 [receipts.json](receipts.json)。目录版本 2026.12.3。先核对完整 ZIP 摘要，再分别解压到空目录。进程只挂载目标包，不要将整个交付目录或审计材料提供给模型。禁止跨模式回退。旧快照必须配套旧读取器。缓存至少按模式、过滤摘要、快照、请求配置和原句分开。
+根目录 `kb/releases/v2.2/`。每个模式提供 `bundle.zip` 和 `receipt.json`，信任锚是仓内 [receipts.json](receipts.json)。目录版本 2026.12.3。先核对完整 ZIP 摘要，再分别解压到空目录。进程只挂载目标包，不要将整个交付目录或审计材料提供给模型。禁止跨模式回退。旧快照必须配套旧读取器。缓存至少按模式、过滤摘要、快照、请求配置和原句分开。
 
 | 模式 | 快照 | ZIP SHA-256 |
 |---|---|---|
@@ -91,6 +91,8 @@ Local 01 按上游 §6 固定同一首提。A 不查库，B 使用历史明细�
 ## 维护端
 
 在 Local 04 根目录、保有两份 v2.1 原包与固定清单的机器运行。只生成独立 v2.2 目录，已有输出不同会终止。
+
+新检出可直接执行 `python -B kb/capabilities/rebuild.py --through v2.2`，按顺序复建至本版。以下分步命令需要前一版的维护输出，当前结果写入 `artifacts/kb/capability-v2.2/`。
 
 ```powershell
 python -B -X utf8 kb/capabilities/v22/build.py

@@ -8,16 +8,16 @@
 
 ## 启动顺序
 
-1. 在可信维护端从本仓读取[六包回执](receipts.json)，按 stage 与 mode 各选唯一一行。包在本机 `C:/kaifa/local04/logs/kb/capability-v2/<stage>/<mode>/bundle.zip`。核对对应 receipt.json、zip_sha256 与 view_sha256。sample 仅做冒烟，catalog 复核 471 项归并和图内关系，full 用于五源及回归。每批可按 request.json 与 expected.json 逐项对照。以下测试探针和维护端目录都不进入回归环境。
-2. 审核 `logs/kb/capability-v2/policy.json`。整源清单字节 SHA-256 为 `61f93ed22c38c88c9a4d5550c20063db490de4523304a7fc4a5bd39af88504b0`。各批 filter_sha256 是模式、批次、清单中的 inventory_sha256 和策略对象组成的数组按键排序、紧凑 UTF-8 JSON 后计算的摘要。管理端 `python -B kb/capabilities/smoke.py` 会重算并复验。缺失或不符即停止。禁止从请求推断信任锚。
+1. 在可信维护端从本仓读取[六包回执](receipts.json)，按 stage 与 mode 各选唯一一行。包在仓内 `kb/releases/v2.0/<stage>/<mode>/bundle.zip`。核对对应 receipt.json、zip_sha256 与 view_sha256。sample 仅做冒烟，catalog 复核 471 项归并和图内关系，full 用于五源及回归。每批复建后可按 `artifacts/kb/capability-v2/<stage>/<mode>/` 内的 request.json 与 expected.json 逐项对照。以下测试探针和维护端目录都不进入回归环境。
+2. 审核 `kb/releases/v2.0/policy.json`。整源清单字节 SHA-256 为 `61f93ed22c38c88c9a4d5550c20063db490de4523304a7fc4a5bd39af88504b0`。各批 filter_sha256 是模式、批次、清单中的 inventory_sha256 和策略对象组成的数组按键排序、紧凑 UTF-8 JSON 后计算的摘要。管理端 `python -B kb/capabilities/smoke.py` 会重算并复验。缺失或不符即停止。禁止从请求推断信任锚。
 3. 一次只把通过校验的一个包解到独立只读目录。启动参数、固定模式和回执由宿主控制。仅允许当前被测单稿与本轮缓存，拒绝访问创作库、其他稿件、评分侧和历史缓存。批量每次至多 32 项，按唯一请求 ID 和位置回收。失败项单独重试。隔离失败则整批作废，任何错误都不切换目录。
 4. C、D 固定 full/evaluation 的 `kbc-d4055b2e5db0e6379452b88c`。同一首提、分组、原句和顺序使用 [pairs.json](pairs.json) 的两个配置，limit 为 10。C 使用同语，D 加译名。保留原句和每个独立行为，按 linked 与 relations 重开 L1 和原段。对预先冻结的中英问题单独记录结果。词语命中仅作相关性线索，人工确认归并和差异。
-5. A 保留本地核验，B 沿用 `logs/kb/gdd-v1/a2z100/release/evaluation.zip` 及同目录 evaluation.receipt.json。B 仍使用旧协议。B 到 C 同时改变目录和粒度，单独归因可加新版明细组。100 份原稿均为回归，历史未发 14、不可解析 9、可处理 77，禁止作为盲测。先冻结各组输出再交独立评分方。评分端单独沿用[评分回执](../gdd/frozen/scoring.receipt.json)与对应旧包。
+5. A 保留本地核验，B 沿用 `kb/releases/gdd-v1/evaluation/bundle.zip` 及同目录 receipt.json。B 仍使用旧协议。B 到 C 同时改变目录和粒度，单独归因可加新版明细组。100 份原稿均为回归，历史未发 14、不可解析 9、可处理 77，禁止作为盲测。先冻结各组输出再交独立评分方。评分端单独沿用[评分回执](../gdd/frozen/scoring.receipt.json)与对应旧包。
 6. Local 01 分开报告各组失败分母、能力与出处覆盖、正确归并、误合并、错误拆分、原创误配、有效新增提示和耗时。无独立语义标注只报告差异与复核案例。未测自动改稿收益。不得把召回候选、引文可核对或图谱结构完整当成语义准确率。
 
 ## 验收矩阵
 
-证据根目录为本仓 `logs/kb/capability-v2/`。tests.log 记录单测，build.log 和 smoke.log 记录重复构建和解包回放。independent-check.json 记录各包原件与禁止摘要交集均为零。每个视图目录各有变更、双语、未决和逐项清单。代码断言见[生产端测试](../tool/tests/test_capability_v2.py)和[独立回放](smoke.py)。
+当时的审计证据根目录为本仓 `logs/kb/capability-v2/`。tests.log 记录单测，build.log 和 smoke.log 记录重复构建和解包回放。independent-check.json 记录各包原件与禁止摘要交集均为零。每个视图目录各有变更、双语、未决和逐项清单。代码断言见[生产端测试](../tool/tests/test_capability_v2.py)和[独立回放](smoke.py)。
 
 | 项目 | Local 04 结论 | 证据与限制 |
 |---|---|---|

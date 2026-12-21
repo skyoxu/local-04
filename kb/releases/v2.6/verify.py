@@ -1,4 +1,4 @@
-"""Verify a single published Local 04 package. Optional Local 01 layout. ADR-0045."""
+"""Verify a single published Local 04 package. ADR-0045."""
 import argparse
 from hashlib import sha256
 from io import BytesIO
@@ -42,30 +42,9 @@ def check_reader(archive, pin):
                 {"different", "insufficient", "coexists"}, "contrast failed")
 
 
-def install(mode, data):
-    destination = REPO / "logs/kb/capability-v2.6" / mode
-    require(destination.resolve() == destination, "refusing redirected destination")
-    if destination.exists():
-        for name, raw in data.items():
-            path = destination / name
-            require(path.resolve() == path and path.is_file() and path.read_bytes() == raw,
-                    "existing release incomplete or different, no overwrite")
-        print("Already installed:", destination)
-        return
-    destination.parent.mkdir(parents=True, exist_ok=True)
-    with TemporaryDirectory(dir=destination.parent) as temp:
-        stage = Path(temp) / mode
-        stage.mkdir()
-        for name, raw in data.items():
-            (stage / name).write_bytes(raw)
-        stage.rename(destination)
-    print("Installed:", destination)
-
-
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("mode", choices=["author", "evaluation"])
-    parser.add_argument("--install", action="store_true", help="Also populate the existing Local 01 lookup path")
     args = parser.parse_args()
     mode = args.mode
     pins = json.loads((REPO / "kb/capabilities/v26/receipts.json").read_bytes())
@@ -79,8 +58,6 @@ def main():
     with ZipFile(BytesIO(data["bundle.zip"])) as archive:
         check_reader(archive, pin)
     print("Verified:", mode, pin["snapshot_id"], pin["zip_sha256"])
-    if args.install:
-        install(mode, data)
 
 
 if __name__ == "__main__":

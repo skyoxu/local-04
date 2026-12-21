@@ -45,7 +45,7 @@ deferred: []
 
 - kb/gdd/projection.py 的 project 在派生前过滤，frozen/lock.json 固定五源与分组。build_views.py 和 collect_sources.py 保留 v1 边界。
 - kb/tool/local_kb/kinds/capability.py 复用候选结构。kb/gdd/read_view.py 只处理旧契约。
-- logs/kb/gdd-v1/verified 为本地已验原件。评分包另存。
+- artifacts/kb/gdd-v1/verified 为本地已验原件。评分包另存。
 
 ## Tasks & Acceptance
 
@@ -93,7 +93,7 @@ deferred: []
 
 ## Design Notes
 
-只读兄弟仓，不推送。完整上游验收条款纳入本计划。使用本地 logs/kb/gdd-v1/verified/inventory.json 和 objects/<sha256>，从 kb/gdd/frozen/exclude-bin-bit.json 派生整源策略，清空 tasks 后 sources 仅 a2z。发布与旧 6 条校验不动。三批产物应落在 logs/kb/capability-v2/ 下。保留可复建的脚本和审计清单，不提交原始库与大包。
+只读兄弟仓，不推送。完整上游验收条款纳入本计划。使用本地 artifacts/kb/gdd-v1/verified/inventory.json 和 objects/<sha256>，从 kb/gdd/frozen/exclude-bin-bit.json 派生整源策略，清空 tasks 后 sources 仅 a2z。发布与旧 6 条校验不动。三批复建产物放在 artifacts/kb/capability-v2/ 下。正式包与回执已按[离线发布约定](../../kb/releases/README.md)纳入 kb/releases/v2.0/。保留复建脚本和审计清单，原始库与评分资料仅限维护端。
 
 独立 v2 清单与离线协议。先过滤原件，再从可见父项生成节点和有向边。固定摘要、模式和查询上限。将结构验证与人工判等分开。
 

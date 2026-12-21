@@ -13,7 +13,7 @@
 
 依据 Local 01 本地提交 `893b9712f446b3c5e33cdccd56baff83e308cede` 的 `docs/workflows/kb-cd22-results.md`，文档 SHA-256 为 `22eaadb8e3c7661a6a2029aacdea39e5df37d69a99b15aadde4ea1ee22bf0aa2`。该报告的 219/870 首位由游戏名触发、163/870 仅有游戏名命中均属旧版观测值。本次只读报告，不读取原稿、冻结首答、分组输出或评分库来编词。未改 Local 01、服务或旧包。未使用付费模型。
 
-基于 Local 04 `ec686c7403eb9af5fe0b9885bba7f76d190a6ab1`，[ADR-0043](../../../docs/adr/ADR-0043-query-evidence.md) 记录设计。运行 `git log -1 --format=%H -- kb/capabilities/v23/receipts.json` 定位本次提交。交付根为 `C:/kaifa/local04/logs/kb/capability-v2.3/`。两种模式各有 bundle.zip、receipt.json、smoke.request.json、smoke.expected.json 和 verified.json。可信启动器从仓内 [receipts.json](receipts.json) 读取固定回执，先验 ZIP、代码白名单、过滤摘要和视图，禁止从包内自取信任锚。
+基于 Local 04 `ec686c7403eb9af5fe0b9885bba7f76d190a6ab1`，[ADR-0043](../../../docs/adr/ADR-0043-query-evidence.md) 记录设计。运行 `git log -1 --format=%H -- kb/capabilities/v23/receipts.json` 定位本次提交。交付根为 `kb/releases/v2.3/`。两种模式各有 bundle.zip 和 receipt.json。维护端复建时另生成 smoke.request.json、smoke.expected.json 和 verified.json。可信启动器从仓内 [receipts.json](receipts.json) 读取固定回执，先验 ZIP、代码白名单、过滤摘要和视图，禁止从包内自取信任锚。
 
 | 子目录 | 快照 ID | ZIP SHA-256 |
 |---|---|---|
@@ -86,6 +86,8 @@ python -I -B reader23.py --mode author --view-sha256 e2b34d396645953781a7bfea48f
 - Local 01 继续按同稿、同分组、同分段和候选上限分别对照新旧版本。按来源、basis 分开记录，比较首位、旧误配去向、被挤出的有效候选、误杀和额外耗时。保留 100 稿中超限、不可解析和可处理分母。入口集成、缓存隔离、T10 和业务收益仍待消费侧验收。不得扩大自动写稿、归并或拦截权限。
 
 在 Local 04 根目录运行，依赖固定 v2.2 原包、过滤策略和历史验收素材。
+
+新检出可直接执行 `python -B kb/capabilities/rebuild.py --through v2.3`，按顺序复建至本版。以下分步命令需要前一版的维护输出，当前结果写入 `artifacts/kb/capability-v2.3/`。
 
 ```powershell
 python -B -X utf8 kb/capabilities/v23/release23.py

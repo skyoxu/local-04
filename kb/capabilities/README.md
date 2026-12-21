@@ -10,7 +10,9 @@ Local 01 首次提取并保存原稿后，按需读取一份固定视图。保�
 
 ## 维护端复验
 
-在 Windows 仓根使用 Python 3.11+ 标准库。构建依赖已验的 `logs/kb/gdd-v1/verified` 和独立评分 ZIP。保留 [五源原锁](../gdd/frozen/lock.json)、逐项映射和原件。命令不会下载原件、执行来源代码、读取评分答案或写入游戏项目。
+现成的三批六包见 [v2.0 发布目录](../releases/v2.0/)。只需读取时，使用[发布校验命令](../releases/README.md)。从源复建 v2.0 才需要先完成 [GDD 维护端复建](../gdd/README.md#维护端复建)，并将核准的 verified 与 bundles 放在下述维护目录。
+
+在 Windows 仓根使用 Python 3.11+ 标准库。构建依赖已验的 `artifacts/kb/gdd-v1/verified` 和独立评分 ZIP。保留 [五源原锁](../gdd/frozen/lock.json)、逐项映射和原件。命令不会下载原件、执行来源代码、读取评分答案或写入游戏项目。
 
 ```powershell
 python -B kb/capabilities/build.py
@@ -18,7 +20,7 @@ python -B kb/capabilities/smoke.py
 python -B -m unittest discover -s kb/tool/tests
 ```
 
-产物在 `logs/kb/capability-v2/<批次>/<模式>/`。每个目录有 bundle.zip、receipt.json、request.json、expected.json、changes.json、decisions.json、pending.json、bilingual.json。维护端 [receipts.json](receipts.json) 固定六份 ZIP、视图、过滤摘要及各源修订、许可、统计。smoke.py 按该清单核验完整文件集合和原件摘要，逐包解压到新临时目录，执行独立进程并比较精确结果。预期打印六行 ok。原件、大包及实际查询日志留在 logs。构建先在临时目录完成三批六包，逐项核对[L1 版本摘要](l1-ledger.json)、原件、许可、回执和读取样例。未登记、同版本变更或与已冻结六包回执不一致时中止交付。升级目录或读取器时，须在独立暂存区重新审查候选包并同步更新回执。新版本须追加登记，保留旧摘要。全批通过后将旧包、回执和对应审计移至 `logs/kb/capability-v2/history/delivery-*/`，再安装新包。
+产物在 `artifacts/kb/capability-v2/<批次>/<模式>/`。每个目录有 bundle.zip、receipt.json、request.json、expected.json、changes.json、decisions.json、pending.json、bilingual.json。维护端 [receipts.json](receipts.json) 固定六份 ZIP、视图、过滤摘要及各源修订、许可、统计。smoke.py 按该清单核验完整文件集合和原件摘要，逐包解压到新临时目录，执行独立进程并比较精确结果。预期打印六行 ok。原件和候选包保留在维护端，查询日志单独归档。构建先在临时目录完成三批六包，逐项核对[L1 版本摘要](l1-ledger.json)、原件、许可、回执和读取样例。未登记、同版本变更或与已冻结六包回执不一致时中止交付。升级目录或读取器时，须在独立暂存区重新审查候选包并同步更新回执。新版本须追加登记，保留旧摘要。全批通过后将旧包、回执和对应审计移至 `artifacts/kb/capability-v2/history/delivery-*/`，再安装新包。
 
 | 批次 | author / evaluation 快照 | L1 数量 | 核对内容 |
 |---|---|---|---|
@@ -26,7 +28,7 @@ python -B -m unittest discover -s kb/tool/tests
 | catalog 目录 | kbc-aae59ba4aa91f92c5f4eb275 / kbc-a9f6fb699fa99e9326ebdb1d | 37 / 34 | 定义、图谱、状态及差异 |
 | full 五源 | kbc-7a2b60bcef53696af25d244a / kbc-d4055b2e5db0e6379452b88c | 57 / 54 | 全量资料与 C/D 复验 |
 
-创作完整包 SHA-256 为 `686052f2b2e8ccab88b77b86148c780024564f012d9cc552dfa8f19192298bc4`。隔离完整包 SHA-256 为 `6be2b1d92d42d8815bfafd3a32b78d1bf94debf1a68d0f048a68be99127294b3`。评分方单独沿用 `logs/kb/gdd-v1/bundles/scoring.zip` 及其[固定回执](../gdd/frozen/scoring.receipt.json)。只核对评分包字节摘要。禁止向被测方提供维护端目录、其他视图、评分包、历史缓存或网络访问。
+创作完整包 SHA-256 为 `686052f2b2e8ccab88b77b86148c780024564f012d9cc552dfa8f19192298bc4`。隔离完整包 SHA-256 为 `6be2b1d92d42d8815bfafd3a32b78d1bf94debf1a68d0f048a68be99127294b3`。评分方单独沿用 `artifacts/kb/gdd-v1/bundles/scoring.zip` 及其[固定回执](../gdd/frozen/scoring.receipt.json)。只核对评分包字节摘要。禁止向被测方提供维护端目录、其他视图、评分包、历史缓存或网络访问。
 
 ## 只读调用
 

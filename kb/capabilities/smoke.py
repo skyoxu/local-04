@@ -8,7 +8,7 @@ from zipfile import ZipFile
 from reader import canonical, check, digest, fingerprint, parse, Reader
 
 HERE = Path(__file__).resolve().parent
-OUT = HERE.parents[1] / "logs/kb/capability-v2"
+OUT = HERE.parents[1] / "artifacts/kb/capability-v2"
 
 
 def load(path):

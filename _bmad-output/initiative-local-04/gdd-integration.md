@@ -37,7 +37,7 @@
 
 ## 回放依据
 
-[Local 01 最短接入步骤与错误处理](../../kb/gdd/README.md)。本机 `logs/kb/gdd-v1/` 下 raw 是原始缓存，verified 是维护库，delivery 是复验目录，bundles 是三个独立包。只给调用方对应的包。固定目录 `2026.12.0`，快照 `kbs-07b076cddbbd05bd`。完整来源、过滤、索引与 ZIP 摘要见[创作回执](../../kb/gdd/frozen/author.receipt.json)、[隔离演练回执](../../kb/gdd/frozen/evaluation.receipt.json)和[评分回执](../../kb/gdd/frozen/scoring.receipt.json)。
+[Local 01 最短接入步骤与错误处理](../../kb/gdd/README.md)。本机 `artifacts/kb/gdd-v1/` 下 raw 是原始缓存，verified 是维护库，views 是复验目录，bundles 是三个独立的早期维护包。对接直接使用[已发布包](../../kb/releases/README.md)。固定目录 `2026.12.0`，快照 `kbs-07b076cddbbd05bd`。完整来源、过滤、索引与 ZIP 摘要见[创作回执](../../kb/gdd/frozen/author.receipt.json)、[隔离演练回执](../../kb/gdd/frozen/evaluation.receipt.json)和[评分回执](../../kb/gdd/frozen/scoring.receipt.json)。
 
 | 编号 | 状态和可核对证据 |
 |---|---|

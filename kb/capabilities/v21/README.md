@@ -6,7 +6,7 @@
 
 ## 交付与兼容
 
-本机根路径为 `C:/kaifa/local04/logs/kb/capability-v2.1`。以下两个目录各有 bundle.zip、receipt.json、coverage.json、verified.json。来源修订、许可、模式、旧快照、ZIP 及视图和过滤摘要见[固定回执](receipts.json)。评分方继续单独使用 [v1 评分包回执](../../gdd/frozen/scoring.receipt.json)。消费端只取得当前模式的校验包。维护侧文件、原稿索引、测试问句和结果不能混入评测进程。
+发布根路径为 `kb/releases/v2.1`。两个模式各有 bundle.zip 和 receipt.json。coverage.json 与 verified.json 在维护端复建时生成。来源修订、许可、模式、旧快照、ZIP 及视图和过滤摘要见[固定回执](receipts.json)。评分方继续单独使用 [v1 评分包回执](../../gdd/frozen/scoring.receipt.json)。消费端只取得当前模式的校验包。维护侧文件、原稿索引、测试问句和结果不能混入评测进程。
 
 | 目录 | 2026.12.2 快照 | ZIP SHA-256 |
 |---|---|---|
@@ -60,7 +60,7 @@ python -I -B reader21.py --mode evaluation --view-sha256 db9613c5936a85dc1d81d42
 
 ## 维护端复验
 
-从 Local 04 根目录运行以下命令。只重建两份增量视图，校验旧包、过滤策略、逐稿引用、版本、图关系和整源隔离。日志为交付目录的 build.log、test.log、verify.log。
+从 Local 04 根目录运行以下命令。只重建两份增量视图，校验旧包、过滤策略、逐稿引用、版本、图关系和整源隔离。复建输出在 `artifacts/kb/capability-v2.1/`。
 
 ```powershell
 python -B kb/capabilities/v21/refine.py

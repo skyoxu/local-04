@@ -38,6 +38,7 @@ class TemplateSourceTests(unittest.TestCase):
 
     def test_root_project_ignores_knowledge_tree(self):
         self.assertTrue((ROOT / "kb/.gdignore").is_file())
+        self.assertTrue((ROOT / "artifacts/.gdignore").is_file())
         self.assertNotIn("res://kb/", (ROOT / "project.godot").read_text(encoding="utf-8"))
         presets = (ROOT / "export_presets.cfg").read_text(encoding="utf-8")
         filters = re.findall(r'^exclude_filter="([^"]*)"', presets, flags=re.MULTILINE)
@@ -45,3 +46,4 @@ class TemplateSourceTests(unittest.TestCase):
         self.assertTrue(filters)
         for excluded in filters:
             self.assertIn("res://kb/**", excluded.split(","))
+            self.assertIn("res://artifacts/kb/**", excluded.split(","))

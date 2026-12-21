@@ -9,6 +9,66 @@
     "snapshot_id": "kbs-07b076cddbbd05bd",
     "zip_sha256": "dd54886eef4b75e29a4326d3c78704f388d3d35a44573b2bc9d78d630eba98d0"
   },
+  "v2.0/catalog/author": {
+    "receipt_sha256": "371588298d8500058b2662fe1a34eeae1ebdbca6baa4a4aef33dd55f548f1d45",
+    "snapshot_id": "kbc-aae59ba4aa91f92c5f4eb275",
+    "zip_sha256": "3048c23856e8a5954cd587fa4182d710875c71665f36086d352ca7f59cbca75e"
+  },
+  "v2.0/catalog/evaluation": {
+    "receipt_sha256": "c7a2a8255d375714a3a0e2d8672ba5ab124c7da9839664872c4fedd0a3423735",
+    "snapshot_id": "kbc-a9f6fb699fa99e9326ebdb1d",
+    "zip_sha256": "928f55b43e50eee3d984454277e05983617290be11634914685272eefcdbea65"
+  },
+  "v2.0/full/author": {
+    "receipt_sha256": "21379ac14f748ec71f42109fbace51a0396b8916439f23deaa89dfe94f447706",
+    "snapshot_id": "kbc-7a2b60bcef53696af25d244a",
+    "zip_sha256": "686052f2b2e8ccab88b77b86148c780024564f012d9cc552dfa8f19192298bc4"
+  },
+  "v2.0/full/evaluation": {
+    "receipt_sha256": "b769701b5da7616f02d9bdd8406aa14659d07e2992cd042ee61372c92b0d836a",
+    "snapshot_id": "kbc-d4055b2e5db0e6379452b88c",
+    "zip_sha256": "6be2b1d92d42d8815bfafd3a32b78d1bf94debf1a68d0f048a68be99127294b3"
+  },
+  "v2.0/sample/author": {
+    "receipt_sha256": "7c39a98d3040c9af627d96a3ce8252e22db3980fe17dc59f00d4b043a44eeeb0",
+    "snapshot_id": "kbc-fd3635ec7f8e555524d51f12",
+    "zip_sha256": "0f82ce9c77da65b2b73b55d9c484f6b6298a2a2b9dd99cea45a68ac6973021f5"
+  },
+  "v2.0/sample/evaluation": {
+    "receipt_sha256": "484ce340ce2cda56dadb2f4a7a9e49071b36727193924449b9802c5360e84d99",
+    "snapshot_id": "kbc-5c81cbef181c87c350fd0e62",
+    "zip_sha256": "6bb4f142f71b2e210d0974768b062f37c6613b52fbdeb84101558a9cd0613d75"
+  },
+  "v2.1/author": {
+    "receipt_sha256": "c6216eb9f60de0a198282f550eb392bf1fe8a34fb6434d582acdecba858b24aa",
+    "snapshot_id": "kbc-dd83cc6af42017962e3613a5",
+    "zip_sha256": "8fd1dc0b17be7fda67baaa2b57be4a4ed1d4811f3c8319676bf152375142d579"
+  },
+  "v2.1/evaluation": {
+    "receipt_sha256": "a8fd0e5a0ad19aabf387fdc7de02499c2a1b21e18c26072b78f3bdc62cde8d04",
+    "snapshot_id": "kbc-c21690ea009e12787363f436",
+    "zip_sha256": "518c07f1f529ccc8e47cab37812681f52ebca26589727a2c551eaea972df7005"
+  },
+  "v2.2/author": {
+    "receipt_sha256": "eedd7d93cdaf78830cfe2e6149eab501d77af840f0fec04d17b234d23c57cc37",
+    "snapshot_id": "kbc-13ba94a7ffdcd4ee67157265",
+    "zip_sha256": "b2af4cc4c8f93522160ffac8cc2b1431295ae0d8aa77e3fbdc85cfdd3bf1e52f"
+  },
+  "v2.2/evaluation": {
+    "receipt_sha256": "23e13f093e0eceddf3f30dea024b6b22305ac139d5decb5ffd42f0d9cb296df3",
+    "snapshot_id": "kbc-3d96ebd0894484f3d4a25fe4",
+    "zip_sha256": "94dc439102902d3a9980b418359f0ee7d2317afd943ab8703316968aff3b5ece"
+  },
+  "v2.3/author": {
+    "receipt_sha256": "30b0f3d9db827094c70bf01dfbdced185ac6950404a1ed3e47f4931d89458a7f",
+    "snapshot_id": "kbc-1daa99deb56e182cec1e3c45",
+    "zip_sha256": "d4625bdf8ef2e67029d3e9a6e1f017e8b2abe7306f9a26e14c12a45449fe0601"
+  },
+  "v2.3/evaluation": {
+    "receipt_sha256": "45c532ffbad08b13278d36ee0512c1a17c94d53ea8da25c3264d0de69155db27",
+    "snapshot_id": "kbc-ef8bd01cf0245413b36b17ce",
+    "zip_sha256": "9937884c7e05c0eacf0fd9b07e4a842609e2b4383f2a89f5d5e18bf612899f95"
+  },
   "v2.4/author": {
     "receipt_sha256": "c9c58087b851944df7adf691908565d8cca0839d6a54664844d75b21eed8cb36",
     "snapshot_id": "kbc-eb8c9f67e6b38d7bff0c635c",

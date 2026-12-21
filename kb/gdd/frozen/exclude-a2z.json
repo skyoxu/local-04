@@ -1,0 +1,13 @@
+{
+  "blind": [],
+  "inventory_sha256": "928366b672e32c97ad0917fff760b4e9d92756bd2fab32e5b68b6abfceba5631",
+  "purpose": "drill",
+  "samples": [],
+  "schema": "local-gdd.exclusions.v1",
+  "snapshot_id": "kbs-07b076cddbbd05bd",
+  "sources": [
+    "a2z"
+  ],
+  "splits_sha256": "cb31440f2a7dcaa2b9db6e891a4b86e375b4432dd3b01a165c195b0feb8d3915",
+  "tasks": []
+}

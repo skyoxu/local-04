@@ -68,6 +68,8 @@ if stage == "v26":
 
 ## 本地复验
 
+新检出可直接执行 `python -B kb/capabilities/rebuild.py --through v2.6`，按顺序复建至本版。以下分步命令需要前一版的维护输出，当前结果写入 `artifacts/kb/capability-v2.6/`。
+
 ```powershell
 python -B -X utf8 kb/capabilities/v26/build26.py
 python -B -X utf8 kb/capabilities/v26/check26.py
@@ -75,4 +77,4 @@ python -B -X utf8 kb/capabilities/v26/author26.py
 python -B -X utf8 -m unittest discover -s kb/tool/tests -v
 ```
 
-两阶段侧录文件均在对应包目录外层，未打入读取 ZIP。v2.6 各模式目录含 review.json、comparison.json、timing.json，逐项摘要见 [评测验证](evaluation.verified.json) 和 [创作验证](author.verified.json)。ledger_sha256 指向第一阶段同模式台账。专测 9 项通过，全套 233 项通过，日志在 logs/kb/capability-v2.6/quality.log 和 tests.log。
+两阶段侧录文件均在本机 `artifacts/kb/capability-v2.5/` 与 `artifacts/kb/capability-v2.6/` 对应模式的目录中，未打入读取 ZIP。v2.6 各模式目录含 review.json、comparison.json、timing.json，逐项摘要见 [评测验证](evaluation.verified.json) 和 [创作验证](author.verified.json)。ledger_sha256 指向第一阶段同模式台账。专测 9 项通过，全套 233 项通过，日志在 logs/kb/capability-v2.6/quality.log 和 tests.log。

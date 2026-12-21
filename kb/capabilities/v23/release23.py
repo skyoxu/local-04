@@ -8,9 +8,9 @@ from reader import canonical, check, digest, fingerprint, parse, validate
 HERE = Path(__file__).resolve().parent
 BASE = HERE.parent
 PREV = BASE / "v22"
-LOG = BASE.parents[1] / "logs/kb"
-OLD = LOG / "capability-v2.2"
-OUT = LOG / "capability-v2.3"
+WORK = BASE.parents[1] / "artifacts/kb"
+OLD = WORK / "capability-v2.2"
+OUT = WORK / "capability-v2.3"
 FILES = ("reader.py", "reader23.py", "ranking.py", "senses.py")
 VERSION = "2026.12.4"
 
@@ -33,7 +33,7 @@ def pin(mode):
     check(previous == load(source / "receipt.json"))
     check(digest((source / "bundle.zip").read_bytes()) == previous["zip_sha256"])
     lock = load(BASE.parent / "gdd/frozen/lock.json")
-    policy = load(LOG / "capability-v2/policy.json") if mode == "evaluation" else None
+    policy = load(BASE.parent / "releases/v2.0/policy.json") if mode == "evaluation" else None
     check(fingerprint([mode, "full", lock["inventory_sha256"], policy]) == previous["filter_sha256"])
     if mode == "evaluation":
         check(policy["sources"] == ["a2z"] and "a2z" not in previous["sources"])
@@ -89,7 +89,8 @@ def build(mode, root):
 
 
 def release():
-    with TemporaryDirectory(dir=LOG) as temp:
+    WORK.mkdir(parents=True, exist_ok=True)
+    with TemporaryDirectory(dir=WORK) as temp:
         root = Path(temp) / "release"
         receipts = [build(mode, root) for mode in ("author", "evaluation")]
         if (HERE / "receipts.json").exists():

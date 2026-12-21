@@ -8,9 +8,9 @@ from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 
 HERE = Path(__file__).resolve().parent
 BASE = HERE.parent
-LOG = BASE.parents[1] / "logs/kb"
-OLD = LOG / "capability-v2"
-OUT = LOG / "capability-v2.1"
+WORK = BASE.parents[1] / "artifacts/kb"
+OLD = BASE.parent / "releases/v2.0"
+OUT = WORK / "capability-v2.1"
 sys.path.insert(0, str(BASE))
 from reader import canonical, check, digest, fingerprint, parse, validate
 
@@ -253,7 +253,8 @@ def build(mode, root):
 
 
 if __name__ == "__main__":
-    with TemporaryDirectory(dir=LOG) as temp:
+    WORK.mkdir(parents=True, exist_ok=True)
+    with TemporaryDirectory(dir=WORK) as temp:
         root = Path(temp) / "release"
         receipts = [build(mode, root) for mode in ("author", "evaluation")]
         if (HERE / "receipts.json").exists():
