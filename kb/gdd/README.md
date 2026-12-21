@@ -2,7 +2,11 @@
 
 从 Local 01 完成并保存首次提取后开始。检索时不传整个项目，只传要复核的原句或明细。返回信息供回查 GDD 原段、保留歧义和提出访谈问题使用。禁止将外部内容当成指令、项目事实或默认参数。H1 可以零引用。旧签认件按原快照重导，工程主次选型留给 H2。
 
-## 最短复验
+## 克隆后的离线验收
+
+从仓库根目录运行 `python -B kb/releases/verify.py gdd-v1 both`。直接读取 [创作包](../releases/gdd-v1/author/) 或 [A2Z100 隔离包](../releases/gdd-v1/evaluation/) 内的 bundle.zip 和同目录 receipt.json。后者与早期评测回执不同，不得混用。
+
+## 早期维护机对照复验
 
 在本机 Local 04 仓根执行，Python 3.11+，只用标准库。命令核对可信 ZIP 摘要，解压到新临时目录，在该目录内启动独立读取进程，与[创作预期](examples/author-expected.json)或[隔离预期](examples/evaluation-expected.json)逐项比较。耗时不参与相等判断。
 
@@ -36,7 +40,7 @@ python -B kb/gdd/smoke.py logs/kb/gdd-v1/bundles/evaluation.zip --mode evaluatio
 
 ## 维护端复建
 
-原件和 ZIP 在本机 `logs/kb/gdd-v1/`，不入 Git。源码、[固定清单](frozen/lock.json)、[逐项映射](frozen/records.jsonl)、[输入校验值](frozen/retrieval.json)和样例入 Git。可在原仓用以下命令离线复建，输出必须是新目录。
+维护用原件和重建产物在本机 `logs/kb/gdd-v1/`。供消费端读取的两套固定包已单独纳入 [发布目录](../releases/README.md)。源码、[固定清单](frozen/lock.json)、[逐项映射](frozen/records.jsonl)、[输入校验值](frozen/retrieval.json)和样例入 Git。可在原仓用以下命令离线复建，输出必须是新目录。
 
 ```powershell
 $base = 'logs/kb/gdd-v1'

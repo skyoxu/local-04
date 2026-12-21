@@ -18,13 +18,9 @@ python -B kb/releases/v2.6/verify.py evaluation
 
 ## 接入现有 Local 01
 
-直接读取时使用本目录对应模式下的两个文件。Local 01 当前的 Capability 工作台入口仍查找 Local 04 下的 `logs/kb/capability-v2.6/author/`。在新克隆的 Local 04 根目录运行以下命令可校验并复制创作包到该位置。已有文件完全相同时跳过，缺失或冲突时不覆盖已有目录。
+Local 04 根目录下的 `kb/releases/v2.6/author/` 是工作台的创作数据路径。隔离复测使用 `kb/releases/v2.6/evaluation/`。各目录直接读取 bundle.zip 和 receipt.json。请更新仍然指向日志目录的旧客户端，避免清理日志影响运行。
 
-```powershell
-python -B kb/releases/v2.6/verify.py author --install
-```
-
-隔离复测仅向被测进程提供 evaluation 包、对应回执和请求。不要挂载整个仓库、创作包、评分资料或其他模式缓存。旧版 GDD v1 读取器使用另一套归档。v2.5 无反例对照和本地复验日志不在本目录内。
+隔离复测仅向被测进程提供 evaluation 包、对应回执和请求。不要挂载整个仓库、创作包、评分资料或其他模式缓存。GDD v1 与 Capability v2.4、v2.5 的固定包见[发布目录](../README.md)。
 
 参见 [读取示例、已知限制与对照结果](../../capabilities/v26/README.md)。使用精确引用和快照重开。反例只辅助人工核对，不能自动签认。目录中包含来源作品实例，L2 数量不能视作不同的通用机制数量。
 

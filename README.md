@@ -1,6 +1,6 @@
 # Local 04 · 模板内嵌知识库
 
-[Capability v2.6 完整创作包与隔离评测包](kb/releases/v2.6/README.md) 已随仓库提供，含校验命令及 Local 01 接入说明。
+[离线发布包与校验命令](kb/releases/README.md) 包括 GDD v1 和 Capability v2.4、v2.5、v2.6，各自提供创作与隔离评测两种模式。
 
 在 Windows 上用 Python 3.11 或更高版本打开 [离线知识库](kb/README.md)。检索、重开和查看来源只需 Python 标准库。运行样例另需 Godot。模板和条目的采用由目标项目决定。
 

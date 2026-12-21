@@ -4,14 +4,14 @@
 
 ## 包、回执与切换点
 
-克隆后可直接使用 [v2.6 发布目录](../../releases/v2.6/README.md)。下表路径相对于维护机的 logs/kb，v2.6 发布文件与表中对应文件逐字节一致。下表每个路径下都有 bundle.zip 和 receipt.json。使用受信任的 [v2.5 摘要](../v25/receipts.json) 和 [v2.6 摘要](receipts.json)。后者额外给出本机 receipt.json 文件自身的 receipt_sha256。禁止把待校验包自身当作可信锚。
+下表路径相对于仓库的 [kb/releases 发布目录](../../releases/README.md)，发布文件与维护机原件逐字节一致。下表每个路径下都有 bundle.zip 和 receipt.json。使用受信任的 [v2.5 摘要](../v25/receipts.json) 和 [v2.6 摘要](receipts.json)。后者额外给出本机 receipt.json 文件自身的 receipt_sha256。禁止把待校验包自身当作可信锚。
 
 | 目录 | ZIP SHA-256 | 回执文件 SHA-256 |
 |---|---|---|
-| capability-v2.5/evaluation | 942a95b0d4ad5c72cbaf48c28ecab480a0fcd1e24c544c40cb5eff0fff9293fe | cf933031bd007cd5781fe13956ef517c607b326e7071074baf8aad44e893eadf |
-| capability-v2.5/author | e763146c476a40a2bfa989daa6adb57cd535b5323989819cf6959cedc385134e | 6fd650b5c3036530cd9a9a785ed355be62006ab1f396ebe90db1cc95284e8b21 |
-| capability-v2.6/evaluation | 3f0a531b73f8edaacb0bb3681ff26abf7fece93868671834a6ce0ec0024fe5fb | 53cb1bbee33fa6bd8ec9ea78e1c5efe398a08cb63805d96434b3db5f9ab598c1 |
-| capability-v2.6/author | 2f7d3eaecc2dffd215f6306b5ad06049fdd7b4ff22811789431604d12c722bc7 | 57199c9b2551bef1c091c0757c4ed7611e9ab1c3f6720882e2021f5becbc12a4 |
+| v2.5/evaluation | 942a95b0d4ad5c72cbaf48c28ecab480a0fcd1e24c544c40cb5eff0fff9293fe | cf933031bd007cd5781fe13956ef517c607b326e7071074baf8aad44e893eadf |
+| v2.5/author | e763146c476a40a2bfa989daa6adb57cd535b5323989819cf6959cedc385134e | 6fd650b5c3036530cd9a9a785ed355be62006ab1f396ebe90db1cc95284e8b21 |
+| v2.6/evaluation | 3f0a531b73f8edaacb0bb3681ff26abf7fece93868671834a6ce0ec0024fe5fb | 53cb1bbee33fa6bd8ec9ea78e1c5efe398a08cb63805d96434b3db5f9ab598c1 |
+| v2.6/author | 2f7d3eaecc2dffd215f6306b5ad06049fdd7b4ff22811789431604d12c722bc7 | 57199c9b2551bef1c091c0757c4ed7611e9ab1c3f6720882e2021f5becbc12a4 |
 
 - 两阶段的定义版本均为 2026.12.6。创作快照为 kbc-365d668d7e98551589fe43b8，评测快照为 kbc-bcd56361544859dc1955c93b。第二阶段新增 ZIP、回执和索引摘要，保持 view.json、原件和全部旧读法逐字节一致。用 ZIP 摘要或 counterexamples_sha256 区分同一快照的实验臂，不能只用 snapshot_id 作缓存键。
 - Local 01 的工作台只使用 author，隔离测评只使用 evaluation。显式选择试验包时更新 PACK、RECEIPT、SNAPSHOT、VERSION 和 ENTRY。入口为 reader25.py，执行白名单包括 reader.py、reader25.py、evidence.py、senses.py、ranking.py 与 view.json。照旧校验 retrieval 和 view_sha256。open 需对应 objects。沿用请求 v2 和 comparison.basis，保留 strength、candidate_only、lines、signals、reason。不要把领取的全部关联直接算成命中。
@@ -32,7 +32,7 @@ import json, subprocess, sys
 root = Path.cwd()  # Run from the Local 04 repository root.
 stage, mode = "v26", "evaluation"
 src = root / "kb/capabilities" / stage
-pack = root / ("kb/releases/v2.6" if stage == "v26" else "logs/kb/capability-v2.5") / mode
+pack = root / "kb/releases" / {"v25": "v2.5", "v26": "v2.6"}[stage] / mode
 pin = json.loads((src / (mode + ".json")).read_text("utf-8"))
 bundle = pack / "bundle.zip"
 if sha256(bundle.read_bytes()).hexdigest() != pin["zip_sha256"]:
