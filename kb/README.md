@@ -1,5 +1,7 @@
 # Local 04 离线读取指南
 
+[Capability v2.6 完整创作包与隔离评测包](releases/v2.6/README.md) 已随仓库提供，含校验命令及 Local 01 接入说明。
+
 在解压后的 `kb` 目录运行下列命令。Windows 使用 Python 3.11+，无需安装额外包。也可用 `tool\local-kb.cmd` 替代 `python tool/local_kb.py`。程序默认读取自身所属的知识库。指定 `--kb-root` 可覆盖环境变量 `LOCAL_KB_ROOT` 和默认位置。
 
 ## 从原句到固定版本

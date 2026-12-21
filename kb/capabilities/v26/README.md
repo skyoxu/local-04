@@ -4,7 +4,7 @@
 
 ## 包、回执与切换点
 
-根目录为 C:/kaifa/local04/logs/kb。下表每个路径下都有 bundle.zip 和 receipt.json。使用受信任的 [v2.5 摘要](../v25/receipts.json) 和 [v2.6 摘要](receipts.json)。后者额外给出本机 receipt.json 文件自身的 receipt_sha256。禁止把待校验包自身当作可信锚。
+克隆后可直接使用 [v2.6 发布目录](../../releases/v2.6/README.md)。下表路径相对于维护机的 logs/kb，v2.6 发布文件与表中对应文件逐字节一致。下表每个路径下都有 bundle.zip 和 receipt.json。使用受信任的 [v2.5 摘要](../v25/receipts.json) 和 [v2.6 摘要](receipts.json)。后者额外给出本机 receipt.json 文件自身的 receipt_sha256。禁止把待校验包自身当作可信锚。
 
 | 目录 | ZIP SHA-256 | 回执文件 SHA-256 |
 |---|---|---|
@@ -29,10 +29,10 @@ from tempfile import TemporaryDirectory
 from zipfile import ZipFile
 import json, subprocess, sys
 
-root = Path("C:/kaifa/local04")
+root = Path.cwd()  # Run from the Local 04 repository root.
 stage, mode = "v26", "evaluation"
 src = root / "kb/capabilities" / stage
-pack = root / "logs/kb" / ("capability-v2." + stage[-1]) / mode
+pack = root / ("kb/releases/v2.6" if stage == "v26" else "logs/kb/capability-v2.5") / mode
 pin = json.loads((src / (mode + ".json")).read_text("utf-8"))
 bundle = pack / "bundle.zip"
 if sha256(bundle.read_bytes()).hexdigest() != pin["zip_sha256"]:
