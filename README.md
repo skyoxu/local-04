@@ -14,7 +14,7 @@ python kb/tool/local_kb.py open ui.score_display@0.1.0
 - [逐项需求对账](_bmad-output/initiative-local-04/requirements-reconciliation.md)与[实施验证记录](_bmad-output/initiative-local-04/delivery-report.md)
 - [仓库维护约定](AGENTS.md)与[只读契约](docs/adr/ADR-0033-local-kb-catalog-and-readonly-query-contract.md)
 
-本仓保留原有 Godot + C# 根工程及其质量检查。下方的上游工程说明保留了原有徽章。可供游戏采用的 GDScript 工程包在知识库条目内。
+本仓保留原有 Godot + C# 根工程及其质量检查。下方的上游工程说明保留了原有徽章。GDScript 和 [C# 独立工程候选](docs/adr/ADR-0046-managed-windows-template.md) 均在知识库条目内。
 
 ## GDD 提取后检索
 

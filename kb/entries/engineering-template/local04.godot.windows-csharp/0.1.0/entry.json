@@ -1,0 +1,127 @@
+{
+  "aliases": [
+    "通用工程",
+    "C# 模板",
+    "Godot .NET",
+    "CSharp"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "action": "project_confirm",
+    "adr": "docs/ADR-001.md",
+    "architecture_doc": "docs/architecture.md",
+    "build_instructions": "README.md",
+    "distribution": "local04.godot.windows-csharp-0.1.0.zip",
+    "engine_variant": "mono",
+    "godot_version": "4.5.1",
+    "language": "C#",
+    "limitations": [
+      "仅本机候选，未在线发布。源归档额外含 artifacts/.gdignore。采用发行 ZIP 后在工程副本创建该空文件。",
+      "仅核验 Windows x86_64、4.5.1 mono、SDK 8.0.428、net8.0。部署保留 EXE、PCK、data_LocalGame_windows_x86_64 整套文件。",
+      "实窗输入与显示、其他引擎或操作系统、跨语言模块和配方未验。"
+    ],
+    "log": "user://logs/godot.log",
+    "mount": "GameMount",
+    "original": "original.zip",
+    "preset": "Windows Desktop",
+    "profile": "playable-ea",
+    "project": "LocalGame.csproj",
+    "scene": "scenes/main.tscn",
+    "script": "scripts/Main.cs",
+    "sdk": "Godot.NET.Sdk/4.5.1",
+    "self_test": "--headless --path . --quit-after 90 -- --self-test",
+    "signal": "confirmed(total)",
+    "solution": "LocalGame.sln",
+    "source_filename": "original.zip",
+    "status": "Status",
+    "target_framework": "net8.0"
+  },
+  "expected_archive_sha256": "c1838a097c986e0a91e6d90f99f0359c5d2807c387ee597254c882c9fd30f868",
+  "facets": {
+    "architecture": "x86_64",
+    "engine": "4.5.1",
+    "framework": "net8.0",
+    "language": "C#",
+    "os": "Windows",
+    "variant": ".NET"
+  },
+  "files": [
+    {
+      "path": "local04.godot.windows-csharp-0.1.0.zip",
+      "sha256": "51032a4bb55868d4d58210929f85b190158e4a0f4347e8a3ba6784f98d964794"
+    },
+    {
+      "path": "original.zip",
+      "sha256": "c1838a097c986e0a91e6d90f99f0359c5d2807c387ee597254c882c9fd30f868"
+    },
+    {
+      "path": "src/docs/ADR-001.md",
+      "sha256": "c86b778fb80bf627e55183e9ad09bfc8e160c335a55f86a20fc27153097661b8"
+    },
+    {
+      "path": "src/docs/architecture.md",
+      "sha256": "f5fcf103957ec6c96535552bb9b681ad12a5d43f514361b864fe4cb1f6747fd8"
+    },
+    {
+      "path": "src/export_presets.cfg",
+      "sha256": "cb4d989c95e1275061212d43434e986dadef0024e69ba035b1b885a1443cc9ee"
+    },
+    {
+      "path": "src/LICENSE.txt",
+      "sha256": "3bdaf177ab7a0965c5374f4e17871e79b914d6c717c945f971d632907bed8967"
+    },
+    {
+      "path": "src/LocalGame.csproj",
+      "sha256": "889da54e050cbfe9029ea5b68b373a71899e997c147e8fb046731a7920051145"
+    },
+    {
+      "path": "src/LocalGame.sln",
+      "sha256": "8868cfa1dcbbbc5795866c4982d1c224da435dda99b1d7b2db55402c3e2b8704"
+    },
+    {
+      "path": "src/project.godot",
+      "sha256": "3fb789838dab97a996fa0041905e9f2e8724e371dbdea8ba476198b54825ad03"
+    },
+    {
+      "path": "src/qa/Smoke.cs",
+      "sha256": "a8653a620a2093667be908bd2945e6b695b22dc294ad9bba2e88f662ad8acd49"
+    },
+    {
+      "path": "src/qa/Smoke.cs.uid",
+      "sha256": "ce90af1fa8d2a82aec443b0685c8fa5cd8bc3922e4665ff3f74504930807357f"
+    },
+    {
+      "path": "src/README.md",
+      "sha256": "8251b112a2281972e24062f80777afa2f42a713b1d1bb78993a336969e1e54c9"
+    },
+    {
+      "path": "src/scenes/main.tscn",
+      "sha256": "82987f2192287a81e3b05f5b7706a5b94f02f81c6ef047d18373f381c5eec9a9"
+    },
+    {
+      "path": "src/scripts/Main.cs",
+      "sha256": "5179b0948134f31c4a6032e352149d5398d5ff11a97f06449d3efbec34c2aa97"
+    },
+    {
+      "path": "src/scripts/Main.cs.uid",
+      "sha256": "50d6daaf53f259890d8415bf315a29eaacaa17d52cfa97e5ac198154fc1aae3b"
+    }
+  ],
+  "id": "local04.godot.windows-csharp",
+  "kind": "engineering-template",
+  "license": {
+    "attribution": "Local 04 M00 C# sample, scene and preset adapted from local04.godot.windows-gdscript@0.1.1. See LICENSE.txt. External redistribution rights not asserted.",
+    "license": "Project-supplied source"
+  },
+  "maturity": "reference-implementation",
+  "provenance": {
+    "path": "original.zip",
+    "revision": "c1838a097c986e0a91e6d90f99f0359c5d2807c387ee597254c882c9fd30f868",
+    "source": "Local 04 PRD rev 7 section 1.3 / Local 02 M00 rev 3 S03, locally authored source archive"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "Godot 4.5.1 .NET，net8.0，独立 C# 场景、按下确认、信号、日志、无窗口自检和 Windows Desktop 完整导出。",
+  "title": "Windows 单机 C# 通用工程",
+  "version": "0.1.0"
+}

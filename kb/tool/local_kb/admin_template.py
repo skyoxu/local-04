@@ -1,4 +1,4 @@
-"""Pinned originals and reproducible GDScript distributions, ADR-0035/36."""
+"""Pinned originals and reproducible template distributions, ADR-0035/36/46."""
 from io import BytesIO
 from pathlib import PurePosixPath
 import stat
@@ -16,9 +16,14 @@ ORIGINALS = {
     "0.1.0": "c651f4daa3e2d6d8c4a80681a0c08f7fffa140a61546b1be4a87bdf5f4dbe0ac",
     VERSION: "01e3892fb4af8f63ef6461b35940d577fc4237ec06d2c39ed86864d7a8a34994",
 }
+CS_TEMPLATE = "local04.godot.windows-csharp"
+CS_VERSION = "0.1.0"
+CS_REF = CS_TEMPLATE + "@" + CS_VERSION
+CS_ORIGINAL = "c1838a097c986e0a91e6d90f99f0359c5d2807c387ee597254c882c9fd30f868"
+CS_RELEASE = "51032a4bb55868d4d58210929f85b190158e4a0f4347e8a3ba6784f98d964794"
 MANIFEST = "template-manifest.json"
 SCRIPT = {".gd", ".tscn", ".tres", ".cfg", ".godot"}
-TEXT = SCRIPT | {".json", ".md", ".uid", ".import", ".txt"}
+TEXT = SCRIPT | {".cs", ".csproj", ".sln", ".json", ".md", ".uid", ".import", ".txt"}
 
 
 def check_source(name, data):
@@ -31,7 +36,7 @@ def check_source(name, data):
         check_source_text(name, data.decode("utf-8"))
 
 
-def archive_files(data, version, *, keep_manifest=False):
+def archive_files(data, version, *, keep_manifest=False, template=TEMPLATE):
     """Check the complete member set without extracting any untrusted paths."""
     files = {}
     seen = set()
@@ -50,7 +55,7 @@ def archive_files(data, version, *, keep_manifest=False):
         raise ValueError("invalid template ZIP") from exc
     raw = files.pop(MANIFEST, b"{}")
     manifest = parse(raw)
-    require(isinstance(manifest, dict) and manifest.get("id") == TEMPLATE and
+    require(isinstance(manifest, dict) and manifest.get("id") == template and
             manifest.get("version") == version, "template manifest identity mismatch")
     items = manifest.get("files")
     require(isinstance(items, list) and len(items) == len(files) > 0 and
@@ -62,10 +67,10 @@ def archive_files(data, version, *, keep_manifest=False):
     return files
 
 
-def distribution(files, version):
+def distribution(files, version, *, template=TEMPLATE):
     for name, data in files.items():
         check_source(name, data)
-    manifest = dict(id=TEMPLATE, version=version,
+    manifest = dict(id=template, version=version,
                     files=[dict(path=p, sha256=digest(files[p])) for p in sorted(files)])
     payload = {**files, MANIFEST: canonical(manifest)}
     output = BytesIO()
@@ -78,7 +83,33 @@ def distribution(files, version):
     return output.getvalue()
 
 
+def verify_csharp(root, entry):
+    """The reviewed source archive pins managed code, project settings and solution (ADR-0046)."""
+    name = f"{CS_TEMPLATE}-{CS_VERSION}.zip"
+    details = entry["details"]
+    require(entry["id"] == CS_TEMPLATE and entry["version"] == CS_VERSION and
+            entry["archive_state"] == "present" and entry.get("expected_archive_sha256") == CS_ORIGINAL and
+            details.get("distribution") == name and details.get("original") == "original.zip" and
+            details.get("mount") == "GameMount" and entry["facets"].get("language") == "C#",
+            "unregistered C# template or invalid metadata")
+    base = directory(entry)
+    raw = checked(root, base + "/original.zip").read_bytes()
+    require(digest(raw) == CS_ORIGINAL, "C# source archive mismatch")
+    files = archive_files(raw, CS_VERSION, template=CS_TEMPLATE)
+    require(files.pop("artifacts/.gdignore", None) == b"", "C# source marker missing")
+    names = {"src/" + path for path in files} | {name, "original.zip"}
+    require(names == {item["path"] for item in entry["files"]}, "C# template inventory mismatch")
+    for path, data in files.items():
+        require(checked(root, base + "/src/" + path).read_bytes() == data, "C# source mismatch: " + path)
+    rebuilt = distribution(files, CS_VERSION, template=CS_TEMPLATE)
+    require(digest(rebuilt) == CS_RELEASE and checked(root, base + "/" + name).read_bytes() == rebuilt,
+            "C# distribution mismatch")
+    return rebuilt
+
+
 def verify_registered(root, entry):
+    if entry["id"] == CS_TEMPLATE:
+        return verify_csharp(root, entry)
     version = entry["version"]
     require(entry.get("expected_archive_sha256") == ORIGINALS[version],
             "original archive pin mismatch")
@@ -107,9 +138,10 @@ def verify_registered(root, entry):
     return data
 
 
-def load_template(root):
+def load_template(root, ref=TEMPLATE + "@" + VERSION):
+    require(ref in (TEMPLATE + "@" + VERSION, CS_REF), "unsupported template reference")
     catalog, _ = validate_root(root)
-    row = next((r for r in catalog["entries"] if r["ref"] == TEMPLATE + "@" + VERSION), None)
+    row = next((r for r in catalog["entries"] if r["ref"] == ref), None)
     require(row and row["kind"] == "engineering-template", "template not registered")
     entry = parse(checked(root, directory(row) + "/entry.json").read_bytes())
     return row, verify_registered(root, entry)
@@ -127,8 +159,8 @@ def run_directory(operation):
     return run
 
 
-def build_template(root):
-    row, data = load_template(root)
+def build_template(root, ref=TEMPLATE + "@" + VERSION):
+    row, data = load_template(root, ref)
     output = run_directory("build") / row["details"]["distribution"]
     output.write_bytes(data)
     return dict(status="ok", ref=row["ref"], path=output.relative_to(ROOT.parent).as_posix(),

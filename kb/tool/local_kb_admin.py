@@ -16,7 +16,7 @@ from local_kb.admin_recipe import verify_recipe
 from local_kb.admin_score import verify_score
 from local_kb.admin_snapshot import snapshot, validate_root
 from local_kb.admin_stats import stats
-from local_kb.admin_template import build_template
+from local_kb.admin_template import CS_REF, TEMPLATE, VERSION, build_template
 from local_kb.admin_verify import verify_template
 from local_kb.contracts import canonical
 from local_kb.paths import kb_root
@@ -31,6 +31,9 @@ def main():
                  "verify-recipe", "verify-feedback"):
         command = commands.add_parser(verb, allow_abbrev=False)
         command.add_argument("--kb-root", default=argparse.SUPPRESS)
+        if verb == "build-template":
+            command.add_argument("--ref", choices=(TEMPLATE + "@" + VERSION, CS_REF),
+                                 default=TEMPLATE + "@" + VERSION)
         if verb == "export-readonly":
             command.add_argument("--output", required=True)
         if verb == "restore-archive":
@@ -60,7 +63,7 @@ def main():
             result = decide(root, args.ref, args.from_status, args.to_status, args.decider,
                             args.date, args.reason, args.catalog_version)
         elif args.command == "build-template":
-            result = build_template(root)
+            result = build_template(root, args.ref)
         elif args.command == "verify-template":
             result = verify_template(root, args.godot_bin)
         elif args.command == "verify-exports":

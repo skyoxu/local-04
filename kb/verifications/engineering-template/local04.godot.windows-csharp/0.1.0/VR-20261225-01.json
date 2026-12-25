@@ -1,0 +1,127 @@
+{
+  "attachments": [],
+  "details": {
+    "architecture": "x86_64",
+    "assembly": "LocalGame.dll",
+    "distribution_sha256": "51032a4bb55868d4d58210929f85b190158e4a0f4347e8a3ba6784f98d964794",
+    "engine_sha256": "fd5c88fd05afc7c2d965777320deaec5a80c31363c0bb33d7b48025376f96c5f",
+    "engine_variant": "mono",
+    "entry_sha256": "82dabb3ed5f32e06b83a737a8267337e4761a8141b04cbfb9a26d6b3f23c8c69",
+    "errors": 0,
+    "expected": {
+      "counts": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "signals": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "status": "Confirmations: 2"
+    },
+    "mutation": {
+      "change": "IsActionPressed -> IsActionReleased in separate copy",
+      "count": 0,
+      "exit_code": 1,
+      "expected": "press fails, exit 1",
+      "log_sha256": "d3da18050c4649de4169090c29fe3977bf3b10856393abde716eec727619cdb0",
+      "logs": [
+        "kb/m00cs/final-negative-restore.log",
+        "kb/m00cs/final-negative-build.log",
+        "kb/m00cs/final-negative-import.log",
+        "kb/m00cs/final-negative-test.log"
+      ],
+      "observed": "[smoke] failed step=press",
+      "signals": [],
+      "steps": [
+        "dotnet restore LocalGame.sln",
+        "dotnet build LocalGame.sln --no-restore",
+        "godot --headless --path . --import",
+        "godot --headless --path . --quit-after 90 -- --self-test"
+      ]
+    },
+    "network_restore": false,
+    "not_tested": [
+      "interactive desktop",
+      "other engines",
+      "other platforms",
+      "mixed-language recipes"
+    ],
+    "observed": [
+      "[bootstrap] ready",
+      "[check] initial total=0 signals=[] text=Ready. Press Space or click.",
+      "[input] project_confirm total=1",
+      "[check] press total=1 signals=[1] text=Confirmations: 1",
+      "[check] hold total=1 signals=[1] text=Confirmations: 1",
+      "[check] release total=1 signals=[1] text=Confirmations: 1",
+      "[input] project_confirm total=2",
+      "[check] click total=2 signals=[1,2] text=Confirmations: 2",
+      "[smoke] passed"
+    ],
+    "original_sha256": "c1838a097c986e0a91e6d90f99f0359c5d2807c387ee597254c882c9fd30f868",
+    "os_build": "10.0.26300",
+    "project_sdk": "Godot.NET.Sdk/4.5.1",
+    "ref": "local04.godot.windows-csharp@0.1.0",
+    "runtime": "8.0.34",
+    "sdk": "8.0.428",
+    "sources": [
+      "GodotSharp/Tools/nupkgs",
+      "offline win-x64 runtime feed"
+    ],
+    "steps": [
+      {
+        "command": "dotnet restore LocalGame.sln",
+        "evidence": "kb/m00cs/final-restore.log",
+        "exit_code": 0,
+        "log_sha256": "94f4f44e0d6f24eac8ed9062adc88f5ff714424ac1f6eb7375e71518c20d44e8"
+      },
+      {
+        "command": "dotnet build LocalGame.sln --no-restore",
+        "evidence": "kb/m00cs/final-build.log",
+        "exit_code": 0,
+        "log_sha256": "2342e0d246b745cf89b600c1e2f6d9d523c8e8f3ab30b5f58acecfa15eeaa893"
+      },
+      {
+        "command": "godot --headless --path . --import",
+        "evidence": "kb/m00cs/final-import.log",
+        "exit_code": 0,
+        "log_sha256": "199cc3463a99d5728961bb18c280f269f3b5fde98fcd4f5b55fadea72359fc98"
+      },
+      {
+        "command": "godot --headless --path . --quit-after 3",
+        "evidence": "kb/m00cs/final-startup.log",
+        "exit_code": 0,
+        "log_sha256": "431a316a18eb0926d27eae228082b918960f883d122bd88627f63f6941e81e55"
+      },
+      {
+        "command": "godot --headless --path . --quit-after 90 -- --self-test",
+        "evidence": "kb/m00cs/final-smoke.log",
+        "exit_code": 0,
+        "log_sha256": "3df3b1ec25120e54ea4db2754d622a92f0524ea7ce0243ea1fa33360a6c6d43c"
+      }
+    ],
+    "target_framework": "net8.0",
+    "user_log": "user://logs/godot.log",
+    "warnings": 0
+  },
+  "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+  "evidence_level": "repo-verified",
+  "os": "Windows",
+  "raw_log": "kb/m00cs/final-smoke.log",
+  "result": "pass",
+  "run_mode": "headless",
+  "schema": "local-kb.verification.v1"
+}

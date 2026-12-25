@@ -1,0 +1,8 @@
+Local 04 project-supplied source. Local integration candidate, 2026-12-25.
+The managed scripts, project, solution, tests and notes were authored for Local 04.
+Scene, InputMap and Windows preset adapted from local04.godot.windows-gdscript@0.1.1,
+Local 04 commit 7a27d1bc528454ca44616d963c2f0680913b1add (PRD 1.3;
+upstream architecture reference skyoxu/newrouge 47c8e1f0).
+Retain attribution. No public redistribution license is asserted for project material.
+Confirm rights before external distribution. Engine, SDK and runtime packages are not
+bundled in this source ZIP. Retain their respective licenses and notices when exporting.

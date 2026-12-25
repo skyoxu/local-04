@@ -1,0 +1,27 @@
+config_version=5
+
+[application]
+config/name="LocalGame"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.5", "C#", "GL Compatibility")
+
+[display]
+window/size/viewport_width=800
+window/size/viewport_height=450
+window/stretch/mode="canvas_items"
+
+[debug]
+file_logging/enable_file_logging=true
+file_logging/log_path="user://logs/godot.log"
+
+[dotnet]
+project/assembly_name="LocalGame"
+
+[input]
+project_confirm={
+"deadzone": 0.2,
+"events": [Object(InputEventKey,"physical_keycode":32), Object(InputEventMouseButton,"button_index":1)]
+}
+
+[rendering]
+renderer/rendering_method="gl_compatibility"

@@ -1,0 +1,99 @@
+{
+  "attachments": [],
+  "details": {
+    "architecture": "x86_64",
+    "deployment_files": 189,
+    "deployment_manifest_sha256": "c273cb14a51be197c5e46ec73c04d69a63ff66bc1c3e5e5c46fadfb66fb43278",
+    "distribution_sha256": "51032a4bb55868d4d58210929f85b190158e4a0f4347e8a3ba6784f98d964794",
+    "engine_sha256": "fd5c88fd05afc7c2d965777320deaec5a80c31363c0bb33d7b48025376f96c5f",
+    "engine_variant": "mono",
+    "entry_sha256": "82dabb3ed5f32e06b83a737a8267337e4761a8141b04cbfb9a26d6b3f23c8c69",
+    "expected": {
+      "counts": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "signals": [
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "status": "Confirmations: 2"
+    },
+    "export_templates": "4.5.1.stable.mono",
+    "initial_probe": "Preliminary piped export timed out. Repeated with file output and build servers disabled on a fresh ZIP extraction.",
+    "launch": "Separate deployment copy with empty working directory. No interactive window.",
+    "network_restore": false,
+    "not_tested": [
+      "interactive desktop",
+      "other engines",
+      "other platforms",
+      "mixed-language recipes"
+    ],
+    "observed": [
+      "[bootstrap] ready",
+      "[check] initial total=0 signals=[] text=Ready. Press Space or click.",
+      "[input] project_confirm total=1",
+      "[check] press total=1 signals=[1] text=Confirmations: 1",
+      "[check] hold total=1 signals=[1] text=Confirmations: 1",
+      "[check] release total=1 signals=[1] text=Confirmations: 1",
+      "[input] project_confirm total=2",
+      "[check] click total=2 signals=[1,2] text=Confirmations: 2",
+      "[smoke] passed"
+    ],
+    "original_sha256": "c1838a097c986e0a91e6d90f99f0359c5d2807c387ee597254c882c9fd30f868",
+    "os_build": "10.0.26300",
+    "project_sdk": "Godot.NET.Sdk/4.5.1",
+    "ref": "local04.godot.windows-csharp@0.1.0",
+    "runtime": "8.0.34",
+    "sample_hashes": {
+      "LocalGame.exe": "9186c4aa21d659035a6bcc33bea644d7399dda42ac24f9e0d3a9e5965e92e00f",
+      "LocalGame.pck": "eb767963f503d89cb5b0acb1434692d0087b251ba71855ae654fd575b749046f",
+      "data_LocalGame_windows_x86_64/GodotSharp.dll": "0e4897ecdfb31456a97c7d8028dfb8d7dbdc632e2f73fc9b438d7b266a139289",
+      "data_LocalGame_windows_x86_64/LocalGame.dll": "ae9bef3dc62a76a9efd0b8be788b60d885753fbffcddef0a8b7cd6495975fd17",
+      "data_LocalGame_windows_x86_64/coreclr.dll": "f7e9ec0f5143e125b50b4d1f9b94be2314bcf35b85ff6d4faeffef3587c700ee",
+      "data_LocalGame_windows_x86_64/createdump.exe": "6f8b3dd4fd2dedd60868f948297f20318480331590a673986ca116bbfafe9c06"
+    },
+    "sdk": "8.0.428",
+    "sources": [
+      "GodotSharp/Tools/nupkgs",
+      "offline win-x64 runtime feed"
+    ],
+    "steps": [
+      {
+        "command": "godot --headless --path . --export-release \"Windows Desktop\" artifacts/windows/demo/release/LocalGame.exe",
+        "evidence": "kb/m00cs/final-export.log",
+        "exit_code": 0,
+        "log_sha256": "3cd7e9af29b7ac83f2213158a65c5448f71114cdae1b5b330ce7719baa2a955c"
+      },
+      {
+        "command": "LocalGame.exe --headless --quit-after 90 -- --self-test",
+        "evidence": "kb/m00cs/final-deployed.log",
+        "exit_code": 0,
+        "log_sha256": "3df3b1ec25120e54ea4db2754d622a92f0524ea7ce0243ea1fa33360a6c6d43c"
+      }
+    ],
+    "target_framework": "net8.0",
+    "template_sha256": "9186c4aa21d659035a6bcc33bea644d7399dda42ac24f9e0d3a9e5965e92e00f",
+    "user_log": "user://logs/godot.log"
+  },
+  "engine_version": "4.5.1.stable.mono.official.f62fdbde1",
+  "evidence_level": "repo-verified",
+  "os": "Windows",
+  "raw_log": "kb/m00cs/final-deployed.log",
+  "result": "pass",
+  "run_mode": "export-launch",
+  "schema": "local-kb.verification.v1"
+}

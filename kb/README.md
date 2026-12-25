@@ -11,12 +11,17 @@ python tool/local_kb.py query --kind capability --text "背包满时不入包"
 python tool/local_kb.py open inventory.reject_full@0.1.0
 python tool/local_kb.py open visual.inventory_full@0.1.0
 python tool/local_kb.py open local04.setup_guide@0.1.0
-python tool/local_kb.py open local04.godot.windows-gdscript@0.1.1
+python tool/local_kb.py open local04.godot.windows-gdscript@0.1.1 --snapshot kbs-07b076cddbbd05bd
+python tool/local_kb.py open local04.godot.windows-csharp@0.1.0 --snapshot kbs-5b1d01428c2e4b35
 ```
 
 先核对 `candidates` 的匹配理由、差异、适用条件、出处和许可。此例中“销毁”增加了物品去向规则，不能当成“不入包”的同义改写。视觉参考的待验证标记表示缺少该版合格的实拍记录。公共来源无法证明某个项目已经实现了这项行为。
 
 随项目保留 `ref`、`snapshot_id`、`catalog_version` 与所用文件摘要。固定快照时追加 `--snapshot <snapshot_id>`，找不到就报错。精确打开后从本目录拼接 `entry.path` 找到 `entry.json`，按 `entry.files` 中相对于本目录的路径和 SHA-256 读取归档。条目内部的媒体和示例路径相对于条目目录。条目状态与验证结论分开记录。候选需由项目自行评估，已退役版本默认不参与查询，仍可按固定版本重开。
+
+## C# 工作副本
+
+本地候选面向 Windows x86_64、Godot 4.5.1 .NET、net8.0。在线发布状态未变。按 details.distribution 选取发行 ZIP 并核对外层摘要。检查内层清单身份、无重名、无越界及逐文件摘要后，在独立空目录解包。original.zip 为保留空 artifacts/.gdignore 的源档，不能代替发行物。构建、测试和来源说明见包内 README.md 与 LICENSE.txt。不要在固定条目目录中导入或构建。无窗口验证和实窗验收分别记录。
 
 ## 工程与内容
 

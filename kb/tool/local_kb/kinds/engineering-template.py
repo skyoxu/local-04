@@ -10,8 +10,10 @@ def validate(entry):
 
 
 def validate_archive(root, entry):
-    from ..admin_template import ORIGINALS, TEMPLATE, verify_registered
+    from ..admin_template import CS_TEMPLATE, ORIGINALS, TEMPLATE, verify_registered
 
-    if entry["id"] == TEMPLATE:
+    if entry["id"] == CS_TEMPLATE:
+        verify_registered(root, entry)
+    elif entry["id"] == TEMPLATE:
         require(entry["version"] in ORIGINALS, "unregistered template version")
         verify_registered(root, entry)
