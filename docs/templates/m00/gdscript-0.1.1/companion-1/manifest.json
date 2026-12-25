@@ -1,0 +1,38 @@
+{
+  "schema": "local04.m00.gdscript-companion.v1",
+  "version": "1.0.0",
+  "ref": "local04.godot.windows-gdscript@0.1.1",
+  "snapshot_id": "kbs-07b076cddbbd05bd",
+  "catalog_sha256": "bbcdacc5f39f46d67c2e4c9bc800a04b574eacc0517708aa0851b3c7655a481a",
+  "source_commit": "7a27d1bc528454ca44616d963c2f0680913b1add",
+  "entry_path": "kb/entries/engineering-template/local04.godot.windows-gdscript/0.1.1/entry.json",
+  "entry_sha256": "07d8e67783e2e1851bf58981eba1ef879292abbe64e1dec6e0ffcaf2a02192f1",
+  "original": {
+    "path": "original.zip",
+    "sha256": "01e3892fb4af8f63ef6461b35940d577fc4237ec06d2c39ed86864d7a8a34994"
+  },
+  "distribution": {
+    "path": "local04.godot.windows-gdscript-0.1.1.zip",
+    "sha256": "a4efb3d0d491d67b03255e01a045accd32d3981c1e798b37dbd2a3188041516b"
+  },
+  "provenance": {
+    "path": "local-04-godot-project-template-v0.1.1.zip",
+    "revision": "01e3892fb4af8f63ef6461b35940d577fc4237ec06d2c39ed86864d7a8a34994",
+    "source": "Local 04 PRD 1.3"
+  },
+  "template_license": {
+    "attribution": "Local 04 project template, adapted from skyoxu/newrouge 47c8e1f0",
+    "license": "Project-supplied source"
+  },
+  "license": "Project-supplied documentation by Local 04. Optional use and adaptation in project documentation with attribution. No public redistribution license asserted.",
+  "files": [
+    {
+      "path": "architecture.md",
+      "sha256": "169ce7ec16527503b99660d45f0d86d8e96d83a1cbca420aba469cf95d6fdeda"
+    },
+    {
+      "path": "ADR-example.md",
+      "sha256": "d9d87b1747f0cc184824651070040a4e3ae3f733010f84af1bc9c32798691763"
+    }
+  ]
+}
