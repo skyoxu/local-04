@@ -1,5 +1,7 @@
 # Local 04 · 模板内嵌知识库
 
+[Local 02 M00 双语言交付及兼容读取](docs/workflows/local-02-m00.md) · [M00–M15 分模块联调对账表](docs/workflows/local-02-module-tracking.md)
+
 [离线发布包与校验命令](kb/releases/README.md) 包括 GDD v1 和 Capability v2.0 至 v2.6，各自提供创作与隔离评测两种模式。
 
 在 Windows 上用 Python 3.11 或更高版本打开 [离线知识库](kb/README.md)。检索、重开和查看来源只需 Python 标准库。运行样例另需 Godot。模板和条目的采用由目标项目决定。

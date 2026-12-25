@@ -21,7 +21,7 @@ python tool/local_kb.py open local04.godot.windows-csharp@0.1.0 --snapshot kbs-5
 
 ## C# 工作副本
 
-本地候选面向 Windows x86_64、Godot 4.5.1 .NET、net8.0。在线发布状态未变。按 details.distribution 选取发行 ZIP 并核对外层摘要。检查内层清单身份、无重名、无越界及逐文件摘要后，在独立空目录解包。original.zip 为保留空 artifacts/.gdignore 的源档，不能代替发行物。构建、测试和来源说明见包内 README.md 与 LICENSE.txt。不要在固定条目目录中导入或构建。无窗口验证和实窗验收分别记录。
+M00 已发布版本面向 Windows x86_64、Godot 4.5.1 .NET、net8.0。原快照 kbs-5b1d01428c2e4b35 保持候选状态。按 details.distribution 选取发行 ZIP 并核对外层摘要。检查内层清单身份、无重名、无越界及逐文件摘要后，在独立空目录解包。original.zip 为保留空 artifacts/.gdignore 的源档，不能代替发行物。构建、测试和来源说明见包内 README.md 与 LICENSE.txt。不要在固定条目目录中导入或构建。无窗口验证和实窗验收分别记录。
 
 ## 工程与内容
 

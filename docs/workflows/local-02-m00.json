@@ -1,0 +1,121 @@
+{
+  "schema": "local04.m00.baseline.v1",
+  "snapshot": {
+    "snapshot_id": "kbs-f328bb9082a962b0",
+    "catalog_version": "2026.12.11",
+    "path": "kb/snapshots/kbs-f328bb9082a962b0/catalog.json",
+    "sha256": "53ecb6fbe766caef3c50b6d4c6a5fa8708d6d029a1a7131697892514e928c3c3"
+  },
+  "consumer_checkout": "75ea15cba77f991dc49a6fc989cdb15b7462ca14",
+  "platform": "Windows x86_64",
+  "engine": "4.5.1",
+  "dotnet_sdk_tested": "8.0.428",
+  "target_framework": "net8.0",
+  "entries": [
+    {
+      "ref": "local04.setup_guide@0.1.0",
+      "decision": {
+        "path": "kb/decisions/DR-0002.json",
+        "sha256": "7213895eb67f376ddbaf91c101bc422bca8f7928b8325a619263348901d84769"
+      },
+      "entry": {
+        "path": "kb/entries/engineering-template/local04.setup_guide/0.1.0/entry.json",
+        "sha256": "6a815c5e7f2a33008765e041d339b0b30d503974919e2f7657273181e567e2f6"
+      },
+      "source": {
+        "path": "workflow.md",
+        "revision": "47c8e1f02a3fd68af97fe2d218c066e7bcb79d11",
+        "source": "skyoxu/newrouge",
+        "url": "https://github.com/skyoxu/newrouge/blob/47c8e1f02a3fd68af97fe2d218c066e7bcb79d11/workflow.md#L16-L203"
+      },
+      "license": {
+        "attribution": "Local 04 PRD 1.1-1.2 and skyoxu/newrouge workflow",
+        "license": "Project-authored summary"
+      },
+      "consumer_snapshot": {
+        "snapshot_id": "kbs-07b076cddbbd05bd",
+        "catalog_version": "2026.12.0",
+        "path": "kb/snapshots/kbs-07b076cddbbd05bd/catalog.json",
+        "sha256": "bbcdacc5f39f46d67c2e4c9bc800a04b574eacc0517708aa0851b3c7655a481a"
+      },
+      "body": {
+        "path": "kb/entries/engineering-template/local04.setup_guide/0.1.0/body.md",
+        "sha256": "250bbf9e7239ca7061b4ac678ce21cba471257b66c2ff06301d926aaf8fe1a68"
+      }
+    },
+    {
+      "ref": "local04.godot.windows-gdscript@0.1.1",
+      "decision": {
+        "path": "kb/decisions/DR-0003.json",
+        "sha256": "3d10b3dae011f7cfa2875b94d610e6c3d05574ee92a9558fbda80ca36a312d14"
+      },
+      "entry": {
+        "path": "kb/entries/engineering-template/local04.godot.windows-gdscript/0.1.1/entry.json",
+        "sha256": "07d8e67783e2e1851bf58981eba1ef879292abbe64e1dec6e0ffcaf2a02192f1"
+      },
+      "source": {
+        "path": "local-04-godot-project-template-v0.1.1.zip",
+        "revision": "01e3892fb4af8f63ef6461b35940d577fc4237ec06d2c39ed86864d7a8a34994",
+        "source": "Local 04 PRD 1.3"
+      },
+      "license": {
+        "attribution": "Local 04 project template, adapted from skyoxu/newrouge 47c8e1f0",
+        "license": "Project-supplied source"
+      },
+      "consumer_snapshot": {
+        "snapshot_id": "kbs-07b076cddbbd05bd",
+        "catalog_version": "2026.12.0",
+        "path": "kb/snapshots/kbs-07b076cddbbd05bd/catalog.json",
+        "sha256": "bbcdacc5f39f46d67c2e4c9bc800a04b574eacc0517708aa0851b3c7655a481a"
+      },
+      "language": "GDScript",
+      "original": {
+        "path": "kb/entries/engineering-template/local04.godot.windows-gdscript/0.1.1/original.zip",
+        "sha256": "01e3892fb4af8f63ef6461b35940d577fc4237ec06d2c39ed86864d7a8a34994",
+        "payload_count": 9
+      },
+      "distribution": {
+        "path": "kb/entries/engineering-template/local04.godot.windows-gdscript/0.1.1/local04.godot.windows-gdscript-0.1.1.zip",
+        "sha256": "a4efb3d0d491d67b03255e01a045accd32d3981c1e798b37dbd2a3188041516b",
+        "payload_count": 8
+      }
+    },
+    {
+      "ref": "local04.godot.windows-csharp@0.1.0",
+      "decision": {
+        "path": "kb/decisions/DR-0004.json",
+        "sha256": "42b78855b5d9058f2e64d46584876274b3cd21effaafa6807c14792306655db3"
+      },
+      "entry": {
+        "path": "kb/entries/engineering-template/local04.godot.windows-csharp/0.1.0/entry.json",
+        "sha256": "82dabb3ed5f32e06b83a737a8267337e4761a8141b04cbfb9a26d6b3f23c8c69"
+      },
+      "source": {
+        "path": "original.zip",
+        "revision": "c1838a097c986e0a91e6d90f99f0359c5d2807c387ee597254c882c9fd30f868",
+        "source": "Local 04 PRD rev 7 section 1.3 / Local 02 M00 rev 3 S03, locally authored source archive"
+      },
+      "license": {
+        "attribution": "Local 04 M00 C# sample, scene and preset adapted from local04.godot.windows-gdscript@0.1.1. See LICENSE.txt. External redistribution rights not asserted.",
+        "license": "Project-supplied source"
+      },
+      "consumer_snapshot": {
+        "snapshot_id": "kbs-5b1d01428c2e4b35",
+        "catalog_version": "2026.12.8",
+        "path": "kb/snapshots/kbs-5b1d01428c2e4b35/catalog.json",
+        "sha256": "0bb213e520c54f391a80dcb1e33664b82231812475d28cc3dd0bf7b6f09e7499"
+      },
+      "language": "C#",
+      "original": {
+        "path": "kb/entries/engineering-template/local04.godot.windows-csharp/0.1.0/original.zip",
+        "sha256": "c1838a097c986e0a91e6d90f99f0359c5d2807c387ee597254c882c9fd30f868",
+        "payload_count": 14
+      },
+      "distribution": {
+        "path": "kb/entries/engineering-template/local04.godot.windows-csharp/0.1.0/local04.godot.windows-csharp-0.1.0.zip",
+        "sha256": "51032a4bb55868d4d58210929f85b190158e4a0f4347e8a3ba6784f98d964794",
+        "payload_count": 13
+      }
+    }
+  ]
+}

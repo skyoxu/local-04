@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-25",
+  "decider": "Local 04 Codex (user-authorized M00 release)",
+  "from_status": "candidate",
+  "reason": "Verified .NET source, payload, restore, assembly and Windows deployment for M00 only. Historical consumer pins retained. No H2 approval.",
+  "ref": "local04.godot.windows-csharp@0.1.0",
+  "schema": "local-kb.decision.v1",
+  "to_status": "published"
+}

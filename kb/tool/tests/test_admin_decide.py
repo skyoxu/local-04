@@ -166,7 +166,8 @@ class DecisionTests(Case):
 
     def test_first_delivery_has_no_published_decisions(self):
         root = TOOL.parent
-        catalog, _ = validate_root(root)
+        validate_root(root)
+        catalog = load_catalog(root, "kbs-5b1d01428c2e4b35")
         self.assertTrue(catalog["entries"])
         for row in catalog["entries"]:
             self.assertEqual(row["lifecycle"], "candidate")
