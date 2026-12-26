@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "工厂自动化",
+    "物流自动化",
+    "流水线",
+    "Automation"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "design": {
+      "advance": "生产线稳定交付指定产品",
+      "contrast": "仅周期加钱不含物流约束",
+      "decision": "分配运力并定位生产瓶颈",
+      "en": "Factory Automation",
+      "failure": "下游满载停止上游投放",
+      "keywords": [
+        "物流自动化",
+        "流水线",
+        "Automation"
+      ],
+      "primary": [
+        "模拟",
+        "策略"
+      ],
+      "review": [
+        {
+          "project_choice": "原料数量",
+          "rule": "配方定义转化比",
+          "section": "Core decision"
+        },
+        {
+          "project_choice": "吞吐",
+          "rule": "运输批次独占在途货物",
+          "section": "State transition"
+        },
+        {
+          "project_choice": "缓存容量",
+          "rule": "阻塞解除后按序恢复",
+          "section": "Boundary and recovery"
+        }
+      ],
+      "zh": "工厂自动化"
+    },
+    "known_gaps": [],
+    "role": "reference-only",
+    "sections": [
+      "Core decision",
+      "State transition",
+      "Boundary and recovery"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "factory"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "a23facfb299bd0a27aa08dbd8ca9e35a76af4ed0159032929435bd89f2e0b9f0"
+    }
+  ],
+  "id": "factory",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "Local 04 editorial guidance",
+    "license": "Repository terms; verify redistribution separately"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "entries/type-guide/factory/0.2.0/body.md",
+    "revision": "a23facfb299bd0a27aa08dbd8ca9e35a76af4ed0159032929435bd89f2e0b9f0",
+    "source": "Local 04 editorial"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "分配运力并定位生产瓶颈。生产线稳定交付指定产品。",
+  "title": "Factory Automation",
+  "version": "0.2.0"
+}

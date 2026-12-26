@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "幸存者割草",
+    "割草",
+    "弹幕幸存者",
+    "Bullet Heaven"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "design": {
+      "advance": "坚持到波次终点并积累局内强化",
+      "contrast": "与主动瞄准射击区分自动攻击权",
+      "decision": "边移动边选择升级组合",
+      "en": "Survivor Arena",
+      "failure": "生命耗尽结束本局",
+      "keywords": [
+        "割草",
+        "弹幕幸存者",
+        "Bullet Heaven"
+      ],
+      "primary": [
+        "动作",
+        "休闲"
+      ],
+      "review": [
+        {
+          "project_choice": "刷怪距离",
+          "rule": "移动改变敌群密度",
+          "section": "Core decision"
+        },
+        {
+          "project_choice": "目标优先级",
+          "rule": "自动攻击按冷却发起",
+          "section": "State transition"
+        },
+        {
+          "project_choice": "升级池",
+          "rule": "三选一仅提交一个奖励",
+          "section": "Boundary and recovery"
+        }
+      ],
+      "zh": "幸存者割草"
+    },
+    "known_gaps": [],
+    "role": "reference-only",
+    "sections": [
+      "Core decision",
+      "State transition",
+      "Boundary and recovery"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "survivor-arena"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "1da1354284abcdf970a30208c51d785a14308f3a58a2f49c7982e130c1a8df17"
+    }
+  ],
+  "id": "survivor-arena",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "Local 04 editorial guidance",
+    "license": "Repository terms; verify redistribution separately"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "entries/type-guide/survivor-arena/0.2.0/body.md",
+    "revision": "1da1354284abcdf970a30208c51d785a14308f3a58a2f49c7982e130c1a8df17",
+    "source": "Local 04 editorial"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "边移动边选择升级组合。坚持到波次终点并积累局内强化。",
+  "title": "Survivor Arena",
+  "version": "0.2.0"
+}

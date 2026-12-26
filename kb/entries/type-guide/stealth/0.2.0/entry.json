@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "潜行",
+    "潜入",
+    "匿踪"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "design": {
+      "advance": "未被捕获到达目标",
+      "contrast": "只有蹲伏键不能推出隐蔽判定",
+      "decision": "绕过视野或诱导守卫离开",
+      "en": "Stealth",
+      "failure": "警觉超过阈值转追逐",
+      "keywords": [
+        "潜入",
+        "匿踪"
+      ],
+      "primary": [
+        "动作",
+        "冒险"
+      ],
+      "review": [
+        {
+          "project_choice": "视锥角",
+          "rule": "遮挡切断视线",
+          "section": "Core decision"
+        },
+        {
+          "project_choice": "传播半径",
+          "rule": "声响留下调查点",
+          "section": "State transition"
+        },
+        {
+          "project_choice": "记忆时长",
+          "rule": "脱离后搜索最后目击处",
+          "section": "Boundary and recovery"
+        }
+      ],
+      "zh": "潜行"
+    },
+    "known_gaps": [],
+    "role": "reference-only",
+    "sections": [
+      "Core decision",
+      "State transition",
+      "Boundary and recovery"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "stealth"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "870c2efa1e04fc5448cba68c6d87d97345f2dc42eb9f3589391647fa787e0410"
+    }
+  ],
+  "id": "stealth",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "Local 04 editorial guidance",
+    "license": "Repository terms; verify redistribution separately"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "entries/type-guide/stealth/0.2.0/body.md",
+    "revision": "870c2efa1e04fc5448cba68c6d87d97345f2dc42eb9f3589391647fa787e0410",
+    "source": "Local 04 editorial"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "绕过视野或诱导守卫离开。未被捕获到达目标。",
+  "title": "Stealth",
+  "version": "0.2.0"
+}

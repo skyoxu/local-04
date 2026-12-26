@@ -1,0 +1,26 @@
+{
+  "preset.compact_factory@0.3.0": {
+    "axis": "space",
+    "base": "skeleton.logistics@0.3.0",
+    "condition": "二维厂区密集管线，按像素重算落点与碰撞",
+    "key": "cell_size",
+    "title": "紧凑厂区",
+    "value": 24
+  },
+  "preset.shooting_tick@0.3.0": {
+    "axis": "time",
+    "base": "skeleton.ranged@0.3.0",
+    "condition": "本地高频物理模拟，须先验证设备负载与跨帧输入",
+    "key": "fixed_hz",
+    "title": "高频射击采样",
+    "value": 120
+  },
+  "preset.tactical_zoom@0.3.0": {
+    "axis": "camera",
+    "base": "skeleton.tactics@0.3.0",
+    "condition": "小队近距离布阵，需要另验边缘格可见性",
+    "key": "zoom",
+    "title": "战术近景",
+    "value": 1.5
+  }
+}

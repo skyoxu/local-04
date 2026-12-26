@@ -1,0 +1,688 @@
+{
+  "preset.card_battle@0.1.0": {
+    "space": {
+      "dimension": "2D",
+      "perspective": "board",
+      "topology": "slots",
+      "unit": "px",
+      "origin": "牌桌左上，槽位编号独立于屏幕坐标",
+      "cell_size": "not_applicable"
+    },
+    "time": {
+      "mode": "turn",
+      "fixed_hz": "not_applicable",
+      "pause": "freeze_all",
+      "presentation": "independent"
+    },
+    "input": {
+      "owner": "card_battle",
+      "enabled_when": "选牌阶段由手牌区接收，提交后锁定",
+      "bindings": [
+        {
+          "action": "pick_card",
+          "kind": "pointer",
+          "axis": "not_applicable"
+        },
+        {
+          "action": "ui_accept",
+          "kind": "select",
+          "axis": "not_applicable"
+        },
+        {
+          "action": "ui_cancel",
+          "kind": "cancel",
+          "axis": "not_applicable"
+        }
+      ]
+    },
+    "motion_physics": {
+      "backend": "manual",
+      "body": "none",
+      "gravity": "not_applicable",
+      "acceleration": "not_applicable",
+      "max_speed": "not_applicable",
+      "ground": "not_applicable",
+      "grid_step": "not_applicable",
+      "collision": "none",
+      "layer": 0,
+      "mask": 0
+    },
+    "camera": {
+      "mode": "fixed",
+      "bounds": "viewport",
+      "orientation": "fixed",
+      "zoom": 1,
+      "transition": "切换牌桌时重设安全区并居中"
+    },
+    "integration": {
+      "owner": "card_battle",
+      "actions": [
+        "pick_card",
+        "ui_accept",
+        "ui_cancel"
+      ],
+      "state": [
+        {
+          "name": "energy",
+          "type": "int"
+        },
+        {
+          "name": "hand",
+          "type": "Array"
+        },
+        {
+          "name": "discard",
+          "type": "Array"
+        }
+      ],
+      "events": [
+        {
+          "name": "card_played",
+          "args": [
+            {
+              "name": "card_id",
+              "type": "StringName"
+            },
+            {
+              "name": "remaining",
+              "type": "int"
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "name": "card_face",
+          "type": "Texture2D",
+          "required": true
+        }
+      ],
+      "order": [
+        "mount_resources",
+        "restore_state",
+        "bind_events",
+        "setup_camera",
+        "enable_input"
+      ],
+      "observable": "牌移至弃牌堆，费用刷新后通知一次"
+    },
+    "loop": {
+      "entry": "恢复牌组与种子并抽牌",
+      "stages": [
+        "draw",
+        "select",
+        "confirm",
+        "resolve",
+        "end"
+      ],
+      "decision": "选牌并确认目标",
+      "advance": "扣费一次并结算有效牌",
+      "reject": "费用不足或目标失效时回到选择",
+      "complete": "胜利移交探索，失败可重开",
+      "restart": "恢复初始牌组和种子"
+    },
+    "resources_rules": {
+      "resource": "energy",
+      "consume_when": "有效出牌时扣费一次",
+      "on_reject": "保留牌和费用",
+      "reset": "恢复初始费用与牌堆",
+      "limit": "费用不得为负，每槽至多一张牌"
+    }
+  },
+  "preset.card_focus@0.1.0": {
+    "space": {
+      "dimension": "2D",
+      "perspective": "board",
+      "topology": "slots",
+      "unit": "px",
+      "origin": "牌桌左上，槽位编号独立于屏幕坐标",
+      "cell_size": "not_applicable"
+    },
+    "time": {
+      "mode": "turn",
+      "fixed_hz": "not_applicable",
+      "pause": "freeze_all",
+      "presentation": "independent"
+    },
+    "input": {
+      "owner": "card_battle",
+      "enabled_when": "选牌阶段由手牌区接收，提交后锁定",
+      "bindings": [
+        {
+          "action": "pick_card",
+          "kind": "pointer",
+          "axis": "not_applicable"
+        },
+        {
+          "action": "ui_accept",
+          "kind": "select",
+          "axis": "not_applicable"
+        },
+        {
+          "action": "ui_cancel",
+          "kind": "cancel",
+          "axis": "not_applicable"
+        }
+      ]
+    },
+    "motion_physics": {
+      "backend": "manual",
+      "body": "none",
+      "gravity": "not_applicable",
+      "acceleration": "not_applicable",
+      "max_speed": "not_applicable",
+      "ground": "not_applicable",
+      "grid_step": "not_applicable",
+      "collision": "none",
+      "layer": 0,
+      "mask": 0
+    },
+    "camera": {
+      "mode": "focus",
+      "bounds": "viewport",
+      "orientation": "fixed",
+      "zoom": 1.25,
+      "transition": "选中时放大，提交或取消后恢复全景"
+    },
+    "integration": {
+      "owner": "card_battle",
+      "actions": [
+        "pick_card",
+        "ui_accept",
+        "ui_cancel"
+      ],
+      "state": [
+        {
+          "name": "energy",
+          "type": "int"
+        },
+        {
+          "name": "hand",
+          "type": "Array"
+        },
+        {
+          "name": "discard",
+          "type": "Array"
+        }
+      ],
+      "events": [
+        {
+          "name": "card_played",
+          "args": [
+            {
+              "name": "card_id",
+              "type": "StringName"
+            },
+            {
+              "name": "remaining",
+              "type": "int"
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "name": "card_face",
+          "type": "Texture2D",
+          "required": true
+        }
+      ],
+      "order": [
+        "mount_resources",
+        "restore_state",
+        "bind_events",
+        "setup_camera",
+        "enable_input"
+      ],
+      "observable": "牌移至弃牌堆，费用刷新后通知一次"
+    },
+    "loop": {
+      "entry": "恢复牌组与种子并抽牌",
+      "stages": [
+        "draw",
+        "select",
+        "confirm",
+        "resolve",
+        "end"
+      ],
+      "decision": "选牌并确认目标",
+      "advance": "扣费一次并结算有效牌",
+      "reject": "费用不足或目标失效时回到选择",
+      "complete": "胜利移交探索，失败可重开",
+      "restart": "恢复初始牌组和种子"
+    },
+    "resources_rules": {
+      "resource": "energy",
+      "consume_when": "有效出牌时扣费一次",
+      "on_reject": "保留牌和费用",
+      "reset": "恢复初始费用与牌堆",
+      "limit": "费用不得为负，每槽至多一张牌"
+    }
+  },
+  "preset.grid_explore@0.1.0": {
+    "space": {
+      "dimension": "2D",
+      "perspective": "top_down",
+      "topology": "grid",
+      "unit": "px",
+      "origin": "左上角为零，整数列行，横向向右、纵向向下",
+      "cell_size": 32
+    },
+    "time": {
+      "mode": "turn",
+      "fixed_hz": "not_applicable",
+      "pause": "freeze_all",
+      "presentation": "independent"
+    },
+    "input": {
+      "owner": "grid_explore",
+      "enabled_when": "地图接收四向输入，弹窗接管确认和取消，结算期间禁行",
+      "bindings": [
+        {
+          "action": "ui_left",
+          "kind": "direction",
+          "axis": "not_applicable"
+        },
+        {
+          "action": "ui_right",
+          "kind": "direction",
+          "axis": "not_applicable"
+        },
+        {
+          "action": "ui_up",
+          "kind": "direction",
+          "axis": "not_applicable"
+        },
+        {
+          "action": "ui_down",
+          "kind": "direction",
+          "axis": "not_applicable"
+        },
+        {
+          "action": "ui_accept",
+          "kind": "select",
+          "axis": "not_applicable"
+        },
+        {
+          "action": "ui_cancel",
+          "kind": "cancel",
+          "axis": "not_applicable"
+        }
+      ]
+    },
+    "motion_physics": {
+      "backend": "manual",
+      "body": "none",
+      "gravity": "not_applicable",
+      "acceleration": "not_applicable",
+      "max_speed": "not_applicable",
+      "ground": "not_applicable",
+      "grid_step": 1,
+      "collision": "occupancy",
+      "layer": 0,
+      "mask": 0
+    },
+    "camera": {
+      "mode": "follow",
+      "bounds": "map",
+      "orientation": "fixed",
+      "zoom": 1,
+      "transition": "换区先设地图边界再启用跟随"
+    },
+    "integration": {
+      "owner": "grid_explore",
+      "actions": [
+        "ui_left",
+        "ui_right",
+        "ui_up",
+        "ui_down",
+        "ui_accept",
+        "ui_cancel"
+      ],
+      "state": [
+        {
+          "name": "moves",
+          "type": "int"
+        },
+        {
+          "name": "cell",
+          "type": "Vector2i"
+        },
+        {
+          "name": "visible",
+          "type": "Array"
+        },
+        {
+          "name": "occupancy",
+          "type": "Dictionary"
+        }
+      ],
+      "events": [
+        {
+          "name": "cell_entered",
+          "args": [
+            {
+              "name": "cell",
+              "type": "Vector2i"
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "name": "tiles",
+          "type": "TileSet",
+          "required": true
+        }
+      ],
+      "order": [
+        "mount_resources",
+        "restore_state",
+        "bind_events",
+        "setup_camera",
+        "enable_input"
+      ],
+      "observable": "逻辑位置更新后发出一次进入格事件"
+    },
+    "loop": {
+      "entry": "恢复入口格或战后存档",
+      "stages": [
+        "choose",
+        "validate",
+        "move",
+        "reveal",
+        "trigger"
+      ],
+      "decision": "选择一个相邻格",
+      "advance": "合法移动推进一回合并揭示区域",
+      "reject": "越界或占用时停留",
+      "complete": "抵达目标格",
+      "restart": "清除临时状态并回到入口"
+    },
+    "resources_rules": {
+      "resource": "moves",
+      "consume_when": "进入格时消耗一个移动点",
+      "on_reject": "保留位置与行动次数",
+      "reset": "按入口配置恢复行动点",
+      "limit": "每步限正交相邻一格"
+    }
+  },
+  "skeleton.card_battle@0.1.0": {
+    "space": {
+      "dimension": "2D",
+      "perspective": "board",
+      "topology": "slots",
+      "unit": "px",
+      "origin": "牌桌左上，槽位编号独立于屏幕坐标",
+      "cell_size": "not_applicable"
+    },
+    "time": {
+      "mode": "turn",
+      "fixed_hz": "not_applicable",
+      "pause": "freeze_all",
+      "presentation": "independent"
+    },
+    "input": {
+      "owner": "card_battle",
+      "enabled_when": "选牌阶段由手牌区接收，提交后锁定",
+      "bindings": [
+        {
+          "action": "pick_card",
+          "kind": "pointer",
+          "axis": "not_applicable"
+        },
+        {
+          "action": "ui_accept",
+          "kind": "select",
+          "axis": "not_applicable"
+        },
+        {
+          "action": "ui_cancel",
+          "kind": "cancel",
+          "axis": "not_applicable"
+        }
+      ]
+    },
+    "motion_physics": {
+      "backend": "manual",
+      "body": "none",
+      "gravity": "not_applicable",
+      "acceleration": "not_applicable",
+      "max_speed": "not_applicable",
+      "ground": "not_applicable",
+      "grid_step": "not_applicable",
+      "collision": "none",
+      "layer": 0,
+      "mask": 0
+    },
+    "camera": {
+      "mode": "fixed",
+      "bounds": "viewport",
+      "orientation": "fixed",
+      "zoom": 1,
+      "transition": "切换牌桌时重设安全区并居中"
+    },
+    "integration": {
+      "owner": "card_battle",
+      "actions": [
+        "pick_card",
+        "ui_accept",
+        "ui_cancel"
+      ],
+      "state": [
+        {
+          "name": "energy",
+          "type": "int"
+        },
+        {
+          "name": "hand",
+          "type": "Array"
+        },
+        {
+          "name": "discard",
+          "type": "Array"
+        }
+      ],
+      "events": [
+        {
+          "name": "card_played",
+          "args": [
+            {
+              "name": "card_id",
+              "type": "StringName"
+            },
+            {
+              "name": "remaining",
+              "type": "int"
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "name": "card_face",
+          "type": "Texture2D",
+          "required": true
+        }
+      ],
+      "order": [
+        "mount_resources",
+        "restore_state",
+        "bind_events",
+        "setup_camera",
+        "enable_input"
+      ],
+      "observable": "牌移至弃牌堆，费用刷新后通知一次"
+    },
+    "loop": {
+      "entry": "恢复牌组与种子并抽牌",
+      "stages": [
+        "draw",
+        "select",
+        "confirm",
+        "resolve",
+        "end"
+      ],
+      "decision": "选牌并确认目标",
+      "advance": "扣费一次并结算有效牌",
+      "reject": "费用不足或目标失效时回到选择",
+      "complete": "胜利移交探索，失败可重开",
+      "restart": "恢复初始牌组和种子"
+    },
+    "resources_rules": {
+      "resource": "energy",
+      "consume_when": "有效出牌时扣费一次",
+      "on_reject": "保留牌和费用",
+      "reset": "恢复初始费用与牌堆",
+      "limit": "费用不得为负，每槽至多一张牌"
+    }
+  },
+  "skeleton.grid_explore@0.1.0": {
+    "space": {
+      "dimension": "2D",
+      "perspective": "top_down",
+      "topology": "grid",
+      "unit": "px",
+      "origin": "左上角为零，整数列行，横向向右、纵向向下",
+      "cell_size": 32
+    },
+    "time": {
+      "mode": "turn",
+      "fixed_hz": "not_applicable",
+      "pause": "freeze_all",
+      "presentation": "independent"
+    },
+    "input": {
+      "owner": "grid_explore",
+      "enabled_when": "地图接收四向输入，弹窗接管确认和取消，结算期间禁行",
+      "bindings": [
+        {
+          "action": "ui_left",
+          "kind": "direction",
+          "axis": "not_applicable"
+        },
+        {
+          "action": "ui_right",
+          "kind": "direction",
+          "axis": "not_applicable"
+        },
+        {
+          "action": "ui_up",
+          "kind": "direction",
+          "axis": "not_applicable"
+        },
+        {
+          "action": "ui_down",
+          "kind": "direction",
+          "axis": "not_applicable"
+        },
+        {
+          "action": "ui_accept",
+          "kind": "select",
+          "axis": "not_applicable"
+        },
+        {
+          "action": "ui_cancel",
+          "kind": "cancel",
+          "axis": "not_applicable"
+        }
+      ]
+    },
+    "motion_physics": {
+      "backend": "manual",
+      "body": "none",
+      "gravity": "not_applicable",
+      "acceleration": "not_applicable",
+      "max_speed": "not_applicable",
+      "ground": "not_applicable",
+      "grid_step": 1,
+      "collision": "occupancy",
+      "layer": 0,
+      "mask": 0
+    },
+    "camera": {
+      "mode": "follow",
+      "bounds": "map",
+      "orientation": "fixed",
+      "zoom": 1,
+      "transition": "换区先设地图边界再启用跟随"
+    },
+    "integration": {
+      "owner": "grid_explore",
+      "actions": [
+        "ui_left",
+        "ui_right",
+        "ui_up",
+        "ui_down",
+        "ui_accept",
+        "ui_cancel"
+      ],
+      "state": [
+        {
+          "name": "moves",
+          "type": "int"
+        },
+        {
+          "name": "cell",
+          "type": "Vector2i"
+        },
+        {
+          "name": "visible",
+          "type": "Array"
+        },
+        {
+          "name": "occupancy",
+          "type": "Dictionary"
+        }
+      ],
+      "events": [
+        {
+          "name": "cell_entered",
+          "args": [
+            {
+              "name": "cell",
+              "type": "Vector2i"
+            }
+          ]
+        }
+      ],
+      "slots": [
+        {
+          "name": "tiles",
+          "type": "TileSet",
+          "required": true
+        }
+      ],
+      "order": [
+        "mount_resources",
+        "restore_state",
+        "bind_events",
+        "setup_camera",
+        "enable_input"
+      ],
+      "observable": "逻辑位置更新后发出一次进入格事件"
+    },
+    "loop": {
+      "entry": "恢复入口格或战后存档",
+      "stages": [
+        "choose",
+        "validate",
+        "move",
+        "reveal",
+        "trigger"
+      ],
+      "decision": "选择一个相邻格",
+      "advance": "合法移动推进一回合并揭示区域",
+      "reject": "越界或占用时停留",
+      "complete": "抵达目标格",
+      "restart": "清除临时状态并回到入口"
+    },
+    "resources_rules": {
+      "resource": "moves",
+      "consume_when": "进入格时消耗一个移动点",
+      "on_reject": "保留位置与行动次数",
+      "reset": "按入口配置恢复行动点",
+      "limit": "每步限正交相邻一格"
+    }
+  }
+}

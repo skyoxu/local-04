@@ -1,0 +1,872 @@
+{
+  "schema": "local04.m00.engineering-extensions.v2",
+  "version": "2.0.0",
+  "source_commit": "3e97c760bf0bc4ac0dd83dab9832cdc8bc13046f",
+  "scope": "M00",
+  "snapshot_id": "kbs-f328bb9082a962b0",
+  "catalog_sha256": "53ecb6fbe766caef3c50b6d4c6a5fa8708d6d029a1a7131697892514e928c3c3",
+  "license": "Local 04 project-supplied examples and notes. Retain attribution and original terms. No additional public redistribution rights.",
+  "behavior": [
+    {
+      "frame": 2,
+      "step": "initial",
+      "action_before_sample": "none",
+      "total": 0,
+      "status": "Ready. Press Space or click.",
+      "signals": [],
+      "view": 0,
+      "deliveries": 0,
+      "entries": 1,
+      "exits": 0
+    },
+    {
+      "frame": 4,
+      "step": "press",
+      "action_before_sample": "space_down",
+      "total": 1,
+      "status": "Confirmations: 1",
+      "signals": [
+        1
+      ],
+      "view": 1,
+      "deliveries": 1,
+      "entries": 1,
+      "exits": 0
+    },
+    {
+      "frame": 6,
+      "step": "echo",
+      "action_before_sample": "space_down_echo",
+      "total": 1,
+      "status": "Confirmations: 1",
+      "signals": [
+        1
+      ],
+      "view": 1,
+      "deliveries": 1,
+      "entries": 1,
+      "exits": 0
+    },
+    {
+      "frame": 8,
+      "step": "release",
+      "action_before_sample": "space_up",
+      "total": 1,
+      "status": "Confirmations: 1",
+      "signals": [
+        1
+      ],
+      "view": 1,
+      "deliveries": 1,
+      "entries": 1,
+      "exits": 0
+    },
+    {
+      "frame": 10,
+      "step": "click",
+      "action_before_sample": "left_down",
+      "total": 2,
+      "status": "Confirmations: 2",
+      "signals": [
+        1,
+        2
+      ],
+      "view": 2,
+      "deliveries": 2,
+      "entries": 1,
+      "exits": 0
+    },
+    {
+      "frame": 12,
+      "step": "exit",
+      "action_before_sample": "detach",
+      "total": 2,
+      "status": "Confirmations: 2",
+      "signals": [
+        1,
+        2
+      ],
+      "view": 2,
+      "deliveries": 2,
+      "entries": 1,
+      "exits": 1
+    },
+    {
+      "frame": 14,
+      "step": "detached",
+      "action_before_sample": "space_down",
+      "total": 3,
+      "status": "Confirmations: 3",
+      "signals": [
+        1,
+        2,
+        3
+      ],
+      "view": 2,
+      "deliveries": 2,
+      "entries": 1,
+      "exits": 1
+    },
+    {
+      "frame": 16,
+      "step": "reenter",
+      "action_before_sample": "reattach_then_space_up",
+      "total": 3,
+      "status": "Confirmations: 3",
+      "signals": [
+        1,
+        2,
+        3
+      ],
+      "view": 3,
+      "deliveries": 2,
+      "entries": 2,
+      "exits": 1
+    },
+    {
+      "frame": 18,
+      "step": "once",
+      "action_before_sample": "space_down",
+      "total": 4,
+      "status": "Confirmations: 4",
+      "signals": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "view": 4,
+      "deliveries": 3,
+      "entries": 2,
+      "exits": 1
+    },
+    {
+      "frame": 20,
+      "step": "final",
+      "action_before_sample": "detach",
+      "total": 4,
+      "status": "Confirmations: 4",
+      "signals": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "view": 4,
+      "deliveries": 3,
+      "entries": 2,
+      "exits": 2
+    }
+  ],
+  "templates": {
+    "GDScript": {
+      "language": "GDScript",
+      "ref": "local04.godot.windows-gdscript@0.1.1",
+      "entry_sha256": "07d8e67783e2e1851bf58981eba1ef879292abbe64e1dec6e0ffcaf2a02192f1",
+      "original_sha256": "01e3892fb4af8f63ef6461b35940d577fc4237ec06d2c39ed86864d7a8a34994",
+      "distribution_path": "kb/entries/engineering-template/local04.godot.windows-gdscript/0.1.1/local04.godot.windows-gdscript-0.1.1.zip",
+      "distribution_sha256": "a4efb3d0d491d67b03255e01a045accd32d3981c1e798b37dbd2a3188041516b",
+      "license": {
+        "attribution": "Local 04 project template, adapted from skyoxu/newrouge 47c8e1f0",
+        "license": "Project-supplied source"
+      },
+      "usage": "usage-gdscript.md",
+      "structure": {
+        "project": "project.godot",
+        "main_scene": "res://scenes/main.tscn",
+        "main_script": "res://scripts/main.gd",
+        "root": "Main",
+        "mount": "Main/GameMount",
+        "display": "Main/Status",
+        "state_owner": "Main",
+        "counter": "confirmation_count",
+        "signal": "confirmed(total: int)",
+        "input_action": "project_confirm",
+        "physical_keycode": 32,
+        "mouse_button": 1,
+        "log": "user://logs/godot.log",
+        "manifest": "template-manifest.json",
+        "payload": [
+          {
+            "path": "README.md",
+            "sha256": "4fff16f6f50735c5702272d0b4474fa0723e141e9e7220c53d705a8965f867d0"
+          },
+          {
+            "path": "export_presets.cfg",
+            "sha256": "61801e5947148611642687a912491adf18642c871385f65d827d49ea462d1785"
+          },
+          {
+            "path": "project.godot",
+            "sha256": "c1b0d73a263fbfaea40c4bde4d78a287bcdcc0272c3e54829c7db630acbf7564"
+          },
+          {
+            "path": "qa/smoke.gd",
+            "sha256": "8b8a497f079850d20b41db3ee0f1b5a9012f84bb428306f05cee954a7c436aaf"
+          },
+          {
+            "path": "qa/smoke.gd.uid",
+            "sha256": "6f1ebeb50983b6d6bb83b201ced74f12a72ed7e422f395f615702271bf235d6b"
+          },
+          {
+            "path": "scenes/main.tscn",
+            "sha256": "0fc9bc6dc4bced837b6e9e18f56514d542bdfadb6cf6053767a35344137940a1"
+          },
+          {
+            "path": "scripts/main.gd",
+            "sha256": "21b4507e63c4ea4448a408adc25e20753f410d5717224dbc7bf5459e0e039bf1"
+          },
+          {
+            "path": "scripts/main.gd.uid",
+            "sha256": "d3f7ba3f0b360ab2345d0120c48bed886eee1863af25d95fd2b13bbb50994a48"
+          }
+        ]
+      },
+      "dependencies": {
+        "os": "Windows x86_64",
+        "engine": "4.5.1.stable.official.f62fdbde1",
+        "export_template": "4.5.1.stable",
+        "rendering": "gl_compatibility",
+        "addons": [],
+        "autoloads": [],
+        "managed": false
+      },
+      "checks": {
+        "copy_only": true,
+        "source_to_copy": {
+          "gdscript/CounterView.gd": "scripts/CounterView.gd",
+          "gdscript/CheckCounter.gd": "qa/CheckCounter.gd"
+        },
+        "replace_in_copy": [],
+        "baseline_args": [
+          "--headless",
+          "--path",
+          ".",
+          "--script",
+          "res://qa/smoke.gd"
+        ],
+        "input_args": [
+          "--headless",
+          "--path",
+          ".",
+          "--fixed-fps",
+          "60",
+          "--quit-after",
+          "90",
+          "--script",
+          "res://qa/CheckCounter.gd"
+        ],
+        "idle_args": [
+          "--headless",
+          "--path",
+          ".",
+          "--fixed-fps",
+          "60",
+          "--quit-after",
+          "90",
+          "--script",
+          "res://qa/CheckCounter.gd",
+          "--",
+          "--idle-control"
+        ],
+        "frame_rate": 60,
+        "frames": 20,
+        "behavior_table": "behavior",
+        "idle": {
+          "total": 0,
+          "signals": [],
+          "view": 0,
+          "deliveries": 0,
+          "entries": 2,
+          "exits": 2,
+          "status": "Ready. Press Space or click."
+        },
+        "positive_exit": 0,
+        "pass_markers": [
+          "[extension] passed frames=20 mode=input",
+          "[extension] passed frames=20 mode=idle"
+        ],
+        "negative": {
+          "path": "scripts/main.gd",
+          "replace": "is_action_pressed",
+          "with_text": "is_action_released",
+          "expected_exit": 1,
+          "frame": 4,
+          "marker": "[extension] failed step=press"
+        },
+        "swap": {
+          "copy_only": true,
+          "source_to_copy": {
+            "gdscript/SwapCounter.gd": "scripts/SwapCounter.gd",
+            "gdscript/CheckSwap.gd": "qa/CheckSwap.gd"
+          },
+          "replace_in_copy": [],
+          "args": [
+            "--headless",
+            "--path",
+            ".",
+            "--fixed-fps",
+            "60",
+            "--quit-after",
+            "90",
+            "--script",
+            "res://qa/CheckSwap.gd"
+          ],
+          "action": "physical K",
+          "mount": "Main/GameMount",
+          "attached": [
+            true,
+            false,
+            true,
+            false
+          ],
+          "counts": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "callbacks": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "old_count": 0,
+          "old_signals": [],
+          "final_bound": false,
+          "restored_count": 1,
+          "expected_exit": 0,
+          "pass_marker": "[swap] passed restored=1",
+          "failure_marker": "[swap] failed"
+        }
+      },
+      "windows": {
+        "preset": "Windows Desktop",
+        "embed_pck": false,
+        "observed_files": [
+          "game.exe",
+          "game.pck"
+        ],
+        "observed_count": 2,
+        "export_exclude": [
+          "qa/*",
+          "README.md",
+          "template-manifest.json",
+          "artifacts/*"
+        ],
+        "copy_complete_output": true,
+        "standalone_pck_supported": true,
+        "managed_directory": null,
+        "launch_marker": "[bootstrap] ready",
+        "exported_self_test_args": null
+      },
+      "file_paths": [
+        "gdscript/CheckCounter.gd",
+        "gdscript/CheckSwap.gd",
+        "gdscript/CounterView.gd",
+        "gdscript/SwapCounter.gd",
+        "usage-gdscript.md"
+      ]
+    },
+    "C#": {
+      "language": "C#",
+      "ref": "local04.godot.windows-csharp@0.1.0",
+      "entry_sha256": "82dabb3ed5f32e06b83a737a8267337e4761a8141b04cbfb9a26d6b3f23c8c69",
+      "original_sha256": "c1838a097c986e0a91e6d90f99f0359c5d2807c387ee597254c882c9fd30f868",
+      "distribution_path": "kb/entries/engineering-template/local04.godot.windows-csharp/0.1.0/local04.godot.windows-csharp-0.1.0.zip",
+      "distribution_sha256": "51032a4bb55868d4d58210929f85b190158e4a0f4347e8a3ba6784f98d964794",
+      "license": {
+        "attribution": "Local 04 M00 C# sample, scene and preset adapted from local04.godot.windows-gdscript@0.1.1. See LICENSE.txt. External redistribution rights not asserted.",
+        "license": "Project-supplied source"
+      },
+      "usage": "usage-csharp.md",
+      "structure": {
+        "project": "project.godot",
+        "main_scene": "res://scenes/main.tscn",
+        "main_script": "res://scripts/Main.cs",
+        "root": "Main",
+        "mount": "Main/GameMount",
+        "display": "Main/Status",
+        "state_owner": "Main",
+        "counter": "ConfirmationCount",
+        "signal": "confirmed(total: int)",
+        "input_action": "project_confirm",
+        "physical_keycode": 32,
+        "mouse_button": 1,
+        "log": "user://logs/godot.log",
+        "manifest": "template-manifest.json",
+        "payload": [
+          {
+            "path": "LICENSE.txt",
+            "sha256": "3bdaf177ab7a0965c5374f4e17871e79b914d6c717c945f971d632907bed8967"
+          },
+          {
+            "path": "LocalGame.csproj",
+            "sha256": "889da54e050cbfe9029ea5b68b373a71899e997c147e8fb046731a7920051145"
+          },
+          {
+            "path": "LocalGame.sln",
+            "sha256": "8868cfa1dcbbbc5795866c4982d1c224da435dda99b1d7b2db55402c3e2b8704"
+          },
+          {
+            "path": "README.md",
+            "sha256": "8251b112a2281972e24062f80777afa2f42a713b1d1bb78993a336969e1e54c9"
+          },
+          {
+            "path": "docs/ADR-001.md",
+            "sha256": "c86b778fb80bf627e55183e9ad09bfc8e160c335a55f86a20fc27153097661b8"
+          },
+          {
+            "path": "docs/architecture.md",
+            "sha256": "f5fcf103957ec6c96535552bb9b681ad12a5d43f514361b864fe4cb1f6747fd8"
+          },
+          {
+            "path": "export_presets.cfg",
+            "sha256": "cb4d989c95e1275061212d43434e986dadef0024e69ba035b1b885a1443cc9ee"
+          },
+          {
+            "path": "project.godot",
+            "sha256": "3fb789838dab97a996fa0041905e9f2e8724e371dbdea8ba476198b54825ad03"
+          },
+          {
+            "path": "qa/Smoke.cs",
+            "sha256": "a8653a620a2093667be908bd2945e6b695b22dc294ad9bba2e88f662ad8acd49"
+          },
+          {
+            "path": "qa/Smoke.cs.uid",
+            "sha256": "ce90af1fa8d2a82aec443b0685c8fa5cd8bc3922e4665ff3f74504930807357f"
+          },
+          {
+            "path": "scenes/main.tscn",
+            "sha256": "82987f2192287a81e3b05f5b7706a5b94f02f81c6ef047d18373f381c5eec9a9"
+          },
+          {
+            "path": "scripts/Main.cs",
+            "sha256": "5179b0948134f31c4a6032e352149d5398d5ff11a97f06449d3efbec34c2aa97"
+          },
+          {
+            "path": "scripts/Main.cs.uid",
+            "sha256": "50d6daaf53f259890d8415bf315a29eaacaa17d52cfa97e5ac198154fc1aae3b"
+          }
+        ]
+      },
+      "dependencies": {
+        "os": "Windows x86_64",
+        "engine": "4.5.1.stable.mono.official.f62fdbde1",
+        "export_template": "4.5.1.stable.mono",
+        "rendering": "gl_compatibility",
+        "addons": [],
+        "autoloads": [],
+        "managed": true,
+        "assembly": "LocalGame",
+        "framework": "net8.0",
+        "sdk": "Godot.NET.Sdk/4.5.1",
+        "dotnet_sdk_tested": "8.0.428",
+        "runtime_id": "win-x64",
+        "offline_packages": [
+          "Godot.NET.Sdk",
+          "Godot.SourceGenerators",
+          "GodotSharp",
+          "GodotSharpEditor"
+        ],
+        "godot_package_version": "4.5.1",
+        "runtime_packs": [
+          "Microsoft.NETCore.App",
+          "Microsoft.WindowsDesktop.App",
+          "Microsoft.AspNetCore.App"
+        ],
+        "runtime_pack_tested": "8.0.34",
+        "compile": [
+          "scripts/**/*.cs",
+          "qa/Smoke.cs"
+        ]
+      },
+      "checks": {
+        "copy_only": true,
+        "source_to_copy": {
+          "csharp/CounterView.cs": "scripts/CounterView.cs",
+          "csharp/Smoke.cs": "qa/Smoke.cs"
+        },
+        "replace_in_copy": [
+          "qa/Smoke.cs"
+        ],
+        "baseline_args": [
+          "--headless",
+          "--path",
+          ".",
+          "--",
+          "--self-test"
+        ],
+        "input_args": [
+          "--headless",
+          "--path",
+          ".",
+          "--fixed-fps",
+          "60",
+          "--quit-after",
+          "90",
+          "--",
+          "--self-test"
+        ],
+        "idle_args": [
+          "--headless",
+          "--path",
+          ".",
+          "--fixed-fps",
+          "60",
+          "--quit-after",
+          "90",
+          "--",
+          "--self-test",
+          "--idle-control"
+        ],
+        "frame_rate": 60,
+        "frames": 20,
+        "behavior_table": "behavior",
+        "idle": {
+          "total": 0,
+          "signals": [],
+          "view": 0,
+          "deliveries": 0,
+          "entries": 2,
+          "exits": 2,
+          "status": "Ready. Press Space or click."
+        },
+        "positive_exit": 0,
+        "pass_markers": [
+          "[extension] passed frames=20 mode=input",
+          "[extension] passed frames=20 mode=idle"
+        ],
+        "negative": {
+          "path": "scripts/Main.cs",
+          "replace": "IsActionPressed",
+          "with_text": "IsActionReleased",
+          "expected_exit": 1,
+          "frame": 4,
+          "marker": "[extension] failed step=press"
+        },
+        "swap": {
+          "copy_only": true,
+          "source_to_copy": {
+            "csharp/SwapCounter.cs": "scripts/SwapCounter.cs",
+            "csharp/SwapSmoke.cs": "qa/Smoke.cs"
+          },
+          "replace_in_copy": [
+            "qa/Smoke.cs"
+          ],
+          "args": [
+            "--headless",
+            "--path",
+            ".",
+            "--fixed-fps",
+            "60",
+            "--quit-after",
+            "90",
+            "--",
+            "--self-test"
+          ],
+          "action": "physical K",
+          "mount": "Main/GameMount",
+          "attached": [
+            true,
+            false,
+            true,
+            false
+          ],
+          "counts": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "callbacks": [
+            1,
+            1,
+            2,
+            2
+          ],
+          "old_count": 0,
+          "old_signals": [],
+          "final_bound": false,
+          "restored_count": 1,
+          "expected_exit": 0,
+          "pass_marker": "[swap] passed restored=1",
+          "failure_marker": "[swap] failed"
+        }
+      },
+      "windows": {
+        "preset": "Windows Desktop",
+        "embed_pck": false,
+        "observed_files": [
+          "data_LocalGame_windows_x86_64/GodotSharp.dll",
+          "data_LocalGame_windows_x86_64/LocalGame.deps.json",
+          "data_LocalGame_windows_x86_64/LocalGame.dll",
+          "data_LocalGame_windows_x86_64/LocalGame.pdb",
+          "data_LocalGame_windows_x86_64/LocalGame.runtimeconfig.json",
+          "data_LocalGame_windows_x86_64/Microsoft.CSharp.dll",
+          "data_LocalGame_windows_x86_64/Microsoft.DiaSymReader.Native.amd64.dll",
+          "data_LocalGame_windows_x86_64/Microsoft.VisualBasic.Core.dll",
+          "data_LocalGame_windows_x86_64/Microsoft.VisualBasic.dll",
+          "data_LocalGame_windows_x86_64/Microsoft.Win32.Primitives.dll",
+          "data_LocalGame_windows_x86_64/Microsoft.Win32.Registry.dll",
+          "data_LocalGame_windows_x86_64/System.AppContext.dll",
+          "data_LocalGame_windows_x86_64/System.Buffers.dll",
+          "data_LocalGame_windows_x86_64/System.Collections.Concurrent.dll",
+          "data_LocalGame_windows_x86_64/System.Collections.Immutable.dll",
+          "data_LocalGame_windows_x86_64/System.Collections.NonGeneric.dll",
+          "data_LocalGame_windows_x86_64/System.Collections.Specialized.dll",
+          "data_LocalGame_windows_x86_64/System.Collections.dll",
+          "data_LocalGame_windows_x86_64/System.ComponentModel.Annotations.dll",
+          "data_LocalGame_windows_x86_64/System.ComponentModel.DataAnnotations.dll",
+          "data_LocalGame_windows_x86_64/System.ComponentModel.EventBasedAsync.dll",
+          "data_LocalGame_windows_x86_64/System.ComponentModel.Primitives.dll",
+          "data_LocalGame_windows_x86_64/System.ComponentModel.TypeConverter.dll",
+          "data_LocalGame_windows_x86_64/System.ComponentModel.dll",
+          "data_LocalGame_windows_x86_64/System.Configuration.dll",
+          "data_LocalGame_windows_x86_64/System.Console.dll",
+          "data_LocalGame_windows_x86_64/System.Core.dll",
+          "data_LocalGame_windows_x86_64/System.Data.Common.dll",
+          "data_LocalGame_windows_x86_64/System.Data.DataSetExtensions.dll",
+          "data_LocalGame_windows_x86_64/System.Data.dll",
+          "data_LocalGame_windows_x86_64/System.Diagnostics.Contracts.dll",
+          "data_LocalGame_windows_x86_64/System.Diagnostics.Debug.dll",
+          "data_LocalGame_windows_x86_64/System.Diagnostics.DiagnosticSource.dll",
+          "data_LocalGame_windows_x86_64/System.Diagnostics.FileVersionInfo.dll",
+          "data_LocalGame_windows_x86_64/System.Diagnostics.Process.dll",
+          "data_LocalGame_windows_x86_64/System.Diagnostics.StackTrace.dll",
+          "data_LocalGame_windows_x86_64/System.Diagnostics.TextWriterTraceListener.dll",
+          "data_LocalGame_windows_x86_64/System.Diagnostics.Tools.dll",
+          "data_LocalGame_windows_x86_64/System.Diagnostics.TraceSource.dll",
+          "data_LocalGame_windows_x86_64/System.Diagnostics.Tracing.dll",
+          "data_LocalGame_windows_x86_64/System.Drawing.Primitives.dll",
+          "data_LocalGame_windows_x86_64/System.Drawing.dll",
+          "data_LocalGame_windows_x86_64/System.Dynamic.Runtime.dll",
+          "data_LocalGame_windows_x86_64/System.Formats.Asn1.dll",
+          "data_LocalGame_windows_x86_64/System.Formats.Tar.dll",
+          "data_LocalGame_windows_x86_64/System.Globalization.Calendars.dll",
+          "data_LocalGame_windows_x86_64/System.Globalization.Extensions.dll",
+          "data_LocalGame_windows_x86_64/System.Globalization.dll",
+          "data_LocalGame_windows_x86_64/System.IO.Compression.Brotli.dll",
+          "data_LocalGame_windows_x86_64/System.IO.Compression.FileSystem.dll",
+          "data_LocalGame_windows_x86_64/System.IO.Compression.Native.dll",
+          "data_LocalGame_windows_x86_64/System.IO.Compression.ZipFile.dll",
+          "data_LocalGame_windows_x86_64/System.IO.Compression.dll",
+          "data_LocalGame_windows_x86_64/System.IO.FileSystem.AccessControl.dll",
+          "data_LocalGame_windows_x86_64/System.IO.FileSystem.DriveInfo.dll",
+          "data_LocalGame_windows_x86_64/System.IO.FileSystem.Primitives.dll",
+          "data_LocalGame_windows_x86_64/System.IO.FileSystem.Watcher.dll",
+          "data_LocalGame_windows_x86_64/System.IO.FileSystem.dll",
+          "data_LocalGame_windows_x86_64/System.IO.IsolatedStorage.dll",
+          "data_LocalGame_windows_x86_64/System.IO.MemoryMappedFiles.dll",
+          "data_LocalGame_windows_x86_64/System.IO.Pipes.AccessControl.dll",
+          "data_LocalGame_windows_x86_64/System.IO.Pipes.dll",
+          "data_LocalGame_windows_x86_64/System.IO.UnmanagedMemoryStream.dll",
+          "data_LocalGame_windows_x86_64/System.IO.dll",
+          "data_LocalGame_windows_x86_64/System.Linq.Expressions.dll",
+          "data_LocalGame_windows_x86_64/System.Linq.Parallel.dll",
+          "data_LocalGame_windows_x86_64/System.Linq.Queryable.dll",
+          "data_LocalGame_windows_x86_64/System.Linq.dll",
+          "data_LocalGame_windows_x86_64/System.Memory.dll",
+          "data_LocalGame_windows_x86_64/System.Net.Http.Json.dll",
+          "data_LocalGame_windows_x86_64/System.Net.Http.dll",
+          "data_LocalGame_windows_x86_64/System.Net.HttpListener.dll",
+          "data_LocalGame_windows_x86_64/System.Net.Mail.dll",
+          "data_LocalGame_windows_x86_64/System.Net.NameResolution.dll",
+          "data_LocalGame_windows_x86_64/System.Net.NetworkInformation.dll",
+          "data_LocalGame_windows_x86_64/System.Net.Ping.dll",
+          "data_LocalGame_windows_x86_64/System.Net.Primitives.dll",
+          "data_LocalGame_windows_x86_64/System.Net.Quic.dll",
+          "data_LocalGame_windows_x86_64/System.Net.Requests.dll",
+          "data_LocalGame_windows_x86_64/System.Net.Security.dll",
+          "data_LocalGame_windows_x86_64/System.Net.ServicePoint.dll",
+          "data_LocalGame_windows_x86_64/System.Net.Sockets.dll",
+          "data_LocalGame_windows_x86_64/System.Net.WebClient.dll",
+          "data_LocalGame_windows_x86_64/System.Net.WebHeaderCollection.dll",
+          "data_LocalGame_windows_x86_64/System.Net.WebProxy.dll",
+          "data_LocalGame_windows_x86_64/System.Net.WebSockets.Client.dll",
+          "data_LocalGame_windows_x86_64/System.Net.WebSockets.dll",
+          "data_LocalGame_windows_x86_64/System.Net.dll",
+          "data_LocalGame_windows_x86_64/System.Numerics.Vectors.dll",
+          "data_LocalGame_windows_x86_64/System.Numerics.dll",
+          "data_LocalGame_windows_x86_64/System.ObjectModel.dll",
+          "data_LocalGame_windows_x86_64/System.Private.CoreLib.dll",
+          "data_LocalGame_windows_x86_64/System.Private.DataContractSerialization.dll",
+          "data_LocalGame_windows_x86_64/System.Private.Uri.dll",
+          "data_LocalGame_windows_x86_64/System.Private.Xml.Linq.dll",
+          "data_LocalGame_windows_x86_64/System.Private.Xml.dll",
+          "data_LocalGame_windows_x86_64/System.Reflection.DispatchProxy.dll",
+          "data_LocalGame_windows_x86_64/System.Reflection.Emit.ILGeneration.dll",
+          "data_LocalGame_windows_x86_64/System.Reflection.Emit.Lightweight.dll",
+          "data_LocalGame_windows_x86_64/System.Reflection.Emit.dll",
+          "data_LocalGame_windows_x86_64/System.Reflection.Extensions.dll",
+          "data_LocalGame_windows_x86_64/System.Reflection.Metadata.dll",
+          "data_LocalGame_windows_x86_64/System.Reflection.Primitives.dll",
+          "data_LocalGame_windows_x86_64/System.Reflection.TypeExtensions.dll",
+          "data_LocalGame_windows_x86_64/System.Reflection.dll",
+          "data_LocalGame_windows_x86_64/System.Resources.Reader.dll",
+          "data_LocalGame_windows_x86_64/System.Resources.ResourceManager.dll",
+          "data_LocalGame_windows_x86_64/System.Resources.Writer.dll",
+          "data_LocalGame_windows_x86_64/System.Runtime.CompilerServices.Unsafe.dll",
+          "data_LocalGame_windows_x86_64/System.Runtime.CompilerServices.VisualC.dll",
+          "data_LocalGame_windows_x86_64/System.Runtime.Extensions.dll",
+          "data_LocalGame_windows_x86_64/System.Runtime.Handles.dll",
+          "data_LocalGame_windows_x86_64/System.Runtime.InteropServices.JavaScript.dll",
+          "data_LocalGame_windows_x86_64/System.Runtime.InteropServices.RuntimeInformation.dll",
+          "data_LocalGame_windows_x86_64/System.Runtime.InteropServices.dll",
+          "data_LocalGame_windows_x86_64/System.Runtime.Intrinsics.dll",
+          "data_LocalGame_windows_x86_64/System.Runtime.Loader.dll",
+          "data_LocalGame_windows_x86_64/System.Runtime.Numerics.dll",
+          "data_LocalGame_windows_x86_64/System.Runtime.Serialization.Formatters.dll",
+          "data_LocalGame_windows_x86_64/System.Runtime.Serialization.Json.dll",
+          "data_LocalGame_windows_x86_64/System.Runtime.Serialization.Primitives.dll",
+          "data_LocalGame_windows_x86_64/System.Runtime.Serialization.Xml.dll",
+          "data_LocalGame_windows_x86_64/System.Runtime.Serialization.dll",
+          "data_LocalGame_windows_x86_64/System.Runtime.dll",
+          "data_LocalGame_windows_x86_64/System.Security.AccessControl.dll",
+          "data_LocalGame_windows_x86_64/System.Security.Claims.dll",
+          "data_LocalGame_windows_x86_64/System.Security.Cryptography.Algorithms.dll",
+          "data_LocalGame_windows_x86_64/System.Security.Cryptography.Cng.dll",
+          "data_LocalGame_windows_x86_64/System.Security.Cryptography.Csp.dll",
+          "data_LocalGame_windows_x86_64/System.Security.Cryptography.Encoding.dll",
+          "data_LocalGame_windows_x86_64/System.Security.Cryptography.OpenSsl.dll",
+          "data_LocalGame_windows_x86_64/System.Security.Cryptography.Primitives.dll",
+          "data_LocalGame_windows_x86_64/System.Security.Cryptography.X509Certificates.dll",
+          "data_LocalGame_windows_x86_64/System.Security.Cryptography.dll",
+          "data_LocalGame_windows_x86_64/System.Security.Principal.Windows.dll",
+          "data_LocalGame_windows_x86_64/System.Security.Principal.dll",
+          "data_LocalGame_windows_x86_64/System.Security.SecureString.dll",
+          "data_LocalGame_windows_x86_64/System.Security.dll",
+          "data_LocalGame_windows_x86_64/System.ServiceModel.Web.dll",
+          "data_LocalGame_windows_x86_64/System.ServiceProcess.dll",
+          "data_LocalGame_windows_x86_64/System.Text.Encoding.CodePages.dll",
+          "data_LocalGame_windows_x86_64/System.Text.Encoding.Extensions.dll",
+          "data_LocalGame_windows_x86_64/System.Text.Encoding.dll",
+          "data_LocalGame_windows_x86_64/System.Text.Encodings.Web.dll",
+          "data_LocalGame_windows_x86_64/System.Text.Json.dll",
+          "data_LocalGame_windows_x86_64/System.Text.RegularExpressions.dll",
+          "data_LocalGame_windows_x86_64/System.Threading.Channels.dll",
+          "data_LocalGame_windows_x86_64/System.Threading.Overlapped.dll",
+          "data_LocalGame_windows_x86_64/System.Threading.Tasks.Dataflow.dll",
+          "data_LocalGame_windows_x86_64/System.Threading.Tasks.Extensions.dll",
+          "data_LocalGame_windows_x86_64/System.Threading.Tasks.Parallel.dll",
+          "data_LocalGame_windows_x86_64/System.Threading.Tasks.dll",
+          "data_LocalGame_windows_x86_64/System.Threading.Thread.dll",
+          "data_LocalGame_windows_x86_64/System.Threading.ThreadPool.dll",
+          "data_LocalGame_windows_x86_64/System.Threading.Timer.dll",
+          "data_LocalGame_windows_x86_64/System.Threading.dll",
+          "data_LocalGame_windows_x86_64/System.Transactions.Local.dll",
+          "data_LocalGame_windows_x86_64/System.Transactions.dll",
+          "data_LocalGame_windows_x86_64/System.ValueTuple.dll",
+          "data_LocalGame_windows_x86_64/System.Web.HttpUtility.dll",
+          "data_LocalGame_windows_x86_64/System.Web.dll",
+          "data_LocalGame_windows_x86_64/System.Windows.dll",
+          "data_LocalGame_windows_x86_64/System.Xml.Linq.dll",
+          "data_LocalGame_windows_x86_64/System.Xml.ReaderWriter.dll",
+          "data_LocalGame_windows_x86_64/System.Xml.Serialization.dll",
+          "data_LocalGame_windows_x86_64/System.Xml.XDocument.dll",
+          "data_LocalGame_windows_x86_64/System.Xml.XPath.XDocument.dll",
+          "data_LocalGame_windows_x86_64/System.Xml.XPath.dll",
+          "data_LocalGame_windows_x86_64/System.Xml.XmlDocument.dll",
+          "data_LocalGame_windows_x86_64/System.Xml.XmlSerializer.dll",
+          "data_LocalGame_windows_x86_64/System.Xml.dll",
+          "data_LocalGame_windows_x86_64/System.dll",
+          "data_LocalGame_windows_x86_64/WindowsBase.dll",
+          "data_LocalGame_windows_x86_64/clretwrc.dll",
+          "data_LocalGame_windows_x86_64/clrgc.dll",
+          "data_LocalGame_windows_x86_64/clrjit.dll",
+          "data_LocalGame_windows_x86_64/coreclr.dll",
+          "data_LocalGame_windows_x86_64/createdump.exe",
+          "data_LocalGame_windows_x86_64/hostfxr.dll",
+          "data_LocalGame_windows_x86_64/hostpolicy.dll",
+          "data_LocalGame_windows_x86_64/mscordaccore.dll",
+          "data_LocalGame_windows_x86_64/mscordaccore_amd64_amd64_8.0.3426.52217.dll",
+          "data_LocalGame_windows_x86_64/mscordbi.dll",
+          "data_LocalGame_windows_x86_64/mscorlib.dll",
+          "data_LocalGame_windows_x86_64/mscorrc.dll",
+          "data_LocalGame_windows_x86_64/msquic.dll",
+          "data_LocalGame_windows_x86_64/netstandard.dll",
+          "game.exe",
+          "game.pck"
+        ],
+        "observed_count": 189,
+        "export_exclude": [
+          "qa/*",
+          "docs/*",
+          "README.md",
+          "LICENSE.txt",
+          "NuGet.Config",
+          "template-manifest.json",
+          "artifacts/*"
+        ],
+        "copy_complete_output": true,
+        "standalone_pck_supported": false,
+        "managed_directory": "data_LocalGame_windows_x86_64",
+        "launch_marker": "[bootstrap] ready",
+        "exported_self_test_args": [
+          "--headless",
+          "--",
+          "--self-test"
+        ]
+      },
+      "file_paths": [
+        "csharp/CounterView.cs",
+        "csharp/Smoke.cs",
+        "csharp/SwapCounter.cs",
+        "csharp/SwapSmoke.cs",
+        "usage-csharp.md"
+      ]
+    }
+  },
+  "files": [
+    {
+      "path": "csharp/CounterView.cs",
+      "sha256": "58e241f8beab6576384cc1d5a2589291c0ab22acd841fb6c056c458727204221",
+      "bytes": 1182
+    },
+    {
+      "path": "csharp/Smoke.cs",
+      "sha256": "447e5bd8bcdecd80614b955db6a82ace00024fff4d9811f2c2ea5b3568e6afa8",
+      "bytes": 3823
+    },
+    {
+      "path": "csharp/SwapCounter.cs",
+      "sha256": "e134aab349f9584ec30a872c0b3ff73eb5731f5ecb909d7f15e6fdb7697ba818",
+      "bytes": 902
+    },
+    {
+      "path": "csharp/SwapSmoke.cs",
+      "sha256": "1b303a6569d6a78d082faefcfd263fa4efbe04d724470e7d6af68a37bb601f9a",
+      "bytes": 2820
+    },
+    {
+      "path": "gdscript/CheckCounter.gd",
+      "sha256": "8a087a6f44bc491cb75d18eda420eda98c5f6d81a523c7a04abe31d3577936b2",
+      "bytes": 2935
+    },
+    {
+      "path": "gdscript/CheckSwap.gd",
+      "sha256": "11d465d85089dec93b225e6a566b5fcfbd4b3c4323de3454a6cc53057390695d",
+      "bytes": 2230
+    },
+    {
+      "path": "gdscript/CounterView.gd",
+      "sha256": "40e178175286f1e213cab197ecf9e1fcdabc22830f9b672f0241a18538730b30",
+      "bytes": 713
+    },
+    {
+      "path": "gdscript/SwapCounter.gd",
+      "sha256": "c33f28b175b864a03de596b3eb9881e2b07d7053b9becd7de0e598fa7bb69e8b",
+      "bytes": 498
+    },
+    {
+      "path": "usage-csharp.md",
+      "sha256": "e962b589fd7eb120391446a96f0d1f4801239f78e91a9eb5b8c0d37c2605d485",
+      "bytes": 8349
+    },
+    {
+      "path": "usage-gdscript.md",
+      "sha256": "c580180792c19eeae18ce4d24d7301a422afcc11f367e345b00768cb2b01ee8e",
+      "bytes": 7466
+    }
+  ]
+}

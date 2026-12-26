@@ -1,0 +1,240 @@
+{
+  "preset.card_battle@0.1.0": {
+    "camera": {
+      "projection": "canvas"
+    },
+    "input": {
+      "context": "board"
+    },
+    "integration": {
+      "save_scope": "encounter"
+    },
+    "motion_physics": {
+      "resolution": "none"
+    },
+    "time": {
+      "scheduler": "round"
+    }
+  },
+  "preset.card_focus@0.1.0": {
+    "camera": {
+      "projection": "canvas"
+    },
+    "input": {
+      "context": "board"
+    },
+    "integration": {
+      "save_scope": "encounter"
+    },
+    "motion_physics": {
+      "resolution": "none"
+    },
+    "time": {
+      "scheduler": "round"
+    }
+  },
+  "preset.grid_explore@0.1.0": {
+    "camera": {
+      "projection": "orthographic"
+    },
+    "input": {
+      "context": "movement"
+    },
+    "integration": {
+      "save_scope": "level"
+    },
+    "motion_physics": {
+      "resolution": "occupancy"
+    },
+    "time": {
+      "scheduler": "round"
+    }
+  },
+  "skeleton.aim_evade@0.2.0": {
+    "camera": {
+      "projection": "orthographic"
+    },
+    "input": {
+      "context": "combat"
+    },
+    "integration": {
+      "save_scope": "encounter"
+    },
+    "motion_physics": {
+      "resolution": "body"
+    },
+    "time": {
+      "scheduler": "fixed"
+    }
+  },
+  "skeleton.beat_window@0.2.0": {
+    "camera": {
+      "projection": "canvas"
+    },
+    "input": {
+      "context": "rhythm"
+    },
+    "integration": {
+      "save_scope": "level"
+    },
+    "motion_physics": {
+      "resolution": "none"
+    },
+    "time": {
+      "scheduler": "audio"
+    }
+  },
+  "skeleton.branch_choice@0.2.0": {
+    "camera": {
+      "projection": "canvas"
+    },
+    "input": {
+      "context": "menu"
+    },
+    "integration": {
+      "save_scope": "level"
+    },
+    "motion_physics": {
+      "resolution": "none"
+    },
+    "time": {
+      "scheduler": "event"
+    }
+  },
+  "skeleton.card_battle@0.1.0": {
+    "camera": {
+      "projection": "canvas"
+    },
+    "input": {
+      "context": "board"
+    },
+    "integration": {
+      "save_scope": "encounter"
+    },
+    "motion_physics": {
+      "resolution": "none"
+    },
+    "time": {
+      "scheduler": "round"
+    }
+  },
+  "skeleton.circuit_drive@0.2.0": {
+    "camera": {
+      "projection": "orthographic"
+    },
+    "input": {
+      "context": "drive"
+    },
+    "integration": {
+      "save_scope": "level"
+    },
+    "motion_physics": {
+      "resolution": "body"
+    },
+    "time": {
+      "scheduler": "fixed"
+    }
+  },
+  "skeleton.grid_explore@0.1.0": {
+    "camera": {
+      "projection": "orthographic"
+    },
+    "input": {
+      "context": "movement"
+    },
+    "integration": {
+      "save_scope": "level"
+    },
+    "motion_physics": {
+      "resolution": "occupancy"
+    },
+    "time": {
+      "scheduler": "round"
+    }
+  },
+  "skeleton.grid_place@0.2.0": {
+    "camera": {
+      "projection": "orthographic"
+    },
+    "input": {
+      "context": "build"
+    },
+    "integration": {
+      "save_scope": "level"
+    },
+    "motion_physics": {
+      "resolution": "occupancy"
+    },
+    "time": {
+      "scheduler": "event"
+    }
+  },
+  "skeleton.platform_jump@0.2.0": {
+    "camera": {
+      "projection": "orthographic"
+    },
+    "input": {
+      "context": "movement"
+    },
+    "integration": {
+      "save_scope": "level"
+    },
+    "motion_physics": {
+      "resolution": "body"
+    },
+    "time": {
+      "scheduler": "fixed"
+    }
+  },
+  "skeleton.production@0.2.0": {
+    "camera": {
+      "projection": "canvas"
+    },
+    "input": {
+      "context": "menu"
+    },
+    "integration": {
+      "save_scope": "level"
+    },
+    "motion_physics": {
+      "resolution": "none"
+    },
+    "time": {
+      "scheduler": "periodic"
+    }
+  },
+  "skeleton.third_person@0.2.0": {
+    "camera": {
+      "projection": "perspective"
+    },
+    "input": {
+      "context": "movement"
+    },
+    "integration": {
+      "save_scope": "level"
+    },
+    "motion_physics": {
+      "resolution": "body"
+    },
+    "time": {
+      "scheduler": "fixed"
+    }
+  },
+  "skeleton.topdown_move@0.2.0": {
+    "camera": {
+      "projection": "orthographic"
+    },
+    "input": {
+      "context": "movement"
+    },
+    "integration": {
+      "save_scope": "level"
+    },
+    "motion_physics": {
+      "resolution": "body"
+    },
+    "time": {
+      "scheduler": "fixed"
+    }
+  }
+}

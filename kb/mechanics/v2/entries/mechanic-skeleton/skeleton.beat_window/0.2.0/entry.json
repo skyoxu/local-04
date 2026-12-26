@@ -1,0 +1,230 @@
+{
+  "schema": "local-kb.entry.v1",
+  "id": "skeleton.beat_window",
+  "kind": "mechanic-skeleton",
+  "version": "0.2.0",
+  "maturity": "guidance",
+  "title": "节拍窗口判定",
+  "summary": "按音频游标判定并推进下一音符",
+  "aliases": [
+    "节奏",
+    "音符",
+    "rhythm",
+    "beat"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "scope": "节奏挑战",
+    "roles": [
+      "primary",
+      "secondary"
+    ],
+    "progress_condition": "按音频游标判定并推进下一音符",
+    "difference": "按音频游标判定并推进下一音符",
+    "decision": "判断何时按下对应轨道按键",
+    "state_owner": "beat_window",
+    "conflicts": [
+      "音频游标是唯一判定时基，显示帧不得另行结算。"
+    ],
+    "shared_terms": [],
+    "dimensions": {
+      "space": "2D 双轨道槽位。",
+      "time": "按实时音频时钟判定，暂停冻结播放与表现。",
+      "input": "左右轨各接收一次按下事件。",
+      "motion_physics": "逻辑轨道不依赖物理，位置由时间映射。",
+      "camera": "固定视口，判定线位置稳定。",
+      "integration": "载入音乐和谱面，判定后发送 note_judged。",
+      "loop": "- **进入**　同步音频和谱面起点。\n- **决策**　判断何时按下对应轨道按键。\n- **推进**　按音频游标判定并推进下一音符。\n- **拒绝**　窗口外输入不重复消费音符。\n- **完成**　最后音符结算后结束。\n- **重开**　回到曲首，重置音符、连击、游标与分数。\n- **重生**　不适用重生。",
+      "resources_rules": "- **结算**　命中或过期时各音符只结算一次。\n- **拒绝**　拒绝时忽略重复按键。\n- **局部重置**　断连时只清空连击。\n- **不变量**　每个音符最多一次结果。"
+    },
+    "defaults": {
+      "clock": "realtime",
+      "movement": "manual",
+      "camera": "fixed",
+      "input_owner": "beat_window",
+      "presentation_paused": false
+    },
+    "profile": {
+      "space": {
+        "dimension": "2D",
+        "perspective": "interface",
+        "topology": "slots",
+        "unit": "px",
+        "origin": "视口左上，两条逻辑音轨",
+        "cell_size": "not_applicable"
+      },
+      "time": {
+        "mode": "realtime",
+        "fixed_hz": "not_applicable",
+        "pause": "freeze_all",
+        "presentation": "audio"
+      },
+      "input": {
+        "owner": "beat_window",
+        "enabled_when": "谱面激活且音乐播放时",
+        "bindings": [
+          {
+            "action": "hit_left",
+            "kind": "button",
+            "axis": "not_applicable"
+          },
+          {
+            "action": "hit_right",
+            "kind": "button",
+            "axis": "not_applicable"
+          }
+        ]
+      },
+      "motion_physics": {
+        "backend": "manual",
+        "body": "none",
+        "gravity": "not_applicable",
+        "acceleration": "not_applicable",
+        "max_speed": "not_applicable",
+        "ground": "not_applicable",
+        "grid_step": "not_applicable",
+        "collision": "none",
+        "layer": 0,
+        "mask": 0
+      },
+      "camera": {
+        "mode": "fixed",
+        "bounds": "viewport",
+        "orientation": "fixed",
+        "zoom": 1,
+        "transition": "换曲复位轨道和判定线"
+      },
+      "integration": {
+        "owner": "beat_window",
+        "actions": [
+          "hit_left",
+          "hit_right"
+        ],
+        "state": [
+          {
+            "name": "notes_left",
+            "type": "int"
+          },
+          {
+            "name": "combo",
+            "type": "int"
+          },
+          {
+            "name": "cursor",
+            "type": "float"
+          },
+          {
+            "name": "score",
+            "type": "int"
+          }
+        ],
+        "events": [
+          {
+            "name": "note_judged",
+            "args": [
+              {
+                "name": "note_id",
+                "type": "int"
+              },
+              {
+                "name": "offset",
+                "type": "float"
+              }
+            ]
+          }
+        ],
+        "slots": [
+          {
+            "name": "music",
+            "type": "AudioStream",
+            "required": true
+          },
+          {
+            "name": "chart",
+            "type": "Resource",
+            "required": true
+          }
+        ],
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "observable": "显示偏差秒数与连击变化"
+      },
+      "loop": {
+        "entry": "同步音频和谱面起点",
+        "stages": [
+          "sync",
+          "wait",
+          "judge",
+          "advance"
+        ],
+        "decision": "判断何时按下对应轨道按键",
+        "advance": "按音频游标判定并推进下一音符",
+        "reject": "窗口外输入不重复消费音符",
+        "complete": "最后音符结算后结束",
+        "restart": {
+          "effect": "回到曲首，重置音符、连击、游标与分数",
+          "restore": [
+            "notes_left",
+            "combo",
+            "cursor",
+            "score"
+          ],
+          "preserve": []
+        },
+        "respawn": {
+          "effect": "not_applicable",
+          "restore": [],
+          "preserve": [
+            "notes_left",
+            "combo",
+            "cursor",
+            "score"
+          ]
+        }
+      },
+      "resources_rules": {
+        "resource": "notes_left",
+        "consume_when": "命中或过期时各音符只结算一次",
+        "on_reject": "忽略重复按键",
+        "reset": {
+          "effect": "断连时只清空连击",
+          "restore": [
+            "combo"
+          ],
+          "preserve": [
+            "notes_left",
+            "cursor",
+            "score"
+          ]
+        },
+        "limit": "每个音符最多一次结果"
+      }
+    }
+  },
+  "facets": {
+    "clock": "realtime",
+    "coverage_scope": "节奏挑战",
+    "dimension": "2D"
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "767e82facb08a23d88db2d64fad763a2157616f1dcfa6e867c4e1f280c9a6af4"
+    }
+  ],
+  "license": {
+    "license": "Project-authored guidance",
+    "attribution": "Local 04, section 2.3"
+  },
+  "provenance": {
+    "source": "Local 04 PRD, project-authored candidate defaults",
+    "path": "local-04-knowledge-prd-v0.1.md",
+    "revision": "a19e5900b49250edc4859b779dc397fda0382fb00423ddd2bb454b2956f9d500"
+  }
+}

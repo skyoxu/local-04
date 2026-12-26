@@ -1,6 +1,6 @@
 {
-  "catalog_sha256": "53ecb6fbe766caef3c50b6d4c6a5fa8708d6d029a1a7131697892514e928c3c3",
-  "catalog_version": "2026.12.11",
+  "catalog_sha256": "5743077a2a6f33afb0bb0e9b9b68fcc030e96372a9096fde1a8fc4f5245dbdc7",
+  "catalog_version": "2026.12.13",
   "schema": "local-kb.pointer.v1",
-  "snapshot_id": "kbs-f328bb9082a962b0"
+  "snapshot_id": "kbs-b380cd49fe1cb66f"
 }

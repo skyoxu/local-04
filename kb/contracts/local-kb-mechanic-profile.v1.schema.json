@@ -1,0 +1,552 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Local 04 candidate profile v1",
+  "type": "object",
+  "required": [
+    "space",
+    "time",
+    "input",
+    "motion_physics",
+    "camera",
+    "integration",
+    "loop",
+    "resources_rules"
+  ],
+  "properties": {
+    "space": {
+      "type": "object",
+      "required": [
+        "dimension",
+        "perspective",
+        "topology",
+        "unit",
+        "origin",
+        "cell_size"
+      ],
+      "properties": {
+        "dimension": {
+          "type": "string",
+          "enum": [
+            "2D",
+            "3D"
+          ]
+        },
+        "perspective": {
+          "type": "string",
+          "enum": [
+            "side",
+            "top_down",
+            "board",
+            "third_person",
+            "interface"
+          ]
+        },
+        "topology": {
+          "type": "string",
+          "enum": [
+            "grid",
+            "continuous",
+            "slots"
+          ]
+        },
+        "unit": {
+          "type": "string",
+          "enum": [
+            "px",
+            "m"
+          ]
+        },
+        "origin": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "cell_size": {
+          "type": [
+            "number",
+            "string"
+          ],
+          "minimum": 0,
+          "pattern": "^(unknown|not_applicable)$"
+        }
+      },
+      "additionalProperties": false
+    },
+    "time": {
+      "type": "object",
+      "required": [
+        "mode",
+        "fixed_hz",
+        "pause",
+        "presentation"
+      ],
+      "properties": {
+        "mode": {
+          "type": "string",
+          "enum": [
+            "turn",
+            "realtime",
+            "event"
+          ]
+        },
+        "fixed_hz": {
+          "type": [
+            "number",
+            "string"
+          ],
+          "minimum": 0,
+          "pattern": "^(unknown|not_applicable)$"
+        },
+        "pause": {
+          "type": "string",
+          "enum": [
+            "freeze_all",
+            "freeze_simulation"
+          ]
+        },
+        "presentation": {
+          "type": "string",
+          "enum": [
+            "independent",
+            "simulation",
+            "audio"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "input": {
+      "type": "object",
+      "required": [
+        "owner",
+        "enabled_when",
+        "bindings"
+      ],
+      "properties": {
+        "owner": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]*$"
+        },
+        "enabled_when": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "bindings": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "action",
+              "kind",
+              "axis"
+            ],
+            "properties": {
+              "action": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_]*$"
+              },
+              "kind": {
+                "type": "string",
+                "enum": [
+                  "axis",
+                  "pointer",
+                  "button",
+                  "select",
+                  "cancel",
+                  "direction"
+                ]
+              },
+              "axis": {
+                "type": "string",
+                "enum": [
+                  "x",
+                  "y",
+                  "z",
+                  "not_applicable"
+                ]
+              }
+            },
+            "additionalProperties": false
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "motion_physics": {
+      "type": "object",
+      "required": [
+        "backend",
+        "body",
+        "gravity",
+        "acceleration",
+        "max_speed",
+        "ground",
+        "grid_step",
+        "collision",
+        "layer",
+        "mask"
+      ],
+      "properties": {
+        "backend": {
+          "type": "string",
+          "enum": [
+            "manual",
+            "godot_2d",
+            "godot_3d"
+          ]
+        },
+        "body": {
+          "type": "string",
+          "enum": [
+            "none",
+            "CharacterBody2D",
+            "CharacterBody3D"
+          ]
+        },
+        "gravity": {
+          "type": [
+            "number",
+            "string"
+          ],
+          "minimum": 0,
+          "pattern": "^(unknown|not_applicable)$"
+        },
+        "acceleration": {
+          "type": [
+            "number",
+            "string"
+          ],
+          "minimum": 0,
+          "pattern": "^(unknown|not_applicable)$"
+        },
+        "max_speed": {
+          "type": [
+            "number",
+            "string"
+          ],
+          "minimum": 0,
+          "pattern": "^(unknown|not_applicable)$"
+        },
+        "ground": {
+          "type": "string",
+          "enum": [
+            "not_applicable",
+            "floor_normal",
+            "raycast"
+          ]
+        },
+        "grid_step": {
+          "type": [
+            "number",
+            "string"
+          ],
+          "minimum": 0,
+          "pattern": "^(unknown|not_applicable)$"
+        },
+        "collision": {
+          "type": "string",
+          "enum": [
+            "none",
+            "occupancy",
+            "body"
+          ]
+        },
+        "layer": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "mask": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    },
+    "camera": {
+      "type": "object",
+      "required": [
+        "mode",
+        "bounds",
+        "orientation",
+        "zoom",
+        "transition"
+      ],
+      "properties": {
+        "mode": {
+          "type": "string",
+          "enum": [
+            "fixed",
+            "follow",
+            "focus"
+          ]
+        },
+        "bounds": {
+          "type": "string",
+          "enum": [
+            "map",
+            "arena",
+            "track",
+            "viewport",
+            "none"
+          ]
+        },
+        "orientation": {
+          "type": "string",
+          "enum": [
+            "fixed",
+            "facing",
+            "orbit",
+            "velocity"
+          ]
+        },
+        "zoom": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "transition": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      },
+      "additionalProperties": false
+    },
+    "integration": {
+      "type": "object",
+      "required": [
+        "owner",
+        "actions",
+        "state",
+        "events",
+        "slots",
+        "order",
+        "observable"
+      ],
+      "properties": {
+        "owner": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]*$"
+        },
+        "actions": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$"
+          }
+        },
+        "state": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "type"
+            ],
+            "properties": {
+              "name": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_]*$"
+              },
+              "type": {
+                "type": "string",
+                "enum": [
+                  "int",
+                  "float",
+                  "bool",
+                  "String",
+                  "Vector2",
+                  "Vector2i",
+                  "Vector3",
+                  "StringName",
+                  "Array",
+                  "Dictionary"
+                ]
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "events": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "args"
+            ],
+            "properties": {
+              "name": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_]*$"
+              },
+              "args": {
+                "type": "array",
+                "minItems": 0,
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "name",
+                    "type"
+                  ],
+                  "properties": {
+                    "name": {
+                      "type": "string",
+                      "pattern": "^[a-z][a-z0-9_]*$"
+                    },
+                    "type": {
+                      "type": "string",
+                      "enum": [
+                        "int",
+                        "float",
+                        "bool",
+                        "String",
+                        "Vector2",
+                        "Vector2i",
+                        "Vector3",
+                        "StringName",
+                        "Array",
+                        "Dictionary"
+                      ]
+                    }
+                  },
+                  "additionalProperties": false
+                }
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "slots": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "type",
+              "required"
+            ],
+            "properties": {
+              "name": {
+                "type": "string",
+                "pattern": "^[a-z][a-z0-9_]*$"
+              },
+              "type": {
+                "type": "string",
+                "enum": [
+                  "Texture2D",
+                  "TileSet",
+                  "PackedScene",
+                  "AudioStream",
+                  "Mesh",
+                  "Theme",
+                  "Resource"
+                ]
+              },
+              "required": {
+                "type": "boolean"
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "order": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$"
+          }
+        },
+        "observable": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      },
+      "additionalProperties": false
+    },
+    "loop": {
+      "type": "object",
+      "required": [
+        "entry",
+        "stages",
+        "decision",
+        "advance",
+        "reject",
+        "complete",
+        "restart"
+      ],
+      "properties": {
+        "entry": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "stages": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]*$"
+          }
+        },
+        "decision": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "advance": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "reject": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "complete": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "restart": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      },
+      "additionalProperties": false
+    },
+    "resources_rules": {
+      "type": "object",
+      "required": [
+        "resource",
+        "consume_when",
+        "on_reject",
+        "reset",
+        "limit"
+      ],
+      "properties": {
+        "resource": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_]*$"
+        },
+        "consume_when": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "on_reject": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "reset": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "limit": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

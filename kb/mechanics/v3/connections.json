@@ -1,0 +1,659 @@
+{
+  "adapters": {
+    "recipe.timer_score_display@0.1.0": [
+      {
+        "condition": "配方固定依赖，分数由宿主写入",
+        "ref": "ui.score_display@0.1.0",
+        "role": "requires"
+      }
+    ],
+    "skeleton.beat_window@0.2.0": [
+      {
+        "condition": "宿主提交已判定的节拍分数",
+        "ref": "ui.score_display@0.1.0",
+        "role": "display_only"
+      }
+    ],
+    "skeleton.branch_choice@0.2.0": [
+      {
+        "condition": "宿主已完成合法性判定，可提供事件 ID、布尔结果和采样时间",
+        "ref": "ui.result_pulse@0.1.0",
+        "role": "feedback_only"
+      }
+    ],
+    "skeleton.card_battle@0.1.0": [
+      {
+        "condition": "宿主已完成合法性判定，可提供事件 ID、布尔结果和采样时间",
+        "ref": "ui.result_pulse@0.1.0",
+        "role": "feedback_only"
+      }
+    ],
+    "skeleton.circuit_drive@0.2.0": [
+      {
+        "condition": "宿主把已确认圈数作为整数并配置圈数前缀",
+        "ref": "ui.score_display@0.1.0",
+        "role": "display_only"
+      }
+    ],
+    "skeleton.constraints@0.3.0": [
+      {
+        "condition": "宿主已完成合法性判定，可提供事件 ID、布尔结果和采样时间",
+        "ref": "ui.result_pulse@0.1.0",
+        "role": "feedback_only"
+      }
+    ],
+    "skeleton.craft@0.3.0": [
+      {
+        "condition": "宿主已完成合法性判定，可提供事件 ID、布尔结果和采样时间",
+        "ref": "ui.result_pulse@0.1.0",
+        "role": "feedback_only"
+      }
+    ],
+    "skeleton.deck_cycle@0.3.0": [
+      {
+        "condition": "宿主已完成合法性判定，可提供事件 ID、布尔结果和采样时间",
+        "ref": "ui.result_pulse@0.1.0",
+        "role": "feedback_only"
+      }
+    ],
+    "skeleton.equipment@0.3.0": [
+      {
+        "condition": "宿主已完成合法性判定，可提供事件 ID、布尔结果和采样时间",
+        "ref": "ui.result_pulse@0.1.0",
+        "role": "feedback_only"
+      }
+    ],
+    "skeleton.grid_place@0.2.0": [
+      {
+        "condition": "宿主已完成合法性判定，可提供事件 ID、布尔结果和采样时间",
+        "ref": "ui.result_pulse@0.1.0",
+        "role": "feedback_only"
+      }
+    ],
+    "skeleton.production@0.2.0": [
+      {
+        "condition": "仅在每个周期固定加一分时参考，变速产量需另接结算",
+        "ref": "recipe.timer_score_display@0.1.0",
+        "role": "wiring_example"
+      }
+    ],
+    "skeleton.quest@0.3.0": [
+      {
+        "condition": "宿主已完成合法性判定，可提供事件 ID、布尔结果和采样时间",
+        "ref": "ui.result_pulse@0.1.0",
+        "role": "feedback_only"
+      }
+    ],
+    "skeleton.tactics@0.3.0": [
+      {
+        "condition": "宿主已完成合法性判定，可提供事件 ID、布尔结果和采样时间",
+        "ref": "ui.result_pulse@0.1.0",
+        "role": "feedback_only"
+      }
+    ],
+    "skeleton.waves@0.3.0": [
+      {
+        "condition": "宿主提交已完成波数并配置波次前缀",
+        "ref": "ui.score_display@0.1.0",
+        "role": "display_only"
+      }
+    ]
+  },
+  "capabilities": {
+    "skeleton.aim_evade@0.2.0": [
+      "attack.aim_axis@0.1.0",
+      "motion.evade@0.1.0"
+    ],
+    "skeleton.beat_window@0.2.0": [
+      "rhythm.judge@0.1.0",
+      "rhythm.lane@0.1.0"
+    ],
+    "skeleton.branch_choice@0.2.0": [
+      "story.choose@0.1.0",
+      "story.branch@0.1.0"
+    ],
+    "skeleton.card_battle@0.1.0": [
+      "progress.card_turn@0.1.0",
+      "card.hand@0.1.0"
+    ],
+    "skeleton.circuit_drive@0.2.0": [
+      "vehicle.brake@0.1.0",
+      "vehicle.throttle@0.1.0"
+    ],
+    "skeleton.constraints@0.3.0": [
+      "puzzle.arrange@0.1.0"
+    ],
+    "skeleton.craft@0.3.0": [
+      "economy.harvest@0.1.0",
+      "economy.craft@0.1.0"
+    ],
+    "skeleton.deck_cycle@0.3.0": [
+      "card.hand@0.1.0",
+      "action.queue@0.1.0"
+    ],
+    "skeleton.equipment@0.3.0": [
+      "inventory.limit@0.1.0",
+      "gear.equip@0.1.0"
+    ],
+    "skeleton.grid_explore@0.1.0": [
+      "strategy.grid@0.1.0",
+      "explore.reveal@0.1.0"
+    ],
+    "skeleton.grid_place@0.2.0": [
+      "world.build@0.1.0",
+      "resource.budget@0.1.0"
+    ],
+    "skeleton.growth@0.3.0": [
+      "progress.level@0.1.0",
+      "progress.upgrade@0.1.0"
+    ],
+    "skeleton.logistics@0.3.0": [
+      "economy.supply@0.1.0"
+    ],
+    "skeleton.melee@0.3.0": [
+      "attack.melee@0.1.0",
+      "combat.hit@0.1.0"
+    ],
+    "skeleton.needs@0.3.0": [
+      "resource.need@0.1.0",
+      "resource.exposure@0.1.0"
+    ],
+    "skeleton.orders@0.3.0": [
+      "strategy.command@0.1.0"
+    ],
+    "skeleton.platform_jump@0.2.0": [
+      "motion.jump@0.1.0",
+      "motion.gravity@0.1.0"
+    ],
+    "skeleton.production@0.2.0": [
+      "reward.accrue@0.1.0",
+      "progress.upgrade@0.1.0"
+    ],
+    "skeleton.pursuit@0.3.0": [
+      "ai.detect@0.1.0",
+      "ai.pursue@0.1.0",
+      "ai.search@0.1.0"
+    ],
+    "skeleton.quest@0.3.0": [
+      "quest.log@0.1.0",
+      "progress.gate@0.1.0"
+    ],
+    "skeleton.ranged@0.3.0": [
+      "attack.ranged@0.1.0",
+      "gear.reload@0.1.0"
+    ],
+    "skeleton.run_build@0.3.0": [
+      "world.seed@0.1.0",
+      "run.pick@0.1.0",
+      "map.route@0.1.0"
+    ],
+    "skeleton.tactics@0.3.0": [
+      "strategy.grid@0.1.0",
+      "strategy.turn@0.1.0"
+    ],
+    "skeleton.third_person@0.2.0": [
+      "motion.jump@0.1.0",
+      "motion.gravity@0.1.0"
+    ],
+    "skeleton.topdown_move@0.2.0": [
+      "motion.body@0.1.0"
+    ],
+    "skeleton.turn_combat@0.3.0": [
+      "action.queue@0.1.0",
+      "combat.target@0.1.0"
+    ],
+    "skeleton.waves@0.3.0": [
+      "wave.spawn@0.1.0",
+      "world.build@0.1.0"
+    ]
+  },
+  "definitions": {
+    "action.queue@0.1.0": {
+      "behavior": "Order queued actions for resolution. Individual actions define their own effects.",
+      "examples": [],
+      "sha256": "1e35eab30923fcd5680e7ee588e587184cabcd1eb97d0c710f287a1c6750ad3b",
+      "title": "Action scheduling"
+    },
+    "ai.detect@0.1.0": {
+      "behavior": "Evaluate detectability from actor and environment state. No alert required.",
+      "examples": [
+        "definition.o:visibility_meter@0.1.0"
+      ],
+      "sha256": "28971e66800e0619ab0beb110a501020200b88c05247d413dcca73489be3af46",
+      "title": "Detectability"
+    },
+    "ai.pursue@0.1.0": {
+      "behavior": "Maintain pursuit until contact or loss. Searching after loss is separate.",
+      "examples": [
+        "definition.o:chase@0.1.0",
+        "definition.o:monster_patrol@0.1.0"
+      ],
+      "sha256": "5f87ab2f02faa2821ffab679cd1d66a51abd78850ed197c194abec32ae17eb0d",
+      "title": "Target pursuit"
+    },
+    "ai.search@0.1.0": {
+      "behavior": "Search around the last known position after losing contact.",
+      "examples": [
+        "definition.o:last_known_position_search@0.1.1"
+      ],
+      "sha256": "6d39259573d8ad223763dfadead4b1ac6dcd81f2c1ff356d0a7341517eb8dd3f",
+      "title": "Last known position search"
+    },
+    "attack.aim_axis@0.1.0": {
+      "behavior": "Point attacks independently of motion or facing. Optical zoom is not required.",
+      "examples": [
+        "definition.g:decoupled-aim-control@0.1.0"
+      ],
+      "sha256": "86b149c6442e68c20867a63733330766701d801c3c802d4e91a7f50a488bdf15",
+      "title": "Independent aiming"
+    },
+    "attack.melee@0.1.0": {
+      "behavior": "Deliver a close attack. It need not use a swinging weapon or a particular hit volume.",
+      "examples": [
+        "definition.g:melee-primary-combat@0.1.0",
+        "definition.o:melee_attack@0.1.0"
+      ],
+      "sha256": "161a7bee04a857006c153ca9e010218a8bb1edc7ec75997ac636b184b8abb1b4",
+      "title": "Melee attack"
+    },
+    "attack.ranged@0.1.0": {
+      "behavior": "Apply attack at distance. Flight optional so no projectile requirement.",
+      "examples": [
+        "definition.c:kite_cycle@0.1.0",
+        "definition.o:ranged_attack@0.1.0"
+      ],
+      "sha256": "be99c0c5b267b9a82d88f86fcd0f1996eb480f85bca1a1ff2e7f602b3393b953",
+      "title": "Ranged attack"
+    },
+    "card.hand@0.1.0": {
+      "behavior": "Draw into a limited hand and discard or exhaust cards each turn. Deck composition stays separate.",
+      "examples": [
+        "definition.c:discard_recycle@0.1.0",
+        "definition.g:card-draw-hand-management@0.1.0"
+      ],
+      "sha256": "63acf724ba13c79fe29d638b134aacbdf58516d1a8f88b71d89354de088a7785",
+      "title": "Hand management"
+    },
+    "combat.hit@0.1.0": {
+      "behavior": "Determine affected targets during a swing. Damage amount is separate.",
+      "examples": [
+        "definition.c:swing_limit@0.1.0",
+        "definition.o:melee_attack@0.1.0"
+      ],
+      "sha256": "94fe41f23a5098437079a36a74cf064619c4c040bc2335af015b39ae782bda60",
+      "title": "Hit registration"
+    },
+    "combat.target@0.1.0": {
+      "behavior": "Select a hostile target among alternatives. Selection does not fire a weapon.",
+      "examples": [],
+      "sha256": "391c0c7424d9bd09e61cb230c4ca02f8e4e0b74e1cbb47bb9e5b84f3a03fa125",
+      "title": "Target selection"
+    },
+    "economy.craft@0.1.0": {
+      "behavior": "Consume ingredients for recipe output. No market needed.",
+      "examples": [
+        "definition.g:crafting-economy-loop@0.1.0",
+        "definition.g:machine-part-loot-crafting@0.1.0",
+        "definition.o:recipe_crafting@0.1.0"
+      ],
+      "sha256": "042e40d23d8533c0fdaa44c5ed8e3ebd9790b7fe58af21c0affc6e5e0896d5a8",
+      "title": "Recipe crafting"
+    },
+    "economy.harvest@0.1.0": {
+      "behavior": "Collect resources and deliver them for use.",
+      "examples": [
+        "definition.g:building-fortification-combat@0.1.0",
+        "definition.g:crafting-economy-loop@0.1.0",
+        "definition.g:machine-part-loot-crafting@0.1.0",
+        "definition.g:resource-gathering-base-build@0.1.0"
+      ],
+      "sha256": "26fe50ef43e855f061b8a9c593d9d42681963a771dbd66cbfa39bd8603079ea4",
+      "title": "Resource gathering"
+    },
+    "economy.supply@0.1.0": {
+      "behavior": "Move resources through a supply chain. Production rules vary.",
+      "examples": [
+        "definition.c:salvage_ore@0.1.0",
+        "definition.g:resource-chain-logistics@0.1.0",
+        "definition.g:train-routing-puzzle@0.1.0"
+      ],
+      "sha256": "10e4a78176e9343861519a336e9b245de481e46169e6b83e8b59cedc25127474",
+      "title": "Supply logistics"
+    },
+    "explore.reveal@0.1.0": {
+      "behavior": "移动通过通行检查后更新所在格，再揭示相邻区域。",
+      "examples": [],
+      "sha256": "e04930f11b5d20d853144ffab46bb3f97868b2d4ba856e7b97b23eb63ede9a0d",
+      "title": "进入新格后揭示地图"
+    },
+    "gear.equip@0.1.0": {
+      "behavior": "Slot equipment to change stats or abilities. An inventory grid alone is insufficient.",
+      "examples": [
+        "definition.g:equipment-loadout@0.1.0",
+        "definition.g:fashion-stat-build@0.1.0",
+        "definition.g:loadout-customization@0.1.0",
+        "definition.g:mask-transformation-abilities@0.1.0",
+        "definition.o:upgradeable_vehicle@0.1.0"
+      ],
+      "sha256": "daacd8966f671486e0ddc5e04e112055849c7359d4f82c0598d4a758d88c955e",
+      "title": "Equipment modifiers"
+    },
+    "gear.reload@0.1.0": {
+      "behavior": "Transfer ammunition to a weapon. Capacity local.",
+      "examples": [
+        "definition.o:reload@0.1.0"
+      ],
+      "sha256": "e30f126a4f47fa47e1dab0b76c552f8e1f737d88a7e95720e8da48fcc3c25197",
+      "title": "Reload"
+    },
+    "inventory.limit@0.1.0": {
+      "behavior": "Bound carried items by space, slots or weight. This says nothing about excess item disposition.",
+      "examples": [
+        "definition.o:inventory_limit@0.1.0"
+      ],
+      "sha256": "9b4b1cade1a278356868848cda54a3ff83c9f938adc4d7dfd361c8fa2f063a8f",
+      "title": "Inventory limit"
+    },
+    "map.route@0.1.0": {
+      "behavior": "Choose a branch on a run map by comparing the risk and reward of its nodes.",
+      "examples": [
+        "definition.g:roguelike-map-routing@0.1.0"
+      ],
+      "sha256": "d96dcba5c6f70af73ce917230b69ea6a06342e598a97ed93b00f7a6756719c13",
+      "title": "Map routing"
+    },
+    "motion.body@0.1.0": {
+      "behavior": "Advance a character across terrain while respecting contact constraints.",
+      "examples": [
+        "definition.g:free-camera-3d-movement@0.1.0",
+        "definition.o:run@0.1.0",
+        "definition.o:walk@0.1.0"
+      ],
+      "sha256": "8431cbd565913e499d4c50056db11a7de4bfb2ce1d9a7241655f1df6f48142b4",
+      "title": "Character movement"
+    },
+    "motion.evade@0.1.0": {
+      "behavior": "Commit to evasive movement with recovery. Immunity optional.",
+      "examples": [
+        "definition.o:dodge_roll@0.1.0"
+      ],
+      "sha256": "83e4e27410ffb6dd74792361cce82d348dcc1298ebf3831bdde71ad566e4b369",
+      "title": "Evasive movement"
+    },
+    "motion.gravity@0.1.0": {
+      "behavior": "Apply acceleration to affected bodies. No universal vector is implied.",
+      "examples": [
+        "definition.g:planet-gravity-platforming@0.1.0",
+        "definition.o:gravity@0.1.0",
+        "definition.o:low_gravity_zone@0.1.0"
+      ],
+      "sha256": "8edf80edf584497e9e81ea7843075a9c27e9097afff11d10c60122ae3469a17b",
+      "title": "Gravity"
+    },
+    "motion.jump@0.1.0": {
+      "behavior": "Launch and land on a reachable platform. Platform motion is a separate constraint.",
+      "examples": [
+        "definition.o:coyote_time@0.1.0",
+        "definition.o:double_jump@0.1.0",
+        "definition.o:wall_jump@0.1.0"
+      ],
+      "sha256": "a36c8e8103f951a503bb643e37d949f00613117c656ea51ffb374bea4ef8db2d",
+      "title": "Jump landing"
+    },
+    "progress.card_turn@0.1.0": {
+      "behavior": "在行动阶段选取可支付费用的手牌。支付成功后才执行效果并推进结算。",
+      "examples": [],
+      "sha256": "b7478d6de735841ecaf596235a243b20709c152ab8451d185a960bfd587c4492",
+      "title": "打出卡牌推进战斗"
+    },
+    "progress.gate@0.1.0": {
+      "behavior": "Permit access once a specified condition holds. Boss defeat, item ownership and completion thresholds are local predicates.",
+      "examples": [
+        "definition.g:ability-driven-backtracking@0.1.0",
+        "definition.g:ability-gated-exploration@0.1.0",
+        "definition.g:boss-gated-abilities@0.1.0",
+        "definition.g:boss-gated-progression@0.1.0",
+        "definition.g:character-swap-abilities@0.1.0",
+        "definition.g:collectathon-token-gating@0.1.0",
+        "definition.g:disguise-infiltration@0.1.0",
+        "definition.g:egg-roll-puzzle-platforming@0.1.0",
+        "definition.g:encounter-containment@0.1.0",
+        "definition.g:fill-reward-progression-loop@0.1.0",
+        "definition.g:gulag-revival-duel@0.1.0",
+        "definition.g:hub-world-stage-gates@0.1.0",
+        "definition.g:investigation-dungeon-loop@0.1.0",
+        "definition.g:key-collect-rescue-objective@0.1.0",
+        "definition.g:license-progression-gates@0.1.0",
+        "definition.g:location-based-ar@0.1.0",
+        "definition.g:logic-puzzle-gating@0.1.0",
+        "definition.g:mirror-world-expansion@0.1.0",
+        "definition.g:narrative-evidence-presentation@0.1.0",
+        "definition.g:open-world-boss-gating@0.1.0",
+        "definition.g:overworld-side-scroll@0.1.0",
+        "definition.g:physics-puzzle-gating@0.1.0",
+        "definition.g:progress-gated-dungeon-completion@0.1.0",
+        "definition.g:rescue-objective-stages@0.1.0",
+        "definition.g:secret-exit-branching@0.1.0",
+        "definition.g:sector-clear-progression@0.1.0",
+        "definition.g:social-relationship-meter@0.1.0",
+        "definition.g:super-meter-resource@0.1.0",
+        "definition.g:tech-tree-unlocks@0.1.0",
+        "definition.g:time-piece-objectives@0.1.0",
+        "definition.o:crafting_unlocks@0.1.0",
+        "definition.o:key_and_lock@0.1.0",
+        "definition.o:reputation_gating@0.1.0",
+        "definition.o:skill_tree@0.1.0",
+        "definition.o:tech_tree@0.1.0",
+        "definition.o:timed_door@0.1.0",
+        "definition.o:unlockable_abilities@0.1.0",
+        "definition.o:workbench@0.1.0"
+      ],
+      "sha256": "4d3fa11c91591bbb46c29d392c454ffe7ad977c4cba80ef2fac412c468dd9ba8",
+      "title": "Conditional unlock"
+    },
+    "progress.level@0.1.0": {
+      "behavior": "Increase level at threshold and apply rewards. Counter type local.",
+      "examples": [
+        "definition.o:level_up@0.1.0"
+      ],
+      "sha256": "70c27e9bf83eb5ebaabe98c764f228f411e3c371896a6b59dbcbb632a41e5564",
+      "title": "Level up"
+    },
+    "progress.upgrade@0.1.0": {
+      "behavior": "Improve attributes or equipment beyond a single purchase action. Consumables alone do not qualify.",
+      "examples": [
+        "definition.g:exploration-gated-upgrades@0.1.0",
+        "definition.g:health-capacity-upgrade@0.1.0",
+        "definition.g:purchase-gated-upgrade@0.1.0",
+        "definition.g:rpg-stat-progression@0.1.0",
+        "definition.g:vehicle-tuning-economy@0.1.0",
+        "definition.o:base_building@0.1.0",
+        "definition.o:upgrade_shop@0.1.0",
+        "definition.o:upgradeable_vehicle@0.1.0"
+      ],
+      "sha256": "ddf5fd40c95b02c7bf7e4b6999aef354dc99c56d3c1d6d0dff112ce00738270b",
+      "title": "Persistent upgrade"
+    },
+    "puzzle.arrange@0.1.0": {
+      "behavior": "Arrange elements to match a target pattern. Shape and board constraints vary.",
+      "examples": [
+        "definition.c:prefix_reverse@0.1.0",
+        "definition.c:segment_equation@0.1.0",
+        "definition.g:grid-placement-puzzle@0.1.0",
+        "definition.o:color_matching@0.1.0",
+        "definition.o:sliding_block@0.1.0"
+      ],
+      "sha256": "73d015fa0be746a342cdadf08eec9cd9563de31e1832a4d2cde85d5fa8750d3a",
+      "title": "Pattern arrangement"
+    },
+    "quest.log@0.1.0": {
+      "behavior": "Track quests through a persistent log. Markers alone are insufficient.",
+      "examples": [
+        "definition.g:open-world-quest-log@0.1.0"
+      ],
+      "sha256": "8b2ff6e9a805a9d86b5d6442ba27cbb66c80486badb1ca97f282120b8e540803",
+      "title": "Quest tracking"
+    },
+    "resource.budget@0.1.0": {
+      "behavior": "Allocate finite supplies or funds under scarcity. Ownership and replenishment are separate.",
+      "examples": [
+        "definition.g:city-building-economy@0.1.0",
+        "definition.g:city-building-simulation@0.1.0",
+        "definition.g:dungeon-crawl-exploration@0.1.0",
+        "definition.g:resource-scarcity-management@0.1.0"
+      ],
+      "sha256": "413bb1d4f57eb4286cf42039f4af2660e4f2db6bc5aba413f1548e8f0d851edb",
+      "title": "Scarce resource allocation"
+    },
+    "resource.exposure@0.1.0": {
+      "behavior": "Sample surroundings for thermal penalties. Protection weights local.",
+      "examples": [
+        "definition.o:temperature@0.1.0"
+      ],
+      "sha256": "1871f3a162e8d813b33ecead247c00b437c700cbd7ca6e36d3bf2d916de50a42",
+      "title": "Thermal exposure"
+    },
+    "resource.need@0.1.0": {
+      "behavior": "Update needs over ticks and react at thresholds. Rates local.",
+      "examples": [
+        "definition.o:hunger@0.1.0",
+        "definition.o:needs_simulation@0.1.0",
+        "definition.o:thirst@0.1.0"
+      ],
+      "sha256": "905d063ecf08c0f93bd1148d5acc071c5f0abbd83a647ece1c2ff7438c565545",
+      "title": "Needs simulation"
+    },
+    "reward.accrue@0.1.0": {
+      "behavior": "Grant recurring income over elapsed intervals. Offline cap local.",
+      "examples": [
+        "definition.o:idle_income@0.1.0"
+      ],
+      "sha256": "849aec2d8e77ad275618fcdf5a94d344eabba19f95a1d93a90fea4e19e633cc8",
+      "title": "Recurring income"
+    },
+    "rhythm.judge@0.1.0": {
+      "behavior": "Evaluate input timing against scheduled beats or musical cues. Judgment bands vary.",
+      "examples": [
+        "definition.g:rhythm-battle-system@0.1.0",
+        "definition.g:rhythm-foot-panel@0.1.0",
+        "definition.g:rhythm-tap-timing@0.1.0",
+        "definition.g:swipe-note-battle-system@0.1.0",
+        "definition.o:beat_matching@0.1.0",
+        "definition.o:rhythm_timing@0.1.0",
+        "definition.o:sync_window@0.1.0"
+      ],
+      "sha256": "cb9d8aa74eadf38d0201a479fbd1250aa9f4d731bd28caa30b00e9100b0836a9",
+      "title": "Beat matching"
+    },
+    "rhythm.lane@0.1.0": {
+      "behavior": "Route charted notes to input channels. Grading separate.",
+      "examples": [
+        "definition.o:note_lane@0.1.0"
+      ],
+      "sha256": "ade266733e9dd4b5e8f603b672327ae5ec4f047bb46c1802ea28593d8285f7f5",
+      "title": "Note lane"
+    },
+    "run.pick@0.1.0": {
+      "behavior": "Commit one offered upgrade. Pool generation separate.",
+      "examples": [
+        "definition.o:pick_one_upgrade_choice@0.1.0"
+      ],
+      "sha256": "b488ec6b6ed2e658b39d752dca654d93e30b0bdd03b885163859610a262c23f1",
+      "title": "Upgrade choice"
+    },
+    "story.branch@0.1.0": {
+      "behavior": "Advance story state according to a choice. Simply presenting an option is insufficient.",
+      "examples": [
+        "definition.g:aeon-flux-puzzle-chains@0.1.0",
+        "definition.g:branching-investigation-scenes@0.1.0",
+        "definition.g:dialogue-choice-consequences@0.1.0",
+        "definition.g:point-and-click-adventure@0.1.0",
+        "definition.g:time-travel-narrative@0.1.0",
+        "definition.o:branching_dialogue@0.1.0"
+      ],
+      "sha256": "215819fc022e4d4bcdcff1ae231530571ebef02184b7767900647961c768553f",
+      "title": "Narrative branching"
+    },
+    "story.choose@0.1.0": {
+      "behavior": "Select a dialogue response. No branch effect guaranteed.",
+      "examples": [
+        "definition.o:dialogue_choice@0.1.0"
+      ],
+      "sha256": "8c4ebff78b74e4999e225b5660b641b30eb6c0aa10aa904fcc2194d3398408c0",
+      "title": "Dialogue selection"
+    },
+    "strategy.command@0.1.0": {
+      "behavior": "Select and direct multiple units during combat, not turn scheduling.",
+      "examples": [
+        "definition.g:real-time-unit-command@0.1.0"
+      ],
+      "sha256": "cd6148b117f9562b36ce0ac375c1b853fcf8ae16c761a3b840f735ef32b16330",
+      "title": "Group command"
+    },
+    "strategy.grid@0.1.0": {
+      "behavior": "Choose permitted destinations on a grid. Cell constraints depend on the board.",
+      "examples": [
+        "definition.c:cell_contest@0.1.0",
+        "definition.c:swap_denial@0.1.0",
+        "definition.g:first-person-dungeon-grid@0.1.0",
+        "definition.g:tactics-grid-movement@0.1.0",
+        "definition.g:turn-based-grid-strategy@0.1.0"
+      ],
+      "sha256": "55afc038860d18b2f0ddb298540a4d0dd967c782cf8ff65b25ca00ba23facede",
+      "title": "Grid movement"
+    },
+    "strategy.turn@0.1.0": {
+      "behavior": "Coordinate turns and permitted unit actions on a tactical board.",
+      "examples": [
+        "definition.g:turn-based-grid-strategy@0.1.0",
+        "definition.g:turn-based-party-combat@0.1.0"
+      ],
+      "sha256": "f4bf289ea373ebf8f58935371b7fa8f8ca48e14ff5a8503016f73e95e334f0cd",
+      "title": "Tactics turn"
+    },
+    "vehicle.brake@0.1.0": {
+      "behavior": "Reduce forward velocity on brake input. Reverse optional.",
+      "examples": [
+        "definition.o:vehicle_braking@0.1.0"
+      ],
+      "sha256": "d35bb8e9a33829305feaf0edf3de80a41dd34d51c4c345c0bc24c45cdb083b92",
+      "title": "Vehicle braking"
+    },
+    "vehicle.throttle@0.1.0": {
+      "behavior": "Convert throttle to forward motion. Traction curve local.",
+      "examples": [
+        "definition.o:vehicle_acceleration@0.1.0"
+      ],
+      "sha256": "f71c58d0b2cad6a813ef31859bd345852254f3de1466054d755ff4866e67cfde",
+      "title": "Vehicle acceleration"
+    },
+    "wave.spawn@0.1.0": {
+      "behavior": "Form successive waves of challenges. Timing, composition and budgets are local.",
+      "examples": [
+        "definition.g:co-op-horde-survival@0.1.0",
+        "definition.o:wave_generation@0.1.0"
+      ],
+      "sha256": "ebb566227b9db2a1ff801fbe7ed2e6739c40c6adebfa22b85c10f75265a4e980",
+      "title": "Wave generation"
+    },
+    "world.build@0.1.0": {
+      "behavior": "Place functional structures. Later upgrades are independent.",
+      "examples": [
+        "definition.g:building-fortification-combat@0.1.0",
+        "definition.g:resource-gathering-base-build@0.1.0",
+        "definition.g:track-design-sandbox@0.1.0",
+        "definition.o:base_building@0.1.0"
+      ],
+      "sha256": "ea9f9c310bf98dc69059bcb6192640d93d7b94eb8ddf77fb88afb92df9acd5ec",
+      "title": "Structure placement"
+    },
+    "world.seed@0.1.0": {
+      "behavior": "Reproduce generation from fixed seed and version. Not specific to rooms.",
+      "examples": [
+        "definition.o:seeded_generation@0.1.0"
+      ],
+      "sha256": "505693a1bd227d5668ac60daf8183eec99b4d952344f2806757dc90c4946a2ea",
+      "title": "Seeded generation"
+    }
+  }
+}

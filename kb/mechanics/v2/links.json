@@ -1,0 +1,362 @@
+[
+  {
+    "guide": "action-platformer@0.1.0",
+    "section": "Movement System",
+    "skeleton": "skeleton.platform_jump@0.2.0",
+    "condition": "平台落点和起跳时机决定推进",
+    "limit": "不含战斗判定",
+    "basis": "direct",
+    "anchor": "Jump mechanics"
+  },
+  {
+    "guide": "action-platformer@0.1.0",
+    "section": "Movement System",
+    "skeleton": "skeleton.third_person@0.2.0",
+    "condition": "三维平台使用相机相对移动",
+    "limit": "不含平台机关",
+    "basis": "conditional",
+    "anchor": "Running/walking speed"
+  },
+  {
+    "guide": "adventure@0.1.0",
+    "section": "Exploration Mechanics",
+    "skeleton": "skeleton.topdown_move@0.2.0",
+    "condition": "自由走访地点和靠近交互目标",
+    "limit": "不决定谜题答案",
+    "basis": "conditional",
+    "anchor": "Movement and traversal"
+  },
+  {
+    "guide": "adventure@0.1.0",
+    "section": "Character Interaction",
+    "skeleton": "skeleton.branch_choice@0.2.0",
+    "condition": "交谈改变任务路径",
+    "limit": "不决定角色行为",
+    "basis": "direct",
+    "anchor": "Dialogue system"
+  },
+  {
+    "guide": "card-game@0.1.0",
+    "section": "Turn Structure",
+    "skeleton": "skeleton.card_battle@0.1.0",
+    "condition": "按抽牌、出牌与回合结束的顺序推进",
+    "limit": "费用规则需另核 Mana/Resource System，牌库由项目提供",
+    "basis": "direct",
+    "anchor": "Turn phases"
+  },
+  {
+    "guide": "fighting@0.1.0",
+    "section": "Defensive Mechanics",
+    "skeleton": "skeleton.aim_evade@0.2.0",
+    "condition": "格斗动作需要闪避和恢复窗口时参考",
+    "limit": "仅借用时序，不沿用俯视瞄准或连招规则",
+    "basis": "conditional",
+    "anchor": "Dodging/rolling/backdashing"
+  },
+  {
+    "guide": "horror@0.1.0",
+    "section": "Fear Mechanics",
+    "skeleton": "skeleton.third_person@0.2.0",
+    "condition": "项目另有第三人称视角且玩家要观察逃离路线时参考",
+    "limit": "原文只列躲避与脆弱性，未指定镜头或移动方式",
+    "basis": "inferred",
+    "anchor": "Vulnerability (combat avoidance, hiding)"
+  },
+  {
+    "guide": "horror@0.1.0",
+    "section": "Safe Zones and Respite",
+    "skeleton": "skeleton.topdown_move@0.2.0",
+    "condition": "俯视探索中到达安全区",
+    "limit": "不规定保护规则",
+    "basis": "conditional",
+    "anchor": "Temporary refuge mechanics"
+  },
+  {
+    "guide": "idle-incremental@0.1.0",
+    "section": "Automation Systems",
+    "skeleton": "skeleton.production@0.2.0",
+    "condition": "自动按周期产出与升级",
+    "limit": "不含离线补算",
+    "basis": "conditional",
+    "anchor": "Automation tiers"
+  },
+  {
+    "guide": "metroidvania@0.1.0",
+    "section": "Ability-Gating System",
+    "skeleton": "skeleton.platform_jump@0.2.0",
+    "condition": "跳跃穿越已开放路线",
+    "limit": "不授予新能力",
+    "basis": "conditional",
+    "anchor": "Core abilities"
+  },
+  {
+    "guide": "metroidvania@0.1.0",
+    "section": "Interconnected World Map",
+    "skeleton": "skeleton.grid_explore@0.1.0",
+    "condition": "分区地图逐格揭示",
+    "limit": "仅限离散探索阶段",
+    "basis": "conditional",
+    "anchor": "Map reveal mechanics"
+  },
+  {
+    "guide": "moba@0.1.0",
+    "section": "Lane Structure and Map",
+    "skeleton": "skeleton.topdown_move@0.2.0",
+    "condition": "俯视分路手动走位及绕障",
+    "limit": "不含网络同步",
+    "basis": "conditional",
+    "anchor": "Lane configuration"
+  },
+  {
+    "guide": "moba@0.1.0",
+    "section": "Hero/Champion Roster",
+    "skeleton": "skeleton.aim_evade@0.2.0",
+    "condition": "英雄技能需要指向瞄准与躲避",
+    "limit": "不规定技能数值",
+    "basis": "conditional",
+    "anchor": "Unique abilities per hero"
+  },
+  {
+    "guide": "party-game@0.1.0",
+    "section": "Minigame Variety",
+    "skeleton": "skeleton.beat_window@0.2.0",
+    "condition": "反应类小游戏另有音轨和按键时机判分时参考",
+    "limit": "原文未规定音乐节拍，不负责多人输入",
+    "basis": "inferred",
+    "anchor": "reflex"
+  },
+  {
+    "guide": "party-game@0.1.0",
+    "section": "Minigame Variety",
+    "skeleton": "skeleton.circuit_drive@0.2.0",
+    "condition": "竞速小游戏过门计圈",
+    "limit": "不汇总派对积分",
+    "basis": "conditional",
+    "anchor": "racing"
+  },
+  {
+    "guide": "puzzle@0.1.0",
+    "section": "Core Puzzle Mechanics",
+    "skeleton": "skeleton.grid_place@0.2.0",
+    "condition": "受限摆放改变占用来解题",
+    "limit": "不提供解题算法",
+    "basis": "conditional",
+    "anchor": "Constraint systems"
+  },
+  {
+    "guide": "puzzle@0.1.0",
+    "section": "Core Puzzle Mechanics",
+    "skeleton": "skeleton.grid_explore@0.1.0",
+    "condition": "谜题明确要求逐格寻路时对照",
+    "limit": "原文未限定空间结构与胜利条件",
+    "basis": "inferred",
+    "anchor": "Primary puzzle mechanic(s)"
+  },
+  {
+    "guide": "racing@0.1.0",
+    "section": "Race Mechanics",
+    "skeleton": "skeleton.circuit_drive@0.2.0",
+    "condition": "按序通过检查点和终点确认圈数",
+    "limit": "制动和轮胎参数另定",
+    "basis": "direct",
+    "anchor": "Lap tracking and position"
+  },
+  {
+    "guide": "rhythm@0.1.0",
+    "section": "Timing Windows",
+    "skeleton": "skeleton.beat_window@0.2.0",
+    "condition": "按音频游标对照音符窗口",
+    "limit": "不标定硬件延迟",
+    "basis": "direct",
+    "anchor": "Timing windows"
+  },
+  {
+    "guide": "roguelike@0.1.0",
+    "section": "Procedural Generation",
+    "skeleton": "skeleton.grid_explore@0.1.0",
+    "condition": "生成的关卡另外采用逐格揭示时参考探索循环",
+    "limit": "章节仅讨论关卡生成，未指定网格或回合，骨架不负责生成",
+    "basis": "inferred",
+    "anchor": "Level generation algorithm"
+  },
+  {
+    "guide": "roguelike@0.1.0",
+    "section": "Item and Upgrade System",
+    "skeleton": "skeleton.card_battle@0.1.0",
+    "condition": "构筑方式明确为手牌与费用时才参考牌战",
+    "limit": "章节仅讨论物品与构筑多样性，未规定卡牌和费用",
+    "basis": "inferred",
+    "anchor": "Build variety"
+  },
+  {
+    "guide": "rpg@0.1.0",
+    "section": "World and Exploration",
+    "skeleton": "skeleton.third_person@0.2.0",
+    "condition": "立体世界选择探索路线",
+    "limit": "不定义属性与经验",
+    "basis": "conditional",
+    "anchor": "Points of interest"
+  },
+  {
+    "guide": "rpg@0.1.0",
+    "section": "NPC and Dialogue",
+    "skeleton": "skeleton.branch_choice@0.2.0",
+    "condition": "用对话树分支推进节点",
+    "limit": "不推定对任务或角色属性的影响",
+    "basis": "direct",
+    "anchor": "Dialogue trees"
+  },
+  {
+    "guide": "rpg@0.1.0",
+    "section": "Combat System",
+    "skeleton": "skeleton.card_battle@0.1.0",
+    "condition": "回合战斗另外指定手牌与费用结算时参考",
+    "limit": "原文未规定卡牌系统，不适用于全部 RPG",
+    "basis": "inferred",
+    "anchor": "Combat style"
+  },
+  {
+    "guide": "sandbox@0.1.0",
+    "section": "Creation Tools",
+    "skeleton": "skeleton.grid_place@0.2.0",
+    "condition": "按格对齐放置构件",
+    "limit": "占用检查由候选建议，非自由摆放",
+    "basis": "direct",
+    "anchor": "Precision controls (snap, free, grid)"
+  },
+  {
+    "guide": "sandbox@0.1.0",
+    "section": "Tools and Editing",
+    "skeleton": "skeleton.third_person@0.2.0",
+    "condition": "场地预览另有第三人称步行模式时参考",
+    "limit": "原文只列测试和预览，未规定镜头或移动，不承担建造与保存",
+    "basis": "inferred",
+    "anchor": "Testing/preview modes"
+  },
+  {
+    "guide": "shooter@0.1.0",
+    "section": "Aiming and Combat Mechanics",
+    "skeleton": "skeleton.aim_evade@0.2.0",
+    "condition": "俯视射击用指针瞄准和双轴走位",
+    "limit": "不提供弹道",
+    "basis": "conditional",
+    "anchor": "twin-stick"
+  },
+  {
+    "guide": "shooter@0.1.0",
+    "section": "Arena and Level Design",
+    "skeleton": "skeleton.third_person@0.2.0",
+    "condition": "第三人称场地需要跨越高度差",
+    "limit": "不覆盖第一人称相机",
+    "basis": "conditional",
+    "anchor": "verticality"
+  },
+  {
+    "guide": "simulation@0.1.0",
+    "section": "Economic and Resource Loops",
+    "skeleton": "skeleton.production@0.2.0",
+    "condition": "周期结算资源并购买升级",
+    "limit": "不含完整市场模型",
+    "basis": "conditional",
+    "anchor": "Economic balance and pacing"
+  },
+  {
+    "guide": "simulation@0.1.0",
+    "section": "Building and Construction",
+    "skeleton": "skeleton.grid_place@0.2.0",
+    "condition": "使用吸附网格布局建筑",
+    "limit": "预算由项目确定，不计算物流",
+    "basis": "direct",
+    "anchor": "Grid system (free placement, snap-to-grid, tiles)"
+  },
+  {
+    "guide": "sports@0.1.0",
+    "section": "Physics and Realism",
+    "skeleton": "skeleton.topdown_move@0.2.0",
+    "condition": "项目为俯视并直接控制单个运动员走位时参考",
+    "limit": "原文未限定视角，不含球体物理或裁判",
+    "basis": "conditional",
+    "anchor": "player movement"
+  },
+  {
+    "guide": "strategy@0.1.0",
+    "section": "Resource Systems",
+    "skeleton": "skeleton.production@0.2.0",
+    "condition": "自动获得资源并投入升级",
+    "limit": "限独立周期结算，间隔由项目决定",
+    "basis": "direct",
+    "anchor": "Gathering mechanics"
+  },
+  {
+    "guide": "strategy@0.1.0",
+    "section": "Map and Terrain",
+    "skeleton": "skeleton.grid_explore@0.1.0",
+    "condition": "战略地图按行动点逐格推进",
+    "limit": "不处理多人回合顺序",
+    "basis": "conditional",
+    "anchor": "Terrain effects"
+  },
+  {
+    "guide": "survival@0.1.0",
+    "section": "Base Building",
+    "skeleton": "skeleton.grid_place@0.2.0",
+    "condition": "建造营地时统一扣费与占地",
+    "limit": "不设计配方",
+    "basis": "conditional",
+    "anchor": "Base location and planning"
+  },
+  {
+    "guide": "survival@0.1.0",
+    "section": "World Structure",
+    "skeleton": "skeleton.third_person@0.2.0",
+    "condition": "立体环境中选择路线到达营地",
+    "limit": "不含饥饿与耐力衰减",
+    "basis": "conditional",
+    "anchor": "navigation systems"
+  },
+  {
+    "guide": "text-based@0.1.0",
+    "section": "Input System",
+    "skeleton": "skeleton.branch_choice@0.2.0",
+    "condition": "以离散选项推进文本",
+    "limit": "不含自由文本解析",
+    "basis": "direct",
+    "anchor": "Choice-based (numbered/lettered options)"
+  },
+  {
+    "guide": "tower-defense@0.1.0",
+    "section": "Path and Placement Strategy",
+    "skeleton": "skeleton.grid_place@0.2.0",
+    "condition": "按网格限制选择可放置塔位",
+    "limit": "成本由项目提供，不含寻路与攻击",
+    "basis": "direct",
+    "anchor": "Placement restrictions"
+  },
+  {
+    "guide": "tower-defense@0.1.0",
+    "section": "Economy and Resources",
+    "skeleton": "skeleton.production@0.2.0",
+    "condition": "仅在存在独立定时收入时复用",
+    "limit": "击杀奖励另行结算",
+    "basis": "conditional",
+    "anchor": "passive"
+  },
+  {
+    "guide": "turn-based-tactics@0.1.0",
+    "section": "Grid System and Movement",
+    "skeleton": "skeleton.grid_explore@0.1.0",
+    "condition": "网格内按行动点移动占位",
+    "limit": "不确定攻击与先后手",
+    "basis": "conditional",
+    "anchor": "Movement range calculation"
+  },
+  {
+    "guide": "visual-novel@0.1.0",
+    "section": "Choice Impact System",
+    "skeleton": "skeleton.branch_choice@0.2.0",
+    "condition": "选择标记切换对话节点与路径",
+    "limit": "不管理立绘与存档",
+    "basis": "direct",
+    "anchor": "Flag tracking"
+  }
+]

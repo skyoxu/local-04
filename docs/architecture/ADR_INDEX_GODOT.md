@@ -33,6 +33,13 @@
 - ADR-0044 有限的相邻行证据与参考强度 — `docs/adr/ADR-0044-bounded-evidence.md`
 - ADR-0045 先固定定义，再单独验证反例 — `docs/adr/ADR-0045-definition-contrast.md`
 - ADR-0046 本地 C# 最小工程的固定交付与复核 — `docs/adr/ADR-0046-managed-windows-template.md`
+- ADR-0047 M00 默认发布核验与按语言交付的配套示例 — `docs/adr/ADR-0047-m00-publication-and-extensions.md`
+- ADR-0048 八维机制候选与类型指南关联 — `docs/adr/ADR-0048-mechanic-candidates.md`
+- ADR-0049 机制候选修订与历史重开 — `docs/adr/ADR-0049-mechanic-revision.md`
+
+- ADR-0050 原子模块的接入契约与检索 — `docs/adr/ADR-0050-module-contract.md`
+
+- ADR-0051 双语类型检索与机制候选包 v3 — `docs/adr/ADR-0051-guide-expansion.md`
 
 ## 附录（Addenda）
 - ADR-0005 Addendum: Godot+C# 质量门禁补充 — `docs/adr/addenda/ADR-0005-godot-quality-gates-addendum.md`

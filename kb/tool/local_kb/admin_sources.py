@@ -115,6 +115,12 @@ def read_entries(root, files, scopes):
             continue
         try:
             row = source_row(root, path, fixture, scopes)
+            if row["kind"] == "module":
+                from .module_contract import project
+                row = project(root, row)
+            elif row["kind"] == "type-guide":
+                from .guide_projection import project as guide_projection
+                row = guide_projection(row)
         except ValueError as exc:
             raise ValueError(f"{path}: {exc}") from exc
         require(kinds.setdefault(row["id"], row["kind"]) == row["kind"], f"{path}: kind conflict")

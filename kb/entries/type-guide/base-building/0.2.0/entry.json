@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "基地建设",
+    "基地建造",
+    "据点建设"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "design": {
+      "advance": "扩建并维持基地运转",
+      "contrast": "纯塔防不一定经营生产设施",
+      "decision": "权衡防御布局与生产空间",
+      "en": "Base Building",
+      "failure": "封闭必经路径则取消建造",
+      "keywords": [
+        "基地建造",
+        "据点建设"
+      ],
+      "primary": [
+        "模拟",
+        "策略"
+      ],
+      "review": [
+        {
+          "project_choice": "建造尺寸",
+          "rule": "先验施工用地再扣费",
+          "section": "Core decision"
+        },
+        {
+          "project_choice": "供能容量",
+          "rule": "设施依赖供电",
+          "section": "State transition"
+        },
+        {
+          "project_choice": "恢复条件",
+          "rule": "受损设施停止相应产出",
+          "section": "Boundary and recovery"
+        }
+      ],
+      "zh": "基地建设"
+    },
+    "known_gaps": [],
+    "role": "reference-only",
+    "sections": [
+      "Core decision",
+      "State transition",
+      "Boundary and recovery"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "base-building"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "f54e1c0a13c2e982ee08a34ea5b4bf922412ff60315c199024cb9f0f105804eb"
+    }
+  ],
+  "id": "base-building",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "Local 04 editorial guidance",
+    "license": "Repository terms; verify redistribution separately"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "entries/type-guide/base-building/0.2.0/body.md",
+    "revision": "f54e1c0a13c2e982ee08a34ea5b4bf922412ff60315c199024cb9f0f105804eb",
+    "source": "Local 04 editorial"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "权衡防御布局与生产空间。扩建并维持基地运转。",
+  "title": "Base Building",
+  "version": "0.2.0"
+}

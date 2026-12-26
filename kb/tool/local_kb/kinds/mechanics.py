@@ -38,4 +38,7 @@ def validate_common(entry):
         require(filled(source.get("path") or source.get("url")) and
                 re.fullmatch("[0-9a-f]{40}(?:[0-9a-f]{24})?", source["revision"]),
                 "pin source by commit or document hash")
+    if "profile" in details:
+        from ..mechanic_profile import validate_profile
+        validate_profile(details["profile"])
     return details

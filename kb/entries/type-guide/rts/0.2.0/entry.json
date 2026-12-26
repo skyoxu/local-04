@@ -1,0 +1,78 @@
+{
+  "aliases": [
+    "即时战略",
+    "RTS",
+    "实时战略"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "design": {
+      "advance": "持续占领据点或消灭敌方基地",
+      "contrast": "即时扣费不能代替持续单位调度",
+      "decision": "并行分配资源与单位指令",
+      "en": "Real-Time Strategy",
+      "failure": "不可达命令不得覆盖正在执行的合法指令",
+      "keywords": [
+        "RTS",
+        "实时战略"
+      ],
+      "primary": [
+        "策略"
+      ],
+      "review": [
+        {
+          "project_choice": "编队上限",
+          "rule": "只选择己方可控单位",
+          "section": "Core decision"
+        },
+        {
+          "project_choice": "建造时间",
+          "rule": "生产队列占用资源",
+          "section": "State transition"
+        },
+        {
+          "project_choice": "更新间隔",
+          "rule": "失去视野保留最后信息",
+          "section": "Boundary and recovery"
+        }
+      ],
+      "zh": "即时战略"
+    },
+    "known_gaps": [],
+    "role": "reference-only",
+    "sections": [
+      "Core decision",
+      "State transition",
+      "Boundary and recovery"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "rts"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "a7830aa57ad1a26ab2d6bc0af2049c21f4e3d826707c638a1df20e6caa4b5b43"
+    }
+  ],
+  "id": "rts",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "Local 04 editorial guidance",
+    "license": "Repository terms; verify redistribution separately"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "entries/type-guide/rts/0.2.0/body.md",
+    "revision": "a7830aa57ad1a26ab2d6bc0af2049c21f4e3d826707c638a1df20e6caa4b5b43",
+    "source": "Local 04 editorial"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "并行分配资源与单位指令。持续占领据点或消灭敌方基地。",
+  "title": "Real-Time Strategy",
+  "version": "0.2.0"
+}

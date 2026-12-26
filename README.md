@@ -2,6 +2,8 @@
 
 [Local 02 M00 双语言交付及兼容读取](docs/workflows/local-02-m00.md) · [M00–M15 分模块联调对账表](docs/workflows/local-02-module-tracking.md)
 
+[27 套机制骨架与 44 份类型指南对照](kb/mechanics/README.md) · 仅供本地查询，H2 保持关闭。
+
 [离线发布包与校验命令](kb/releases/README.md) 包括 GDD v1 和 Capability v2.0 至 v2.6，各自提供创作与隔离评测两种模式。
 
 在 Windows 上用 Python 3.11 或更高版本打开 [离线知识库](kb/README.md)。检索、重开和查看来源只需 Python 标准库。运行样例另需 Godot。模板和条目的采用由目标项目决定。
@@ -11,12 +13,21 @@ python kb/tool/local_kb.py query --kind capability --text "背包满时不入包
 python kb/tool/local_kb.py open ui.score_display@0.1.0
 ```
 
-- [上游需求](local-04-knowledge-prd-v0.1.md)与[工作流程图](local-04-knowledge-flows.pdf)
+- [当前产品需求 v0.2](local-04-knowledge-prd-v0.2.md) · [历史需求 v0.1](local-04-knowledge-prd-v0.1.md) · [原工作流程图](local-04-knowledge-flows.pdf)
 - [Local 01 联调契约与复验步骤](docs/workflows/local-01-kb-contract.md) · H1 可零引用，唯一已发布主骨架由 Local 02 在 H2 确认
 - [逐项需求对账](_bmad-output/initiative-local-04/requirements-reconciliation.md)与[实施验证记录](_bmad-output/initiative-local-04/delivery-report.md)
 - [仓库维护约定](AGENTS.md)与[只读契约](docs/adr/ADR-0033-local-kb-catalog-and-readonly-query-contract.md)
 
-本仓保留原有 Godot + C# 根工程及其质量检查。下方的上游工程说明保留了原有徽章。GDScript 和 [C# 独立工程候选](docs/adr/ADR-0046-managed-windows-template.md) 均在知识库条目内。
+本仓保留原有 Godot + C# 根工程及其质量检查。下方的上游工程说明保留了原有徽章。GDScript 与 C# 工程模板已随 [M00 基线](docs/workflows/local-02-m00.md) 发布。
+
+## 原子模块
+
+[模块检索和接线说明](kb/README.md#原子模块的检索和接入) · [接入契约](docs/adr/ADR-0050-module-contract.md)。下列维护命令分别验证独立运行和最小宿主接入。使用本机 Godot 4.5.1 mono 控制台程序，结果仅写入日志，不修改原件和发布状态。
+
+```powershell
+python kb/tool/local_kb_admin.py verify-module ui.score_display@0.1.0 --godot-bin "$env:GODOT_BIN"
+python kb/tool/local_kb_admin.py verify-module ui.result_pulse@0.1.0 --godot-bin "$env:GODOT_BIN"
+```
 
 ## GDD 提取后检索
 

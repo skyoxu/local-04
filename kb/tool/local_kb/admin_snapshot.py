@@ -80,6 +80,8 @@ def inspect_root(root):
         require("public" in scopes, "missing public scope")
     rows = read_entries(root, files, scopes)
     check_dependencies(rows)
+    from .module_contract import close_packages
+    close_packages(rows)
     decisions = apply_decisions(root, files, rows)
     read_verifications(root, files, rows)
     index = history(root, files, rows, decisions)
@@ -101,6 +103,28 @@ def validate_root(root):
 
 class ActivationPending(OSError):
     """Ledger already includes the snapshot. Preserve all sources for snapshot retry."""
+
+
+def validate_delivery(root):
+    """Check the default reader at delivery time, never during activation (ADR-0047)."""
+    catalog, index = validate_root(root)
+    if index:
+        require((root / "snapshots/current.json").is_file(), "missing snapshots/current.json")
+        current = load_catalog(root)
+        require(current["snapshot_id"] in index, "unregistered current snapshot")
+        require(current["decisions"] == catalog["decisions"],
+                "default snapshot does not reflect publication decisions")
+        active = {row["ref"]: row for row in current["entries"]}
+        for row in catalog["entries"]:
+            if "module_contract" in row["details"] and row["kind"] == "module":
+                previous = active.get(row["ref"], {})
+                require(previous.get("details") == row["details"] and previous.get("facets") == row["facets"],
+                        f'{row["ref"]}: stale module projection, create a snapshot')
+            if row["kind"] == "type-guide" and "design" in row["details"]:
+                previous = active.get(row["ref"], {})
+                require(all(previous.get(k) == row[k] for k in ("aliases", "facets", "details")),
+                        f'{row["ref"]}: stale guide projection, create a snapshot')
+    return catalog, index
 
 
 def atomic_json(path, value):

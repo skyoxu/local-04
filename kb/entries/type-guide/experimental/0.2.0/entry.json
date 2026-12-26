@@ -1,0 +1,80 @@
+{
+  "aliases": [
+    "试验性玩法",
+    "实验性",
+    "规则实验",
+    "Experimental Gameplay"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "design": {
+      "advance": "通过可复现的规则组合达到实验目标",
+      "contrast": "新颖画风无法单独证明规则实验",
+      "decision": "尝试改变规则并观察系统响应",
+      "en": "Experimental",
+      "failure": "冲突组合回退到上一个可用状态",
+      "keywords": [
+        "实验性",
+        "规则实验",
+        "Experimental Gameplay"
+      ],
+      "primary": [
+        "试验性"
+      ],
+      "review": [
+        {
+          "project_choice": "变量范围",
+          "rule": "只允许修改白名单规则",
+          "section": "Core decision"
+        },
+        {
+          "project_choice": "观察窗口",
+          "rule": "每次改动记录前后状态",
+          "section": "State transition"
+        },
+        {
+          "project_choice": "回滚深度",
+          "rule": "失效组合允许撤销",
+          "section": "Boundary and recovery"
+        }
+      ],
+      "zh": "试验性玩法"
+    },
+    "known_gaps": [],
+    "role": "reference-only",
+    "sections": [
+      "Core decision",
+      "State transition",
+      "Boundary and recovery"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "experimental"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "99a6fced32270e83e7a7c811306f21f699e3c2631d733e919245c1b1ab8c60dc"
+    }
+  ],
+  "id": "experimental",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "Local 04 editorial guidance",
+    "license": "Repository terms; verify redistribution separately"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "entries/type-guide/experimental/0.2.0/body.md",
+    "revision": "99a6fced32270e83e7a7c811306f21f699e3c2631d733e919245c1b1ab8c60dc",
+    "source": "Local 04 editorial"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "尝试改变规则并观察系统响应。通过可复现的规则组合达到实验目标。",
+  "title": "Experimental",
+  "version": "0.2.0"
+}

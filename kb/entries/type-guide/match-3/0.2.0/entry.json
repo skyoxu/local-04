@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "三消",
+    "宝石消除",
+    "Match-3"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "design": {
+      "advance": "连锁落定后按目标计分",
+      "contrast": "一般格子占用不含连锁消除",
+      "decision": "交换相邻元素形成消除组合",
+      "en": "Match 3",
+      "failure": "无匹配的交换回滚且不扣步",
+      "keywords": [
+        "宝石消除",
+        "Match-3"
+      ],
+      "primary": [
+        "解谜",
+        "休闲"
+      ],
+      "review": [
+        {
+          "project_choice": "相邻方式",
+          "rule": "只接受合法交换",
+          "section": "Core decision"
+        },
+        {
+          "project_choice": "连线门槛",
+          "rule": "同批消除去重",
+          "section": "State transition"
+        },
+        {
+          "project_choice": "无解洗牌规则",
+          "rule": "下落补齐后继续判定",
+          "section": "Boundary and recovery"
+        }
+      ],
+      "zh": "三消"
+    },
+    "known_gaps": [],
+    "role": "reference-only",
+    "sections": [
+      "Core decision",
+      "State transition",
+      "Boundary and recovery"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "match-3"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "bd5f7d1f9ae629f01819063fa8a4231fd49ee57360f0e68c61912b0d50b3afef"
+    }
+  ],
+  "id": "match-3",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "Local 04 editorial guidance",
+    "license": "Repository terms; verify redistribution separately"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "entries/type-guide/match-3/0.2.0/body.md",
+    "revision": "bd5f7d1f9ae629f01819063fa8a4231fd49ee57360f0e68c61912b0d50b3afef",
+    "source": "Local 04 editorial"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "交换相邻元素形成消除组合。连锁落定后按目标计分。",
+  "title": "Match 3",
+  "version": "0.2.0"
+}

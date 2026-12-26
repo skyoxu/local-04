@@ -1,0 +1,1316 @@
+{
+  "action-platformer@0.1.0": {
+    "advance": "落在可站面后解锁下一段",
+    "contrast": "有跳跃不代表靠平台推进",
+    "decision": "观察落点再起跳",
+    "en": "Action Platformer",
+    "entry_sha256": "7e9e09a15a03b769296fc82d9c0b8764e99543eb3bf66aa2814ebbabd3e89873",
+    "failure": "坠落回检查点",
+    "keywords": [
+      "平台跳跃",
+      "横版跳跃",
+      "Platformer"
+    ],
+    "primary": [
+      "动作"
+    ],
+    "review": [
+      {
+        "placeholder": "{{movement_mechanics}}",
+        "project_choice": "滞空秒数",
+        "rule": "起跳与落地分开判定",
+        "section": "Movement System"
+      },
+      {
+        "placeholder": "{{combat_system}}",
+        "project_choice": "无敌帧数",
+        "rule": "命中后进入恢复",
+        "section": "Combat System"
+      },
+      {
+        "placeholder": "{{level_design_patterns}}",
+        "project_choice": "落点间距",
+        "rule": "先演示再组合机关",
+        "section": "Level Design Patterns"
+      },
+      {
+        "placeholder": "{{player_abilities}}",
+        "project_choice": "解锁顺序",
+        "rule": "取得能力后开放路线",
+        "section": "Player Abilities and Unlocks"
+      }
+    ],
+    "zh": "动作平台"
+  },
+  "adventure@0.1.0": {
+    "advance": "交叉验证线索开启地点",
+    "contrast": "单纯移动不等于调查",
+    "decision": "调查场景并选择交谈对象",
+    "en": "Adventure",
+    "entry_sha256": "b2524199c05e633a2e8c4becc2c5143168e9be56643665c8c381185acdb6e973",
+    "failure": "缺线索保留对话进度",
+    "keywords": [
+      "探索冒险",
+      "解密冒险",
+      "Point and Click"
+    ],
+    "primary": [
+      "冒险"
+    ],
+    "review": [
+      {
+        "placeholder": "{{exploration_mechanics}}",
+        "project_choice": "地点图",
+        "rule": "用可见地标引导探索",
+        "section": "Exploration Mechanics"
+      },
+      {
+        "placeholder": "{{story_integration}}",
+        "project_choice": "章节门槛",
+        "rule": "关键发现解锁剧情",
+        "section": "Story Integration"
+      },
+      {
+        "placeholder": "{{puzzle_systems}}",
+        "project_choice": "提示成本",
+        "rule": "按线索验证解法",
+        "section": "Puzzle Systems"
+      },
+      {
+        "placeholder": "{{character_interaction}}",
+        "project_choice": "角色立场",
+        "rule": "按关系开放对话",
+        "section": "Character Interaction"
+      },
+      {
+        "placeholder": "{{inventory_items}}",
+        "project_choice": "消耗方式",
+        "rule": "道具与使用目标匹配",
+        "section": "Inventory and Items"
+      },
+      {
+        "placeholder": "{{environmental_storytelling}}",
+        "project_choice": "道具位置",
+        "rule": "场景变化反映旧事件",
+        "section": "Environmental Storytelling"
+      }
+    ],
+    "zh": "冒险"
+  },
+  "card-game@0.1.0": {
+    "advance": "效果结算后移动卡牌",
+    "contrast": "收集卡图不等于卡牌对局",
+    "decision": "在手牌和费用约束下选择牌序",
+    "en": "Card Game",
+    "entry_sha256": "0030002dbe4642a02b3fe331025eefc1b4e925bb1310beae44dd467470e5d4ca",
+    "failure": "目标失效时按已定退款阶段处理",
+    "keywords": [
+      "卡牌",
+      "卡组构筑",
+      "Deckbuilding"
+    ],
+    "primary": [
+      "桌上游戏",
+      "策略"
+    ],
+    "review": [
+      {
+        "placeholder": "{{card_types}}",
+        "project_choice": "卡种",
+        "rule": "效果按目标逐项解析",
+        "section": "Card Types and Effects"
+      },
+      {
+        "placeholder": "{{deck_building}}",
+        "project_choice": "同名上限",
+        "rule": "开局校验构筑合法性",
+        "section": "Deck Building"
+      },
+      {
+        "placeholder": "{{mana_resources}}",
+        "project_choice": "费用曲线",
+        "rule": "支付与效果只提交一次",
+        "section": "Mana/Resource System"
+      },
+      {
+        "placeholder": "{{turn_structure}}",
+        "project_choice": "起手数",
+        "rule": "抽牌行动结束依次推进",
+        "section": "Turn Structure"
+      },
+      {
+        "placeholder": "{{collection_progression}}",
+        "project_choice": "获取规则",
+        "rule": "解锁与对局牌堆隔离",
+        "section": "Card Collection and Progression"
+      },
+      {
+        "placeholder": "{{game_modes}}",
+        "project_choice": "禁用表",
+        "rule": "模式各自校验牌池",
+        "section": "Game Modes"
+      }
+    ],
+    "zh": "卡牌游戏"
+  },
+  "fighting@0.1.0": {
+    "advance": "命中或防御后转恢复",
+    "contrast": "仅有近战攻击不构成格斗对局",
+    "decision": "根据距离选择出招或防御",
+    "en": "Fighting",
+    "entry_sha256": "e0980424f0070e51c4f5bd4c212f0a669fb9a6229771c7804485e8bba17c3acf",
+    "failure": "硬直期间拒绝新招",
+    "keywords": [
+      "对战格斗",
+      "Fighter"
+    ],
+    "primary": [
+      "动作"
+    ],
+    "review": [
+      {
+        "placeholder": "{{character_roster}}",
+        "project_choice": "角色表",
+        "rule": "差异由招式和移动决定",
+        "section": "Character Roster"
+      },
+      {
+        "placeholder": "{{moves_frame_data}}",
+        "project_choice": "帧数",
+        "rule": "分离前摇生效收招",
+        "section": "Move Lists and Frame Data"
+      },
+      {
+        "placeholder": "{{combo_system}}",
+        "project_choice": "连段上限",
+        "rule": "命中确认后允许取消",
+        "section": "Combo System"
+      },
+      {
+        "placeholder": "{{defensive_mechanics}}",
+        "project_choice": "削减量",
+        "rule": "防御按方向与时段检查",
+        "section": "Defensive Mechanics"
+      },
+      {
+        "placeholder": "{{stage_design}}",
+        "project_choice": "场地宽度",
+        "rule": "边界限制退路",
+        "section": "Stage Design"
+      },
+      {
+        "placeholder": "{{single_player}}",
+        "project_choice": "难度",
+        "rule": "按关卡切换对手",
+        "section": "Single Player Modes"
+      },
+      {
+        "placeholder": "{{competitive_features}}",
+        "project_choice": "赛制",
+        "rule": "同一判定时基复盘",
+        "section": "Competitive Features"
+      }
+    ],
+    "zh": "格斗"
+  },
+  "horror@0.1.0": {
+    "advance": "避开威胁抵达安全区",
+    "contrast": "暗色画面本身不产生追逃规则",
+    "decision": "根据威胁信号判断躲藏或冒险",
+    "en": "Horror",
+    "entry_sha256": "09226aa91e2cff58b603dd87e2f6710a848fff6ba23a6fb88d2ba2f112ab7610",
+    "failure": "暴露引发追逐",
+    "keywords": [
+      "惊悚",
+      "生存恐怖",
+      "Survival Horror"
+    ],
+    "primary": [
+      "冒险"
+    ],
+    "review": [
+      {
+        "placeholder": "{{atmosphere}}",
+        "project_choice": "光照阈值",
+        "rule": "强弱刺激交替",
+        "section": "Atmosphere and Tension Building"
+      },
+      {
+        "placeholder": "{{fear_mechanics}}",
+        "project_choice": "恐惧效果",
+        "rule": "暴露后压缩可选行动",
+        "section": "Fear Mechanics"
+      },
+      {
+        "placeholder": "{{enemy_threat}}",
+        "project_choice": "记忆时长",
+        "rule": "威胁搜索最后已知位置",
+        "section": "Enemy/Threat Design"
+      },
+      {
+        "placeholder": "{{resource_scarcity}}",
+        "project_choice": "补给密度",
+        "rule": "有限补给迫使取舍",
+        "section": "Resource Scarcity"
+      },
+      {
+        "placeholder": "{{safe_zones}}",
+        "project_choice": "保护条件",
+        "rule": "安全区允许喘息",
+        "section": "Safe Zones and Respite"
+      },
+      {
+        "placeholder": "{{puzzles}}",
+        "project_choice": "暂停策略",
+        "rule": "解谜时明确威胁是否继续",
+        "section": "Puzzle Integration"
+      }
+    ],
+    "zh": "恐怖"
+  },
+  "idle-incremental@0.1.0": {
+    "advance": "周期到账后扩大产量",
+    "contrast": "纯倒计时不构成增量经济",
+    "decision": "比较等待收益和当前升级成本",
+    "en": "Idle/Incremental",
+    "entry_sha256": "b372c4b74ef3440e3c4e990653aeb2268581d22c397b0526f5c19ff73e76cd58",
+    "failure": "余额不足维持等级",
+    "keywords": [
+      "挂机",
+      "放置",
+      "Idle",
+      "Clicker"
+    ],
+    "primary": [
+      "休闲",
+      "模拟"
+    ],
+    "review": [
+      {
+        "placeholder": "{{core_interaction}}",
+        "project_choice": "每次产值",
+        "rule": "主动点击触发基础收益",
+        "section": "Core Click/Interaction"
+      },
+      {
+        "placeholder": "{{upgrade_trees}}",
+        "project_choice": "费用倍率",
+        "rule": "前置升级解锁分支",
+        "section": "Upgrade Trees"
+      },
+      {
+        "placeholder": "{{automation}}",
+        "project_choice": "离线上限",
+        "rule": "自动化按周期汇总",
+        "section": "Automation Systems"
+      },
+      {
+        "placeholder": "{{prestige_reset}}",
+        "project_choice": "奖励公式",
+        "rule": "转生区分保留和清空",
+        "section": "Prestige and Reset Mechanics"
+      },
+      {
+        "placeholder": "{{number_balancing}}",
+        "project_choice": "精度",
+        "rule": "显示舍入与结算分离",
+        "section": "Number Balancing"
+      },
+      {
+        "placeholder": "{{meta_progression}}",
+        "project_choice": "永久资源",
+        "rule": "跨轮奖励单独入账",
+        "section": "Meta-Progression"
+      }
+    ],
+    "zh": "放置增量"
+  },
+  "metroidvania@0.1.0": {
+    "advance": "通过此前受限的地形",
+    "contrast": "线性过关不等于能力门控回溯",
+    "decision": "用新能力重访旧岔路",
+    "en": "Metroidvania",
+    "entry_sha256": "12042e190f1d5a373cfe281de1da88ccaa301658faafb31a26b809250cc5dd53",
+    "failure": "缺能力维持封锁",
+    "keywords": [
+      "类银河战士恶魔城",
+      "能力门控"
+    ],
+    "primary": [
+      "动作",
+      "冒险"
+    ],
+    "review": [
+      {
+        "placeholder": "{{world_map}}",
+        "project_choice": "能力表",
+        "rule": "能力和门槛成对核验",
+        "section": "Interconnected World Map"
+      },
+      {
+        "placeholder": "{{ability_gating}}",
+        "project_choice": "区域拓扑",
+        "rule": "地图区块双向衔接",
+        "section": "Ability-Gating System"
+      },
+      {
+        "placeholder": "{{backtracking}}",
+        "project_choice": "捷径",
+        "rule": "旧地点保留已发现状态",
+        "section": "Backtracking Design"
+      },
+      {
+        "placeholder": "{{exploration_rewards}}",
+        "project_choice": "奖励池",
+        "rule": "支路奖励避免重复领取",
+        "section": "Exploration Rewards"
+      },
+      {
+        "placeholder": "{{combat_system}}",
+        "project_choice": "取消窗口",
+        "rule": "战斗与移动共用动作时分配优先级",
+        "section": "Combat System"
+      },
+      {
+        "placeholder": "{{sequence_breaking}}",
+        "project_choice": "跳关边界",
+        "rule": "允许的越序须可恢复",
+        "section": "Sequence Breaking"
+      }
+    ],
+    "zh": "银河恶魔城"
+  },
+  "moba@0.1.0": {
+    "advance": "摧毁关键建筑取得优势",
+    "contrast": "不提供在线同步实现",
+    "decision": "在分路推进和争夺目标间轮转",
+    "en": "MOBA",
+    "entry_sha256": "2a2acebd1d01852b92a7f4e2a83bb9fd6fb6fc339a880852797bbfb336dd75df",
+    "failure": "技能冷却时拒绝施放",
+    "keywords": [
+      "多人竞技",
+      "英雄推塔",
+      "Multiplayer Online Battle Arena"
+    ],
+    "primary": [
+      "策略",
+      "动作"
+    ],
+    "review": [
+      {
+        "placeholder": "{{hero_roster}}",
+        "project_choice": "职业表",
+        "rule": "英雄职责区分输出与保护",
+        "section": "Hero/Champion Roster"
+      },
+      {
+        "placeholder": "{{lane_map}}",
+        "project_choice": "地图分区",
+        "rule": "分路连接兵线与防御点",
+        "section": "Lane Structure and Map"
+      },
+      {
+        "placeholder": "{{item_build}}",
+        "project_choice": "购买时机",
+        "rule": "装备改变战斗能力",
+        "section": "Item and Build System"
+      },
+      {
+        "placeholder": "{{team_composition}}",
+        "project_choice": "队伍规模",
+        "rule": "团队角色互补",
+        "section": "Team Composition and Roles"
+      },
+      {
+        "placeholder": "{{match_phases}}",
+        "project_choice": "时间节点",
+        "rule": "阶段按资源与目标变化",
+        "section": "Match Phases"
+      },
+      {
+        "placeholder": "{{objectives_victory}}",
+        "project_choice": "胜利条件",
+        "rule": "核心目标失守结束",
+        "section": "Objectives and Win Conditions"
+      }
+    ],
+    "zh": "多人在线战术竞技"
+  },
+  "party-game@0.1.0": {
+    "advance": "本轮排名更新总分",
+    "contrast": "网络对战本身不等于派对轮换",
+    "decision": "轮换短局挑战争取积分",
+    "en": "Party Game",
+    "entry_sha256": "23f7f970e05cd746b9771a1704c5ac76c8b21dab1019d36f0b1a966c5210b477",
+    "failure": "平局按约定加赛或并列",
+    "keywords": [
+      "聚会游戏",
+      "Party",
+      "本地多人"
+    ],
+    "primary": [
+      "休闲"
+    ],
+    "review": [
+      {
+        "placeholder": "{{minigame_variety}}",
+        "project_choice": "小游戏池",
+        "rule": "混合技巧与反应题",
+        "section": "Minigame Variety"
+      },
+      {
+        "placeholder": "{{turn_structure}}",
+        "project_choice": "轮数",
+        "rule": "轮换主持与先手",
+        "section": "Turn Structure"
+      },
+      {
+        "placeholder": "{{scoring_elimination}}",
+        "project_choice": "计分式",
+        "rule": "淘汰和累计积分分开",
+        "section": "Player Elimination vs. Points"
+      },
+      {
+        "placeholder": "{{local_multiplayer}}",
+        "project_choice": "设备分配",
+        "rule": "输入映射到席位",
+        "section": "Local Multiplayer UX"
+      },
+      {
+        "placeholder": "{{accessibility}}",
+        "project_choice": "辅助等级",
+        "rule": "允许不同熟练度加入",
+        "section": "Accessibility and Skill Range"
+      },
+      {
+        "placeholder": "{{session_length}}",
+        "project_choice": "整场时限",
+        "rule": "限定单轮时长",
+        "section": "Session Length"
+      }
+    ],
+    "zh": "派对游戏"
+  },
+  "puzzle@0.1.0": {
+    "advance": "满足全部约束后完成",
+    "contrast": "网格移动本身不保证谜题有解",
+    "decision": "在有限状态中选择合法操作",
+    "en": "Puzzle",
+    "entry_sha256": "08bed8609d25ada84a46ab286dc9f4621df2dcf6d5c585e29ff5db9aec58815f",
+    "failure": "非法操作不改盘面",
+    "keywords": [
+      "益智",
+      "解密",
+      "Puzzle Game"
+    ],
+    "primary": [
+      "解谜"
+    ],
+    "review": [
+      {
+        "placeholder": "{{puzzle_mechanics}}",
+        "project_choice": "合法动作",
+        "rule": "操作变换保持约束",
+        "section": "Core Puzzle Mechanics"
+      },
+      {
+        "placeholder": "{{puzzle_progression}}",
+        "project_choice": "难度梯度",
+        "rule": "先引入单条规则再组合",
+        "section": "Puzzle Progression"
+      },
+      {
+        "placeholder": "{{level_structure}}",
+        "project_choice": "目标局面",
+        "rule": "初态至少有一条解路",
+        "section": "Level Structure"
+      },
+      {
+        "placeholder": "{{player_assistance}}",
+        "project_choice": "提示次数",
+        "rule": "提示不得破坏当前解",
+        "section": "Player Assistance"
+      },
+      {
+        "placeholder": "{{replayability}}",
+        "project_choice": "题目种子",
+        "rule": "重玩区分同题与变体",
+        "section": "Replayability"
+      }
+    ],
+    "zh": "解谜"
+  },
+  "racing@0.1.0": {
+    "advance": "依序通过检查点并完成圈数",
+    "contrast": "自由驾驶不必含排名",
+    "decision": "权衡路线制动与超车时机",
+    "en": "Racing",
+    "entry_sha256": "94a4193f5f572cbd54a0335dac9dfc6778ad0f72dc3bd863304ff07219ca4f4b",
+    "failure": "漏门不得计圈",
+    "keywords": [
+      "赛车",
+      "竞赛驾驶",
+      "Race"
+    ],
+    "primary": [
+      "竞速"
+    ],
+    "review": [
+      {
+        "placeholder": "{{vehicle_physics}}",
+        "project_choice": "抓地系数",
+        "rule": "转向受速度影响",
+        "section": "Vehicle Handling and Physics"
+      },
+      {
+        "placeholder": "{{vehicle_roster}}",
+        "project_choice": "车种",
+        "rule": "车辆用统一赛道比较",
+        "section": "Vehicle Roster"
+      },
+      {
+        "placeholder": "{{track_design}}",
+        "project_choice": "门位",
+        "rule": "检查点限定有效路线",
+        "section": "Track Design"
+      },
+      {
+        "placeholder": "{{race_mechanics}}",
+        "project_choice": "圈数",
+        "rule": "按顺序核算圈次",
+        "section": "Race Mechanics"
+      },
+      {
+        "placeholder": "{{powerups_boost}}",
+        "project_choice": "持续时间",
+        "rule": "加速资源有生效上限",
+        "section": "Powerups and Boost"
+      },
+      {
+        "placeholder": "{{game_modes}}",
+        "project_choice": "模式表",
+        "rule": "计时和对抗分别排名",
+        "section": "Game Modes"
+      },
+      {
+        "placeholder": "{{progression}}",
+        "project_choice": "赛事门槛",
+        "rule": "完成条件解锁赛事",
+        "section": "Progression and Unlocks"
+      }
+    ],
+    "zh": "竞速"
+  },
+  "rhythm@0.1.0": {
+    "advance": "命中音符累计分数",
+    "contrast": "配乐存在不等于以节拍判定",
+    "decision": "按音轨游标把握输入时间",
+    "en": "Rhythm",
+    "entry_sha256": "f2f78b864bec87b84d9697ef59002cfe3f36d48700e6793b76a08eb4e1093c77",
+    "failure": "超窗记漏击且不可重复判分",
+    "keywords": [
+      "音游",
+      "音乐节奏",
+      "Music Rhythm"
+    ],
+    "primary": [
+      "动作",
+      "休闲"
+    ],
+    "review": [
+      {
+        "placeholder": "{{music_sync}}",
+        "project_choice": "设备补偿",
+        "rule": "音频游标为时基",
+        "section": "Music Synchronization"
+      },
+      {
+        "placeholder": "{{note_charts}}",
+        "project_choice": "谱面密度",
+        "rule": "音符携带轨道与时刻",
+        "section": "Note Charts and Patterns"
+      },
+      {
+        "placeholder": "{{timing_windows}}",
+        "project_choice": "窗口毫秒",
+        "rule": "每个音符只结算一次",
+        "section": "Timing Windows"
+      },
+      {
+        "placeholder": "{{scoring}}",
+        "project_choice": "权重",
+        "rule": "连击与准确率分算",
+        "section": "Scoring System"
+      },
+      {
+        "placeholder": "{{difficulty_tiers}}",
+        "project_choice": "档位",
+        "rule": "难度改变密度与组合",
+        "section": "Difficulty Tiers"
+      },
+      {
+        "placeholder": "{{song_selection}}",
+        "project_choice": "授权范围",
+        "rule": "曲目校验音轨对应",
+        "section": "Song Selection"
+      }
+    ],
+    "zh": "节奏游戏"
+  },
+  "roguelike@0.1.0": {
+    "advance": "带着局内能力进入下一节点",
+    "contrast": "仅随机掉落不等于重开构筑",
+    "decision": "每局在随机奖励与路线间构筑",
+    "en": "Roguelike",
+    "entry_sha256": "9bf9e9ac83080219dae92f582a414c27076b71057d6fc3f862cc1e8269a58d6f",
+    "failure": "失败清理本局状态",
+    "keywords": [
+      "肉鸽",
+      "肉鸽游戏",
+      "类肉鸽",
+      "Roguelite"
+    ],
+    "primary": [
+      "动作",
+      "角色扮演"
+    ],
+    "review": [
+      {
+        "placeholder": "{{run_structure}}",
+        "project_choice": "层数",
+        "rule": "开局到终局划清一轮",
+        "section": "Run Structure"
+      },
+      {
+        "placeholder": "{{procedural_generation}}",
+        "project_choice": "分支数",
+        "rule": "种子生成可达节点",
+        "section": "Procedural Generation"
+      },
+      {
+        "placeholder": "{{permadeath_progression}}",
+        "project_choice": "保留表",
+        "rule": "区分局内损失与局外保留",
+        "section": "Permadeath and Progression"
+      },
+      {
+        "placeholder": "{{item_upgrade_system}}",
+        "project_choice": "权重",
+        "rule": "奖励组合需去除互斥项",
+        "section": "Item and Upgrade System"
+      },
+      {
+        "placeholder": "{{character_selection}}",
+        "project_choice": "角色池",
+        "rule": "角色起始套件不同",
+        "section": "Character Selection"
+      },
+      {
+        "placeholder": "{{difficulty_modifiers}}",
+        "project_choice": "倍率",
+        "rule": "修正项在开局锁定",
+        "section": "Difficulty Modifiers"
+      }
+    ],
+    "zh": "类 Rogue"
+  },
+  "rpg@0.1.0": {
+    "advance": "达成任务条件后解锁能力",
+    "contrast": "只有分支对话不能推出属性成长",
+    "decision": "通过成长与任务选择塑造角色",
+    "en": "RPG",
+    "entry_sha256": "b119683aa131002495087010c71a1ccb270ab8cb33a0a88d9c0354d9c1923f78",
+    "failure": "条件不足保持当前进度",
+    "keywords": [
+      "角色养成",
+      "Role Playing",
+      "Role-Playing Game"
+    ],
+    "primary": [
+      "角色扮演"
+    ],
+    "review": [
+      {
+        "placeholder": "{{character_system}}",
+        "project_choice": "成长曲线",
+        "rule": "属性由基础值和修正合成",
+        "section": "Character System"
+      },
+      {
+        "placeholder": "{{inventory_equipment}}",
+        "project_choice": "负重",
+        "rule": "装备槽校验物品类别",
+        "section": "Inventory and Equipment"
+      },
+      {
+        "placeholder": "{{quest_system}}",
+        "project_choice": "任务分支",
+        "rule": "按目标记录任务进度",
+        "section": "Quest System"
+      },
+      {
+        "placeholder": "{{world_exploration}}",
+        "project_choice": "地点表",
+        "rule": "区域门槛关联剧情状态",
+        "section": "World and Exploration"
+      },
+      {
+        "placeholder": "{{npc_dialogue}}",
+        "project_choice": "关系阈值",
+        "rule": "对话检查关系和前置",
+        "section": "NPC and Dialogue"
+      },
+      {
+        "placeholder": "{{combat_system}}",
+        "project_choice": "伤害公式",
+        "rule": "行动结算后处理胜负",
+        "section": "Combat System"
+      }
+    ],
+    "zh": "角色扮演"
+  },
+  "sandbox@0.1.0": {
+    "advance": "结构满足约束后保留世界变化",
+    "contrast": "开放地图不必允许改造世界",
+    "decision": "自由组合工具与构件",
+    "en": "Sandbox",
+    "entry_sha256": "0d759fd9c0c184cd24312b17896691b74dfc1908b606c68b2955823a1ba3bec3",
+    "failure": "放置冲突不扣材料",
+    "keywords": [
+      "自由建造",
+      "Sandbox Building"
+    ],
+    "primary": [
+      "模拟"
+    ],
+    "review": [
+      {
+        "placeholder": "{{creation_tools}}",
+        "project_choice": "工具集",
+        "rule": "选材预览再提交",
+        "section": "Creation Tools"
+      },
+      {
+        "placeholder": "{{physics_building}}",
+        "project_choice": "吸附规则",
+        "rule": "建造检查占用与支撑",
+        "section": "Physics and Building Systems"
+      },
+      {
+        "placeholder": "{{sharing_community}}",
+        "project_choice": "发布权限",
+        "rule": "分享前分离作者信息",
+        "section": "Sharing and Community"
+      },
+      {
+        "placeholder": "{{constraints_rules}}",
+        "project_choice": "区域边界",
+        "rule": "越界时拒绝编辑",
+        "section": "Constraints and Rules"
+      },
+      {
+        "placeholder": "{{tools_editing}}",
+        "project_choice": "历史步数",
+        "rule": "编辑支持撤销重做",
+        "section": "Tools and Editing"
+      },
+      {
+        "placeholder": "{{emergent_gameplay}}",
+        "project_choice": "物理选项",
+        "rule": "系统交互保留可复现状态",
+        "section": "Emergent Gameplay"
+      }
+    ],
+    "zh": "沙盒"
+  },
+  "shooter@0.1.0": {
+    "advance": "有效射击消耗弹药并判定命中",
+    "contrast": "瞄准动作不等同伤害结算",
+    "decision": "选择射击时机与目标",
+    "en": "Shooter",
+    "entry_sha256": "d91202f86217a3e26684592d4a99659f69a37d7f9e875a93147929d14fee784c",
+    "failure": "空仓拒绝开火",
+    "keywords": [
+      "枪战",
+      "FPS",
+      "TPS",
+      "First Person Shooter"
+    ],
+    "primary": [
+      "动作"
+    ],
+    "review": [
+      {
+        "placeholder": "{{weapon_systems}}",
+        "project_choice": "射速",
+        "rule": "区分即时射线与飞行弹体",
+        "section": "Weapon Systems"
+      },
+      {
+        "placeholder": "{{aiming_combat}}",
+        "project_choice": "散布",
+        "rule": "准星与发射原点需一致",
+        "section": "Aiming and Combat Mechanics"
+      },
+      {
+        "placeholder": "{{enemy_ai}}",
+        "project_choice": "视距",
+        "rule": "敌人按感知移动",
+        "section": "Enemy Design and AI"
+      },
+      {
+        "placeholder": "{{arena_level_design}}",
+        "project_choice": "出生点",
+        "rule": "掩体控制交火距离",
+        "section": "Arena and Level Design"
+      },
+      {
+        "placeholder": "{{multiplayer}}",
+        "project_choice": "延迟容限",
+        "rule": "多人需约定命中权威",
+        "section": "Multiplayer Considerations"
+      }
+    ],
+    "zh": "射击"
+  },
+  "simulation@0.1.0": {
+    "advance": "仿真推进后指标变化",
+    "contrast": "一次性建造不等于持续仿真",
+    "decision": "调配资源观察系统反馈",
+    "en": "Simulation",
+    "entry_sha256": "cd81d0868a5cb7c2fae650892e8cf52718d556bf80692d399c7448cfe49ce017",
+    "failure": "违反预算拒绝调配",
+    "keywords": [
+      "模拟经营",
+      "Sim"
+    ],
+    "primary": [
+      "模拟"
+    ],
+    "review": [
+      {
+        "placeholder": "{{simulation_systems}}",
+        "project_choice": "仿真步长",
+        "rule": "按固定顺序演化系统",
+        "section": "Core Simulation Systems"
+      },
+      {
+        "placeholder": "{{management_mechanics}}",
+        "project_choice": "岗位数",
+        "rule": "调度检查容量",
+        "section": "Management Mechanics"
+      },
+      {
+        "placeholder": "{{building_construction}}",
+        "project_choice": "单位成本",
+        "rule": "建造检查空间与费用",
+        "section": "Building and Construction"
+      },
+      {
+        "placeholder": "{{economic_loops}}",
+        "project_choice": "需求曲线",
+        "rule": "生产消费保持账量一致",
+        "section": "Economic and Resource Loops"
+      },
+      {
+        "placeholder": "{{progression_unlocks}}",
+        "project_choice": "条件",
+        "rule": "达标解锁设施",
+        "section": "Progression and Unlocks"
+      },
+      {
+        "placeholder": "{{sandbox_scenario}}",
+        "project_choice": "停止条件",
+        "rule": "区分自由与目标模式",
+        "section": "Sandbox vs. Scenario"
+      }
+    ],
+    "zh": "模拟"
+  },
+  "sports@0.1.0": {
+    "advance": "有效得分改变比分",
+    "contrast": "移动控制不等于运动规则",
+    "decision": "在规则约束下争夺得分机会",
+    "en": "Sports",
+    "entry_sha256": "dc14f3929ad1f876c1ddbdcbe171805884c5295cc86c838544dcec4297fe4a37",
+    "failure": "犯规暂停并按规则重开",
+    "keywords": [
+      "运动游戏",
+      "体育运动",
+      "Sport"
+    ],
+    "primary": [
+      "体育"
+    ],
+    "review": [
+      {
+        "placeholder": "{{sport_rules}}",
+        "project_choice": "犯规表",
+        "rule": "判分由裁判规则决定",
+        "section": "Sport-Specific Rules"
+      },
+      {
+        "placeholder": "{{team_player}}",
+        "project_choice": "阵容",
+        "rule": "角色与队伍分开计分",
+        "section": "Team and Player Systems"
+      },
+      {
+        "placeholder": "{{match_structure}}",
+        "project_choice": "加时规则",
+        "rule": "阶段结束比较比分",
+        "section": "Match Structure"
+      },
+      {
+        "placeholder": "{{physics_realism}}",
+        "project_choice": "弹性",
+        "rule": "碰撞与判罚分别处理",
+        "section": "Physics and Realism"
+      },
+      {
+        "placeholder": "{{career_season}}",
+        "project_choice": "赛程",
+        "rule": "赛季累计成绩",
+        "section": "Career and Season Modes"
+      },
+      {
+        "placeholder": "{{multiplayer}}",
+        "project_choice": "席位",
+        "rule": "本地与远程区分输入归属",
+        "section": "Multiplayer Modes"
+      }
+    ],
+    "zh": "体育"
+  },
+  "strategy@0.1.0": {
+    "advance": "获取资源并完成战略目标",
+    "contrast": "单一资源增长不能替代战略对抗",
+    "decision": "权衡经济扩张与单位调度",
+    "en": "Strategy",
+    "entry_sha256": "be48f1a3e4444ecaae97f3b73d25256af9e3cc8c2c9b60022fb7c1fd7ad75a1b",
+    "failure": "无效指令不占资源",
+    "keywords": [
+      "战略",
+      "策略游戏",
+      "Strategy Game"
+    ],
+    "primary": [
+      "策略"
+    ],
+    "review": [
+      {
+        "placeholder": "{{resource_systems}}",
+        "project_choice": "资源种类",
+        "rule": "收支按统一时点结算",
+        "section": "Resource Systems"
+      },
+      {
+        "placeholder": "{{unit_types}}",
+        "project_choice": "兵种表",
+        "rule": "单位能力互有克制",
+        "section": "Unit Types and Stats"
+      },
+      {
+        "placeholder": "{{tech_progression}}",
+        "project_choice": "研究成本",
+        "rule": "科技依赖不可成环",
+        "section": "Technology and Progression"
+      },
+      {
+        "placeholder": "{{map_terrain}}",
+        "project_choice": "地形代价",
+        "rule": "地形影响移动和视野",
+        "section": "Map and Terrain"
+      },
+      {
+        "placeholder": "{{ai_opponent}}",
+        "project_choice": "决策周期",
+        "rule": "对手仅使用可见信息",
+        "section": "AI Opponent"
+      },
+      {
+        "placeholder": "{{victory_conditions}}",
+        "project_choice": "终局指标",
+        "rule": "胜利条件按局面判断",
+        "section": "Victory Conditions"
+      }
+    ],
+    "zh": "策略"
+  },
+  "survival@0.1.0": {
+    "advance": "消耗补给度过危险周期",
+    "contrast": "拥有背包不代表生存压力",
+    "decision": "在搜集与维持需求间取舍",
+    "en": "Survival",
+    "entry_sha256": "a95d2dac053162fba03e3702c251a65a40a706b67b12b4f3ab8a0ad332bf9fee",
+    "failure": "需求耗尽触发损耗",
+    "keywords": [
+      "荒野求生",
+      "求生",
+      "Survival Game"
+    ],
+    "primary": [
+      "冒险",
+      "模拟"
+    ],
+    "review": [
+      {
+        "placeholder": "{{resource_crafting}}",
+        "project_choice": "配方表",
+        "rule": "制作先验齐材料",
+        "section": "Resource Gathering and Crafting"
+      },
+      {
+        "placeholder": "{{survival_needs}}",
+        "project_choice": "饥饿速率",
+        "rule": "需求按时钟衰减",
+        "section": "Survival Needs"
+      },
+      {
+        "placeholder": "{{environmental_threats}}",
+        "project_choice": "天气强度",
+        "rule": "暴露时累积风险",
+        "section": "Environmental Threats"
+      },
+      {
+        "placeholder": "{{base_building}}",
+        "project_choice": "防护范围",
+        "rule": "基地提供有限庇护",
+        "section": "Base Building"
+      },
+      {
+        "placeholder": "{{progression_tech}}",
+        "project_choice": "科技树",
+        "rule": "工具解锁采集层级",
+        "section": "Progression and Technology"
+      },
+      {
+        "placeholder": "{{world_structure}}",
+        "project_choice": "再生周期",
+        "rule": "区域之间分配资源",
+        "section": "World Structure"
+      }
+    ],
+    "zh": "生存"
+  },
+  "text-based@0.1.0": {
+    "advance": "合法操作推进地点或事件",
+    "contrast": "选项分支不提供自由文本解析",
+    "decision": "输入指令或选项改变叙事状态",
+    "en": "Text-Based",
+    "entry_sha256": "cfd7c12bf115a13d29ec60125143ae3d813256b11d83ed86345d96307c70cb51",
+    "failure": "未知命令不消耗回合",
+    "keywords": [
+      "文字冒险",
+      "Interactive Fiction",
+      "Text Adventure"
+    ],
+    "primary": [
+      "冒险"
+    ],
+    "review": [
+      {
+        "placeholder": "{{input_system}}",
+        "project_choice": "词典",
+        "rule": "先解析动词再定位对象",
+        "section": "Input System"
+      },
+      {
+        "placeholder": "{{location_structure}}",
+        "project_choice": "地点拓扑",
+        "rule": "出口连接房间",
+        "section": "Room/Location Structure"
+      },
+      {
+        "placeholder": "{{item_inventory}}",
+        "project_choice": "携带上限",
+        "rule": "道具按对象使用",
+        "section": "Item and Inventory System"
+      },
+      {
+        "placeholder": "{{puzzle_design}}",
+        "project_choice": "答案范围",
+        "rule": "线索满足后解除障碍",
+        "section": "Puzzle Design"
+      },
+      {
+        "placeholder": "{{narrative_writing}}",
+        "project_choice": "叙事人称",
+        "rule": "叙述跟随状态变化",
+        "section": "Narrative and Writing"
+      },
+      {
+        "placeholder": "{{game_flow}}",
+        "project_choice": "回合长度",
+        "rule": "节奏由动作反馈调节",
+        "section": "Game Flow and Pacing"
+      }
+    ],
+    "zh": "文字游戏"
+  },
+  "tower-defense@0.1.0": {
+    "advance": "击退整波后获得建设窗口",
+    "contrast": "建筑占格不代表自动索敌",
+    "decision": "配置防御点对付敌方波次",
+    "en": "Tower Defense",
+    "entry_sha256": "cc7a8884ba0662d52a5730146e075c2c4f0452f6721ce4c2ed4b9d1f2a771900",
+    "failure": "封死唯一路径时拒绝放置",
+    "keywords": [
+      "防守塔",
+      "TD",
+      "Tower Defence"
+    ],
+    "primary": [
+      "策略"
+    ],
+    "review": [
+      {
+        "placeholder": "{{tower_types}}",
+        "project_choice": "射程",
+        "rule": "塔升级保留目标规则",
+        "section": "Tower Types and Upgrades"
+      },
+      {
+        "placeholder": "{{wave_design}}",
+        "project_choice": "间隔",
+        "rule": "按波次生成单位",
+        "section": "Enemy Wave Design"
+      },
+      {
+        "placeholder": "{{path_placement}}",
+        "project_choice": "阻路规则",
+        "rule": "放置后路径仍须可达",
+        "section": "Path and Placement Strategy"
+      },
+      {
+        "placeholder": "{{economy}}",
+        "project_choice": "成本",
+        "rule": "击杀奖励只发一次",
+        "section": "Economy and Resources"
+      },
+      {
+        "placeholder": "{{abilities_powers}}",
+        "project_choice": "使用次数",
+        "rule": "主动能力有冷却",
+        "section": "Abilities and Powers"
+      },
+      {
+        "placeholder": "{{difficulty_replay}}",
+        "project_choice": "波数",
+        "rule": "难度按敌人组合变化",
+        "section": "Difficulty and Replayability"
+      }
+    ],
+    "zh": "塔防"
+  },
+  "turn-based-tactics@0.1.0": {
+    "advance": "行动耗点后移交先手",
+    "contrast": "逐格探索不含战术交战",
+    "decision": "在行动点内权衡移动与攻击",
+    "en": "Turn-Based Tactics",
+    "entry_sha256": "1d36fc51f5127e234dcb8934ef6c8b0d64b2d87a9dcf33207b6295666ac75857",
+    "failure": "不可达或超预算则保持原位",
+    "keywords": [
+      "战棋",
+      "回合战棋",
+      "Turn Based Tactics"
+    ],
+    "primary": [
+      "策略"
+    ],
+    "review": [
+      {
+        "placeholder": "{{grid_movement}}",
+        "project_choice": "格型",
+        "rule": "网格定义邻接关系",
+        "section": "Grid System and Movement"
+      },
+      {
+        "placeholder": "{{unit_classes}}",
+        "project_choice": "职业",
+        "rule": "单位有不同可用动作",
+        "section": "Unit Types and Classes"
+      },
+      {
+        "placeholder": "{{action_economy}}",
+        "project_choice": "点数",
+        "rule": "行动预算限制连续操作",
+        "section": "Action Economy"
+      },
+      {
+        "placeholder": "{{positioning_tactics}}",
+        "project_choice": "夹击规则",
+        "rule": "站位影响攻击收益",
+        "section": "Positioning and Tactics"
+      },
+      {
+        "placeholder": "{{terrain_effects}}",
+        "project_choice": "高度",
+        "rule": "地形约束通行和视野",
+        "section": "Terrain and Environmental Effects"
+      },
+      {
+        "placeholder": "{{campaign}}",
+        "project_choice": "跨关资源",
+        "rule": "战役保留约定的成长",
+        "section": "Campaign Structure"
+      }
+    ],
+    "zh": "回合制战术"
+  },
+  "visual-novel@0.1.0": {
+    "advance": "满足旗标后进入对应结局",
+    "contrast": "展示文字不必存在分支路线",
+    "decision": "选择对白改变路线条件",
+    "en": "Visual Novel",
+    "entry_sha256": "b97f002bdcb3dc4e9ec3796778831baac8340e40a8ced53d9aa3af15a5658dfa",
+    "failure": "锁定选项不能消耗机会",
+    "keywords": [
+      "互动小说",
+      "Galgame",
+      "VN"
+    ],
+    "primary": [
+      "冒险"
+    ],
+    "review": [
+      {
+        "placeholder": "{{branching_structure}}",
+        "project_choice": "分支图",
+        "rule": "节点之间按条件跳转",
+        "section": "Branching Story Structure"
+      },
+      {
+        "placeholder": "{{choice_impact}}",
+        "project_choice": "影响范围",
+        "rule": "选择后一次性写旗标",
+        "section": "Choice Impact System"
+      },
+      {
+        "placeholder": "{{route_design}}",
+        "project_choice": "结局表",
+        "rule": "每条路线有进入条件",
+        "section": "Route Design"
+      },
+      {
+        "placeholder": "{{relationship_systems}}",
+        "project_choice": "亲密度",
+        "rule": "关系变化由事件触发",
+        "section": "Character Relationship Systems"
+      },
+      {
+        "placeholder": "{{save_flowchart}}",
+        "project_choice": "回看权限",
+        "rule": "存档保存节点与变量",
+        "section": "Save/Load and Flowchart"
+      },
+      {
+        "placeholder": "{{art_assets}}",
+        "project_choice": "素材规格",
+        "rule": "角色表情匹配场景",
+        "section": "Art Asset Requirements"
+      }
+    ],
+    "zh": "视觉小说"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "团队角色扮演",
+    "小队RPG",
+    "Party RPG"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "design": {
+      "advance": "成员协作完成遭遇与任务",
+      "contrast": "多人联机不等于控制多名角色",
+      "decision": "配置队伍并按职责选择行动",
+      "en": "Party-Based RPG",
+      "failure": "全员失去行动力时判负",
+      "keywords": [
+        "小队RPG",
+        "Party RPG"
+      ],
+      "primary": [
+        "角色扮演",
+        "策略"
+      ],
+      "review": [
+        {
+          "project_choice": "队伍上限",
+          "rule": "成员保留独立属性",
+          "section": "Core decision"
+        },
+        {
+          "project_choice": "同速裁决",
+          "rule": "先手队列移除无效目标",
+          "section": "State transition"
+        },
+        {
+          "project_choice": "换人代价",
+          "rule": "替补加入后重算可用动作",
+          "section": "Boundary and recovery"
+        }
+      ],
+      "zh": "团队角色扮演"
+    },
+    "known_gaps": [],
+    "role": "reference-only",
+    "sections": [
+      "Core decision",
+      "State transition",
+      "Boundary and recovery"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "party-rpg"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "71e044aa50ccedd47987d74c1ca90aacec79d3efa8f55c64766f6b9d43155d68"
+    }
+  ],
+  "id": "party-rpg",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "Local 04 editorial guidance",
+    "license": "Repository terms; verify redistribution separately"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "entries/type-guide/party-rpg/0.2.0/body.md",
+    "revision": "71e044aa50ccedd47987d74c1ca90aacec79d3efa8f55c64766f6b9d43155d68",
+    "source": "Local 04 editorial"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "配置队伍并按职责选择行动。成员协作完成遭遇与任务。",
+  "title": "Party-Based RPG",
+  "version": "0.2.0"
+}

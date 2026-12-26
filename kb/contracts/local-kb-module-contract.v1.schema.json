@@ -1,0 +1,328 @@
+{
+  "type": "object",
+  "properties": {
+    "schema": {
+      "type": "string",
+      "enum": [
+        "local-kb.module-contract.v1"
+      ]
+    },
+    "profile": {
+      "type": "string",
+      "enum": [
+        "visual",
+        "logic",
+        "motion"
+      ]
+    },
+    "behavior": {
+      "type": "string",
+      "pattern": "^.*\\S.*$"
+    },
+    "excluded": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^.*\\S.*$"
+      },
+      "minItems": 1
+    },
+    "driver": {
+      "type": "string",
+      "enum": [
+        "host"
+      ]
+    },
+    "global_input": {
+      "type": "string",
+      "enum": [
+        "host"
+      ]
+    },
+    "loop": {
+      "type": "string",
+      "enum": [
+        "host"
+      ]
+    },
+    "trigger": {
+      "type": "string",
+      "enum": [
+        "event",
+        "sample",
+        "step"
+      ]
+    },
+    "clock": {
+      "type": "string",
+      "enum": [
+        "none",
+        "absolute",
+        "delta"
+      ]
+    },
+    "clock_owner": {
+      "type": "string",
+      "enum": [
+        "host",
+        "none"
+      ]
+    },
+    "sampler": {
+      "type": "string"
+    },
+    "root_type": {
+      "type": "string",
+      "pattern": "^[A-Za-z_][A-Za-z_0-9]*$"
+    },
+    "parent": {
+      "type": "string",
+      "pattern": "^.*\\S.*$"
+    },
+    "placement": {
+      "type": "string",
+      "enum": [
+        "host"
+      ]
+    },
+    "script_path": {
+      "type": "string",
+      "pattern": "^.*\\S.*$"
+    },
+    "methods": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string",
+            "pattern": "^[A-Za-z_][A-Za-z_0-9]*$"
+          },
+          "parameters": {
+            "type": "string"
+          },
+          "semantics": {
+            "type": "string",
+            "pattern": "^.*\\S.*$"
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "parameters",
+          "semantics"
+        ]
+      },
+      "minItems": 1
+    },
+    "connections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "signal": {
+            "type": "string",
+            "pattern": "^[A-Za-z_][A-Za-z_0-9]*$"
+          },
+          "parameters": {
+            "type": "string",
+            "pattern": "^.*\\S.*$"
+          },
+          "method": {
+            "type": "string",
+            "pattern": "^[A-Za-z_][A-Za-z_0-9]*$"
+          },
+          "disconnect": {
+            "type": "string",
+            "pattern": "^.*\\S.*$"
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "signal",
+          "parameters",
+          "method",
+          "disconnect"
+        ]
+      },
+      "minItems": 0
+    },
+    "outputs": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^.*\\S.*$"
+      },
+      "minItems": 0
+    },
+    "configuration": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^.*\\S.*$"
+      },
+      "minItems": 0
+    },
+    "reads": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^.*\\S.*$"
+      },
+      "minItems": 0
+    },
+    "writes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "field": {
+            "type": "string",
+            "pattern": "^.*\\S.*$"
+          },
+          "owner": {
+            "type": "string",
+            "enum": [
+              "module"
+            ]
+          },
+          "domain": {
+            "type": "string",
+            "enum": [
+              "visual",
+              "audio",
+              "cache",
+              "gameplay",
+              "physics"
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "field",
+          "owner",
+          "domain"
+        ]
+      },
+      "minItems": 1
+    },
+    "effects": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": [
+          "visual",
+          "audio",
+          "gameplay",
+          "physics"
+        ]
+      },
+      "minItems": 1
+    },
+    "lifecycle": {
+      "type": "object",
+      "properties": {
+        "create": {
+          "type": "string",
+          "pattern": "^.*\\S.*$"
+        },
+        "initialize": {
+          "type": "string",
+          "pattern": "^.*\\S.*$"
+        },
+        "reset": {
+          "type": "string",
+          "pattern": "^.*\\S.*$"
+        },
+        "pause": {
+          "type": "string",
+          "pattern": "^.*\\S.*$"
+        },
+        "resume": {
+          "type": "string",
+          "pattern": "^.*\\S.*$"
+        },
+        "release": {
+          "type": "string",
+          "pattern": "^.*\\S.*$"
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "create",
+        "initialize",
+        "reset",
+        "pause",
+        "resume",
+        "release"
+      ]
+    },
+    "license_paths": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^.*\\S.*$"
+      },
+      "minItems": 1
+    },
+    "verification": {
+      "type": "object",
+      "properties": {
+        "pass_marker": {
+          "type": "string",
+          "pattern": "^.*\\S.*$"
+        },
+        "checks": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^.*\\S.*$"
+          },
+          "minItems": 1
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "pass_marker",
+        "checks"
+      ]
+    },
+    "keywords": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^.*\\S.*$"
+      },
+      "minItems": 1
+    }
+  },
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "profile",
+    "behavior",
+    "excluded",
+    "driver",
+    "global_input",
+    "loop",
+    "trigger",
+    "clock",
+    "clock_owner",
+    "sampler",
+    "root_type",
+    "parent",
+    "placement",
+    "script_path",
+    "methods",
+    "connections",
+    "outputs",
+    "configuration",
+    "reads",
+    "writes",
+    "effects",
+    "lifecycle",
+    "license_paths",
+    "verification",
+    "keywords"
+  ]
+}

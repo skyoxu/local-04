@@ -4,6 +4,17 @@
 
 在解压后的 `kb` 目录运行下列命令。Windows 使用 Python 3.11+，无需安装额外包。也可用 `tool\local-kb.cmd` 替代 `python tool/local_kb.py`。程序默认读取自身所属的知识库。指定 `--kb-root` 可覆盖环境变量 `LOCAL_KB_ROOT` 和默认位置。
 
+## 查询游戏类型
+
+主目录 2026.12.13 含 44 份候选指南。按词查名称和别名，按主类型筛选完整集合，默认只返回前十项。打开固定版本后看 `entry.details.design` 下的决策、推进、失败、辨析与分节要求。旧快照保留当时内容。双语仅用于查询。仓内另有[八维机制候选包](mechanics/README.md)，独立工具不随通用只读导出分发。
+
+```powershell
+python tool/local_kb.py query --kind type-guide --text "肉鸽"
+python tool/local_kb.py query --kind type-guide --filter "steam_genre=Strategy" --limit 50
+python tool/local_kb.py query --kind type-guide --filter "related_subgenre=FPS"
+python tool/local_kb.py open first-person-shooter@0.2.0
+```
+
 ## 从原句到固定版本
 
 ```powershell
@@ -41,6 +52,33 @@ Local 01 和 Local 02 共用此只读入口。Local 01 可按需查询词义与�
 重导由项目直接读取已签快照，历史缺引用字段按零条处理。查看已采用原件时，JSON 请求用 `snapshot` 传回原结果的 `snapshot_id`，同时提交原 `ref`。缺档时保留原引用，另列缺口，禁止回退到当前版本。退役状态以所查快照为准，后续已知变化单独展示。只有显式升级才创建新采用记录。
 
 环境参数 `--desktop false` 保留候选，并说明缺少桌面时哪些操作不可用。硬筛选 `--filter desktop=true` 只列出要求桌面的操作。重复同一筛选键表示任选其一，不同键需同时满足。
+
+## 原子模块的检索和接入
+
+在 kb 目录运行。两个模块均为候选，版本与快照一起固定。旧快照保留当时的字段。
+
+```powershell
+python tool/local_kb.py query --kind module --filter driver=host --filter presentation_only=true
+python tool/local_kb.py query --kind module --filter clock=absolute --text "绝对时间"
+python tool/local_kb.py query --kind module --filter signal=score_changed
+python tool/local_kb.py query --kind module --filter method=sample_at
+python tool/local_kb.py query --kind module --filter reads=host.score --filter writes=Label.text
+python tool/local_kb.py query --kind module --filter dependency=Xolonium-Regular.ttf
+python tool/local_kb.py open ui.result_pulse@0.1.0 --snapshot kbs-37d24b2a17e12684
+```
+
+查询候选和精确打开结果的 details.module_contract 均按 [v1 契约](contracts/local-kb-module-contract.v1.schema.json) 返回。先核对行为边界、适用条件和验证记录，再检查下表。
+
+| 问题 | 契约字段 | 示例 |
+|---|---|---|
+| 谁驱动 | driver、global_input、loop、trigger、clock_owner、sampler | 宿主用 sample_at 传入事件起点后的绝对秒数。重复采样不重播声音 |
+| 怎么连接 | root_type、parent、placement、methods、connections、outputs、configuration、lifecycle | 宿主将 score_changed 连接到 show_value，初始化时补送当前值，释放前解绑 |
+| 改变什么 | reads、writes、effects、excluded | 宿主持有分数，显示器只写 Label.text。presentation_only 包括可选提示音和内部缓存 |
+| 如何复验 | verification、同级的 host_path 和 check_path | 检查最小宿主返回码和通过标记。完整示例见 card_path |
+
+筛选字段为精确值，大小写与返回值一致。文本检索覆盖词条、契约关键词、接口、状态和依赖名。计分模块没有逐帧时钟。结果反馈模块的 present 接收宿主判定，clear 停音和隐藏，queue_free 由宿主调用。
+
+仅在 open 成功后按 details.module_package.copy_paths 从该条目目录复制文件，保留相对路径和许可。graph 展示直接资源引用，closure_refs 列出需在同一快照逐一打开并复制的传递模块。运行示例时另复制本条目 example_paths 到约定模板。缺原件、摘要不符或路径冲突时停止，勿以其他版本代替。
 
 ## 跑一次计分检查
 

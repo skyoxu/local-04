@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "动作角色扮演",
+    "ARPG",
+    "动作RPG"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "design": {
+      "advance": "击败敌人换取角色成长",
+      "contrast": "只升级武器不必有角色构筑",
+      "decision": "选择出招时机与成长路线",
+      "en": "Action RPG",
+      "failure": "倒下回到最近恢复点",
+      "keywords": [
+        "ARPG",
+        "动作RPG"
+      ],
+      "primary": [
+        "动作",
+        "角色扮演"
+      ],
+      "review": [
+        {
+          "project_choice": "动作帧",
+          "rule": "按命中窗口提交一次伤害",
+          "section": "Core decision"
+        },
+        {
+          "project_choice": "属性上限",
+          "rule": "升级不重复发放属性点",
+          "section": "State transition"
+        },
+        {
+          "project_choice": "掉落比例",
+          "rule": "死亡与永久成长分区",
+          "section": "Boundary and recovery"
+        }
+      ],
+      "zh": "动作角色扮演"
+    },
+    "known_gaps": [],
+    "role": "reference-only",
+    "sections": [
+      "Core decision",
+      "State transition",
+      "Boundary and recovery"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "action-rpg"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "9dd5817357de252750896c0ee43902acb6cd84940061244e5d313d41a8df26e5"
+    }
+  ],
+  "id": "action-rpg",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "Local 04 editorial guidance",
+    "license": "Repository terms; verify redistribution separately"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "entries/type-guide/action-rpg/0.2.0/body.md",
+    "revision": "9dd5817357de252750896c0ee43902acb6cd84940061244e5d313d41a8df26e5",
+    "source": "Local 04 editorial"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "选择出招时机与成长路线。击败敌人换取角色成长。",
+  "title": "Action RPG",
+  "version": "0.2.0"
+}

@@ -1,0 +1,78 @@
+{
+  "aliases": [
+    "第一人称射击",
+    "第一人称枪战",
+    "FPS"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "design": {
+      "advance": "有效射击命中视线内目标",
+      "contrast": "第一人称探索不必包含开火",
+      "decision": "在瞄准、掩体和换弹间取舍",
+      "en": "First-Person Shooter",
+      "failure": "空仓或枪口被挡时禁止穿透命中",
+      "keywords": [
+        "第一人称枪战",
+        "FPS"
+      ],
+      "primary": [
+        "动作"
+      ],
+      "review": [
+        {
+          "project_choice": "近裁剪距",
+          "rule": "相机和枪口共验遮挡",
+          "section": "Core decision"
+        },
+        {
+          "project_choice": "弹匣容量",
+          "rule": "弹匣和备弹分账",
+          "section": "State transition"
+        },
+        {
+          "project_choice": "伤害衰减",
+          "rule": "命中与击杀分离",
+          "section": "Boundary and recovery"
+        }
+      ],
+      "zh": "第一人称射击"
+    },
+    "known_gaps": [],
+    "role": "reference-only",
+    "sections": [
+      "Core decision",
+      "State transition",
+      "Boundary and recovery"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "first-person-shooter"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "17ac019b6a1e66270b48e17ebc2b05803ef3966db67ed411e08566a27f5591e4"
+    }
+  ],
+  "id": "first-person-shooter",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "Local 04 editorial guidance",
+    "license": "Repository terms; verify redistribution separately"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "entries/type-guide/first-person-shooter/0.2.0/body.md",
+    "revision": "17ac019b6a1e66270b48e17ebc2b05803ef3966db67ed411e08566a27f5591e4",
+    "source": "Local 04 editorial"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "在瞄准、掩体和换弹间取舍。有效射击命中视线内目标。",
+  "title": "First-Person Shooter",
+  "version": "0.2.0"
+}

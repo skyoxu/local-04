@@ -2,7 +2,7 @@
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from .admin_snapshot import snapshot_lock, validate_root
+from .admin_snapshot import snapshot_lock, validate_delivery
 from .catalog import load_catalog
 from .contracts import ROOT, digest, require
 from .paths import checked, directory, reject_link
@@ -20,7 +20,7 @@ def runtime_files():
         yield "tool/" + name
     for name in MODULES:
         yield "tool/local_kb/" + name + ".py"
-    for name in ("catalog", "entry", "pointer", "request", "result"):
+    for name in ("catalog", "entry", "pointer", "request", "result", "module-contract"):
         yield f"contracts/local-kb-{name}.v1.schema.json"
 
 
@@ -34,7 +34,7 @@ def copy_one(source, output, name, sha=None):
 
 
 def copy_catalog(root, output):
-    _, index = validate_root(root)
+    _, index = validate_delivery(root)
     current = load_catalog(root)
     require(current["snapshot_id"] in index, "no registered current snapshot")
     for name in runtime_files():

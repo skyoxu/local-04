@@ -1,0 +1,83 @@
+{
+  "aliases": [
+    "桌游",
+    "棋类",
+    "桌面游戏",
+    "桌游棋盘",
+    "Tabletop Game"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "design": {
+      "advance": "棋局变化后移交行动权",
+      "contrast": "仅展示卡面不含棋盘走法",
+      "decision": "按回合选合法落点或移动棋子",
+      "en": "Board Game",
+      "failure": "越权落子拒绝并保留棋局",
+      "keywords": [
+        "棋类",
+        "桌面游戏",
+        "桌游棋盘",
+        "Tabletop Game"
+      ],
+      "primary": [
+        "桌上游戏",
+        "策略"
+      ],
+      "review": [
+        {
+          "project_choice": "先后手",
+          "rule": "先校验当前行动者",
+          "section": "Core decision"
+        },
+        {
+          "project_choice": "移动规则",
+          "rule": "走子符合棋盘约束",
+          "section": "State transition"
+        },
+        {
+          "project_choice": "和棋条件",
+          "rule": "结算终局再换手",
+          "section": "Boundary and recovery"
+        }
+      ],
+      "zh": "桌游"
+    },
+    "known_gaps": [],
+    "role": "reference-only",
+    "sections": [
+      "Core decision",
+      "State transition",
+      "Boundary and recovery"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "board-game"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "ba5a836d86b16dfeb9e7ac59642947a4e9cf1695deeffb529fa5d586d401b44f"
+    }
+  ],
+  "id": "board-game",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "Local 04 editorial guidance",
+    "license": "Repository terms; verify redistribution separately"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "entries/type-guide/board-game/0.2.0/body.md",
+    "revision": "ba5a836d86b16dfeb9e7ac59642947a4e9cf1695deeffb529fa5d586d401b44f",
+    "source": "Local 04 editorial"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "按回合选合法落点或移动棋子。棋局变化后移交行动权。",
+  "title": "Board Game",
+  "version": "0.2.0"
+}

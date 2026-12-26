@@ -1,0 +1,542 @@
+[
+  {
+    "anchor": "命中后进入恢复",
+    "basis": "conditional",
+    "condition": "近战攻击有独立生效帧",
+    "guide": "action-platformer@0.1.0",
+    "limit": "平台碰撞不能替代伤害检测",
+    "section": "Combat System",
+    "skeleton": "skeleton.melee@0.3.0"
+  },
+  {
+    "anchor": "按线索验证解法",
+    "basis": "conditional",
+    "condition": "谜题采用可撤销盘面",
+    "guide": "adventure@0.1.0",
+    "limit": "不支持自由输入谜语",
+    "section": "Puzzle Systems",
+    "skeleton": "skeleton.constraints@0.3.0"
+  },
+  {
+    "anchor": "道具与使用目标匹配",
+    "basis": "conditional",
+    "condition": "道具占背包槽位",
+    "guide": "adventure@0.1.0",
+    "limit": "不负责剧情使用条件",
+    "section": "Inventory and Items",
+    "skeleton": "skeleton.equipment@0.3.0"
+  },
+  {
+    "anchor": "抽牌行动结束依次推进",
+    "basis": "conditional",
+    "condition": "存在抽弃循环且效果按序入队",
+    "guide": "card-game@0.1.0",
+    "limit": "不含局外卡牌收集",
+    "section": "Turn Structure",
+    "skeleton": "skeleton.deck_cycle@0.3.0"
+  },
+  {
+    "anchor": "分离前摇生效收招",
+    "basis": "conditional",
+    "condition": "招式按前摇生效收招分段",
+    "guide": "fighting@0.1.0",
+    "limit": "不推断取消帧",
+    "section": "Move Lists and Frame Data",
+    "skeleton": "skeleton.melee@0.3.0"
+  },
+  {
+    "anchor": "威胁搜索最后已知位置",
+    "basis": "conditional",
+    "condition": "威胁追踪可见或可听线索",
+    "guide": "horror@0.1.0",
+    "limit": "不含氛围生成",
+    "section": "Enemy/Threat Design",
+    "skeleton": "skeleton.pursuit@0.3.0"
+  },
+  {
+    "anchor": "前置升级解锁分支",
+    "basis": "conditional",
+    "condition": "升级消耗可分配成长点",
+    "guide": "idle-incremental@0.1.0",
+    "limit": "不含转生收益",
+    "section": "Upgrade Trees",
+    "skeleton": "skeleton.growth@0.3.0"
+  },
+  {
+    "anchor": "战斗与移动共用动作时分配优先级",
+    "basis": "conditional",
+    "condition": "近战能力需要动作窗口",
+    "guide": "metroidvania@0.1.0",
+    "limit": "不代替门控能力",
+    "section": "Combat System",
+    "skeleton": "skeleton.melee@0.3.0"
+  },
+  {
+    "anchor": "装备改变战斗能力",
+    "basis": "conditional",
+    "condition": "装备槽位限制购买与替换",
+    "guide": "moba@0.1.0",
+    "limit": "不处理全队经济",
+    "section": "Item and Build System",
+    "skeleton": "skeleton.equipment@0.3.0"
+  },
+  {
+    "anchor": "轮换主持与先手",
+    "basis": "inferred",
+    "condition": "小游戏按先手进行对战",
+    "guide": "party-game@0.1.0",
+    "limit": "不推断派对总分",
+    "section": "Turn Structure",
+    "skeleton": "skeleton.turn_combat@0.3.0"
+  },
+  {
+    "anchor": "操作变换保持约束",
+    "basis": "conditional",
+    "condition": "解题由有限盘面和判定条件决定",
+    "guide": "puzzle@0.1.0",
+    "limit": "不负责生成唯一解",
+    "section": "Core Puzzle Mechanics",
+    "skeleton": "skeleton.constraints@0.3.0"
+  },
+  {
+    "anchor": "开局到终局划清一轮",
+    "basis": "conditional",
+    "condition": "一轮内连续选择路径和随机强化",
+    "guide": "roguelike@0.1.0",
+    "limit": "不要求卡牌或网格",
+    "section": "Run Structure",
+    "skeleton": "skeleton.run_build@0.3.0"
+  },
+  {
+    "anchor": "奖励组合需去除互斥项",
+    "basis": "conditional",
+    "condition": "物品占独立装备槽",
+    "guide": "roguelike@0.1.0",
+    "limit": "不假定局外保留",
+    "section": "Item and Upgrade System",
+    "skeleton": "skeleton.equipment@0.3.0"
+  },
+  {
+    "anchor": "属性由基础值和修正合成",
+    "basis": "conditional",
+    "condition": "获得成长点后分配属性",
+    "guide": "rpg@0.1.0",
+    "limit": "不自动叠加等级奖励",
+    "section": "Character System",
+    "skeleton": "skeleton.growth@0.3.0"
+  },
+  {
+    "anchor": "装备槽校验物品类别",
+    "basis": "conditional",
+    "condition": "按装备槽与背包容量管理物品",
+    "guide": "rpg@0.1.0",
+    "limit": "不定义交易价格",
+    "section": "Inventory and Equipment",
+    "skeleton": "skeleton.equipment@0.3.0"
+  },
+  {
+    "anchor": "按目标记录任务进度",
+    "basis": "conditional",
+    "condition": "目标与前置关系推进任务",
+    "guide": "rpg@0.1.0",
+    "limit": "不生成剧情",
+    "section": "Quest System",
+    "skeleton": "skeleton.quest@0.3.0"
+  },
+  {
+    "anchor": "行动结算后处理胜负",
+    "basis": "conditional",
+    "condition": "战斗按角色先后手结算",
+    "guide": "rpg@0.1.0",
+    "limit": "不限定所有角色扮演为回合制",
+    "section": "Combat System",
+    "skeleton": "skeleton.turn_combat@0.3.0"
+  },
+  {
+    "anchor": "建造检查占用与支撑",
+    "basis": "conditional",
+    "condition": "建造前按配方制作部件",
+    "guide": "sandbox@0.1.0",
+    "limit": "不定义结构承重",
+    "section": "Physics and Building Systems",
+    "skeleton": "skeleton.craft@0.3.0"
+  },
+  {
+    "anchor": "区分即时射线与飞行弹体",
+    "basis": "conditional",
+    "condition": "枪械有弹匣且采用即时射线",
+    "guide": "shooter@0.1.0",
+    "limit": "飞行子弹另行实现",
+    "section": "Weapon Systems",
+    "skeleton": "skeleton.ranged@0.3.0"
+  },
+  {
+    "anchor": "敌人按感知移动",
+    "basis": "conditional",
+    "condition": "敌人丢失目标后需要搜索",
+    "guide": "shooter@0.1.0",
+    "limit": "不负责射击准度",
+    "section": "Enemy Design and AI",
+    "skeleton": "skeleton.pursuit@0.3.0"
+  },
+  {
+    "anchor": "生产消费保持账量一致",
+    "basis": "conditional",
+    "condition": "运力和仓储构成吞吐上限",
+    "guide": "simulation@0.1.0",
+    "limit": "不定义市场定价",
+    "section": "Economic and Resource Loops",
+    "skeleton": "skeleton.logistics@0.3.0"
+  },
+  {
+    "anchor": "调度检查容量",
+    "basis": "conditional",
+    "condition": "玩家直接调度单位",
+    "guide": "simulation@0.1.0",
+    "limit": "不表示自动排班",
+    "section": "Management Mechanics",
+    "skeleton": "skeleton.orders@0.3.0"
+  },
+  {
+    "anchor": "阶段结束比较比分",
+    "basis": "inferred",
+    "condition": "轮流行动的对抗小游戏",
+    "guide": "sports@0.1.0",
+    "limit": "仅借用先后手，不采用伤害规则",
+    "section": "Match Structure",
+    "skeleton": "skeleton.turn_combat@0.3.0"
+  },
+  {
+    "anchor": "单位能力互有克制",
+    "basis": "conditional",
+    "condition": "单位需要实时编队指令",
+    "guide": "strategy@0.1.0",
+    "limit": "不覆盖纯回合策略",
+    "section": "Unit Types and Stats",
+    "skeleton": "skeleton.orders@0.3.0"
+  },
+  {
+    "anchor": "地形影响移动和视野",
+    "basis": "conditional",
+    "condition": "地形改变单位通行成本",
+    "guide": "strategy@0.1.0",
+    "limit": "不规定战略地图比例",
+    "section": "Map and Terrain",
+    "skeleton": "skeleton.tactics@0.3.0"
+  },
+  {
+    "anchor": "制作先验齐材料",
+    "basis": "conditional",
+    "condition": "采集资源并按配方转化",
+    "guide": "survival@0.1.0",
+    "limit": "不定义世界刷新",
+    "section": "Resource Gathering and Crafting",
+    "skeleton": "skeleton.craft@0.3.0"
+  },
+  {
+    "anchor": "需求按时钟衰减",
+    "basis": "conditional",
+    "condition": "生存指标受时间和环境影响",
+    "guide": "survival@0.1.0",
+    "limit": "不规定真实时间离线损耗",
+    "section": "Survival Needs",
+    "skeleton": "skeleton.needs@0.3.0"
+  },
+  {
+    "anchor": "线索满足后解除障碍",
+    "basis": "conditional",
+    "condition": "解谜结果解锁后续任务",
+    "guide": "text-based@0.1.0",
+    "limit": "不提供自然语言解析",
+    "section": "Puzzle Design",
+    "skeleton": "skeleton.quest@0.3.0"
+  },
+  {
+    "anchor": "按波次生成单位",
+    "basis": "conditional",
+    "condition": "敌人按批次推进至终点",
+    "guide": "tower-defense@0.1.0",
+    "limit": "不指定刷怪公式",
+    "section": "Enemy Wave Design",
+    "skeleton": "skeleton.waves@0.3.0"
+  },
+  {
+    "anchor": "行动预算限制连续操作",
+    "basis": "conditional",
+    "condition": "行动有明确点数成本",
+    "guide": "turn-based-tactics@0.1.0",
+    "limit": "不规定斜向距离",
+    "section": "Action Economy",
+    "skeleton": "skeleton.tactics@0.3.0"
+  },
+  {
+    "anchor": "每条路线有进入条件",
+    "basis": "conditional",
+    "condition": "路线由可记录的先决目标控制",
+    "guide": "visual-novel@0.1.0",
+    "limit": "不能将所有对话等同任务",
+    "section": "Route Design",
+    "skeleton": "skeleton.quest@0.3.0"
+  },
+  {
+    "anchor": "按命中窗口提交一次伤害",
+    "basis": "conditional",
+    "condition": "近身出招需判断时机",
+    "guide": "action-rpg@0.2.0",
+    "limit": "远程构筑另选",
+    "section": "Core decision",
+    "skeleton": "skeleton.melee@0.3.0"
+  },
+  {
+    "anchor": "升级不重复发放属性点",
+    "basis": "conditional",
+    "condition": "升级后分配属性",
+    "guide": "action-rpg@0.2.0",
+    "limit": "不指定职业",
+    "section": "State transition",
+    "skeleton": "skeleton.growth@0.3.0"
+  },
+  {
+    "anchor": "出招和闪避争用耐力",
+    "basis": "conditional",
+    "condition": "闪避和出招争用耐力",
+    "guide": "soulslike@0.2.0",
+    "limit": "死亡回收未实现",
+    "section": "Core decision",
+    "skeleton": "skeleton.melee@0.3.0"
+  },
+  {
+    "anchor": "视觉轮廓和有效碰撞区分离",
+    "basis": "conditional",
+    "condition": "移动小型判定区域避开威胁",
+    "guide": "bullet-hell@0.2.0",
+    "limit": "弹幕生成另定",
+    "section": "State transition",
+    "skeleton": "skeleton.aim_evade@0.2.0"
+  },
+  {
+    "anchor": "三选一仅提交一个奖励",
+    "basis": "conditional",
+    "condition": "以一轮内的强化选择构筑",
+    "guide": "survivor-arena@0.2.0",
+    "limit": "不自动提供敌人生成",
+    "section": "Boundary and recovery",
+    "skeleton": "skeleton.run_build@0.3.0"
+  },
+  {
+    "anchor": "移动改变敌群密度",
+    "basis": "conditional",
+    "condition": "俯视实时走位拉开距离",
+    "guide": "survivor-arena@0.2.0",
+    "limit": "不包含自动攻击",
+    "section": "Core decision",
+    "skeleton": "skeleton.topdown_move@0.2.0"
+  },
+  {
+    "anchor": "遮挡切断视线",
+    "basis": "conditional",
+    "condition": "视线决定发现与追踪",
+    "guide": "stealth@0.2.0",
+    "limit": "不规定警觉倍率",
+    "section": "Core decision",
+    "skeleton": "skeleton.pursuit@0.3.0"
+  },
+  {
+    "anchor": "相机和枪口共验遮挡",
+    "basis": "conditional",
+    "condition": "相机与枪口共验射线遮挡",
+    "guide": "first-person-shooter@0.2.0",
+    "limit": "不支持弹道下坠",
+    "section": "Core decision",
+    "skeleton": "skeleton.ranged@0.3.0"
+  },
+  {
+    "anchor": "先手队列移除无效目标",
+    "basis": "conditional",
+    "condition": "队员按行动队列结算",
+    "guide": "party-rpg@0.2.0",
+    "limit": "不处理实时队伍",
+    "section": "State transition",
+    "skeleton": "skeleton.turn_combat@0.3.0"
+  },
+  {
+    "anchor": "成员保留独立属性",
+    "basis": "conditional",
+    "condition": "队员分别分配属性",
+    "guide": "party-rpg@0.2.0",
+    "limit": "不跨角色共享成长点",
+    "section": "Core decision",
+    "skeleton": "skeleton.growth@0.3.0"
+  },
+  {
+    "anchor": "先验证入口通向出口",
+    "basis": "conditional",
+    "condition": "地牢采用离散格子逐格揭示",
+    "guide": "dungeon-crawler@0.2.0",
+    "limit": "不负责生成连通地图",
+    "section": "Core decision",
+    "skeleton": "skeleton.grid_explore@0.1.0"
+  },
+  {
+    "anchor": "探索消耗补给",
+    "basis": "conditional",
+    "condition": "按时间消耗有限补给",
+    "guide": "dungeon-crawler@0.2.0",
+    "limit": "纯回合需另配时钟",
+    "section": "State transition",
+    "skeleton": "skeleton.needs@0.3.0"
+  },
+  {
+    "anchor": "只选择己方可控单位",
+    "basis": "conditional",
+    "condition": "同一时钟下编队下达命令",
+    "guide": "rts@0.2.0",
+    "limit": "不替代寻路实现",
+    "section": "Core decision",
+    "skeleton": "skeleton.orders@0.3.0"
+  },
+  {
+    "anchor": "探索逐步揭示地图",
+    "basis": "conditional",
+    "condition": "按格揭示未知地图",
+    "guide": "grand-strategy@0.2.0",
+    "limit": "不包含外交及科技树",
+    "section": "Core decision",
+    "skeleton": "skeleton.grid_explore@0.1.0"
+  },
+  {
+    "anchor": "城市产出先扣维护",
+    "basis": "conditional",
+    "condition": "按独立周期汇总产出",
+    "guide": "grand-strategy@0.2.0",
+    "limit": "按回合扣维护须改时钟",
+    "section": "State transition",
+    "skeleton": "skeleton.production@0.2.0"
+  },
+  {
+    "anchor": "战斗锁定编队快照",
+    "basis": "conditional",
+    "condition": "备战阶段按格部署",
+    "guide": "auto-battler@0.2.0",
+    "limit": "不提供战斗模拟",
+    "section": "State transition",
+    "skeleton": "skeleton.grid_place@0.2.0"
+  },
+  {
+    "anchor": "放置检查地块及道路",
+    "basis": "conditional",
+    "condition": "分区落地需要占用地块",
+    "guide": "city-builder@0.2.0",
+    "limit": "不检查公共服务",
+    "section": "Core decision",
+    "skeleton": "skeleton.grid_place@0.2.0"
+  },
+  {
+    "anchor": "服务只覆盖可达区域",
+    "basis": "conditional",
+    "condition": "服务按道路容量和需求传播",
+    "guide": "city-builder@0.2.0",
+    "limit": "不模拟人口迁徙",
+    "section": "State transition",
+    "skeleton": "skeleton.logistics@0.3.0"
+  },
+  {
+    "anchor": "先验施工用地再扣费",
+    "basis": "conditional",
+    "condition": "建造受空间和成本限制",
+    "guide": "base-building@0.2.0",
+    "limit": "不实现电网",
+    "section": "Core decision",
+    "skeleton": "skeleton.grid_place@0.2.0"
+  },
+  {
+    "anchor": "日切结算一次生长",
+    "basis": "conditional",
+    "condition": "日切触发一次周期结算",
+    "guide": "farming@0.2.0",
+    "limit": "作物季节另定",
+    "section": "State transition",
+    "skeleton": "skeleton.production@0.2.0"
+  },
+  {
+    "anchor": "收获与清田同步",
+    "basis": "conditional",
+    "condition": "收获转化为可用库存",
+    "guide": "farming@0.2.0",
+    "limit": "不管理地块生长",
+    "section": "Boundary and recovery",
+    "skeleton": "skeleton.craft@0.3.0"
+  },
+  {
+    "anchor": "行动恢复或消耗需求",
+    "basis": "conditional",
+    "condition": "活动影响有上限的需求值",
+    "guide": "life-sim@0.2.0",
+    "limit": "不能推断关系增减",
+    "section": "State transition",
+    "skeleton": "skeleton.needs@0.3.0"
+  },
+  {
+    "anchor": "社交事件检查关系",
+    "basis": "conditional",
+    "condition": "关系状态影响对话选项",
+    "guide": "life-sim@0.2.0",
+    "limit": "不计算日程",
+    "section": "Boundary and recovery",
+    "skeleton": "skeleton.branch_choice@0.2.0"
+  },
+  {
+    "anchor": "运输批次独占在途货物",
+    "basis": "conditional",
+    "condition": "批次在输入输出端之间运输",
+    "guide": "factory@0.2.0",
+    "limit": "不实现输送带图形",
+    "section": "State transition",
+    "skeleton": "skeleton.logistics@0.3.0"
+  },
+  {
+    "anchor": "配方定义转化比",
+    "basis": "conditional",
+    "condition": "按配方批量加工",
+    "guide": "factory@0.2.0",
+    "limit": "吞吐由独立物流状态控制",
+    "section": "Core decision",
+    "skeleton": "skeleton.craft@0.3.0"
+  },
+  {
+    "anchor": "周期末合并收支",
+    "basis": "conditional",
+    "condition": "经营以周期收支推进",
+    "guide": "management@0.2.0",
+    "limit": "市场定价由项目补充",
+    "section": "Boundary and recovery",
+    "skeleton": "skeleton.production@0.2.0"
+  },
+  {
+    "anchor": "只接受合法交换",
+    "basis": "conditional",
+    "condition": "只有合法交换才能提交盘面",
+    "guide": "match-3@0.2.0",
+    "limit": "连锁下落与补充需另建规则",
+    "section": "Core decision",
+    "skeleton": "skeleton.constraints@0.3.0"
+  },
+  {
+    "anchor": "先校验当前行动者",
+    "basis": "conditional",
+    "condition": "按回合在方格上移动棋子",
+    "guide": "board-game@0.2.0",
+    "limit": "棋步和胜负不套用战斗规则",
+    "section": "Core decision",
+    "skeleton": "skeleton.tactics@0.3.0"
+  },
+  {
+    "anchor": "失效组合允许撤销",
+    "basis": "inferred",
+    "condition": "规则实验可以表示为有限状态变换",
+    "guide": "experimental@0.2.0",
+    "limit": "开放物理实验不可套用",
+    "section": "Boundary and recovery",
+    "skeleton": "skeleton.constraints@0.3.0"
+  }
+]

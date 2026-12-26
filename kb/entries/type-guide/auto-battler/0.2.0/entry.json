@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "自走棋",
+    "自动战斗",
+    "Auto Chess"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "design": {
+      "advance": "封盘后自动战斗并结算排名",
+      "contrast": "普通自动攻击不含备战封盘",
+      "decision": "用有限金币招募并调整站位",
+      "en": "Auto Battler",
+      "failure": "超过人口上限不得上场",
+      "keywords": [
+        "自动战斗",
+        "Auto Chess"
+      ],
+      "primary": [
+        "策略",
+        "桌上游戏"
+      ],
+      "review": [
+        {
+          "project_choice": "刷新费用",
+          "rule": "备战买卖即时对账",
+          "section": "Core decision"
+        },
+        {
+          "project_choice": "部署上限",
+          "rule": "战斗锁定编队快照",
+          "section": "State transition"
+        },
+        {
+          "project_choice": "淘汰规则",
+          "rule": "回合损失按胜负结算",
+          "section": "Boundary and recovery"
+        }
+      ],
+      "zh": "自走棋"
+    },
+    "known_gaps": [],
+    "role": "reference-only",
+    "sections": [
+      "Core decision",
+      "State transition",
+      "Boundary and recovery"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "auto-battler"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "c8a8b4b19fa07711009a0938c851e448e803057d79dd7d6ad77d14fc7e646ba6"
+    }
+  ],
+  "id": "auto-battler",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "Local 04 editorial guidance",
+    "license": "Repository terms; verify redistribution separately"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "entries/type-guide/auto-battler/0.2.0/body.md",
+    "revision": "c8a8b4b19fa07711009a0938c851e448e803057d79dd7d6ad77d14fc7e646ba6",
+    "source": "Local 04 editorial"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "用有限金币招募并调整站位。封盘后自动战斗并结算排名。",
+  "title": "Auto Battler",
+  "version": "0.2.0"
+}

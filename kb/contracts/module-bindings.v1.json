@@ -1,0 +1,230 @@
+{
+  "7ffc0386f43bd64492535b81974cca543c310365f7d2549f08442b14cecb80ee": {
+    "schema": "local-kb.module-contract.v1",
+    "profile": "visual",
+    "driver": "host",
+    "global_input": "host",
+    "loop": "host",
+    "placement": "host",
+    "script_path": "modules/result_pulse/pulse.gd",
+    "excluded": [
+      "global input",
+      "hit determination",
+      "damage settlement",
+      "score mutation"
+    ],
+    "outputs": [],
+    "license_paths": [
+      "modules/result_pulse/LICENSE-demo.txt"
+    ],
+    "behavior": "Display a settled result and optional synthesized cue",
+    "trigger": "sample",
+    "clock": "absolute",
+    "clock_owner": "host",
+    "sampler": "sample_at",
+    "root_type": "Control",
+    "parent": "HUD Node (host sets view.position)",
+    "methods": [
+      {
+        "name": "present",
+        "parameters": "event_id: String, accepted: bool, muted: bool = false",
+        "semantics": "Nonblank ID. First result wins until ID changes or clear. Mute stops audio without replay."
+      },
+      {
+        "name": "sample_at",
+        "parameters": "elapsed_s: float",
+        "semantics": "Absolute seconds since event, finite values clamped to 0..0.60. Same pose on repeated time. No audio replay."
+      },
+      {
+        "name": "clear",
+        "parameters": "",
+        "semantics": "Stop audio, hide and forget current ID."
+      }
+    ],
+    "connections": [],
+    "configuration": [],
+    "reads": [
+      "host.event_id",
+      "host.accepted",
+      "host.muted",
+      "host.elapsed_s"
+    ],
+    "writes": [
+      {
+        "field": "Control.visible",
+        "owner": "module",
+        "domain": "visual"
+      },
+      {
+        "field": "Message.text",
+        "owner": "module",
+        "domain": "visual"
+      },
+      {
+        "field": "Message.modulate",
+        "owner": "module",
+        "domain": "visual"
+      },
+      {
+        "field": "Message.position.y",
+        "owner": "module",
+        "domain": "visual"
+      },
+      {
+        "field": "Message.scale",
+        "owner": "module",
+        "domain": "visual"
+      },
+      {
+        "field": "Cue.playing",
+        "owner": "module",
+        "domain": "audio"
+      },
+      {
+        "field": "Cue.stream",
+        "owner": "module",
+        "domain": "audio"
+      },
+      {
+        "field": "Cue.volume_db",
+        "owner": "module",
+        "domain": "audio"
+      },
+      {
+        "field": "Cue.pitch_scale",
+        "owner": "module",
+        "domain": "audio"
+      },
+      {
+        "field": "_event",
+        "owner": "module",
+        "domain": "cache"
+      },
+      {
+        "field": "_accepted",
+        "owner": "module",
+        "domain": "cache"
+      }
+    ],
+    "effects": [
+      "visual",
+      "audio"
+    ],
+    "lifecycle": {
+      "create": "instantiate() then add_child(view) and set position",
+      "initialize": "present after ready",
+      "reset": "clear()",
+      "pause": "Hold sample time. Audio is independent.",
+      "resume": "sample_at(elapsed_s)",
+      "release": "clear() then queue_free()"
+    },
+    "verification": {
+      "pass_marker": "[pulse] passed: repeat rewind pause mute isolation input teardown",
+      "checks": [
+        "repeat",
+        "rewind",
+        "pause",
+        "mute",
+        "isolation",
+        "input",
+        "teardown"
+      ]
+    },
+    "keywords": [
+      "绝对时间",
+      "外部时钟",
+      "静音",
+      "回放",
+      "暂停",
+      "结果反馈",
+      "宿主驱动"
+    ]
+  },
+  "89e947ad86a78771a35d65e29c27dd94ecbf01409e54980ad8196675569faf49": {
+    "schema": "local-kb.module-contract.v1",
+    "profile": "visual",
+    "driver": "host",
+    "global_input": "host",
+    "loop": "host",
+    "placement": "host",
+    "script_path": "modules/score_display/score_display.gd",
+    "excluded": [
+      "global input",
+      "hit determination",
+      "damage settlement",
+      "score mutation"
+    ],
+    "outputs": [],
+    "license_paths": [
+      "modules/score_display/LICENSE-demo.txt",
+      "modules/score_display/fonts/LICENSE.txt"
+    ],
+    "behavior": "Format host score as text",
+    "trigger": "event",
+    "clock": "none",
+    "clock_owner": "none",
+    "sampler": "",
+    "root_type": "Label",
+    "parent": "HUD Control (example CenterContainer)",
+    "methods": [
+      {
+        "name": "show_value",
+        "parameters": "value: int",
+        "semantics": "Signed 64-bit score in points. Repeating the same value preserves text."
+      }
+    ],
+    "connections": [
+      {
+        "signal": "score_changed",
+        "parameters": "value: int",
+        "method": "show_value",
+        "disconnect": "score_changed.disconnect(readout.show_value)"
+      }
+    ],
+    "configuration": [
+      "prefix: String = \"\"",
+      "font: FontFile = Xolonium-Regular.ttf (replaceable)",
+      "font_size: int = 48 px (>0)"
+    ],
+    "reads": [
+      "host.score",
+      "prefix"
+    ],
+    "writes": [
+      {
+        "field": "Label.text",
+        "owner": "module",
+        "domain": "visual"
+      }
+    ],
+    "effects": [
+      "visual"
+    ],
+    "lifecycle": {
+      "create": "instantiate() then Center.add_child(readout)",
+      "initialize": "Set prefix, connect once, show_value(score)",
+      "reset": "show_value(host.score)",
+      "pause": "Stop submitting events",
+      "resume": "Resend current score",
+      "release": "Disconnect if connected then queue_free()"
+    },
+    "verification": {
+      "pass_marker": "[score] passed: repeat=7 isolation=7 HUD=7->9 connections=1 released=true",
+      "checks": [
+        "repeat",
+        "isolation",
+        "update",
+        "connection",
+        "teardown"
+      ]
+    },
+    "keywords": [
+      "计分显示",
+      "事件驱动",
+      "宿主驱动",
+      "分数变化",
+      "信号连接",
+      "无时钟"
+    ]
+  }
+}

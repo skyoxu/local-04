@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "地下城探索",
+    "地牢探索",
+    "地牢爬行"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "design": {
+      "advance": "找到出口并携带战利品离开",
+      "contrast": "固定地图也可探索地下城",
+      "decision": "权衡深入下一层还是带资源撤退",
+      "en": "Dungeon Crawler",
+      "failure": "补给耗尽时进入撤离压力",
+      "keywords": [
+        "地牢探索",
+        "地牢爬行"
+      ],
+      "primary": [
+        "角色扮演",
+        "冒险"
+      ],
+      "review": [
+        {
+          "project_choice": "房间连接",
+          "rule": "先验证入口通向出口",
+          "section": "Core decision"
+        },
+        {
+          "project_choice": "每步代价",
+          "rule": "探索消耗补给",
+          "section": "State transition"
+        },
+        {
+          "project_choice": "保留范围",
+          "rule": "撤离后转移战利品",
+          "section": "Boundary and recovery"
+        }
+      ],
+      "zh": "地下城探索"
+    },
+    "known_gaps": [],
+    "role": "reference-only",
+    "sections": [
+      "Core decision",
+      "State transition",
+      "Boundary and recovery"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "dungeon-crawler"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "52c492af3b3347cbc46b6a6aac6b27efaf175d69873ef5eb04b46aa3d4a6abaa"
+    }
+  ],
+  "id": "dungeon-crawler",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "Local 04 editorial guidance",
+    "license": "Repository terms; verify redistribution separately"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "entries/type-guide/dungeon-crawler/0.2.0/body.md",
+    "revision": "52c492af3b3347cbc46b6a6aac6b27efaf175d69873ef5eb04b46aa3d4a6abaa",
+    "source": "Local 04 editorial"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "权衡深入下一层还是带资源撤退。找到出口并携带战利品离开。",
+  "title": "Dungeon Crawler",
+  "version": "0.2.0"
+}

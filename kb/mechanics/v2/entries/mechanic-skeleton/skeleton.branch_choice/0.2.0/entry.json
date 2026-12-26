@@ -1,0 +1,229 @@
+{
+  "schema": "local-kb.entry.v1",
+  "id": "skeleton.branch_choice",
+  "kind": "mechanic-skeleton",
+  "version": "0.2.0",
+  "maturity": "guidance",
+  "title": "分支选择与条件解锁",
+  "summary": "写入选择标记并进入目标节点",
+  "aliases": [
+    "选项",
+    "分支",
+    "dialogue",
+    "choice"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "scope": "叙事选择",
+    "roles": [
+      "primary",
+      "secondary"
+    ],
+    "progress_condition": "写入选择标记并进入目标节点",
+    "difference": "写入选择标记并进入目标节点",
+    "decision": "从满足条件的选项中作出选择",
+    "state_owner": "branch_choice",
+    "conflicts": [
+      "文本与场景交互不能同时消费确认键，进入对话时暂时移交输入。"
+    ],
+    "shared_terms": [],
+    "dimensions": {
+      "space": "2D 界面按选项槽排列。",
+      "time": "以提交事件推进，演出独立暂停。",
+      "input": "指针定位选项，确认或取消。",
+      "motion_physics": "按槽位切换，无物理碰撞。",
+      "camera": "镜头固定在视口。",
+      "integration": "读取故事资源和面板，记录分支后发出 branch_chosen。",
+      "loop": "- **进入**　读取入口节点和条件标记。\n- **决策**　从满足条件的选项中作出选择。\n- **推进**　写入选择标记并进入目标节点。\n- **拒绝**　锁定或过期选项不改变剧情。\n- **完成**　达到终止节点。\n- **重开**　恢复章节入口、初始标记和章节历史。\n- **重生**　不适用重生。",
+      "resources_rules": "- **结算**　有效选择写入一次条件标记。\n- **拒绝**　拒绝时保留原标记和所在节点。\n- **局部重置**　取消当前选项时回到当前对话节点的初始显示。\n- **不变量**　同一节点实例只提交一次。"
+    },
+    "defaults": {
+      "clock": "event",
+      "movement": "manual",
+      "camera": "fixed",
+      "input_owner": "branch_choice",
+      "presentation_paused": false
+    },
+    "profile": {
+      "space": {
+        "dimension": "2D",
+        "perspective": "interface",
+        "topology": "slots",
+        "unit": "px",
+        "origin": "屏幕左上，选项按逻辑槽编号",
+        "cell_size": "not_applicable"
+      },
+      "time": {
+        "mode": "event",
+        "fixed_hz": "not_applicable",
+        "pause": "freeze_all",
+        "presentation": "independent"
+      },
+      "input": {
+        "owner": "branch_choice",
+        "enabled_when": "文本显示完成且选项可用时",
+        "bindings": [
+          {
+            "action": "point",
+            "kind": "pointer",
+            "axis": "not_applicable"
+          },
+          {
+            "action": "choose",
+            "kind": "select",
+            "axis": "not_applicable"
+          },
+          {
+            "action": "cancel",
+            "kind": "cancel",
+            "axis": "not_applicable"
+          }
+        ]
+      },
+      "motion_physics": {
+        "backend": "manual",
+        "body": "none",
+        "gravity": "not_applicable",
+        "acceleration": "not_applicable",
+        "max_speed": "not_applicable",
+        "ground": "not_applicable",
+        "grid_step": "not_applicable",
+        "collision": "none",
+        "layer": 0,
+        "mask": 0
+      },
+      "camera": {
+        "mode": "fixed",
+        "bounds": "viewport",
+        "orientation": "fixed",
+        "zoom": 1,
+        "transition": "换页保持选项区可见"
+      },
+      "integration": {
+        "owner": "branch_choice",
+        "actions": [
+          "point",
+          "choose",
+          "cancel"
+        ],
+        "state": [
+          {
+            "name": "flags",
+            "type": "Dictionary"
+          },
+          {
+            "name": "node",
+            "type": "StringName"
+          },
+          {
+            "name": "history",
+            "type": "Array"
+          }
+        ],
+        "events": [
+          {
+            "name": "branch_chosen",
+            "args": [
+              {
+                "name": "node",
+                "type": "StringName"
+              },
+              {
+                "name": "option",
+                "type": "StringName"
+              }
+            ]
+          }
+        ],
+        "slots": [
+          {
+            "name": "story",
+            "type": "Resource",
+            "required": true
+          },
+          {
+            "name": "panel",
+            "type": "PackedScene",
+            "required": true
+          }
+        ],
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "observable": "提交后刷新节点及可选项"
+      },
+      "loop": {
+        "entry": "读取入口节点和条件标记",
+        "stages": [
+          "read",
+          "filter",
+          "select",
+          "commit"
+        ],
+        "decision": "从满足条件的选项中作出选择",
+        "advance": "写入选择标记并进入目标节点",
+        "reject": "锁定或过期选项不改变剧情",
+        "complete": "达到终止节点",
+        "restart": {
+          "effect": "恢复章节入口、初始标记和章节历史",
+          "restore": [
+            "flags",
+            "node",
+            "history"
+          ],
+          "preserve": []
+        },
+        "respawn": {
+          "effect": "not_applicable",
+          "restore": [],
+          "preserve": [
+            "flags",
+            "node",
+            "history"
+          ]
+        }
+      },
+      "resources_rules": {
+        "resource": "flags",
+        "consume_when": "有效选择写入一次条件标记",
+        "on_reject": "保留原标记和所在节点",
+        "reset": {
+          "effect": "取消当前选项时回到当前对话节点的初始显示",
+          "restore": [
+            "node"
+          ],
+          "preserve": [
+            "flags",
+            "history"
+          ]
+        },
+        "limit": "同一节点实例只提交一次"
+      }
+    }
+  },
+  "facets": {
+    "clock": "event",
+    "coverage_scope": "叙事选择",
+    "dimension": "2D"
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "b55d847740f18a1fd63cd84b4b1cd94d918c60cca2a48bf487b1719db0f8122a"
+    }
+  ],
+  "license": {
+    "license": "Project-authored guidance",
+    "attribution": "Local 04, section 2.3"
+  },
+  "provenance": {
+    "source": "Local 04 PRD, project-authored candidate defaults",
+    "path": "local-04-knowledge-prd-v0.1.md",
+    "revision": "a19e5900b49250edc4859b779dc397fda0382fb00423ddd2bb454b2956f9d500"
+  }
+}

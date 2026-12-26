@@ -1,0 +1,234 @@
+{
+  "schema": "local-kb.entry.v1",
+  "id": "skeleton.platform_jump",
+  "kind": "mechanic-skeleton",
+  "version": "0.2.0",
+  "maturity": "guidance",
+  "title": "侧视平台跳跃",
+  "summary": "跨越间隙并落到下一平台",
+  "aliases": [
+    "平台跳跃",
+    "横版",
+    "platformer",
+    "jump"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "scope": "平台穿越",
+    "roles": [
+      "primary",
+      "secondary"
+    ],
+    "progress_condition": "跨越间隙并落到下一平台",
+    "difference": "跨越间隙并落到下一平台",
+    "decision": "选择起跳时机和空中横移",
+    "state_owner": "platform_jump",
+    "conflicts": [
+      "平台控制器独占纵向速度。攀爬或过场接管前须暂停重力和跳跃输入。"
+    ],
+    "shared_terms": [],
+    "dimensions": {
+      "space": "2D 侧视连续坐标，距离用像素。",
+      "time": "实时，每秒 60 个仿真步，暂停冻结。",
+      "input": "move_x 控制横移，jump 请求单次起跳。",
+      "motion_physics": "CharacterBody2D 按地面法线判定着地，重力 1200 px/s²，横向加速度 1600 px/s²，上限 260 px/s。",
+      "camera": "固定朝向跟随角色，限制在地图内。",
+      "integration": "挂载角色与瓦片后恢复速度，落地后发出 landed。",
+      "loop": "- **进入**　出生点站稳。\n- **决策**　选择起跳时机和空中横移。\n- **推进**　跨越间隙并落到下一平台。\n- **拒绝**　空中重复跳跃不改变纵向速度。\n- **完成**　进入出口区域。\n- **重开**　回到关卡出生点，重置检查点、速度、着地状态和跳跃次数。\n- **重生**　重生时坠落后回到已记录的检查点，恢复着地与一次跳跃机会，速度清零。",
+      "resources_rules": "- **结算**　起跳消耗唯一跳跃次数。\n- **拒绝**　拒绝时保留剩余次数。\n- **局部重置**　落地时恢复一次跳跃机会。\n- **不变量**　水平限速，未落地不能再次起跳。"
+    },
+    "defaults": {
+      "clock": "realtime",
+      "movement": "godot_2d",
+      "camera": "follow",
+      "input_owner": "platform_jump",
+      "presentation_paused": false
+    },
+    "profile": {
+      "space": {
+        "dimension": "2D",
+        "perspective": "side",
+        "topology": "continuous",
+        "unit": "px",
+        "origin": "关卡左上，向下为正",
+        "cell_size": "not_applicable"
+      },
+      "time": {
+        "mode": "realtime",
+        "fixed_hz": 60,
+        "pause": "freeze_all",
+        "presentation": "simulation"
+      },
+      "input": {
+        "owner": "platform_jump",
+        "enabled_when": "可操作阶段接收水平轴，仅站稳时起跳",
+        "bindings": [
+          {
+            "action": "move_x",
+            "kind": "axis",
+            "axis": "x"
+          },
+          {
+            "action": "jump",
+            "kind": "button",
+            "axis": "not_applicable"
+          }
+        ]
+      },
+      "motion_physics": {
+        "backend": "godot_2d",
+        "body": "CharacterBody2D",
+        "gravity": 1200,
+        "acceleration": 1600,
+        "max_speed": 260,
+        "ground": "floor_normal",
+        "grid_step": "not_applicable",
+        "collision": "body",
+        "layer": 1,
+        "mask": 1
+      },
+      "camera": {
+        "mode": "follow",
+        "bounds": "map",
+        "orientation": "fixed",
+        "zoom": 1,
+        "transition": "换区先应用地图边界再跟随"
+      },
+      "integration": {
+        "owner": "platform_jump",
+        "actions": [
+          "move_x",
+          "jump"
+        ],
+        "state": [
+          {
+            "name": "jumps_left",
+            "type": "int"
+          },
+          {
+            "name": "position",
+            "type": "Vector2"
+          },
+          {
+            "name": "velocity",
+            "type": "Vector2"
+          },
+          {
+            "name": "grounded",
+            "type": "bool"
+          },
+          {
+            "name": "checkpoint",
+            "type": "Vector2"
+          }
+        ],
+        "events": [
+          {
+            "name": "landed",
+            "args": [
+              {
+                "name": "position",
+                "type": "Vector2"
+              }
+            ]
+          }
+        ],
+        "slots": [
+          {
+            "name": "actor",
+            "type": "PackedScene",
+            "required": true
+          },
+          {
+            "name": "tiles",
+            "type": "TileSet",
+            "required": true
+          }
+        ],
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "observable": "起跳离地，落地事件每次接触只触发一次"
+      },
+      "loop": {
+        "entry": "出生点站稳",
+        "stages": [
+          "run",
+          "launch",
+          "air",
+          "land"
+        ],
+        "decision": "选择起跳时机和空中横移",
+        "advance": "跨越间隙并落到下一平台",
+        "reject": "空中重复跳跃不改变纵向速度",
+        "complete": "进入出口区域",
+        "restart": {
+          "effect": "回到关卡出生点，重置检查点、速度、着地状态和跳跃次数",
+          "restore": [
+            "jumps_left",
+            "position",
+            "velocity",
+            "grounded",
+            "checkpoint"
+          ],
+          "preserve": []
+        },
+        "respawn": {
+          "effect": "坠落后回到已记录的检查点，恢复着地与一次跳跃机会，速度清零",
+          "restore": [
+            "jumps_left",
+            "position",
+            "velocity",
+            "grounded"
+          ],
+          "preserve": [
+            "checkpoint"
+          ]
+        }
+      },
+      "resources_rules": {
+        "resource": "jumps_left",
+        "consume_when": "起跳消耗唯一跳跃次数",
+        "on_reject": "保留剩余次数",
+        "reset": {
+          "effect": "落地时恢复一次跳跃机会",
+          "restore": [
+            "jumps_left"
+          ],
+          "preserve": [
+            "position",
+            "velocity",
+            "grounded",
+            "checkpoint"
+          ]
+        },
+        "limit": "水平限速，未落地不能再次起跳"
+      }
+    }
+  },
+  "facets": {
+    "clock": "realtime",
+    "coverage_scope": "平台穿越",
+    "dimension": "2D"
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "c4d6a2d8a5e1048bd32733c51cbb5cf719661638a1a0f2e99c21fdc35c813518"
+    }
+  ],
+  "license": {
+    "license": "Project-authored guidance",
+    "attribution": "Local 04, section 2.3"
+  },
+  "provenance": {
+    "source": "Local 04 PRD, project-authored candidate defaults",
+    "path": "local-04-knowledge-prd-v0.1.md",
+    "revision": "a19e5900b49250edc4859b779dc397fda0382fb00423ddd2bb454b2956f9d500"
+  }
+}

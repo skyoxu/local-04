@@ -1,0 +1,392 @@
+{
+  "labels": {
+    "休闲": "Casual",
+    "体育": "Sports",
+    "冒险": "Adventure",
+    "动作": "Action",
+    "桌上游戏": "Tabletop",
+    "模拟": "Simulation",
+    "竞速": "Racing",
+    "策略": "Strategy",
+    "角色扮演": "RPG",
+    "解谜": "Puzzle",
+    "试验性": "Experimental"
+  },
+  "related": {
+    "action-platformer": {
+      "genre_examples": [
+        "平台游戏",
+        "Platformer"
+      ],
+      "subgenre_examples": [
+        "2D 平台",
+        "2D Platformer"
+      ]
+    },
+    "action-rpg": {
+      "genre_examples": [
+        "动作角色扮演",
+        "Action RPG"
+      ],
+      "subgenre_examples": [
+        "砍杀",
+        "Hack and Slash"
+      ]
+    },
+    "adventure": {
+      "genre_examples": [
+        "探索",
+        "Exploration"
+      ],
+      "subgenre_examples": [
+        "调查",
+        "Investigation"
+      ]
+    },
+    "auto-battler": {
+      "genre_examples": [
+        "自走棋",
+        "Auto Battler"
+      ],
+      "subgenre_examples": []
+    },
+    "base-building": {
+      "genre_examples": [
+        "基地建设",
+        "Base Building"
+      ],
+      "subgenre_examples": []
+    },
+    "board-game": {
+      "genre_examples": [
+        "桌游",
+        "Board Game",
+        "棋类",
+        "Chess"
+      ],
+      "subgenre_examples": []
+    },
+    "bullet-hell": {
+      "genre_examples": [
+        "射击",
+        "Shooter"
+      ],
+      "subgenre_examples": [
+        "弹幕射击",
+        "Bullet Hell"
+      ]
+    },
+    "card-game": {
+      "genre_examples": [
+        "卡牌游戏",
+        "Card Game"
+      ],
+      "subgenre_examples": [
+        "卡牌战斗",
+        "Card Battler"
+      ]
+    },
+    "city-builder": {
+      "genre_examples": [
+        "建造",
+        "Building"
+      ],
+      "subgenre_examples": [
+        "城市营造",
+        "City Builder"
+      ]
+    },
+    "dungeon-crawler": {
+      "genre_examples": [
+        "探索",
+        "Exploration"
+      ],
+      "subgenre_examples": [
+        "迷宫探索",
+        "Dungeon Crawler"
+      ]
+    },
+    "experimental": {
+      "genre_examples": [
+        "试验性",
+        "Experimental"
+      ],
+      "subgenre_examples": []
+    },
+    "factory": {
+      "genre_examples": [
+        "管理",
+        "Management"
+      ],
+      "subgenre_examples": []
+    },
+    "farming": {
+      "genre_examples": [
+        "农场模拟",
+        "Farming Sim"
+      ],
+      "subgenre_examples": []
+    },
+    "fighting": {
+      "genre_examples": [
+        "格斗",
+        "Fighting"
+      ],
+      "subgenre_examples": [
+        "2D 格斗",
+        "2D Fighter"
+      ]
+    },
+    "first-person-shooter": {
+      "genre_examples": [
+        "射击",
+        "Shooter"
+      ],
+      "subgenre_examples": [
+        "第一人称射击",
+        "FPS"
+      ]
+    },
+    "grand-strategy": {
+      "genre_examples": [
+        "回合战略",
+        "Turn-Based Strategy"
+      ],
+      "subgenre_examples": [
+        "4X",
+        "大战略",
+        "Grand Strategy"
+      ]
+    },
+    "horror": {
+      "genre_examples": [],
+      "subgenre_examples": [
+        "恐怖",
+        "Horror"
+      ]
+    },
+    "idle-incremental": {
+      "genre_examples": [
+        "挂机游戏",
+        "Idler"
+      ],
+      "subgenre_examples": []
+    },
+    "life-sim": {
+      "genre_examples": [],
+      "subgenre_examples": [
+        "生活模拟",
+        "Life Sim"
+      ]
+    },
+    "management": {
+      "genre_examples": [
+        "管理",
+        "Management"
+      ],
+      "subgenre_examples": []
+    },
+    "match-3": {
+      "genre_examples": [
+        "三消",
+        "Match 3"
+      ],
+      "subgenre_examples": []
+    },
+    "metroidvania": {
+      "genre_examples": [
+        "平台游戏",
+        "Platformer"
+      ],
+      "subgenre_examples": [
+        "类银河战士恶魔城",
+        "Metroidvania"
+      ]
+    },
+    "moba": {
+      "genre_examples": [
+        "多人在线战术竞技",
+        "MOBA"
+      ],
+      "subgenre_examples": []
+    },
+    "party-game": {
+      "genre_examples": [
+        "街机",
+        "Arcade"
+      ],
+      "subgenre_examples": []
+    },
+    "party-rpg": {
+      "genre_examples": [
+        "团队角色扮演",
+        "Party-Based RPG"
+      ],
+      "subgenre_examples": []
+    },
+    "puzzle": {
+      "genre_examples": [],
+      "subgenre_examples": [
+        "推箱子",
+        "Sokoban"
+      ]
+    },
+    "racing": {
+      "genre_examples": [
+        "汽车模拟",
+        "Automobile Sim"
+      ],
+      "subgenre_examples": []
+    },
+    "rhythm": {
+      "genre_examples": [
+        "节奏",
+        "Rhythm"
+      ],
+      "subgenre_examples": []
+    },
+    "roguelike": {
+      "genre_examples": [
+        "类 Rogue",
+        "Roguelike"
+      ],
+      "subgenre_examples": [
+        "轻度 Rogue",
+        "Roguelite"
+      ]
+    },
+    "rpg": {
+      "genre_examples": [
+        "团队角色扮演",
+        "Party-Based RPG"
+      ],
+      "subgenre_examples": [
+        "电脑角色扮演",
+        "CRPG"
+      ]
+    },
+    "rts": {
+      "genre_examples": [
+        "即时战略",
+        "RTS"
+      ],
+      "subgenre_examples": [
+        "即时战术",
+        "Real Time Tactics"
+      ]
+    },
+    "sandbox": {
+      "genre_examples": [
+        "沙盒",
+        "Sandbox"
+      ],
+      "subgenre_examples": []
+    },
+    "shooter": {
+      "genre_examples": [
+        "射击",
+        "Shooter"
+      ],
+      "subgenre_examples": [
+        "第三人称射击",
+        "Third-Person Shooter"
+      ]
+    },
+    "simulation": {
+      "genre_examples": [
+        "管理",
+        "Management"
+      ],
+      "subgenre_examples": []
+    },
+    "soulslike": {
+      "genre_examples": [
+        "动作角色扮演",
+        "Action RPG"
+      ],
+      "subgenre_examples": [
+        "类魂系列",
+        "Souls-like"
+      ]
+    },
+    "sports": {
+      "genre_examples": [
+        "篮球",
+        "Basketball",
+        "足球",
+        "Soccer"
+      ],
+      "subgenre_examples": []
+    },
+    "stealth": {
+      "genre_examples": [
+        "潜行",
+        "Stealth"
+      ],
+      "subgenre_examples": []
+    },
+    "strategy": {
+      "genre_examples": [
+        "回合战略",
+        "Turn-Based Strategy"
+      ],
+      "subgenre_examples": [
+        "战争游戏",
+        "Wargame"
+      ]
+    },
+    "survival": {
+      "genre_examples": [
+        "生存",
+        "Survival"
+      ],
+      "subgenre_examples": [
+        "开放世界生存制作",
+        "Open World Survival Craft"
+      ]
+    },
+    "survivor-arena": {
+      "genre_examples": [
+        "生存",
+        "Survival"
+      ],
+      "subgenre_examples": [
+        "动作类 Rogue",
+        "Action Roguelike"
+      ]
+    },
+    "text-based": {
+      "genre_examples": [
+        "互动小说",
+        "Interactive Fiction"
+      ],
+      "subgenre_examples": []
+    },
+    "tower-defense": {
+      "genre_examples": [
+        "塔防",
+        "Tower Defense"
+      ],
+      "subgenre_examples": []
+    },
+    "turn-based-tactics": {
+      "genre_examples": [
+        "回合战略",
+        "Turn-Based Strategy"
+      ],
+      "subgenre_examples": [
+        "回合制战术",
+        "Turn-Based Tactics"
+      ]
+    },
+    "visual-novel": {
+      "genre_examples": [
+        "视觉小说",
+        "Visual Novel"
+      ],
+      "subgenre_examples": []
+    }
+  },
+  "source": "https://partner.steamgames.com/doc/store/tags?l=schinese",
+  "taxonomy": "Steamworks Top-Level Genres"
+}

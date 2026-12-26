@@ -1,0 +1,31 @@
+{
+  "schema": "local04.mechanics.candidates.v2",
+  "version": "2.0.0",
+  "snapshot_id": "kbs-f328bb9082a962b0",
+  "catalog_sha256": "53ecb6fbe766caef3c50b6d4c6a5fa8708d6d029a1a7131697892514e928c3c3",
+  "profile_schema_sha256": "1b24374465ed394fd680843e2373a1e0e1ea7ef33841bdd06e005eefd23ed867",
+  "guide_basis_sha256": "871819edfa0da6ba9bf234063cf0d9d952fd575599776dac1367e0ba27ef9482",
+  "h2_eligible": false,
+  "files": {
+    "entries/mechanic-skeleton/skeleton.aim_evade/0.2.0/body.md": "63f82e2fd8a9fb5e82a94960a0c48f09b5c0018814c392a1246390cee0390b0f",
+    "entries/mechanic-skeleton/skeleton.aim_evade/0.2.0/entry.json": "89cd7e241b95bd817220bac16505bc76f3db16b6d397d21a7a752cd0b42cdda1",
+    "entries/mechanic-skeleton/skeleton.beat_window/0.2.0/body.md": "767e82facb08a23d88db2d64fad763a2157616f1dcfa6e867c4e1f280c9a6af4",
+    "entries/mechanic-skeleton/skeleton.beat_window/0.2.0/entry.json": "1b9846419c84e199320c2a4206c56e24260869bca618e9f80eaf4ac34de2a30e",
+    "entries/mechanic-skeleton/skeleton.branch_choice/0.2.0/body.md": "b55d847740f18a1fd63cd84b4b1cd94d918c60cca2a48bf487b1719db0f8122a",
+    "entries/mechanic-skeleton/skeleton.branch_choice/0.2.0/entry.json": "d3a74761f9c9993e6bfddbfd043ce49780b4d845c852d945e01643ce14eb03e7",
+    "entries/mechanic-skeleton/skeleton.circuit_drive/0.2.0/body.md": "030fb8a1d372a0728b4762093e47b641f6546c0b26540c536bbe959e755566a2",
+    "entries/mechanic-skeleton/skeleton.circuit_drive/0.2.0/entry.json": "8973c4be57948398d0d643c33e57c445be551eeeb189f39c1e9d3de415ce6694",
+    "entries/mechanic-skeleton/skeleton.grid_place/0.2.0/body.md": "6140a10cbb1b8adf81274c079d1c8e9d6652d01c9f0cf05387b23527d28b3126",
+    "entries/mechanic-skeleton/skeleton.grid_place/0.2.0/entry.json": "57aad6fea04305cc118b0588f1f6d2c7d7b49234d04feb4b11daddddfe7e9937",
+    "entries/mechanic-skeleton/skeleton.platform_jump/0.2.0/body.md": "c4d6a2d8a5e1048bd32733c51cbb5cf719661638a1a0f2e99c21fdc35c813518",
+    "entries/mechanic-skeleton/skeleton.platform_jump/0.2.0/entry.json": "7fe0d72e862dc8a597c33aeadb06e2c5523d43b0c534fd5a30982d04b5f861f1",
+    "entries/mechanic-skeleton/skeleton.production/0.2.0/body.md": "f2ffafdd40254f41d3843031824bd3eff87c4209f34708609c72a8a74014a38e",
+    "entries/mechanic-skeleton/skeleton.production/0.2.0/entry.json": "d673c2175a887690511338c0525eec3079ea8d1bfc493fba2821f95d8301c986",
+    "entries/mechanic-skeleton/skeleton.third_person/0.2.0/body.md": "67238572ee4b6543c42f356cb17500ea4ebcc434dbddc01e117fa41e0726520e",
+    "entries/mechanic-skeleton/skeleton.third_person/0.2.0/entry.json": "ef5bc2c8818cbf0049fdcf4048681aa787792e7db81b075bff6986346281bea0",
+    "entries/mechanic-skeleton/skeleton.topdown_move/0.2.0/body.md": "96fe96ebae5dac62fc1fdce161302fa7740d65f5bbe3c63463f5aedaa1dec6e8",
+    "entries/mechanic-skeleton/skeleton.topdown_move/0.2.0/entry.json": "f6b6ac74abe4bd4410263499e1587f7bef0f22d52d92076fcf55436ae1c55b0d",
+    "links.json": "58e3f9f27581918d654a4568bc5203c89c332e1ae9a1646e129815e9cfacd1d8",
+    "profiles.json": "c52dc2fe663e7b36c9cc5c291e8250547d52079035722c92c7361195b87918ab"
+  }
+}

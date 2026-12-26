@@ -115,4 +115,7 @@ class MechanicsTests(unittest.TestCase):
 
     def test_distinct_candidate_counts(self):
         counts = self.call("stats", script="local_kb_admin.py")["counts"]
-        self.assertEqual([counts["type-guide"], counts[SK], counts[PRESET]], [24, 2, 3])
+        self.assertEqual([counts["type-guide"], counts[SK], counts[PRESET]], [44, 2, 3])
+        old = read(ROOT / "snapshots/kbs-37d24b2a17e12684/catalog.json")["entries"]
+        prior = [sum(item["kind"] == kind for item in old) for kind in ("type-guide", SK, PRESET)]
+        self.assertEqual(prior, [24, 2, 3])

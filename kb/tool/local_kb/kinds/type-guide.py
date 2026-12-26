@@ -7,8 +7,16 @@ from ..paths import checked, directory
 
 def validate(entry):
     source = entry["provenance"]
-    require(source.get("path") == f"docs/game-type-guides/{entry['id']}.md"
-            and re.fullmatch("[0-9a-f]{40}", source["revision"]), "invalid guide source pin")
+    if source["source"] == "Local 04 editorial":
+        require(source.get("path") == directory(entry) + "/body.md" and
+                entry["details"].get("design") and re.fullmatch("[0-9a-f]{64}", source["revision"]),
+                "invalid editorial guide")
+        if entry["archive_state"] == "present":
+            require(entry["files"] and entry["files"][0]["sha256"] == source["revision"],
+                    "editorial body drift")
+    else:
+        require(source.get("path") == f"docs/game-type-guides/{entry['id']}.md"
+                and re.fullmatch("[0-9a-f]{40}", source["revision"]), "invalid guide source pin")
     require(entry["maturity"] == "guidance" and entry["facets"].get("primary_eligible") is False
             and entry["details"].get("role") == "reference-only", "guide must be reference-only")
     gaps = entry["details"].get("known_gaps")

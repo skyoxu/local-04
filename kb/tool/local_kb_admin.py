@@ -12,9 +12,10 @@ from local_kb.admin_decide import decide
 from local_kb.admin_readonly import export_readonly
 from local_kb.admin_exports import verify_exports
 from local_kb.admin_feedback import verify_feedback
+from local_kb.admin_modules import verify_module
 from local_kb.admin_recipe import verify_recipe
 from local_kb.admin_score import verify_score
-from local_kb.admin_snapshot import snapshot, validate_root
+from local_kb.admin_snapshot import snapshot, validate_delivery, validate_root
 from local_kb.admin_stats import stats
 from local_kb.admin_template import CS_REF, TEMPLATE, VERSION, build_template
 from local_kb.admin_verify import verify_template
@@ -28,7 +29,7 @@ def main():
     commands = parser.add_subparsers(required=True, dest="command")
     for verb in ("validate", "decide", "restore-archive", "export-readonly", "snapshot", "stats",
                  "build-template", "verify-template", "verify-exports", "verify-score",
-                 "verify-recipe", "verify-feedback"):
+                 "verify-recipe", "verify-feedback", "verify-module"):
         command = commands.add_parser(verb, allow_abbrev=False)
         command.add_argument("--kb-root", default=argparse.SUPPRESS)
         if verb == "build-template":
@@ -47,8 +48,10 @@ def main():
                 command.add_argument("--" + field, required=True)
         if verb in ("snapshot", "decide", "restore-archive"):
             command.add_argument("--catalog-version", required=True)
-        if verb in ("verify-template", "verify-exports", "verify-score", "verify-recipe", "verify-feedback"):
+        if verb in ("verify-template", "verify-exports", "verify-score", "verify-recipe", "verify-feedback", "verify-module"):
             command.add_argument("--godot-bin")
+        if verb == "verify-module":
+            command.add_argument("ref")
         if verb == "verify-feedback":
             command.add_argument("--capture", action="store_true")
     args = parser.parse_args()
@@ -70,6 +73,8 @@ def main():
             result = verify_exports(root, args.godot_bin)
         elif args.command == "verify-score":
             result = verify_score(root, args.godot_bin)
+        elif args.command == "verify-module":
+            result = verify_module(root, args.ref, args.godot_bin)
         elif args.command == "verify-feedback":
             result = verify_feedback(root, args.godot_bin, args.capture)
         elif args.command == "verify-recipe":
@@ -77,7 +82,16 @@ def main():
         elif args.command == "stats":
             result = stats(validate_root(root)[0])
         elif args.command == "validate":
-            catalog, _ = validate_root(root)
+            catalog, _ = validate_delivery(root)
+            if (root / "mechanics").exists():
+                from local_kb.candidate_pack import LEGACY, load_candidates
+                if (root / "mechanics/v3").exists():
+                    from local_kb.expanded_candidates import load_expanded
+                    load_expanded(root)
+                else:
+                    load_candidates(root)
+                if (root / "mechanics/v1").exists():
+                    load_candidates(root, LEGACY)
             result = {"status": "ok", "entries": len(catalog["entries"])}
         else:
             result = snapshot(root, args.catalog_version)

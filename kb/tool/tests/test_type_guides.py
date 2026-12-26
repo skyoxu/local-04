@@ -47,7 +47,8 @@ class TypeGuideTests(unittest.TestCase):
                          "2c950c209bb8f6b0599fcb878b81024c28a31a6935db37e9ac5dedc6c153c8c8")
 
     def test_exact_match_and_zero_hit_with_all_guides(self):
-        value = self.query("--text", "action-platformer")
+        prior = ("--snapshot", "kbs-37d24b2a17e12684")
+        value = self.query("--text", "action-platformer", *prior)
         self.assertEqual((value["status"], value["searched_count"]), ("hit", 24))
         item, = value["candidates"]
         self.assertEqual(item["ref"], "action-platformer@0.1.0")
@@ -55,9 +56,14 @@ class TypeGuideTests(unittest.TestCase):
         self.assertEqual(item["provenance"]["revision"], PIN)
         self.assertIn("{{movement_mechanics}}", item["details"]["known_gaps"])
         self.assertEqual(item["details"]["role"], "reference-only")
-        miss = self.query("--text", "unlisted-fixture-type-0791")
+        miss = self.query("--text", "unlisted-fixture-type-0791", *prior)
         self.assertEqual((miss["status"], miss["candidates"], miss["searched_count"]),
                          ("zero_hit", [], 24))
+
+    def test_expanded_current_guide_scope(self):
+        for text, status in [("action-platformer", "hit"), ("unlisted-fixture-type-0791", "zero_hit")]:
+            data = self.query("--text", text)
+            self.assertEqual((data["status"], data["searched_count"]), (status, 44))
 
     def test_empty_visibility_does_not_disclose_guides(self):
         with TemporaryDirectory() as tmp:

@@ -1,0 +1,256 @@
+{
+  "schema": "local-kb.entry.v1",
+  "id": "skeleton.aim_evade",
+  "kind": "mechanic-skeleton",
+  "version": "0.2.0",
+  "maturity": "guidance",
+  "title": "连续空间瞄准与闪避",
+  "summary": "避开危险区后取得下一次攻击窗口",
+  "aliases": [
+    "闪避",
+    "瞄准",
+    "动作",
+    "dodge",
+    "aim"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "scope": "即时战斗",
+    "roles": [
+      "primary",
+      "secondary"
+    ],
+    "progress_condition": "避开危险区后取得下一次攻击窗口",
+    "difference": "避开危险区后取得下一次攻击窗口",
+    "decision": "在瞄准攻击和躲开威胁之间选择",
+    "state_owner": "aim_evade",
+    "conflicts": [
+      "角色朝向交给瞄准控制器。闪避期间停止攻击，禁止两个模块同时消耗体力。"
+    ],
+    "shared_terms": [],
+    "dimensions": {
+      "space": "2D 俯视连续场地。",
+      "time": "实时固定 60 Hz，冷却按仿真时间推进。",
+      "input": "指针瞄准，双轴走位，attack 与 evade 互斥。",
+      "motion_physics": "CharacterBody2D 零重力，平移加速度 1500 px/s²，上限 340 px/s。",
+      "camera": "镜头随朝向转动，受战斗区域限制。",
+      "integration": "挂载角色和命中特效，提交闪避后通知 evaded。",
+      "loop": "- **进入**　进入战斗区域。\n- **决策**　在瞄准攻击和躲开威胁之间选择。\n- **推进**　避开危险区后取得下一次攻击窗口。\n- **拒绝**　体力不足或冷却未结束时拒绝闪避。\n- **完成**　清除当前威胁。\n- **重开**　回到战斗入口，恢复体力并清空速度、瞄准和冷却。\n- **重生**　不适用重生。",
+      "resources_rules": "- **结算**　有效闪避扣一点体力。\n- **拒绝**　拒绝时不扣体力且不发出事件。\n- **局部重置**　离开瞄准状态后清空瞄准方向。\n- **不变量**　一次动作最多结算一次。"
+    },
+    "defaults": {
+      "clock": "realtime",
+      "movement": "godot_2d",
+      "camera": "follow",
+      "input_owner": "aim_evade",
+      "presentation_paused": false
+    },
+    "profile": {
+      "space": {
+        "dimension": "2D",
+        "perspective": "top_down",
+        "topology": "continuous",
+        "unit": "px",
+        "origin": "场地中心为零，瞄准点转换到世界坐标",
+        "cell_size": "not_applicable"
+      },
+      "time": {
+        "mode": "realtime",
+        "fixed_hz": 60,
+        "pause": "freeze_all",
+        "presentation": "simulation"
+      },
+      "input": {
+        "owner": "aim_evade",
+        "enabled_when": "战斗中接收指针和双轴，恢复期拒绝再次闪避",
+        "bindings": [
+          {
+            "action": "move_x",
+            "kind": "axis",
+            "axis": "x"
+          },
+          {
+            "action": "move_y",
+            "kind": "axis",
+            "axis": "y"
+          },
+          {
+            "action": "aim",
+            "kind": "pointer",
+            "axis": "not_applicable"
+          },
+          {
+            "action": "attack",
+            "kind": "button",
+            "axis": "not_applicable"
+          },
+          {
+            "action": "evade",
+            "kind": "button",
+            "axis": "not_applicable"
+          }
+        ]
+      },
+      "motion_physics": {
+        "backend": "godot_2d",
+        "body": "CharacterBody2D",
+        "gravity": 0,
+        "acceleration": 1500,
+        "max_speed": 340,
+        "ground": "not_applicable",
+        "grid_step": "not_applicable",
+        "collision": "body",
+        "layer": 1,
+        "mask": 1
+      },
+      "camera": {
+        "mode": "follow",
+        "bounds": "arena",
+        "orientation": "facing",
+        "zoom": 1,
+        "transition": "进场对齐角色朝向，离场恢复地图镜头"
+      },
+      "integration": {
+        "owner": "aim_evade",
+        "actions": [
+          "move_x",
+          "move_y",
+          "aim",
+          "attack",
+          "evade"
+        ],
+        "state": [
+          {
+            "name": "stamina",
+            "type": "int"
+          },
+          {
+            "name": "aim",
+            "type": "Vector2"
+          },
+          {
+            "name": "velocity",
+            "type": "Vector2"
+          },
+          {
+            "name": "cooldown",
+            "type": "float"
+          },
+          {
+            "name": "position",
+            "type": "Vector2"
+          }
+        ],
+        "events": [
+          {
+            "name": "evaded",
+            "args": [
+              {
+                "name": "direction",
+                "type": "Vector2"
+              },
+              {
+                "name": "remaining",
+                "type": "int"
+              }
+            ]
+          }
+        ],
+        "slots": [
+          {
+            "name": "actor",
+            "type": "PackedScene",
+            "required": true
+          },
+          {
+            "name": "hit_effect",
+            "type": "PackedScene",
+            "required": true
+          }
+        ],
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "observable": "体力扣减后展示闪避轨迹"
+      },
+      "loop": {
+        "entry": "进入战斗区域",
+        "stages": [
+          "aim",
+          "commit",
+          "evade",
+          "recover"
+        ],
+        "decision": "在瞄准攻击和躲开威胁之间选择",
+        "advance": "避开危险区后取得下一次攻击窗口",
+        "reject": "体力不足或冷却未结束时拒绝闪避",
+        "complete": "清除当前威胁",
+        "restart": {
+          "effect": "回到战斗入口，恢复体力并清空速度、瞄准和冷却",
+          "restore": [
+            "stamina",
+            "aim",
+            "velocity",
+            "cooldown",
+            "position"
+          ],
+          "preserve": []
+        },
+        "respawn": {
+          "effect": "not_applicable",
+          "restore": [],
+          "preserve": [
+            "stamina",
+            "aim",
+            "velocity",
+            "cooldown",
+            "position"
+          ]
+        }
+      },
+      "resources_rules": {
+        "resource": "stamina",
+        "consume_when": "有效闪避扣一点体力",
+        "on_reject": "不扣体力且不发出事件",
+        "reset": {
+          "effect": "离开瞄准状态后清空瞄准方向",
+          "restore": [
+            "aim"
+          ],
+          "preserve": [
+            "stamina",
+            "velocity",
+            "cooldown",
+            "position"
+          ]
+        },
+        "limit": "一次动作最多结算一次"
+      }
+    }
+  },
+  "facets": {
+    "clock": "realtime",
+    "coverage_scope": "即时战斗",
+    "dimension": "2D"
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "63f82e2fd8a9fb5e82a94960a0c48f09b5c0018814c392a1246390cee0390b0f"
+    }
+  ],
+  "license": {
+    "license": "Project-authored guidance",
+    "attribution": "Local 04, section 2.3"
+  },
+  "provenance": {
+    "source": "Local 04 PRD, project-authored candidate defaults",
+    "path": "local-04-knowledge-prd-v0.1.md",
+    "revision": "a19e5900b49250edc4859b779dc397fda0382fb00423ddd2bb454b2956f9d500"
+  }
+}

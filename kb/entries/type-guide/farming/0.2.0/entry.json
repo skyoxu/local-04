@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "农场模拟",
+    "种田",
+    "农业模拟",
+    "Farming Simulator"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "design": {
+      "advance": "成长完成后收获并再投资",
+      "contrast": "自动增长不等于农场日程",
+      "decision": "按季节安排播种浇水与收获",
+      "en": "Farming Sim",
+      "failure": "错季或重复收获不发产物",
+      "keywords": [
+        "种田",
+        "农业模拟",
+        "Farming Simulator"
+      ],
+      "primary": [
+        "模拟",
+        "休闲"
+      ],
+      "review": [
+        {
+          "project_choice": "季长",
+          "rule": "每格绑定作物和日期",
+          "section": "Core decision"
+        },
+        {
+          "project_choice": "浇水需求",
+          "rule": "日切结算一次生长",
+          "section": "State transition"
+        },
+        {
+          "project_choice": "品质分布",
+          "rule": "收获与清田同步",
+          "section": "Boundary and recovery"
+        }
+      ],
+      "zh": "农场模拟"
+    },
+    "known_gaps": [],
+    "role": "reference-only",
+    "sections": [
+      "Core decision",
+      "State transition",
+      "Boundary and recovery"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "farming"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "2198c1930f84c8fcca61d70e1a61b90c883e0aa9d758414b6c3c6ac4f32822cd"
+    }
+  ],
+  "id": "farming",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "Local 04 editorial guidance",
+    "license": "Repository terms; verify redistribution separately"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "entries/type-guide/farming/0.2.0/body.md",
+    "revision": "2198c1930f84c8fcca61d70e1a61b90c883e0aa9d758414b6c3c6ac4f32822cd",
+    "source": "Local 04 editorial"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "按季节安排播种浇水与收获。成长完成后收获并再投资。",
+  "title": "Farming Sim",
+  "version": "0.2.0"
+}

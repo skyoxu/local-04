@@ -1,0 +1,282 @@
+[
+  {
+    "guide": "action-platformer@0.1.0",
+    "section": "Movement System",
+    "skeleton": "skeleton.platform_jump@0.1.0",
+    "condition": "平台落点和起跳时机决定推进",
+    "limit": "不含战斗判定"
+  },
+  {
+    "guide": "action-platformer@0.1.0",
+    "section": "Movement System",
+    "skeleton": "skeleton.third_person@0.1.0",
+    "condition": "三维平台使用相机相对移动",
+    "limit": "不含平台机关"
+  },
+  {
+    "guide": "adventure@0.1.0",
+    "section": "Exploration Mechanics",
+    "skeleton": "skeleton.topdown_move@0.1.0",
+    "condition": "自由走访地点和靠近交互目标",
+    "limit": "不决定谜题答案"
+  },
+  {
+    "guide": "adventure@0.1.0",
+    "section": "Character Interaction",
+    "skeleton": "skeleton.branch_choice@0.1.0",
+    "condition": "交谈改变任务路径",
+    "limit": "不决定角色行为"
+  },
+  {
+    "guide": "card-game@0.1.0",
+    "section": "Turn Structure",
+    "skeleton": "skeleton.card_battle@0.1.0",
+    "condition": "轮流出牌并结算费用",
+    "limit": "不提供具体牌库"
+  },
+  {
+    "guide": "fighting@0.1.0",
+    "section": "Defensive Mechanics",
+    "skeleton": "skeleton.aim_evade@0.1.0",
+    "condition": "参考承诺动作与闪避恢复的互斥时序",
+    "limit": "仅参考动作窗口，不沿用俯视瞄准或连招规则"
+  },
+  {
+    "guide": "horror@0.1.0",
+    "section": "Enemy/Threat Design",
+    "skeleton": "skeleton.third_person@0.1.0",
+    "condition": "转动视角寻找逃离路线",
+    "limit": "不含恐惧值和敌人行为"
+  },
+  {
+    "guide": "horror@0.1.0",
+    "section": "Safe Zones and Respite",
+    "skeleton": "skeleton.topdown_move@0.1.0",
+    "condition": "俯视探索中到达安全区",
+    "limit": "不规定保护规则"
+  },
+  {
+    "guide": "idle-incremental@0.1.0",
+    "section": "Automation Systems",
+    "skeleton": "skeleton.production@0.1.0",
+    "condition": "自动按周期产出与升级",
+    "limit": "不含离线补算"
+  },
+  {
+    "guide": "metroidvania@0.1.0",
+    "section": "Ability-Gating System",
+    "skeleton": "skeleton.platform_jump@0.1.0",
+    "condition": "跳跃穿越已开放路线",
+    "limit": "不授予新能力"
+  },
+  {
+    "guide": "metroidvania@0.1.0",
+    "section": "Interconnected World Map",
+    "skeleton": "skeleton.grid_explore@0.1.0",
+    "condition": "分区地图逐格揭示",
+    "limit": "仅限离散探索阶段"
+  },
+  {
+    "guide": "moba@0.1.0",
+    "section": "Lane Structure and Map",
+    "skeleton": "skeleton.topdown_move@0.1.0",
+    "condition": "俯视分路手动走位及绕障",
+    "limit": "不含网络同步"
+  },
+  {
+    "guide": "moba@0.1.0",
+    "section": "Hero/Champion Roster",
+    "skeleton": "skeleton.aim_evade@0.1.0",
+    "condition": "英雄技能需要指向瞄准与躲避",
+    "limit": "不规定技能数值"
+  },
+  {
+    "guide": "party-game@0.1.0",
+    "section": "Minigame Variety",
+    "skeleton": "skeleton.beat_window@0.1.0",
+    "condition": "按键时机判分的小游戏",
+    "limit": "不分配多人设备"
+  },
+  {
+    "guide": "party-game@0.1.0",
+    "section": "Minigame Variety",
+    "skeleton": "skeleton.circuit_drive@0.1.0",
+    "condition": "竞速小游戏过门计圈",
+    "limit": "不汇总派对积分"
+  },
+  {
+    "guide": "puzzle@0.1.0",
+    "section": "Core Puzzle Mechanics",
+    "skeleton": "skeleton.grid_place@0.1.0",
+    "condition": "受限摆放改变占用来解题",
+    "limit": "不提供解题算法"
+  },
+  {
+    "guide": "puzzle@0.1.0",
+    "section": "Core Puzzle Mechanics",
+    "skeleton": "skeleton.grid_explore@0.1.0",
+    "condition": "逐格选择路线到达出口",
+    "limit": "不覆盖无空间谜题"
+  },
+  {
+    "guide": "racing@0.1.0",
+    "section": "Race Mechanics",
+    "skeleton": "skeleton.circuit_drive@0.1.0",
+    "condition": "制动和过门顺序决定有效圈数",
+    "limit": "不模拟轮胎和悬架"
+  },
+  {
+    "guide": "rhythm@0.1.0",
+    "section": "Timing Windows",
+    "skeleton": "skeleton.beat_window@0.1.0",
+    "condition": "按音频游标对照音符窗口",
+    "limit": "不标定硬件延迟"
+  },
+  {
+    "guide": "roguelike@0.1.0",
+    "section": "Run Structure",
+    "skeleton": "skeleton.grid_explore@0.1.0",
+    "condition": "单局逐格揭示房间",
+    "limit": "不负责程序化生成"
+  },
+  {
+    "guide": "roguelike@0.1.0",
+    "section": "Item and Upgrade System",
+    "skeleton": "skeleton.card_battle@0.1.0",
+    "condition": "牌组构筑分支按费用出牌",
+    "limit": "不覆盖其他局内战斗"
+  },
+  {
+    "guide": "rpg@0.1.0",
+    "section": "World and Exploration",
+    "skeleton": "skeleton.third_person@0.1.0",
+    "condition": "立体世界选择探索路线",
+    "limit": "不定义属性与经验"
+  },
+  {
+    "guide": "rpg@0.1.0",
+    "section": "NPC and Dialogue",
+    "skeleton": "skeleton.branch_choice@0.1.0",
+    "condition": "对话选择改变任务条件",
+    "limit": "不生成任务脚本"
+  },
+  {
+    "guide": "rpg@0.1.0",
+    "section": "Combat System",
+    "skeleton": "skeleton.card_battle@0.1.0",
+    "condition": "仅当采用手牌和费用结算时使用",
+    "limit": "不覆盖即时战斗"
+  },
+  {
+    "guide": "sandbox@0.1.0",
+    "section": "Physics and Building Systems",
+    "skeleton": "skeleton.grid_place@0.1.0",
+    "condition": "按格摆放构件检查占用",
+    "limit": "不支持任意角度搭建"
+  },
+  {
+    "guide": "sandbox@0.1.0",
+    "section": "Creation Tools",
+    "skeleton": "skeleton.third_person@0.1.0",
+    "condition": "三维创作前走动并观察场地",
+    "limit": "不负责建造与保存"
+  },
+  {
+    "guide": "shooter@0.1.0",
+    "section": "Aiming and Combat Mechanics",
+    "skeleton": "skeleton.aim_evade@0.1.0",
+    "condition": "俯视射击用指针瞄准和双轴走位",
+    "limit": "不提供弹道"
+  },
+  {
+    "guide": "shooter@0.1.0",
+    "section": "Arena and Level Design",
+    "skeleton": "skeleton.third_person@0.1.0",
+    "condition": "第三人称场地需要跨越高度差",
+    "limit": "不覆盖第一人称相机"
+  },
+  {
+    "guide": "simulation@0.1.0",
+    "section": "Economic and Resource Loops",
+    "skeleton": "skeleton.production@0.1.0",
+    "condition": "周期结算资源并购买升级",
+    "limit": "不含完整市场模型"
+  },
+  {
+    "guide": "simulation@0.1.0",
+    "section": "Building and Construction",
+    "skeleton": "skeleton.grid_place@0.1.0",
+    "condition": "建筑占地与预算联动",
+    "limit": "不计算物流"
+  },
+  {
+    "guide": "sports@0.1.0",
+    "section": "Team and Player Systems",
+    "skeleton": "skeleton.topdown_move@0.1.0",
+    "condition": "俯视场地中控制单个运动员走位",
+    "limit": "不含球体物理或裁判"
+  },
+  {
+    "guide": "strategy@0.1.0",
+    "section": "Resource Systems",
+    "skeleton": "skeleton.production@0.1.0",
+    "condition": "定时获取资源并投资升级",
+    "limit": "仅限实时经济阶段"
+  },
+  {
+    "guide": "strategy@0.1.0",
+    "section": "Map and Terrain",
+    "skeleton": "skeleton.grid_explore@0.1.0",
+    "condition": "战略地图按行动点逐格推进",
+    "limit": "不处理多人回合顺序"
+  },
+  {
+    "guide": "survival@0.1.0",
+    "section": "Base Building",
+    "skeleton": "skeleton.grid_place@0.1.0",
+    "condition": "建造营地时统一扣费与占地",
+    "limit": "不设计配方"
+  },
+  {
+    "guide": "survival@0.1.0",
+    "section": "World Structure",
+    "skeleton": "skeleton.third_person@0.1.0",
+    "condition": "立体环境中选择路线到达营地",
+    "limit": "不含饥饿与耐力衰减"
+  },
+  {
+    "guide": "text-based@0.1.0",
+    "section": "Input System",
+    "skeleton": "skeleton.branch_choice@0.1.0",
+    "condition": "以离散选项推进文本",
+    "limit": "不含自由文本解析"
+  },
+  {
+    "guide": "tower-defense@0.1.0",
+    "section": "Path and Placement Strategy",
+    "skeleton": "skeleton.grid_place@0.1.0",
+    "condition": "在预算与占用约束下选择塔位",
+    "limit": "不含敌人寻路与攻击"
+  },
+  {
+    "guide": "tower-defense@0.1.0",
+    "section": "Economy and Resources",
+    "skeleton": "skeleton.production@0.1.0",
+    "condition": "仅在存在独立定时收入时复用",
+    "limit": "击杀奖励另行结算"
+  },
+  {
+    "guide": "turn-based-tactics@0.1.0",
+    "section": "Grid System and Movement",
+    "skeleton": "skeleton.grid_explore@0.1.0",
+    "condition": "网格内按行动点移动占位",
+    "limit": "不确定攻击与先后手"
+  },
+  {
+    "guide": "visual-novel@0.1.0",
+    "section": "Choice Impact System",
+    "skeleton": "skeleton.branch_choice@0.1.0",
+    "condition": "选择标记切换对话节点与路径",
+    "limit": "不管理立绘与存档"
+  }
+]

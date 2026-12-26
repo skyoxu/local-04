@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "生活模拟",
+    "人生模拟",
+    "Life Simulation"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "design": {
+      "advance": "满足需求并推进关系",
+      "contrast": "纯对白分支不要求日程冲突",
+      "decision": "在有限时间安排工作休息社交",
+      "en": "Life Sim",
+      "failure": "时间冲突不重复预约",
+      "keywords": [
+        "人生模拟",
+        "Life Simulation"
+      ],
+      "primary": [
+        "模拟",
+        "休闲"
+      ],
+      "review": [
+        {
+          "project_choice": "时间粒度",
+          "rule": "活动占用日程",
+          "section": "Core decision"
+        },
+        {
+          "project_choice": "衰减量",
+          "rule": "行动恢复或消耗需求",
+          "section": "State transition"
+        },
+        {
+          "project_choice": "关系阈值",
+          "rule": "社交事件检查关系",
+          "section": "Boundary and recovery"
+        }
+      ],
+      "zh": "生活模拟"
+    },
+    "known_gaps": [],
+    "role": "reference-only",
+    "sections": [
+      "Core decision",
+      "State transition",
+      "Boundary and recovery"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "life-sim"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "bede9e7c134bbe5632d5fd3def7c9747ec3e14199a00b4f54d4fcb274a4068b8"
+    }
+  ],
+  "id": "life-sim",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "Local 04 editorial guidance",
+    "license": "Repository terms; verify redistribution separately"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "entries/type-guide/life-sim/0.2.0/body.md",
+    "revision": "bede9e7c134bbe5632d5fd3def7c9747ec3e14199a00b4f54d4fcb274a4068b8",
+    "source": "Local 04 editorial"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "在有限时间安排工作休息社交。满足需求并推进关系。",
+  "title": "Life Sim",
+  "version": "0.2.0"
+}

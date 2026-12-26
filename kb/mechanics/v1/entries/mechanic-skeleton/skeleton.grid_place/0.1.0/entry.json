@@ -1,0 +1,204 @@
+{
+  "schema": "local-kb.entry.v1",
+  "id": "skeleton.grid_place",
+  "kind": "mechanic-skeleton",
+  "version": "0.1.0",
+  "maturity": "guidance",
+  "title": "网格放置与资源占用",
+  "summary": "合法放置时同步扣费并登记占用",
+  "aliases": [
+    "建造",
+    "摆放",
+    "放置",
+    "placement",
+    "build"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "scope": "建造布局",
+    "roles": [
+      "primary",
+      "secondary"
+    ],
+    "progress_condition": "合法放置时同步扣费并登记占用",
+    "difference": "合法放置时同步扣费并登记占用",
+    "decision": "决定建造的格子和时机",
+    "state_owner": "grid_place",
+    "conflicts": [
+      "建造预览不能写入正式占用表，和探索共用地图时由同一宿主提交。"
+    ],
+    "shared_terms": [],
+    "dimensions": {
+      "space": "2D 俯视网格，每格 32 像素。",
+      "time": "按放置事件推进，表现时钟独立。",
+      "input": "指针预览，确认放置，取消退出。",
+      "motion_physics": "每次移动预览一格，通过占用表检查阻挡。",
+      "camera": "固定朝向，限制在当前地图内。",
+      "integration": "宿主挂载构件和瓦片，原子更新后发送 placed。",
+      "loop": "读取地图、库存和可放区域。决定建造的格子和时机。合法放置时同步扣费并登记占用。越界、已占用或余额不足时拒绝。满足本次布局目标。恢复初始布局和预算。",
+      "resources_rules": "成功放置扣除建造成本。占用和预算保持原值。按初始配置重置。每格最多容纳一个构件。"
+    },
+    "defaults": {
+      "clock": "event",
+      "movement": "manual",
+      "camera": "fixed",
+      "input_owner": "grid_place",
+      "presentation_paused": false
+    },
+    "profile": {
+      "space": {
+        "dimension": "2D",
+        "perspective": "top_down",
+        "topology": "grid",
+        "unit": "px",
+        "origin": "左上为零，行列映射到瓦片",
+        "cell_size": 32
+      },
+      "time": {
+        "mode": "event",
+        "fixed_hz": "not_applicable",
+        "pause": "freeze_all",
+        "presentation": "independent"
+      },
+      "input": {
+        "owner": "grid_place",
+        "enabled_when": "建造模式允许选择、预览和确认",
+        "bindings": [
+          {
+            "action": "target",
+            "kind": "pointer",
+            "axis": "not_applicable"
+          },
+          {
+            "action": "place",
+            "kind": "select",
+            "axis": "not_applicable"
+          },
+          {
+            "action": "cancel",
+            "kind": "cancel",
+            "axis": "not_applicable"
+          }
+        ]
+      },
+      "motion_physics": {
+        "backend": "manual",
+        "body": "none",
+        "gravity": "not_applicable",
+        "acceleration": "not_applicable",
+        "max_speed": "not_applicable",
+        "ground": "not_applicable",
+        "grid_step": 1,
+        "collision": "occupancy",
+        "layer": 0,
+        "mask": 0
+      },
+      "camera": {
+        "mode": "fixed",
+        "bounds": "map",
+        "orientation": "fixed",
+        "zoom": 1,
+        "transition": "换区重设边界并清空预览"
+      },
+      "integration": {
+        "owner": "grid_place",
+        "actions": [
+          "target",
+          "place",
+          "cancel"
+        ],
+        "state": [
+          {
+            "name": "budget",
+            "type": "int"
+          },
+          {
+            "name": "occupancy",
+            "type": "Dictionary"
+          },
+          {
+            "name": "preview",
+            "type": "Vector2i"
+          }
+        ],
+        "events": [
+          {
+            "name": "placed",
+            "args": [
+              {
+                "name": "cell",
+                "type": "Vector2i"
+              },
+              {
+                "name": "remaining",
+                "type": "int"
+              }
+            ]
+          }
+        ],
+        "slots": [
+          {
+            "name": "piece",
+            "type": "PackedScene",
+            "required": true
+          },
+          {
+            "name": "tiles",
+            "type": "TileSet",
+            "required": true
+          }
+        ],
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "observable": "占用格与预算同步刷新"
+      },
+      "loop": {
+        "entry": "读取地图、库存和可放区域",
+        "stages": [
+          "pick",
+          "preview",
+          "validate",
+          "place"
+        ],
+        "decision": "决定建造的格子和时机",
+        "advance": "合法放置时同步扣费并登记占用",
+        "reject": "越界、已占用或余额不足时拒绝",
+        "complete": "满足本次布局目标",
+        "restart": "恢复初始布局和预算"
+      },
+      "resources_rules": {
+        "resource": "budget",
+        "consume_when": "成功放置扣除建造成本",
+        "on_reject": "占用和预算保持原值",
+        "reset": "按初始配置重置",
+        "limit": "每格最多容纳一个构件"
+      }
+    }
+  },
+  "facets": {
+    "clock": "event",
+    "coverage_scope": "建造布局",
+    "dimension": "2D"
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "8e17096dff04f7650c946e68188091147bd683ac7779870ff9c78f27ccaeb952"
+    }
+  ],
+  "license": {
+    "license": "Project-authored guidance",
+    "attribution": "Local 04, section 2.3"
+  },
+  "provenance": {
+    "source": "Local 04 PRD, project-authored candidate defaults",
+    "path": "local-04-knowledge-prd-v0.1.md",
+    "revision": "a19e5900b49250edc4859b779dc397fda0382fb00423ddd2bb454b2956f9d500"
+  }
+}

@@ -6,8 +6,8 @@
 
 - Repository: `local04`（Local 04 / ④ 模板内嵌知识库）
 - 模板来源: `skyoxu/godotgame` main；本仓保留模板的 Godot + C# 工程与脚本链路
-- 产品范围: 为本地游戏项目提供固定版本的通用工程模板（GDScript）、Capability 词条、视觉参考、机制类别骨架、Godot 原子模块、组合配方、引擎工具目录与官方排错索引，以及只读查询入口
-- 需求上游（SSoT）: `local-04-knowledge-prd-v0.1.md`
+- 产品范围: 为本地游戏项目提供固定版本的通用工程模板（GDScript 与 C#）、Capability 词条、视觉参考、机制类别骨架、Godot 原子模块、组合配方、引擎工具目录与官方排错索引，以及只读查询入口
+- 需求上游（SSoT）: `local-04-knowledge-prd-v0.2.md`。历史条目、已交付故事及原始行号按 `local-04-knowledge-prd-v0.1.md` 追溯
 - 兄弟仓 Local 01 设计工作台以 `C:\kaifa\local01` 最新本地实现为准。历史 PRD 副本仅供追溯，联调见 [首轮契约](docs/workflows/local-01-kb-contract.md)。
 - 母文档（仅追溯来源）: `newrouge-local-game-workflow-v0.1.md`、`user-sandbox-refactor-discussion-v0.4.md`
 - 默认交付姿态: `playable-ea`（Local 04 PRD §1.1）；默认安全姿态: `host-safe`
@@ -43,7 +43,7 @@ Context Reset 后先读取本文件，再按当前任务范围选择首要入口
 | 任务范围 | 首要入口 | 按需补充 |
 | --- | --- | --- |
 | 项目身份/状态 | `README.md` | 本文件“项目标识”；当前 BMad initiative 的 ticket |
-| Local 04 需求 | `local-04-knowledge-prd-v0.1.md` | ①联调见 `docs/workflows/local-01-kb-contract.md` 和 Local 01 最新实现。母文档仅用于追溯 |
+| Local 04 需求 | `local-04-knowledge-prd-v0.2.md` | ①联调见 `docs/workflows/local-01-kb-contract.md` 和 Local 01 最新实现。母文档仅用于追溯 |
 | BMad 规划与实施（本仓主流程） | `_bmad-output/` 下当前 initiative 的 PRD、spec、architecture 与 tickets | 见下文“BMad 7 工作流”；`_bmad/config.toml` |
 | Architecture/Contract | `docs/architecture/ADR_INDEX_GODOT.md` | 相关 ADR、Base/Overlay、`Game.Core/Contracts/**` |
 | Knowledge 检索/发布（模板内核） | `knowledge/`（contracts、policies、catalogs） | `dev_cli.py knowledge-locate/knowledge-context/knowledge-check/knowledge-publish`；`docs/workflows/project-health-knowledge.md` |
@@ -72,7 +72,7 @@ Context Reset 后先读取本文件，再按当前任务范围选择首要入口
 
 优先使用以下来源，不要随意重建索引。
 
-- 需求: `local-04-knowledge-prd-v0.1.md`；BMad 规划产物 `_bmad-output/**`
+- 需求: `local-04-knowledge-prd-v0.2.md`；BMad 规划产物 `_bmad-output/**`
 - PRD（模板）: `docs/prd/**`
 - ADR: `docs/adr/ADR-*.md`、`docs/architecture/ADR_INDEX_GODOT.md`
 - Base 架构: `docs/architecture/base/**`

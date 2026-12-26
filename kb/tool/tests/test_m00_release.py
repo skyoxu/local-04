@@ -1,12 +1,12 @@
-"""Frozen M00 delivery and legacy consumer pins, ADR-0033/35/36/46."""
+"""Frozen M00 delivery and legacy consumer pins, ADR-0033/35/36/46/47."""
 from pathlib import Path
 import unittest
 from zipfile import ZipFile
 
 if __package__:
-    from .support import TOOL, digest, read, parse
+    from .support import TOOL, cli, digest, read, parse
 else:
-    from support import TOOL, digest, read, parse
+    from support import TOOL, cli, digest, read, parse
 
 from local_kb.catalog import load_catalog
 
@@ -32,6 +32,17 @@ class M00Release(unittest.TestCase):
         catalog = load_catalog(KB, item["snapshot_id"])
         self.assertEqual(catalog["catalog_version"], item["catalog_version"])
         return {row["ref"]: row for row in catalog["entries"]}
+
+    def test_default_release(self):
+        plan = read(BASELINE)
+        for item in plan["entries"]:
+            with self.subTest(ref=item["ref"]):
+                r = cli("open", item["ref"], root=KB)
+                self.assertEqual(r.returncode, 0, r.stderr)
+                opened = parse(r.stdout)
+                self.assertEqual(opened["status"], "ok")
+                self.assertEqual(opened["entry"]["lifecycle"], "published")
+                self.assertEqual(opened["entry"]["entry_sha256"], item["entry"]["sha256"])
 
     def test_release_scope_and_legacy_versions(self):
         plan = read(BASELINE)

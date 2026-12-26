@@ -1,0 +1,702 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "camera": {
+      "additionalProperties": false,
+      "properties": {
+        "bounds": {
+          "enum": [
+            "map",
+            "arena",
+            "track",
+            "viewport",
+            "none"
+          ],
+          "type": "string"
+        },
+        "mode": {
+          "enum": [
+            "fixed",
+            "follow",
+            "focus"
+          ],
+          "type": "string"
+        },
+        "orientation": {
+          "enum": [
+            "fixed",
+            "facing",
+            "orbit",
+            "velocity"
+          ],
+          "type": "string"
+        },
+        "projection": {
+          "enum": [
+            "perspective",
+            "orthographic",
+            "canvas"
+          ],
+          "type": "string"
+        },
+        "transition": {
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "zoom": {
+          "exclusiveMinimum": 0,
+          "type": "number"
+        }
+      },
+      "required": [
+        "mode",
+        "bounds",
+        "orientation",
+        "zoom",
+        "transition",
+        "projection"
+      ],
+      "type": "object"
+    },
+    "input": {
+      "additionalProperties": false,
+      "properties": {
+        "bindings": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "action": {
+                "pattern": "^[a-z][a-z0-9_]*$",
+                "type": "string"
+              },
+              "axis": {
+                "enum": [
+                  "x",
+                  "y",
+                  "z",
+                  "not_applicable"
+                ],
+                "type": "string"
+              },
+              "kind": {
+                "enum": [
+                  "axis",
+                  "pointer",
+                  "button",
+                  "select",
+                  "cancel",
+                  "direction"
+                ],
+                "type": "string"
+              }
+            },
+            "required": [
+              "action",
+              "kind",
+              "axis"
+            ],
+            "type": "object"
+          },
+          "minItems": 1,
+          "type": "array"
+        },
+        "context": {
+          "enum": [
+            "combat",
+            "command",
+            "route",
+            "board",
+            "menu",
+            "stealth",
+            "movement",
+            "rhythm",
+            "drive",
+            "build"
+          ],
+          "type": "string"
+        },
+        "enabled_when": {
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "owner": {
+          "pattern": "^[a-z][a-z0-9_]*$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "owner",
+        "enabled_when",
+        "bindings",
+        "context"
+      ],
+      "type": "object"
+    },
+    "integration": {
+      "additionalProperties": false,
+      "properties": {
+        "actions": {
+          "items": {
+            "pattern": "^[a-z][a-z0-9_]*$",
+            "type": "string"
+          },
+          "minItems": 1,
+          "type": "array"
+        },
+        "events": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "args": {
+                "items": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "name": {
+                      "pattern": "^[a-z][a-z0-9_]*$",
+                      "type": "string"
+                    },
+                    "type": {
+                      "enum": [
+                        "int",
+                        "float",
+                        "bool",
+                        "String",
+                        "Vector2",
+                        "Vector2i",
+                        "Vector3",
+                        "StringName",
+                        "Array",
+                        "Dictionary"
+                      ],
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "name",
+                    "type"
+                  ],
+                  "type": "object"
+                },
+                "minItems": 0,
+                "type": "array"
+              },
+              "name": {
+                "pattern": "^[a-z][a-z0-9_]*$",
+                "type": "string"
+              }
+            },
+            "required": [
+              "name",
+              "args"
+            ],
+            "type": "object"
+          },
+          "minItems": 1,
+          "type": "array"
+        },
+        "observable": {
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "order": {
+          "items": {
+            "pattern": "^[a-z][a-z0-9_]*$",
+            "type": "string"
+          },
+          "minItems": 1,
+          "type": "array"
+        },
+        "owner": {
+          "pattern": "^[a-z][a-z0-9_]*$",
+          "type": "string"
+        },
+        "save_scope": {
+          "enum": [
+            "campaign",
+            "encounter",
+            "run",
+            "level"
+          ],
+          "type": "string"
+        },
+        "slots": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "pattern": "^[a-z][a-z0-9_]*$",
+                "type": "string"
+              },
+              "required": {
+                "type": "boolean"
+              },
+              "type": {
+                "enum": [
+                  "Texture2D",
+                  "TileSet",
+                  "PackedScene",
+                  "AudioStream",
+                  "Mesh",
+                  "Theme",
+                  "Resource"
+                ],
+                "type": "string"
+              }
+            },
+            "required": [
+              "name",
+              "type",
+              "required"
+            ],
+            "type": "object"
+          },
+          "minItems": 1,
+          "type": "array"
+        },
+        "state": {
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "pattern": "^[a-z][a-z0-9_]*$",
+                "type": "string"
+              },
+              "type": {
+                "enum": [
+                  "int",
+                  "float",
+                  "bool",
+                  "String",
+                  "Vector2",
+                  "Vector2i",
+                  "Vector3",
+                  "StringName",
+                  "Array",
+                  "Dictionary"
+                ],
+                "type": "string"
+              }
+            },
+            "required": [
+              "name",
+              "type"
+            ],
+            "type": "object"
+          },
+          "minItems": 1,
+          "type": "array"
+        }
+      },
+      "required": [
+        "owner",
+        "actions",
+        "state",
+        "events",
+        "slots",
+        "order",
+        "observable",
+        "save_scope"
+      ],
+      "type": "object"
+    },
+    "loop": {
+      "additionalProperties": false,
+      "properties": {
+        "advance": {
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "complete": {
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "decision": {
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "entry": {
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "reject": {
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "respawn": {
+          "additionalProperties": false,
+          "properties": {
+            "effect": {
+              "pattern": "\\S",
+              "type": "string"
+            },
+            "preserve": {
+              "items": {
+                "pattern": "^[a-z][a-z0-9_]*$",
+                "type": "string"
+              },
+              "type": "array",
+              "uniqueItems": true
+            },
+            "restore": {
+              "items": {
+                "pattern": "^[a-z][a-z0-9_]*$",
+                "type": "string"
+              },
+              "type": "array",
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "effect",
+            "restore",
+            "preserve"
+          ],
+          "type": "object"
+        },
+        "restart": {
+          "additionalProperties": false,
+          "properties": {
+            "effect": {
+              "pattern": "\\S",
+              "type": "string"
+            },
+            "preserve": {
+              "items": {
+                "pattern": "^[a-z][a-z0-9_]*$",
+                "type": "string"
+              },
+              "type": "array",
+              "uniqueItems": true
+            },
+            "restore": {
+              "items": {
+                "pattern": "^[a-z][a-z0-9_]*$",
+                "type": "string"
+              },
+              "type": "array",
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "effect",
+            "restore",
+            "preserve"
+          ],
+          "type": "object"
+        },
+        "stages": {
+          "items": {
+            "pattern": "^[a-z][a-z0-9_]*$",
+            "type": "string"
+          },
+          "minItems": 2,
+          "type": "array"
+        }
+      },
+      "required": [
+        "entry",
+        "stages",
+        "decision",
+        "advance",
+        "reject",
+        "complete",
+        "restart",
+        "respawn"
+      ],
+      "type": "object"
+    },
+    "motion_physics": {
+      "additionalProperties": false,
+      "properties": {
+        "acceleration": {
+          "minimum": 0,
+          "pattern": "^(unknown|not_applicable)$",
+          "type": [
+            "number",
+            "string"
+          ]
+        },
+        "backend": {
+          "enum": [
+            "manual",
+            "godot_2d",
+            "godot_3d"
+          ],
+          "type": "string"
+        },
+        "body": {
+          "enum": [
+            "none",
+            "CharacterBody2D",
+            "CharacterBody3D"
+          ],
+          "type": "string"
+        },
+        "collision": {
+          "enum": [
+            "none",
+            "occupancy",
+            "body"
+          ],
+          "type": "string"
+        },
+        "gravity": {
+          "minimum": 0,
+          "pattern": "^(unknown|not_applicable)$",
+          "type": [
+            "number",
+            "string"
+          ]
+        },
+        "grid_step": {
+          "minimum": 0,
+          "pattern": "^(unknown|not_applicable)$",
+          "type": [
+            "number",
+            "string"
+          ]
+        },
+        "ground": {
+          "enum": [
+            "not_applicable",
+            "floor_normal",
+            "raycast"
+          ],
+          "type": "string"
+        },
+        "layer": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "mask": {
+          "minimum": 0,
+          "type": "integer"
+        },
+        "max_speed": {
+          "minimum": 0,
+          "pattern": "^(unknown|not_applicable)$",
+          "type": [
+            "number",
+            "string"
+          ]
+        },
+        "resolution": {
+          "enum": [
+            "none",
+            "path",
+            "occupancy",
+            "raycast",
+            "hitbox",
+            "sight",
+            "body"
+          ],
+          "type": "string"
+        }
+      },
+      "required": [
+        "backend",
+        "body",
+        "gravity",
+        "acceleration",
+        "max_speed",
+        "ground",
+        "grid_step",
+        "collision",
+        "layer",
+        "mask",
+        "resolution"
+      ],
+      "type": "object"
+    },
+    "resources_rules": {
+      "additionalProperties": false,
+      "properties": {
+        "consume_when": {
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "limit": {
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "on_reject": {
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "reset": {
+          "additionalProperties": false,
+          "properties": {
+            "effect": {
+              "pattern": "\\S",
+              "type": "string"
+            },
+            "preserve": {
+              "items": {
+                "pattern": "^[a-z][a-z0-9_]*$",
+                "type": "string"
+              },
+              "type": "array",
+              "uniqueItems": true
+            },
+            "restore": {
+              "items": {
+                "pattern": "^[a-z][a-z0-9_]*$",
+                "type": "string"
+              },
+              "type": "array",
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "effect",
+            "restore",
+            "preserve"
+          ],
+          "type": "object"
+        },
+        "resource": {
+          "pattern": "^[a-z][a-z0-9_]*$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "resource",
+        "consume_when",
+        "on_reject",
+        "reset",
+        "limit"
+      ],
+      "type": "object"
+    },
+    "space": {
+      "additionalProperties": false,
+      "properties": {
+        "cell_size": {
+          "minimum": 0,
+          "pattern": "^(unknown|not_applicable)$",
+          "type": [
+            "number",
+            "string"
+          ]
+        },
+        "dimension": {
+          "enum": [
+            "2D",
+            "3D"
+          ],
+          "type": "string"
+        },
+        "origin": {
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "perspective": {
+          "enum": [
+            "side",
+            "top_down",
+            "board",
+            "third_person",
+            "interface",
+            "first_person",
+            "isometric"
+          ],
+          "type": "string"
+        },
+        "topology": {
+          "enum": [
+            "grid",
+            "continuous",
+            "slots",
+            "graph"
+          ],
+          "type": "string"
+        },
+        "unit": {
+          "enum": [
+            "px",
+            "m"
+          ],
+          "type": "string"
+        }
+      },
+      "required": [
+        "dimension",
+        "perspective",
+        "topology",
+        "unit",
+        "origin",
+        "cell_size"
+      ],
+      "type": "object"
+    },
+    "time": {
+      "additionalProperties": false,
+      "properties": {
+        "fixed_hz": {
+          "minimum": 0,
+          "pattern": "^(unknown|not_applicable)$",
+          "type": [
+            "number",
+            "string"
+          ]
+        },
+        "mode": {
+          "enum": [
+            "turn",
+            "realtime",
+            "event"
+          ],
+          "type": "string"
+        },
+        "pause": {
+          "enum": [
+            "freeze_all",
+            "freeze_simulation"
+          ],
+          "type": "string"
+        },
+        "presentation": {
+          "enum": [
+            "independent",
+            "simulation",
+            "audio"
+          ],
+          "type": "string"
+        },
+        "scheduler": {
+          "enum": [
+            "event",
+            "fixed",
+            "periodic",
+            "initiative",
+            "round",
+            "queue",
+            "audio"
+          ],
+          "type": "string"
+        }
+      },
+      "required": [
+        "mode",
+        "fixed_hz",
+        "pause",
+        "presentation",
+        "scheduler"
+      ],
+      "type": "object"
+    }
+  },
+  "required": [
+    "space",
+    "time",
+    "input",
+    "motion_physics",
+    "camera",
+    "integration",
+    "loop",
+    "resources_rules"
+  ],
+  "title": "Local 04 candidate profile v3",
+  "type": "object"
+}

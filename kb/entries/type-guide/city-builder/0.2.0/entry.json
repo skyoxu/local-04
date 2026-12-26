@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "城市建造",
+    "城市建设",
+    "城市规划"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "design": {
+      "advance": "服务可达后人口与税收增长",
+      "contrast": "装饰建造无需人口反馈",
+      "decision": "平衡分区、道路和公共服务",
+      "en": "City Builder",
+      "failure": "断路地块无法接入服务",
+      "keywords": [
+        "城市建设",
+        "城市规划"
+      ],
+      "primary": [
+        "模拟",
+        "策略"
+      ],
+      "review": [
+        {
+          "project_choice": "分区大小",
+          "rule": "放置检查地块及道路",
+          "section": "Core decision"
+        },
+        {
+          "project_choice": "服务半径",
+          "rule": "服务只覆盖可达区域",
+          "section": "State transition"
+        },
+        {
+          "project_choice": "税率",
+          "rule": "税费和维护分账",
+          "section": "Boundary and recovery"
+        }
+      ],
+      "zh": "城市建造"
+    },
+    "known_gaps": [],
+    "role": "reference-only",
+    "sections": [
+      "Core decision",
+      "State transition",
+      "Boundary and recovery"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "city-builder"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "b7e3590ff28e4ee3e0e88f19838a3e35a2d5279f14807b91a35371c2a4973dec"
+    }
+  ],
+  "id": "city-builder",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "Local 04 editorial guidance",
+    "license": "Repository terms; verify redistribution separately"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "entries/type-guide/city-builder/0.2.0/body.md",
+    "revision": "b7e3590ff28e4ee3e0e88f19838a3e35a2d5279f14807b91a35371c2a4973dec",
+    "source": "Local 04 editorial"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "平衡分区、道路和公共服务。服务可达后人口与税收增长。",
+  "title": "City Builder",
+  "version": "0.2.0"
+}

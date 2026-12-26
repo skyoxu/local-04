@@ -14,7 +14,40 @@
 
 [机器清单](local-02-m00.json)给出相对仓根的路径、原件和发行件各自的 SHA-256、登记元数据、来源、许可与历史目录摘要。各 ZIP 另有 template-manifest.json。只在原件中保留空 artifacts/.gdignore，解开发行物后在项目内补建。GDScript 参考 newrouge 47c8e1f0，保留出处。C# 源码许可见 [LICENSE.txt](../../kb/entries/engineering-template/local04.godot.windows-csharp/0.1.0/src/LICENSE.txt)。引擎、SDK 与运行时包另备。
 
-## 复现读取
+## M00 增量交付与复验
+
+本节适用 Local 02 已支持两版配套清单的读取器。原发行记录及旧版用法保留在下文。Local 04 的模板依据为 `3e97c760bf0bc4ac0dd83dab9832cdc8bc13046f`。本轮对接的 Local 02 文件 `local02/blueprint.py` 的 SHA-256 为 `d18e9ff60115dc55ed5b18dc3a277f5226161218766092426d655c4d18d4b7d4`。读取器仍核对模板来源，不能任意替换仓根。配套目录与只读 kb 分开提供，原发布清单不增加字段。见 [增量约束与复验顺序](../../_bmad-output/initiative-local-04/m00-repair.md) 和 [ADR-0047](../adr/ADR-0047-m00-publication-and-extensions.md)。
+
+| 配套清单 | SHA-256 | 每种语言所需文件，另加清单 |
+|---|---|---|
+| [v1](../templates/m00/engineering-extensions-1/manifest.json) | `cb71945fce733f7e708249784350874ba3ff00252754d1d6607220aa47b85f3e` | 三份，保留原显示示例 |
+| [v2](../templates/m00/engineering-extensions-2/manifest.json) | `ffb94e686c42717df6922362885d15e9883df712a7ffd30d55c56ad0daef7cdb` | 五份，含独立计数器与检查脚本 |
+
+在 Local 04 仓根执行。全量检查需要十份文件。单语言交付在指定目录使用 `--root` 并选择 `--language`。
+
+```powershell
+python -B kb/tool/local_kb_admin.py validate
+python -B -m unittest discover -s kb/tool/tests -p "test_m00*.py" -v
+python -B -m unittest discover -s kb/tool/tests -p test_publication_gate.py -v
+python -B kb/tool/verify_m00_extensions.py
+python -B kb/tool/verify_m00_extensions.py --language GDScript
+python -B kb/tool/verify_m00_extensions.py --language "C#"
+```
+
+在与本轮固定依据相符的 Local 02 开发环境中，仅查询模板。示例假设相邻目录是上述基线工作区。
+
+```powershell
+$source = (Resolve-Path ../local04).Path
+$extras = Join-Path $source 'docs/templates/m00/engineering-extensions-2'
+python -B -m local02 template $source --language GDScript --extensions $extras
+python -B -m local02 template $source --language "C#" --extensions $extras
+```
+
+- **默认读取**。不传快照应读到上表三项 published，条目摘要与发布清单一致。指针缺失、摘要错误或回退到缺少发布决定的目录时，validate 和 export-readonly 必须失败。显式传入原快照可读回当时状态。
+- **单语言恢复**。项目可选文件只有该语言说明。以 extension.source 和 manifest_sha256 定位同版资料，按 recovery.required 恢复并复核后重试。另一语言缺件不阻断。所选资料缺失返回 extension_missing，内容或清单摘要错误返回 extension_digest。不得跳过摘要校验。
+- **独立实验**。按 [GDScript](../templates/m00/engineering-extensions-2/usage-gdscript.md) 或 [C#](../templates/m00/engineering-extensions-2/usage-csharp.md) 说明在不同副本运行显示与替换实验。先验证原输入、等帧空跑及错误释放。再按挂载、退出、重挂、退出观察 K 键计数和回调均为 1、1、2、2。原计数及信号始终为零，末次解绑后恢复空格只加一。若未停用原输入，实验必须失败。原工程及发行包不接收这些检查脚本。
+
+## 原交付的读取方式
 
 在 Local 04 仓根用 Python 3.11+ 运行。只读导出目标须为空缺的新目录。复用已有交付时先核对该目录下的快照和摘要。
 
@@ -25,7 +58,7 @@ python -B kb/tool/local_kb.py open local04.godot.windows-csharp@0.1.0 --snapshot
 python -B kb/tool/local_kb_admin.py export-readonly --output artifacts/kb/m00-delivery/kbs-f328bb9082a962b0/kb
 ```
 
-**现有 Local 02 请把请求中的 kb 指向上一步导出的 kb 绝对路径。** 也可单独检出 `75ea15cba77f991dc49a6fc989cdb15b7462ca14` 使用其仓根。不要把持续更新的 main 仓根传给旧版新建流程。该读取器检查 Git HEAD，并按表中两份历史目录读取 candidate。只读包保留历史和正式目录，历史结果与原交付一致。改用正式快照需要 Local 02 后续显式更新受信任版本和生命周期校验，不应跳过检查。历史工程继续按原采用记录重开。
+**旧版 Local 02 使用上一步导出的 kb 绝对路径。** 也可单独检出 `75ea15cba77f991dc49a6fc989cdb15b7462ca14` 使用其仓根。不要把持续更新的 main 仓根传给旧版新建流程。该读取器检查 Git HEAD，并按表中两份历史目录读取 candidate。只读包保留历史和正式目录，历史结果与原交付一致。改用正式快照需要 Local 02 后续显式更新受信任版本和生命周期校验，不应跳过检查。历史工程继续按原采用记录重开。
 
 在 Local 02 开发根运行，按实际位置替换示例中的相对路径。示例仅查询，不操作游戏。
 
@@ -36,7 +69,7 @@ python -B -m local02 kb $kb --ref local04.godot.windows-gdscript@0.1.1
 python -B -m local02 kb $kb --ref local04.godot.windows-csharp@0.1.0
 ```
 
-## 本次复验范围
+## 原交付复验范围
 
 - Local 04 使用与 GitHub main 核对过的 75ea15cb 独立 Git 副本，只检出 kb 和根文件。另一轮使用新发布数据导出的独立只读包。两轮均不带开发日志、未登记的模板文件或历史运行目录。
 - Local 02 当时尚无提交。复制 local02/*.py、evidence/handoff-manifest.json 和本机所需工具到独立目录。读取器 kb.py 的 SHA-256 为 `20b694483112d6666df7a36a34c5af026ccee6cf1e94692002b5b20ef7336c06`。七份源码按文件名映射到各自的 SHA-256，调用 Python json.dumps(mapping, sort_keys=True) 后取 UTF-8 SHA-256 得 `363868e09dcaaab4cd464db5a4583c3d05610912e3ad3c349974f0f6cf90be2c`。其他会话此后修改的源码另行验收。

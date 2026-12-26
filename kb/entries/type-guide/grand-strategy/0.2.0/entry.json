@@ -1,0 +1,78 @@
+{
+  "aliases": [
+    "大策略与4X",
+    "4X",
+    "帝国策略"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "design": {
+      "advance": "控制领土并完成一项胜利目标",
+      "contrast": "战术对局可只覆盖一场战斗",
+      "decision": "在探索扩张开发与冲突之间分配预算",
+      "en": "4X Strategy",
+      "failure": "维护费超过供给时暂停扩张",
+      "keywords": [
+        "4X",
+        "帝国策略"
+      ],
+      "primary": [
+        "策略"
+      ],
+      "review": [
+        {
+          "project_choice": "视野半径",
+          "rule": "探索逐步揭示地图",
+          "section": "Core decision"
+        },
+        {
+          "project_choice": "产量公式",
+          "rule": "城市产出先扣维护",
+          "section": "State transition"
+        },
+        {
+          "project_choice": "胜利路径",
+          "rule": "回合末统一判胜",
+          "section": "Boundary and recovery"
+        }
+      ],
+      "zh": "大策略与4X"
+    },
+    "known_gaps": [],
+    "role": "reference-only",
+    "sections": [
+      "Core decision",
+      "State transition",
+      "Boundary and recovery"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "grand-strategy"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "19d39137201839f6e7158c7a68bb8bb7981db29da54a5f72e71372f77f347378"
+    }
+  ],
+  "id": "grand-strategy",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "Local 04 editorial guidance",
+    "license": "Repository terms; verify redistribution separately"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "entries/type-guide/grand-strategy/0.2.0/body.md",
+    "revision": "19d39137201839f6e7158c7a68bb8bb7981db29da54a5f72e71372f77f347378",
+    "source": "Local 04 editorial"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "在探索扩张开发与冲突之间分配预算。控制领土并完成一项胜利目标。",
+  "title": "4X Strategy",
+  "version": "0.2.0"
+}

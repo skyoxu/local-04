@@ -1,0 +1,282 @@
+[
+  {
+    "guide": "action-platformer@0.1.0",
+    "skeleton": "skeleton.platform_jump@0.2.0",
+    "section": "Movement System",
+    "basis": "direct",
+    "anchor": "Jump mechanics"
+  },
+  {
+    "guide": "action-platformer@0.1.0",
+    "skeleton": "skeleton.third_person@0.2.0",
+    "section": "Movement System",
+    "basis": "conditional",
+    "anchor": "Running/walking speed"
+  },
+  {
+    "guide": "adventure@0.1.0",
+    "skeleton": "skeleton.topdown_move@0.2.0",
+    "section": "Exploration Mechanics",
+    "basis": "conditional",
+    "anchor": "Movement and traversal"
+  },
+  {
+    "guide": "adventure@0.1.0",
+    "skeleton": "skeleton.branch_choice@0.2.0",
+    "section": "Character Interaction",
+    "basis": "direct",
+    "anchor": "Dialogue system"
+  },
+  {
+    "guide": "card-game@0.1.0",
+    "skeleton": "skeleton.card_battle@0.1.0",
+    "section": "Turn Structure",
+    "basis": "direct",
+    "anchor": "Turn phases"
+  },
+  {
+    "guide": "fighting@0.1.0",
+    "skeleton": "skeleton.aim_evade@0.2.0",
+    "section": "Defensive Mechanics",
+    "basis": "conditional",
+    "anchor": "Dodging/rolling/backdashing"
+  },
+  {
+    "guide": "horror@0.1.0",
+    "skeleton": "skeleton.third_person@0.2.0",
+    "section": "Fear Mechanics",
+    "basis": "inferred",
+    "anchor": "Vulnerability (combat avoidance, hiding)"
+  },
+  {
+    "guide": "horror@0.1.0",
+    "skeleton": "skeleton.topdown_move@0.2.0",
+    "section": "Safe Zones and Respite",
+    "basis": "conditional",
+    "anchor": "Temporary refuge mechanics"
+  },
+  {
+    "guide": "idle-incremental@0.1.0",
+    "skeleton": "skeleton.production@0.2.0",
+    "section": "Automation Systems",
+    "basis": "conditional",
+    "anchor": "Automation tiers"
+  },
+  {
+    "guide": "metroidvania@0.1.0",
+    "skeleton": "skeleton.platform_jump@0.2.0",
+    "section": "Ability-Gating System",
+    "basis": "conditional",
+    "anchor": "Core abilities"
+  },
+  {
+    "guide": "metroidvania@0.1.0",
+    "skeleton": "skeleton.grid_explore@0.1.0",
+    "section": "Interconnected World Map",
+    "basis": "conditional",
+    "anchor": "Map reveal mechanics"
+  },
+  {
+    "guide": "moba@0.1.0",
+    "skeleton": "skeleton.topdown_move@0.2.0",
+    "section": "Lane Structure and Map",
+    "basis": "conditional",
+    "anchor": "Lane configuration"
+  },
+  {
+    "guide": "moba@0.1.0",
+    "skeleton": "skeleton.aim_evade@0.2.0",
+    "section": "Hero/Champion Roster",
+    "basis": "conditional",
+    "anchor": "Unique abilities per hero"
+  },
+  {
+    "guide": "party-game@0.1.0",
+    "skeleton": "skeleton.beat_window@0.2.0",
+    "section": "Minigame Variety",
+    "basis": "inferred",
+    "anchor": "reflex"
+  },
+  {
+    "guide": "party-game@0.1.0",
+    "skeleton": "skeleton.circuit_drive@0.2.0",
+    "section": "Minigame Variety",
+    "basis": "conditional",
+    "anchor": "racing"
+  },
+  {
+    "guide": "puzzle@0.1.0",
+    "skeleton": "skeleton.grid_place@0.2.0",
+    "section": "Core Puzzle Mechanics",
+    "basis": "conditional",
+    "anchor": "Constraint systems"
+  },
+  {
+    "guide": "puzzle@0.1.0",
+    "skeleton": "skeleton.grid_explore@0.1.0",
+    "section": "Core Puzzle Mechanics",
+    "basis": "inferred",
+    "anchor": "Primary puzzle mechanic(s)"
+  },
+  {
+    "guide": "racing@0.1.0",
+    "skeleton": "skeleton.circuit_drive@0.2.0",
+    "section": "Race Mechanics",
+    "basis": "direct",
+    "anchor": "Lap tracking and position"
+  },
+  {
+    "guide": "rhythm@0.1.0",
+    "skeleton": "skeleton.beat_window@0.2.0",
+    "section": "Timing Windows",
+    "basis": "direct",
+    "anchor": "Timing windows"
+  },
+  {
+    "guide": "roguelike@0.1.0",
+    "skeleton": "skeleton.grid_explore@0.1.0",
+    "section": "Procedural Generation",
+    "basis": "inferred",
+    "anchor": "Level generation algorithm"
+  },
+  {
+    "guide": "roguelike@0.1.0",
+    "skeleton": "skeleton.card_battle@0.1.0",
+    "section": "Item and Upgrade System",
+    "basis": "inferred",
+    "anchor": "Build variety"
+  },
+  {
+    "guide": "rpg@0.1.0",
+    "skeleton": "skeleton.third_person@0.2.0",
+    "section": "World and Exploration",
+    "basis": "conditional",
+    "anchor": "Points of interest"
+  },
+  {
+    "guide": "rpg@0.1.0",
+    "skeleton": "skeleton.branch_choice@0.2.0",
+    "section": "NPC and Dialogue",
+    "basis": "direct",
+    "anchor": "Dialogue trees"
+  },
+  {
+    "guide": "rpg@0.1.0",
+    "skeleton": "skeleton.card_battle@0.1.0",
+    "section": "Combat System",
+    "basis": "inferred",
+    "anchor": "Combat style"
+  },
+  {
+    "guide": "sandbox@0.1.0",
+    "skeleton": "skeleton.grid_place@0.2.0",
+    "section": "Creation Tools",
+    "basis": "direct",
+    "anchor": "Precision controls (snap, free, grid)"
+  },
+  {
+    "guide": "sandbox@0.1.0",
+    "skeleton": "skeleton.third_person@0.2.0",
+    "section": "Tools and Editing",
+    "basis": "inferred",
+    "anchor": "Testing/preview modes"
+  },
+  {
+    "guide": "shooter@0.1.0",
+    "skeleton": "skeleton.aim_evade@0.2.0",
+    "section": "Aiming and Combat Mechanics",
+    "basis": "conditional",
+    "anchor": "twin-stick"
+  },
+  {
+    "guide": "shooter@0.1.0",
+    "skeleton": "skeleton.third_person@0.2.0",
+    "section": "Arena and Level Design",
+    "basis": "conditional",
+    "anchor": "verticality"
+  },
+  {
+    "guide": "simulation@0.1.0",
+    "skeleton": "skeleton.production@0.2.0",
+    "section": "Economic and Resource Loops",
+    "basis": "conditional",
+    "anchor": "Economic balance and pacing"
+  },
+  {
+    "guide": "simulation@0.1.0",
+    "skeleton": "skeleton.grid_place@0.2.0",
+    "section": "Building and Construction",
+    "basis": "direct",
+    "anchor": "Grid system (free placement, snap-to-grid, tiles)"
+  },
+  {
+    "guide": "sports@0.1.0",
+    "skeleton": "skeleton.topdown_move@0.2.0",
+    "section": "Physics and Realism",
+    "basis": "conditional",
+    "anchor": "player movement"
+  },
+  {
+    "guide": "strategy@0.1.0",
+    "skeleton": "skeleton.production@0.2.0",
+    "section": "Resource Systems",
+    "basis": "direct",
+    "anchor": "Gathering mechanics"
+  },
+  {
+    "guide": "strategy@0.1.0",
+    "skeleton": "skeleton.grid_explore@0.1.0",
+    "section": "Map and Terrain",
+    "basis": "conditional",
+    "anchor": "Terrain effects"
+  },
+  {
+    "guide": "survival@0.1.0",
+    "skeleton": "skeleton.grid_place@0.2.0",
+    "section": "Base Building",
+    "basis": "conditional",
+    "anchor": "Base location and planning"
+  },
+  {
+    "guide": "survival@0.1.0",
+    "skeleton": "skeleton.third_person@0.2.0",
+    "section": "World Structure",
+    "basis": "conditional",
+    "anchor": "navigation systems"
+  },
+  {
+    "guide": "text-based@0.1.0",
+    "skeleton": "skeleton.branch_choice@0.2.0",
+    "section": "Input System",
+    "basis": "direct",
+    "anchor": "Choice-based (numbered/lettered options)"
+  },
+  {
+    "guide": "tower-defense@0.1.0",
+    "skeleton": "skeleton.grid_place@0.2.0",
+    "section": "Path and Placement Strategy",
+    "basis": "direct",
+    "anchor": "Placement restrictions"
+  },
+  {
+    "guide": "tower-defense@0.1.0",
+    "skeleton": "skeleton.production@0.2.0",
+    "section": "Economy and Resources",
+    "basis": "conditional",
+    "anchor": "passive"
+  },
+  {
+    "guide": "turn-based-tactics@0.1.0",
+    "skeleton": "skeleton.grid_explore@0.1.0",
+    "section": "Grid System and Movement",
+    "basis": "conditional",
+    "anchor": "Movement range calculation"
+  },
+  {
+    "guide": "visual-novel@0.1.0",
+    "skeleton": "skeleton.branch_choice@0.2.0",
+    "section": "Choice Impact System",
+    "basis": "direct",
+    "anchor": "Flag tracking"
+  }
+]

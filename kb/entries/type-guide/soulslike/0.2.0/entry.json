@@ -1,0 +1,79 @@
+{
+  "aliases": [
+    "类魂",
+    "魂系",
+    "Soulslike"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "design": {
+      "advance": "冒险推进到下一处休整点",
+      "contrast": "高难度本身不足以定义风险回收",
+      "decision": "分配耐力用于进攻或回避",
+      "en": "Souls-like",
+      "failure": "失去携带资源并留下可回收记录",
+      "keywords": [
+        "魂系",
+        "Soulslike"
+      ],
+      "primary": [
+        "动作",
+        "角色扮演"
+      ],
+      "review": [
+        {
+          "project_choice": "恢复时长",
+          "rule": "出招和闪避争用耐力",
+          "section": "Core decision"
+        },
+        {
+          "project_choice": "刷新名单",
+          "rule": "休整刷新指定敌人",
+          "section": "State transition"
+        },
+        {
+          "project_choice": "回收范围",
+          "rule": "再次死亡前仅一处遗失记录",
+          "section": "Boundary and recovery"
+        }
+      ],
+      "zh": "类魂"
+    },
+    "known_gaps": [],
+    "role": "reference-only",
+    "sections": [
+      "Core decision",
+      "State transition",
+      "Boundary and recovery"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "soulslike"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "880970a41222a6a41aace88529fab241cdd1d8d4dae6d96df5f331c169cf779f"
+    }
+  ],
+  "id": "soulslike",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "Local 04 editorial guidance",
+    "license": "Repository terms; verify redistribution separately"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "entries/type-guide/soulslike/0.2.0/body.md",
+    "revision": "880970a41222a6a41aace88529fab241cdd1d8d4dae6d96df5f331c169cf779f",
+    "source": "Local 04 editorial"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "分配耐力用于进攻或回避。冒险推进到下一处休整点。",
+  "title": "Souls-like",
+  "version": "0.2.0"
+}

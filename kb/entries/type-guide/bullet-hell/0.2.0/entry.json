@@ -1,0 +1,78 @@
+{
+  "aliases": [
+    "弹幕射击",
+    "弹幕",
+    "Danmaku"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "design": {
+      "advance": "躲过攻击段后获得输出窗口",
+      "contrast": "射击频率高不代表密集弹幕规避",
+      "decision": "读弹幕空隙并调整站位",
+      "en": "Bullet Hell",
+      "failure": "核心碰撞区接触弹体时损失生命",
+      "keywords": [
+        "弹幕",
+        "Danmaku"
+      ],
+      "primary": [
+        "动作"
+      ],
+      "review": [
+        {
+          "project_choice": "图案周期",
+          "rule": "轨迹先预警再进入判定",
+          "section": "Core decision"
+        },
+        {
+          "project_choice": "判定半径",
+          "rule": "视觉轮廓和有效碰撞区分离",
+          "section": "State transition"
+        },
+        {
+          "project_choice": "保护时长",
+          "rule": "复活清理危险区",
+          "section": "Boundary and recovery"
+        }
+      ],
+      "zh": "弹幕射击"
+    },
+    "known_gaps": [],
+    "role": "reference-only",
+    "sections": [
+      "Core decision",
+      "State transition",
+      "Boundary and recovery"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "bullet-hell"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "73849311a348f9b39426f362e469c9cfae56bb3ffad482e9fb4136a436cacc51"
+    }
+  ],
+  "id": "bullet-hell",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "Local 04 editorial guidance",
+    "license": "Repository terms; verify redistribution separately"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "entries/type-guide/bullet-hell/0.2.0/body.md",
+    "revision": "73849311a348f9b39426f362e469c9cfae56bb3ffad482e9fb4136a436cacc51",
+    "source": "Local 04 editorial"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "读弹幕空隙并调整站位。躲过攻击段后获得输出窗口。",
+  "title": "Bullet Hell",
+  "version": "0.2.0"
+}

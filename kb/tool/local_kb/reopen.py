@@ -105,6 +105,10 @@ def reopen(root, request, catalog):
                  retired=row["lifecycle"] == "retired", retired_dependencies=retired)
     if original["details"]:
         entry["details"] = original["details"]
+    if row["kind"] == "module" and "module_contract" in row.get("details", {}):
+        entry["details"] = row["details"]
+    if row["kind"] == "type-guide" and "design" in row.get("details", {}):
+        entry["details"] = dict(row["details"], aliases=row["aliases"])
     if row["kind"] == "capability" and original["details"]:
         entry["details"] = dict(original["details"], aliases=original["aliases"])
     if row["kind"] == "light-preset" and original["details"]:

@@ -1,0 +1,19 @@
+{
+  "base_version": "2.0.0",
+  "capability_receipt_sha256": "57199c9b2551bef1c091c0757c4ed7611e9ab1c3f6720882e2021f5becbc12a4",
+  "catalog_sha256": "5743077a2a6f33afb0bb0e9b9b68fcc030e96372a9096fde1a8fc4f5245dbdc7",
+  "files": {
+    "associations.json": "d2b5047fefa858768038b74a81be706faed3b90fbbe4034601f674870fecda6b",
+    "connections.json": "9ddc341ca51f3f5ede916ceb8660eedb04a1e5626ba620205cd02fef7b37cc3f",
+    "extensions.json": "37a0870c7bcd21c08bc39b674b6cb08b13c92df1d026b43e9dba60776f34cf40",
+    "original-guides.json": "db22723fef71bf0f602376c376311c39656ed2624443ad5b0f6b76c84713c7a5",
+    "presets.json": "51dcbf728861055857cd8f035d8302d57bc4e721c6bc87adc2a23772b6a37a08",
+    "skeletons.json": "2ddb7573e0f49119548a628f62bea520a7aa7b3af2a77ee2c3555fc269ce3c9f",
+    "steam.json": "6837baaedad6111e0c67ada8c7ea8711b9062877e64c04bdf5939824c01460ec"
+  },
+  "h2_eligible": false,
+  "profile_schema_sha256": "58cbe3a9001fbe7b01b66ceed2daf88c475dd03bfae5bdda501f7a7b810ab080",
+  "schema": "local04.mechanics.candidates.v3",
+  "snapshot_id": "kbs-b380cd49fe1cb66f",
+  "version": "3.0.0"
+}

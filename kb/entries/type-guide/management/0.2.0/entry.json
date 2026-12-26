@@ -1,0 +1,81 @@
+{
+  "aliases": [
+    "经营管理",
+    "经营",
+    "大亨",
+    "Tycoon"
+  ],
+  "archive_state": "present",
+  "dependencies": [],
+  "details": {
+    "design": {
+      "advance": "经营周期结束形成净收益",
+      "contrast": "纯建造未必有收入成本闭环",
+      "decision": "权衡定价扩张和现金储备",
+      "en": "Management",
+      "failure": "现金不足无法新增投资",
+      "keywords": [
+        "经营",
+        "大亨",
+        "Tycoon"
+      ],
+      "primary": [
+        "模拟",
+        "策略"
+      ],
+      "review": [
+        {
+          "project_choice": "预算",
+          "rule": "先确认投资能力",
+          "section": "Core decision"
+        },
+        {
+          "project_choice": "价格弹性",
+          "rule": "供需约束实际成交",
+          "section": "State transition"
+        },
+        {
+          "project_choice": "结算日",
+          "rule": "周期末合并收支",
+          "section": "Boundary and recovery"
+        }
+      ],
+      "zh": "经营管理"
+    },
+    "known_gaps": [],
+    "role": "reference-only",
+    "sections": [
+      "Core decision",
+      "State transition",
+      "Boundary and recovery"
+    ]
+  },
+  "facets": {
+    "genre": [
+      "management"
+    ],
+    "primary_eligible": false
+  },
+  "files": [
+    {
+      "path": "body.md",
+      "sha256": "a1dda26ade3ac324baf1e6e4d0659063851fdd2c3cb987cb4b84d2feb41b4f46"
+    }
+  ],
+  "id": "management",
+  "kind": "type-guide",
+  "license": {
+    "attribution": "Local 04 editorial guidance",
+    "license": "Repository terms; verify redistribution separately"
+  },
+  "maturity": "guidance",
+  "provenance": {
+    "path": "entries/type-guide/management/0.2.0/body.md",
+    "revision": "a1dda26ade3ac324baf1e6e4d0659063851fdd2c3cb987cb4b84d2feb41b4f46",
+    "source": "Local 04 editorial"
+  },
+  "schema": "local-kb.entry.v1",
+  "summary": "权衡定价扩张和现金储备。经营周期结束形成净收益。",
+  "title": "Management",
+  "version": "0.2.0"
+}

@@ -38,6 +38,16 @@ def score(row, text, terms):
     if not terms:
         return 0, ["filtered"], []
     fields = [row["id"], row["title"], row["summary"], *row["aliases"]]
+    if row["kind"] == "module" and (c := row.get("details", {}).get("module_contract")):
+        fields.extend(c["keywords"] + [c["behavior"], c["parent"]])
+        for key in ("method", "signal", "reads", "writes", "effects", "dependency", "driver", "trigger"):
+            values = row["facets"].get(key, [])
+            fields.extend(values if isinstance(values, list) else [values])
+    if row["kind"] == "type-guide" and "design" in row.get("details", {}):
+        for key in ("steam_genre", "related_genre", "related_subgenre"):
+            fields.extend(row["facets"][key])
+        if len(terms) > 1:
+            terms = [t for t in terms if t not in ("game", "games")] or terms
     searchable = "\n".join(fields).casefold()
     matched = [term for term in terms if term in searchable]
     coverage = 100 * len(matched) // len(terms)
