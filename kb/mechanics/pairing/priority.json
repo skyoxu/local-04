@@ -1,0 +1,104 @@
+{
+  "guides": {
+    "action-platformer": [
+      "side.scrolling action",
+      "grappling.hook action",
+      "横版动作",
+      "抓钩动作"
+    ],
+    "adventure": [
+      "dialogue.driven incident",
+      "叙事冒险"
+    ],
+    "bullet-hell": [
+      "bullet curtains",
+      "弹幕躲避"
+    ],
+    "factory": [
+      "factory optimization",
+      "工厂优化"
+    ],
+    "memory-game": [
+      "spatial.memory",
+      "numerosity recognition",
+      "visually tracks.{0,26}identity",
+      "空间记忆"
+    ],
+    "rts": [
+      "real.time strategy",
+      "即时战略"
+    ],
+    "simulation": [
+      "restoration simulation",
+      "模拟经营"
+    ],
+    "skill-arcade": [
+      "one.button motion.control",
+      "单键控制"
+    ],
+    "sports": [
+      "action sports",
+      "动作体育"
+    ],
+    "stealth": [
+      "social.stealth",
+      "stealth adventure",
+      "社交潜行"
+    ],
+    "strategy": [
+      "planning game",
+      "规划游戏"
+    ],
+    "survival": [
+      "survival.crafting",
+      "生存制作"
+    ]
+  },
+  "loops": {
+    "branch_choice": [
+      "dialogue.driven",
+      "对话驱动"
+    ],
+    "constraints": [
+      "boolean puzzle",
+      "布尔谜题"
+    ],
+    "draw_path": [
+      "draw.{0,36}(?:drag|ramp|swipe|pointer)",
+      "画出路径",
+      "绘制斜坡"
+    ],
+    "excavation": [
+      "archaeological excavation",
+      "考古发掘",
+      "地层挖掘"
+    ],
+    "melee": [
+      "land a hit.{0,55}swap",
+      "hit.{0,30}continue the combo",
+      "命中后切换"
+    ],
+    "proximity_attack": [
+      "auto.combat by position",
+      "proximity attack",
+      "自动近身攻击",
+      "范围内自动攻击"
+    ],
+    "pursuit": [
+      "evad.{0,16}pursuit",
+      "chase sequence",
+      "chases\\b(?!\\s+(?:wpm|records?|scores?|points?|rank))",
+      "躲避追捕"
+    ],
+    "push": [
+      "pushes? .{0,65}into fixed",
+      "推入固定",
+      "推箱子"
+    ],
+    "slide": [
+      "move by sliding",
+      "slides? in a straight line",
+      "只能滑行"
+    ]
+  }
+}

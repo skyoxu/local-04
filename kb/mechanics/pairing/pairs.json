@@ -1,0 +1,186 @@
+{
+  "aim_evade+equipment": {
+    "control": "",
+    "guard": "no_mid_hit_resize",
+    "mode": "direct",
+    "other": "equipment",
+    "root": "aim_evade",
+    "route": "recalculate_hitbox_after_gear_change"
+  },
+  "aim_evade+projectile": {
+    "control": "aim_evade",
+    "guard": "projectile_reads_normalized_direction",
+    "mode": "owner",
+    "other": "projectile",
+    "root": "aim_evade",
+    "route": "sample_aim_once_before_fire"
+  },
+  "ball+schedule": {
+    "control": "",
+    "guard": "never_advance_on_contact",
+    "mode": "direct",
+    "other": "schedule",
+    "root": "ball",
+    "route": "advance_fixture_after_match_end"
+  },
+  "beat_window+recall": {
+    "control": "",
+    "guard": "silence_input_during_preview",
+    "mode": "direct",
+    "other": "recall",
+    "root": "beat_window",
+    "route": "reveal_then_accept_timed_replay"
+  },
+  "beat_window+route": {
+    "control": "",
+    "guard": "keep_audio_clock_authoritative",
+    "mode": "direct",
+    "other": "route",
+    "root": "beat_window",
+    "route": "consume_judgment_before_routing"
+  },
+  "branch_choice+schedule": {
+    "control": "planning",
+    "guard": "one_modal_cancel_handler",
+    "mode": "stage",
+    "other": "schedule",
+    "root": "branch_choice",
+    "route": "commit_calendar_before_dialogue"
+  },
+  "chain_blast+grid_place": {
+    "control": "placement",
+    "guard": "place_then_lock_targets",
+    "mode": "stage",
+    "other": "grid_place",
+    "root": "chain_blast",
+    "route": "commit_cells_before_detonation"
+  },
+  "deduction+constraints": {
+    "control": "",
+    "guard": "discard_invalid_constraint",
+    "mode": "direct",
+    "other": "constraints",
+    "root": "deduction",
+    "route": "apply_accepted_clue_before_elimination"
+  },
+  "disguise+branch_choice": {
+    "control": "dialogue",
+    "guard": "mutually_exclusive_choice_contexts",
+    "mode": "stage",
+    "other": "branch_choice",
+    "root": "disguise",
+    "route": "lock_identity_during_choice"
+  },
+  "geometry+craft": {
+    "control": "",
+    "guard": "reserve_material_once",
+    "mode": "direct",
+    "other": "craft",
+    "root": "geometry",
+    "route": "validate_shape_before_spending_material"
+  },
+  "logistics+production": {
+    "control": "",
+    "guard": "do_not_spend_undelivered_stock",
+    "mode": "direct",
+    "other": "production",
+    "root": "logistics",
+    "route": "reserve_finished_output_before_dispatch"
+  },
+  "logistics+route": {
+    "control": "planning",
+    "guard": "release_editor_before_shipment",
+    "mode": "stage",
+    "other": "route",
+    "root": "logistics",
+    "route": "commit_route_before_dispatch"
+  },
+  "match+schedule": {
+    "control": "",
+    "guard": "one_result_per_fixture",
+    "mode": "direct",
+    "other": "schedule",
+    "root": "match",
+    "route": "post_final_result_to_calendar"
+  },
+  "orders+grid_place": {
+    "control": "construction",
+    "guard": "placement_and_orders_are_modal",
+    "mode": "stage",
+    "other": "grid_place",
+    "root": "orders",
+    "route": "release_tile_cursor_before_unit_command"
+  },
+  "photography+topdown_move": {
+    "control": "",
+    "guard": "host_retains_view_control",
+    "mode": "direct",
+    "other": "topdown_move",
+    "root": "photography",
+    "route": "sample_world_pose_before_framing"
+  },
+  "platform_jump+combo": {
+    "control": "platform_jump",
+    "guard": "disable_melee_motor_and_camera",
+    "mode": "owner",
+    "other": "combo",
+    "root": "platform_jump",
+    "route": "use_platform_pose_before_melee_branch"
+  },
+  "platform_jump+run_build": {
+    "control": "intermission",
+    "guard": "pause_physics_during_turn_selection",
+    "mode": "stage",
+    "other": "run_build",
+    "root": "platform_jump",
+    "route": "finish_traversal_before_upgrade"
+  },
+  "production+grid_place": {
+    "control": "",
+    "guard": "rollback_full_slot",
+    "mode": "direct",
+    "other": "grid_place",
+    "root": "production",
+    "route": "reserve_space_before_starting_batch"
+  },
+  "proximity_attack+platform_jump": {
+    "control": "platform_jump",
+    "guard": "suppress_attack_movement_and_use_platform_body",
+    "mode": "owner",
+    "other": "platform_jump",
+    "root": "proximity_attack",
+    "route": "sample_host_position_before_proximity_check"
+  },
+  "pursuit+topdown_move": {
+    "control": "topdown_move",
+    "guard": "disable_pursuit_motor_and_camera",
+    "mode": "owner",
+    "other": "topdown_move",
+    "root": "pursuit",
+    "route": "feed_host_pose_to_visibility_test"
+  },
+  "slide+pursuit": {
+    "control": "slide",
+    "guard": "disable_pursuit_motor_and_sample_after_slide",
+    "mode": "owner",
+    "other": "pursuit",
+    "root": "slide",
+    "route": "convert_committed_cell_to_world_pose"
+  },
+  "survival_cycle+craft": {
+    "control": "survival_cycle",
+    "guard": "one_gather_and_one_debit_per_transaction",
+    "mode": "owner",
+    "other": "craft",
+    "root": "survival_cycle",
+    "route": "pass_committed_stock_to_recipe_check"
+  },
+  "tactics+run_build": {
+    "control": "",
+    "guard": "one_reward_per_encounter",
+    "mode": "direct",
+    "other": "run_build",
+    "root": "tactics",
+    "route": "settle_encounter_before_reward"
+  }
+}

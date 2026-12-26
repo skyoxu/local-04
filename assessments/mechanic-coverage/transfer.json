@@ -1,0 +1,35 @@
+{
+  "alias": {
+    "arcade": "skill-arcade",
+    "fps": "first-person-shooter",
+    "jrpg": "rpg",
+    "party": "party-game",
+    "platformer": "action-platformer",
+    "tactics": "turn-based-tactics"
+  },
+  "archive_sha256": "8629a706f17653793bc4fb02ec933f87b314d47135812bf6bd22f3021946f067",
+  "eligibility": "game",
+  "exclude": "conflicting label sets within duplicate texts or identical to A2Z100",
+  "input": "narrative.core_loop",
+  "metrics": [
+    "first_guide",
+    "guide",
+    "first_loop",
+    "loop"
+  ],
+  "rating": "proxy",
+  "revision": "98b5c2d77cb94b3cec0dffb8acce934bb1530f30",
+  "signature": {
+    "dialogue-choice-consequences": "branch_choice",
+    "evidence-deduction-puzzle": "deduction",
+    "grid-placement-puzzle": "grid_place",
+    "melee-primary-combat": "melee",
+    "precision-platforming": "platform_jump",
+    "real-time-unit-command": "orders",
+    "rhythm-tap-timing": "beat_window",
+    "stealth-detection-loop": "pursuit",
+    "tactics-grid-movement": "tactics",
+    "turn-based-party-combat": "turn_combat"
+  },
+  "unit": "unique_normalized_core_loop"
+}

@@ -1,0 +1,7 @@
+{
+  "members": [
+    "variant.disguise.field@0.1.0",
+    "skeleton.branch_choice@0.2.0"
+  ],
+  "policy": "disguise+branch_choice"
+}

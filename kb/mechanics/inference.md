@@ -1,14 +1,16 @@
-# 从 GDD 到机制组合草稿
+# 从 GDD 到机制组合草稿（1.0.0 历史版）
+
+当前默认版本为 [1.2.0](pairing.md)。以下数量、缺口与操作示例仅适用于 1.0.0。
 
 [推导清单](inference/manifest.json) · [设计约束](../../docs/adr/ADR-0053-mechanic-inference.md) · [百稿对照](../../assessments/mechanic-coverage/README.md)
 
 使用 Python 3.11+ 标准库，在仓库根目录执行。独立命令读取固定 v4 的 39 套骨架、44 份指南，并叠加下表 25 套候选及 `memory-game`、`skill-arcade` 两份检索指南。v4 的常规查询、主目录和发布状态维持原状。候选不签认，不执行游戏代码，也不读取工程目录。
 
 ```powershell
-python -B kb/tool/mechanic_infer.py list
-python -B kb/tool/mechanic_infer.py infer C:\design\draft.md
-python -B kb/tool/mechanic_infer.py open skeleton.recall@0.5.0
-python -B kb/tool/mechanic_infer.py check kb/mechanics/examples/draft.json
+python -B kb/tool/mechanic_infer.py --edition 1.0.0 list
+python -B kb/tool/mechanic_infer.py --edition 1.0.0 infer C:\design\draft.md
+python -B kb/tool/mechanic_infer.py --edition 1.0.0 open skeleton.recall@0.5.0
+python -B kb/tool/mechanic_infer.py --edition 1.0.0 check kb/mechanics/examples/draft.json
 ```
 
 ## 查看检索结果

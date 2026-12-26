@@ -1,0 +1,7 @@
+{
+  "members": [
+    "skeleton.proximity_attack@0.6.0",
+    "skeleton.platform_jump@0.2.0"
+  ],
+  "policy": "proximity_attack+platform_jump"
+}

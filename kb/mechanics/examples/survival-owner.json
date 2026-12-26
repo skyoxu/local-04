@@ -1,0 +1,7 @@
+{
+  "members": [
+    "variant.survival_cycle.side@0.1.0",
+    "skeleton.craft@0.3.0"
+  ],
+  "policy": "survival_cycle+craft"
+}

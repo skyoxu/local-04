@@ -1,0 +1,252 @@
+{
+  "genres": {
+    "action-platformer": [
+      "side.scrolling action",
+      "横版动作",
+      "grappling.hook action",
+      "抓钩动作"
+    ],
+    "bullet-hell": [
+      "bullet curtain",
+      "弹幕躲避"
+    ]
+  },
+  "more": {
+    "capture": [
+      "capturing monsters",
+      "capture command",
+      "捕捉怪物"
+    ],
+    "equipment": [
+      "fixed equipment",
+      "choose tools",
+      "tool selection",
+      "固定装备",
+      "选择工具",
+      "工具选择"
+    ],
+    "pursuit": [
+      "chases\\b",
+      "chase begins",
+      "chase sequence",
+      "逃脱追逐"
+    ],
+    "waves": [
+      "wave defense",
+      "波次防御"
+    ]
+  },
+  "pairs": {
+    "autonomy": [
+      "zoning"
+    ],
+    "companion": [
+      "orders",
+      "quest"
+    ],
+    "disguise": [
+      "branch_choice"
+    ],
+    "draw_path": [
+      "gravity"
+    ],
+    "excavation": [
+      "equipment"
+    ],
+    "grappling": [
+      "collect"
+    ],
+    "platform_jump": [
+      "light_shadow",
+      "paint"
+    ],
+    "projectile": [
+      "waves"
+    ],
+    "proximity_attack": [
+      "platform_jump",
+      "growth"
+    ],
+    "pursuit": [
+      "branch_choice"
+    ],
+    "tame": [
+      "market",
+      "capture"
+    ],
+    "typing": [
+      "triage"
+    ],
+    "vehicle": [
+      "stunt"
+    ],
+    "waves": [
+      "projectile"
+    ],
+    "zoning": [
+      "autonomy",
+      "logistics"
+    ]
+  },
+  "secondary": {
+    "capture": [
+      "capturing monsters",
+      "capture command",
+      "捕捉怪物"
+    ],
+    "collect": [
+      "capture/collection",
+      "snags? .{0,35}monsters",
+      "collectible pickup",
+      "收集入库",
+      "拾取入库"
+    ],
+    "equipment": [
+      "fixed equipment",
+      "choose tools",
+      "tool selection",
+      "固定装备",
+      "选择工具",
+      "工具选择"
+    ],
+    "gravity": [
+      "falls forever",
+      "free.fall",
+      "gravity acceleration",
+      "accelerat.{0,18}gravity",
+      "自由落体",
+      "重力加速"
+    ],
+    "light_shadow": [
+      "shadow.{0,45}platform",
+      "光影平台",
+      "影子平台",
+      "影子.{0,8}踏板"
+    ],
+    "paint": [
+      "neon spray",
+      "paint tank",
+      "spray.paint",
+      "喷漆",
+      "涂色区域",
+      "颜料槽"
+    ],
+    "stunt": [
+      "stunt rac",
+      "stunt driv",
+      "trick landing",
+      "特技驾驶",
+      "特技赛车",
+      "空中特技"
+    ],
+    "triage": [
+      "triage",
+      "优先救治",
+      "分诊",
+      "急诊调度"
+    ]
+  },
+  "terms": {
+    "autonomy": [
+      "autonomous (?:agent|resident|citizen|villager)",
+      "needs.driven agent",
+      "自主居民",
+      "居民自主",
+      "自主决策"
+    ],
+    "collect": [
+      "capture/collection",
+      "snags? .{0,35}monsters",
+      "collectible pickup",
+      "收集入库",
+      "拾取入库"
+    ],
+    "companion": [
+      "companion creature",
+      "command a pet",
+      "directing it to a work point",
+      "指挥伙伴",
+      "伙伴指令",
+      "派遣宠物"
+    ],
+    "excavation": [
+      "excavat",
+      "archaeolog.{0,30}dig",
+      "考古发掘",
+      "地层挖掘",
+      "考古挖掘",
+      "发掘文物"
+    ],
+    "gravity": [
+      "falls forever",
+      "free.fall",
+      "gravity acceleration",
+      "accelerat.{0,18}gravity",
+      "自由落体",
+      "重力加速"
+    ],
+    "light_shadow": [
+      "shadow.{0,45}platform",
+      "光影平台",
+      "影子平台",
+      "影子.{0,8}踏板"
+    ],
+    "paint": [
+      "neon spray",
+      "paint tank",
+      "spray.paint",
+      "喷漆",
+      "涂色区域",
+      "颜料槽"
+    ],
+    "proximity_attack": [
+      "auto.combat by position",
+      "proximity attack",
+      "auto.attack.{0,40}(?:nearby|range|nearest)",
+      "attack.{0,20}automatically.{0,35}range",
+      "自动近身攻击",
+      "范围内自动攻击",
+      "靠近自动攻击",
+      "站位自动战斗"
+    ],
+    "stunt": [
+      "stunt rac",
+      "stunt driv",
+      "trick landing",
+      "特技驾驶",
+      "特技赛车",
+      "空中特技"
+    ],
+    "take_away": [
+      "removing matches",
+      "take.{0,35}last match",
+      "take turns removing",
+      "remove.{0,18}from a pile",
+      "取石子",
+      "轮流取走",
+      "取走最后"
+    ],
+    "tame": [
+      "tames?\\b",
+      "tamed\\b",
+      "taming\\b",
+      "bond gauge",
+      "驯服",
+      "驯化"
+    ],
+    "triage": [
+      "triage",
+      "优先救治",
+      "分诊",
+      "急诊调度"
+    ],
+    "zoning": [
+      "zoning",
+      "development,.{0,25}conservation",
+      "permitted activities",
+      "区域划分",
+      "分区管制",
+      "划定区域"
+    ]
+  }
+}

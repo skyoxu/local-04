@@ -1,0 +1,2838 @@
+{
+  "autonomy": {
+    "guide": "simulation",
+    "profile": {
+      "camera": {
+        "bounds": "viewport",
+        "effects": [
+          "none"
+        ],
+        "mode": "fixed",
+        "orientation": "fixed",
+        "projection": "orthographic",
+        "transition": "场景切换重新计算画布映射",
+        "zoom": 1
+      },
+      "input": {
+        "bindings": [
+          {
+            "action": "adjust_incentive",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "inspect_agent",
+            "axis": "not_applicable",
+            "kind": "button"
+          }
+        ],
+        "buffer_ms": 0,
+        "context": "command",
+        "enabled_when": "仅在当前实例处于可操作阶段且时钟未暂停时响应",
+        "gestures": [
+          "press"
+        ],
+        "owner": "autonomy"
+      },
+      "integration": {
+        "actions": [
+          "adjust_incentive",
+          "inspect_agent"
+        ],
+        "events": [
+          {
+            "args": [
+              {
+                "name": "capacity",
+                "type": "int"
+              },
+              {
+                "name": "needs",
+                "type": "Dictionary"
+              },
+              {
+                "name": "reservations",
+                "type": "Dictionary"
+              },
+              {
+                "name": "policy_revision",
+                "type": "int"
+              }
+            ],
+            "name": "autonomy_resolved"
+          }
+        ],
+        "observable": "未满足条件时可拒绝命令，竞争同一席位时仅一人成功",
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "owner": "autonomy",
+        "save_scope": "campaign",
+        "serialize": [
+          "capacity",
+          "needs",
+          "reservations",
+          "policy_revision"
+        ],
+        "slots": [
+          {
+            "name": "autonomy_rules",
+            "required": true,
+            "type": "Resource"
+          }
+        ],
+        "state": [
+          {
+            "name": "capacity",
+            "type": "int"
+          },
+          {
+            "name": "needs",
+            "type": "Dictionary"
+          },
+          {
+            "name": "reservations",
+            "type": "Dictionary"
+          },
+          {
+            "name": "policy_revision",
+            "type": "int"
+          },
+          {
+            "name": "deciding",
+            "type": "bool"
+          }
+        ],
+        "teardown": [
+          "disable_input",
+          "unbind_events",
+          "release_resources"
+        ]
+      },
+      "loop": {
+        "advance": "决策步读取有效规则快照，按需求和代价评分，原子预留资源并在行动结束后更新需求",
+        "complete": "需求稳定、实体离场或模拟时段结束",
+        "decision": "调整服务与激励并观察个体需求变化",
+        "entry": "读取自主实体需求与决策配置及初始快照",
+        "interrupt": "finish_step",
+        "reject": "规则过期、资源已被预订或目标不可达",
+        "respawn": {
+          "effect": "not_applicable",
+          "preserve": [
+            "capacity",
+            "needs",
+            "reservations",
+            "policy_revision",
+            "deciding"
+          ],
+          "restore": []
+        },
+        "restart": {
+          "effect": "恢复初始状态并重置本轮记录",
+          "preserve": [],
+          "restore": [
+            "capacity",
+            "needs",
+            "reservations",
+            "policy_revision",
+            "deciding"
+          ]
+        },
+        "stages": [
+          "prepare",
+          "observe",
+          "validate",
+          "resolve",
+          "autonomy_resolved"
+        ],
+        "subcycle": "phase"
+      },
+      "motion_physics": {
+        "acceleration": "not_applicable",
+        "backend": "manual",
+        "body": "none",
+        "collision": "none",
+        "gravity": "not_applicable",
+        "grid_step": "not_applicable",
+        "ground": "not_applicable",
+        "layer": 0,
+        "mask": 0,
+        "max_speed": "not_applicable",
+        "resolution": "none",
+        "responses": [
+          "none"
+        ]
+      },
+      "resources_rules": {
+        "consume_when": "决策步读取有效规则快照，按需求和代价评分，原子预留资源并在行动结束后更新需求",
+        "exclusive": "action",
+        "limit": "容量不可透支，失效行动必须释放预留",
+        "on_reject": "拒绝非法提交且不发成功事件，违规按失败条件处理",
+        "priority": [
+          "validate",
+          "reserve",
+          "resolve",
+          "commit",
+          "notify"
+        ],
+        "reset": {
+          "effect": "阶段退出清除临时标记 deciding",
+          "preserve": [
+            "capacity",
+            "needs",
+            "reservations",
+            "policy_revision"
+          ],
+          "restore": [
+            "deciding"
+          ]
+        },
+        "resource": "capacity",
+        "stack": "reject"
+      },
+      "space": {
+        "cell_size": "not_applicable",
+        "coordinates": "world",
+        "dimension": "2D",
+        "origin": "画布左上为原点，指针先还原到逻辑像素",
+        "perspective": "top_down",
+        "regions": "single",
+        "topology": "continuous",
+        "unit": "px"
+      },
+      "time": {
+        "clocks": [
+          "simulation",
+          "presentation"
+        ],
+        "fixed_hz": 60,
+        "mode": "realtime",
+        "pause": "freeze_all",
+        "presentation": "simulation",
+        "scale": "locked",
+        "scheduler": "fixed",
+        "timers": [
+          "duration"
+        ]
+      }
+    },
+    "ref": "skeleton.autonomy@0.6.0",
+    "role": "loop",
+    "title": "自主实体需求与决策"
+  },
+  "collect": {
+    "guide": "adventure",
+    "profile": {
+      "camera": {
+        "bounds": "viewport",
+        "effects": [
+          "none"
+        ],
+        "mode": "fixed",
+        "orientation": "fixed",
+        "projection": "orthographic",
+        "transition": "场景切换重新计算画布映射",
+        "zoom": 1
+      },
+      "input": {
+        "bindings": [
+          {
+            "action": "pickup",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "inspect_item",
+            "axis": "not_applicable",
+            "kind": "button"
+          }
+        ],
+        "buffer_ms": 0,
+        "context": "command",
+        "enabled_when": "仅在当前实例处于可操作阶段且时钟未暂停时响应",
+        "gestures": [
+          "press"
+        ],
+        "owner": "collect"
+      },
+      "integration": {
+        "actions": [
+          "pickup",
+          "inspect_item"
+        ],
+        "events": [
+          {
+            "args": [
+              {
+                "name": "capacity",
+                "type": "int"
+              },
+              {
+                "name": "collected",
+                "type": "Array"
+              }
+            ],
+            "name": "collect_resolved"
+          }
+        ],
+        "observable": "相同对象重复触发只计一次",
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "owner": "collect",
+        "save_scope": "campaign",
+        "serialize": [
+          "capacity",
+          "collected",
+          "inventory"
+        ],
+        "slots": [
+          {
+            "name": "collect_rules",
+            "required": true,
+            "type": "Resource"
+          }
+        ],
+        "state": [
+          {
+            "name": "capacity",
+            "type": "int"
+          },
+          {
+            "name": "collected",
+            "type": "Array"
+          },
+          {
+            "name": "inventory",
+            "type": "Dictionary"
+          },
+          {
+            "name": "pending",
+            "type": "bool"
+          }
+        ],
+        "teardown": [
+          "disable_input",
+          "unbind_events",
+          "release_resources"
+        ]
+      },
+      "loop": {
+        "advance": "核对唯一实例编号与容量，先提交入库回执，再移除场景对象",
+        "complete": "本次拾取确认或取消",
+        "decision": "选择接近或拾取可收集对象",
+        "entry": "读取拾取与收集登记配置及初始快照",
+        "interrupt": "finish_step",
+        "reject": "满包、重复对象或超出交互距离",
+        "respawn": {
+          "effect": "not_applicable",
+          "preserve": [
+            "capacity",
+            "collected",
+            "inventory",
+            "pending"
+          ],
+          "restore": []
+        },
+        "restart": {
+          "effect": "恢复初始状态并重置本轮记录",
+          "preserve": [],
+          "restore": [
+            "capacity",
+            "collected",
+            "inventory",
+            "pending"
+          ]
+        },
+        "stages": [
+          "prepare",
+          "observe",
+          "validate",
+          "resolve",
+          "collect_resolved"
+        ],
+        "subcycle": "phase"
+      },
+      "motion_physics": {
+        "acceleration": "not_applicable",
+        "backend": "manual",
+        "body": "none",
+        "collision": "none",
+        "gravity": "not_applicable",
+        "grid_step": "not_applicable",
+        "ground": "not_applicable",
+        "layer": 0,
+        "mask": 0,
+        "max_speed": "not_applicable",
+        "resolution": "none",
+        "responses": [
+          "none"
+        ]
+      },
+      "resources_rules": {
+        "consume_when": "核对唯一实例编号与容量，先提交入库回执，再移除场景对象",
+        "exclusive": "action",
+        "limit": "入库失败时不得移除原件",
+        "on_reject": "拒绝非法提交且不发成功事件，违规按失败条件处理",
+        "priority": [
+          "validate",
+          "reserve",
+          "resolve",
+          "commit",
+          "notify"
+        ],
+        "reset": {
+          "effect": "阶段退出清除临时标记 pending",
+          "preserve": [
+            "capacity",
+            "collected",
+            "inventory"
+          ],
+          "restore": [
+            "pending"
+          ]
+        },
+        "resource": "capacity",
+        "stack": "reject"
+      },
+      "space": {
+        "cell_size": "not_applicable",
+        "coordinates": "world",
+        "dimension": "2D",
+        "origin": "画布左上为原点，指针先还原到逻辑像素",
+        "perspective": "side",
+        "regions": "single",
+        "topology": "continuous",
+        "unit": "px"
+      },
+      "time": {
+        "clocks": [
+          "event",
+          "presentation"
+        ],
+        "fixed_hz": "not_applicable",
+        "mode": "event",
+        "pause": "freeze_all",
+        "presentation": "independent",
+        "scale": "locked",
+        "scheduler": "event",
+        "timers": [
+          "none"
+        ]
+      }
+    },
+    "ref": "skeleton.collect@0.6.0",
+    "role": "support",
+    "title": "拾取与收集登记"
+  },
+  "companion": {
+    "guide": "action-rpg",
+    "profile": {
+      "camera": {
+        "bounds": "viewport",
+        "effects": [
+          "none"
+        ],
+        "mode": "fixed",
+        "orientation": "fixed",
+        "projection": "orthographic",
+        "transition": "场景切换重新计算画布映射",
+        "zoom": 1
+      },
+      "input": {
+        "bindings": [
+          {
+            "action": "select_ally",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "assign_worksite",
+            "axis": "not_applicable",
+            "kind": "pointer"
+          },
+          {
+            "action": "recall",
+            "axis": "not_applicable",
+            "kind": "button"
+          }
+        ],
+        "buffer_ms": 0,
+        "context": "command",
+        "enabled_when": "仅在当前实例处于可操作阶段且时钟未暂停时响应",
+        "gestures": [
+          "press"
+        ],
+        "owner": "companion"
+      },
+      "integration": {
+        "actions": [
+          "select_ally",
+          "assign_worksite",
+          "recall"
+        ],
+        "events": [
+          {
+            "args": [
+              {
+                "name": "orders",
+                "type": "int"
+              },
+              {
+                "name": "companion_id",
+                "type": "int"
+              },
+              {
+                "name": "work_point",
+                "type": "Vector2"
+              },
+              {
+                "name": "command_id",
+                "type": "int"
+              }
+            ],
+            "name": "companion_resolved"
+          }
+        ],
+        "observable": "两个伙伴争用一个工位时仅首个请求成功",
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "owner": "companion",
+        "save_scope": "level",
+        "serialize": [
+          "orders",
+          "companion_id",
+          "work_point",
+          "command_id"
+        ],
+        "slots": [
+          {
+            "name": "companion_rules",
+            "required": true,
+            "type": "Resource"
+          }
+        ],
+        "state": [
+          {
+            "name": "orders",
+            "type": "int"
+          },
+          {
+            "name": "companion_id",
+            "type": "int"
+          },
+          {
+            "name": "work_point",
+            "type": "Vector2"
+          },
+          {
+            "name": "command_id",
+            "type": "int"
+          },
+          {
+            "name": "busy",
+            "type": "bool"
+          }
+        ],
+        "teardown": [
+          "disable_input",
+          "unbind_events",
+          "release_resources"
+        ]
+      },
+      "loop": {
+        "advance": "验证归属与可达性，预留工位再派发命令，收到同编号回执后释放工位",
+        "complete": "工作完成、取消或失去伙伴",
+        "decision": "在可控伙伴之间切换并指派工作地点",
+        "entry": "读取伙伴指令与协作配置及初始快照",
+        "interrupt": "finish_step",
+        "reject": "伙伴不可控、工位被占用或回执过期",
+        "respawn": {
+          "effect": "not_applicable",
+          "preserve": [
+            "orders",
+            "companion_id",
+            "work_point",
+            "command_id",
+            "busy"
+          ],
+          "restore": []
+        },
+        "restart": {
+          "effect": "恢复初始状态并重置本轮记录",
+          "preserve": [],
+          "restore": [
+            "orders",
+            "companion_id",
+            "work_point",
+            "command_id",
+            "busy"
+          ]
+        },
+        "stages": [
+          "prepare",
+          "observe",
+          "validate",
+          "resolve",
+          "companion_resolved"
+        ],
+        "subcycle": "phase"
+      },
+      "motion_physics": {
+        "acceleration": "not_applicable",
+        "backend": "manual",
+        "body": "none",
+        "collision": "none",
+        "gravity": "not_applicable",
+        "grid_step": "not_applicable",
+        "ground": "not_applicable",
+        "layer": 0,
+        "mask": 0,
+        "max_speed": "not_applicable",
+        "resolution": "none",
+        "responses": [
+          "none"
+        ]
+      },
+      "resources_rules": {
+        "consume_when": "验证归属与可达性，预留工位再派发命令，收到同编号回执后释放工位",
+        "exclusive": "action",
+        "limit": "撤回后旧命令无法再次提交成果，不接管伙伴运动",
+        "on_reject": "拒绝非法提交且不发成功事件，违规按失败条件处理",
+        "priority": [
+          "validate",
+          "reserve",
+          "resolve",
+          "commit",
+          "notify"
+        ],
+        "reset": {
+          "effect": "阶段退出清除临时标记 busy",
+          "preserve": [
+            "orders",
+            "companion_id",
+            "work_point",
+            "command_id"
+          ],
+          "restore": [
+            "busy"
+          ]
+        },
+        "resource": "orders",
+        "stack": "reject"
+      },
+      "space": {
+        "cell_size": "not_applicable",
+        "coordinates": "world",
+        "dimension": "2D",
+        "origin": "画布左上为原点，指针先还原到逻辑像素",
+        "perspective": "top_down",
+        "regions": "single",
+        "topology": "continuous",
+        "unit": "px"
+      },
+      "time": {
+        "clocks": [
+          "simulation",
+          "presentation"
+        ],
+        "fixed_hz": 60,
+        "mode": "realtime",
+        "pause": "freeze_all",
+        "presentation": "simulation",
+        "scale": "locked",
+        "scheduler": "fixed",
+        "timers": [
+          "duration"
+        ]
+      }
+    },
+    "ref": "skeleton.companion@0.6.0",
+    "role": "loop",
+    "title": "伙伴指令与协作"
+  },
+  "excavation": {
+    "guide": "simulation",
+    "profile": {
+      "camera": {
+        "bounds": "viewport",
+        "effects": [
+          "none"
+        ],
+        "mode": "fixed",
+        "orientation": "fixed",
+        "projection": "orthographic",
+        "transition": "场景切换重新计算画布映射",
+        "zoom": 1
+      },
+      "input": {
+        "bindings": [
+          {
+            "action": "apply_tool",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "pointer",
+            "axis": "not_applicable",
+            "kind": "pointer"
+          },
+          {
+            "action": "pressure",
+            "axis": "not_applicable",
+            "kind": "button"
+          }
+        ],
+        "buffer_ms": 0,
+        "context": "command",
+        "enabled_when": "仅在当前实例处于可操作阶段且时钟未暂停时响应",
+        "gestures": [
+          "press",
+          "hold"
+        ],
+        "owner": "excavation"
+      },
+      "integration": {
+        "actions": [
+          "apply_tool",
+          "pointer",
+          "pressure"
+        ],
+        "events": [
+          {
+            "args": [
+              {
+                "name": "integrity",
+                "type": "float"
+              },
+              {
+                "name": "layer",
+                "type": "int"
+              }
+            ],
+            "name": "excavation_resolved"
+          }
+        ],
+        "observable": "过度用力会永久丢失本次作业的完整度",
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "owner": "excavation",
+        "save_scope": "level",
+        "serialize": [
+          "integrity",
+          "layer",
+          "removed",
+          "recovered"
+        ],
+        "slots": [
+          {
+            "name": "excavation_rules",
+            "required": true,
+            "type": "Resource"
+          }
+        ],
+        "state": [
+          {
+            "name": "integrity",
+            "type": "float"
+          },
+          {
+            "name": "layer",
+            "type": "int"
+          },
+          {
+            "name": "removed",
+            "type": "Array"
+          },
+          {
+            "name": "recovered",
+            "type": "Array"
+          },
+          {
+            "name": "brushing",
+            "type": "bool"
+          }
+        ],
+        "teardown": [
+          "disable_input",
+          "unbind_events",
+          "release_resources"
+        ]
+      },
+      "loop": {
+        "advance": "逐笔检测当前层遮挡与材质，按力度移除覆盖层并扣除完整度，暴露目标后提交采集",
+        "complete": "目标回收、材质损毁或预算耗尽",
+        "decision": "辨认材料后选择工具、施力和清理顺序",
+        "entry": "读取分层采集与精细作业配置及初始快照",
+        "interrupt": "finish_step",
+        "reject": "隔层操作、力度越界或已采集",
+        "respawn": {
+          "effect": "not_applicable",
+          "preserve": [
+            "integrity",
+            "layer",
+            "removed",
+            "recovered",
+            "brushing"
+          ],
+          "restore": []
+        },
+        "restart": {
+          "effect": "恢复初始状态并重置本轮记录",
+          "preserve": [],
+          "restore": [
+            "integrity",
+            "layer",
+            "removed",
+            "recovered",
+            "brushing"
+          ]
+        },
+        "stages": [
+          "prepare",
+          "observe",
+          "validate",
+          "resolve",
+          "excavation_resolved"
+        ],
+        "subcycle": "phase"
+      },
+      "motion_physics": {
+        "acceleration": "not_applicable",
+        "backend": "manual",
+        "body": "none",
+        "collision": "none",
+        "gravity": "not_applicable",
+        "grid_step": "not_applicable",
+        "ground": "not_applicable",
+        "layer": 0,
+        "mask": 0,
+        "max_speed": "not_applicable",
+        "resolution": "none",
+        "responses": [
+          "none"
+        ]
+      },
+      "resources_rules": {
+        "consume_when": "逐笔检测当前层遮挡与材质，按力度移除覆盖层并扣除完整度，暴露目标后提交采集",
+        "exclusive": "action",
+        "limit": "同一层片只移除一次，停止操作不恢复损耗",
+        "on_reject": "拒绝非法提交且不发成功事件，违规按失败条件处理",
+        "priority": [
+          "validate",
+          "reserve",
+          "resolve",
+          "commit",
+          "notify"
+        ],
+        "reset": {
+          "effect": "阶段退出清除临时标记 brushing",
+          "preserve": [
+            "integrity",
+            "layer",
+            "removed",
+            "recovered"
+          ],
+          "restore": [
+            "brushing"
+          ]
+        },
+        "resource": "integrity",
+        "stack": "reject"
+      },
+      "space": {
+        "cell_size": "not_applicable",
+        "coordinates": "world",
+        "dimension": "2D",
+        "origin": "画布左上为原点，指针先还原到逻辑像素",
+        "perspective": "top_down",
+        "regions": "single",
+        "topology": "continuous",
+        "unit": "px"
+      },
+      "time": {
+        "clocks": [
+          "event",
+          "presentation"
+        ],
+        "fixed_hz": "not_applicable",
+        "mode": "event",
+        "pause": "freeze_all",
+        "presentation": "independent",
+        "scale": "locked",
+        "scheduler": "event",
+        "timers": [
+          "none"
+        ]
+      }
+    },
+    "ref": "skeleton.excavation@0.6.0",
+    "role": "loop",
+    "title": "分层采集与精细作业"
+  },
+  "gravity": {
+    "guide": "action-platformer",
+    "profile": {
+      "camera": {
+        "bounds": "viewport",
+        "effects": [
+          "none"
+        ],
+        "mode": "fixed",
+        "orientation": "fixed",
+        "projection": "orthographic",
+        "transition": "场景切换重新计算画布映射",
+        "zoom": 1
+      },
+      "input": {
+        "bindings": [
+          {
+            "action": "release_body",
+            "axis": "not_applicable",
+            "kind": "button"
+          }
+        ],
+        "buffer_ms": 0,
+        "context": "movement",
+        "enabled_when": "仅在当前实例处于可操作阶段且时钟未暂停时响应",
+        "gestures": [
+          "press"
+        ],
+        "owner": "gravity"
+      },
+      "integration": {
+        "actions": [
+          "release_body"
+        ],
+        "events": [
+          {
+            "args": [
+              {
+                "name": "fall_speed",
+                "type": "float"
+              },
+              {
+                "name": "position",
+                "type": "Vector2"
+              }
+            ],
+            "name": "gravity_resolved"
+          }
+        ],
+        "observable": "落地后保留切向运动且不穿透支撑面",
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "owner": "gravity",
+        "save_scope": "level",
+        "serialize": [
+          "fall_speed",
+          "position",
+          "velocity"
+        ],
+        "slots": [
+          {
+            "name": "gravity_rules",
+            "required": true,
+            "type": "Resource"
+          }
+        ],
+        "state": [
+          {
+            "name": "fall_speed",
+            "type": "float"
+          },
+          {
+            "name": "position",
+            "type": "Vector2"
+          },
+          {
+            "name": "velocity",
+            "type": "Vector2"
+          },
+          {
+            "name": "grounded",
+            "type": "bool"
+          }
+        ],
+        "teardown": [
+          "disable_input",
+          "unbind_events",
+          "release_resources"
+        ]
+      },
+      "loop": {
+        "advance": "沿重力方向按固定步积分并限速，扫掠地面接触后消除法向速度",
+        "complete": "落地或离开场景",
+        "decision": "选择释放时点改变落点",
+        "entry": "读取重力积分与终端速度配置及初始快照",
+        "interrupt": "finish_step",
+        "reject": "宿主已积分或同一步重复施力",
+        "respawn": {
+          "effect": "not_applicable",
+          "preserve": [
+            "fall_speed",
+            "position",
+            "velocity",
+            "grounded"
+          ],
+          "restore": []
+        },
+        "restart": {
+          "effect": "恢复初始状态并重置本轮记录",
+          "preserve": [],
+          "restore": [
+            "fall_speed",
+            "position",
+            "velocity",
+            "grounded"
+          ]
+        },
+        "stages": [
+          "prepare",
+          "observe",
+          "validate",
+          "resolve",
+          "gravity_resolved"
+        ],
+        "subcycle": "phase"
+      },
+      "motion_physics": {
+        "acceleration": 900,
+        "backend": "godot_2d",
+        "body": "CharacterBody2D",
+        "collision": "body",
+        "gravity": 980,
+        "grid_step": "not_applicable",
+        "ground": "floor_normal",
+        "layer": 1,
+        "mask": 1,
+        "max_speed": 180,
+        "resolution": "body",
+        "responses": [
+          "kinematic"
+        ]
+      },
+      "resources_rules": {
+        "consume_when": "沿重力方向按固定步积分并限速，扫掠地面接触后消除法向速度",
+        "exclusive": "action",
+        "limit": "同一物体每步只有一个重力写入者",
+        "on_reject": "拒绝非法提交且不发成功事件，违规按失败条件处理",
+        "priority": [
+          "validate",
+          "reserve",
+          "resolve",
+          "commit",
+          "notify"
+        ],
+        "reset": {
+          "effect": "阶段退出清除临时标记 grounded",
+          "preserve": [
+            "fall_speed",
+            "position",
+            "velocity"
+          ],
+          "restore": [
+            "grounded"
+          ]
+        },
+        "resource": "fall_speed",
+        "stack": "reject"
+      },
+      "space": {
+        "cell_size": "not_applicable",
+        "coordinates": "world",
+        "dimension": "2D",
+        "origin": "画布左上为原点，指针先还原到逻辑像素",
+        "perspective": "side",
+        "regions": "single",
+        "topology": "continuous",
+        "unit": "px"
+      },
+      "time": {
+        "clocks": [
+          "simulation",
+          "presentation"
+        ],
+        "fixed_hz": 60,
+        "mode": "realtime",
+        "pause": "freeze_all",
+        "presentation": "simulation",
+        "scale": "locked",
+        "scheduler": "fixed",
+        "timers": [
+          "duration"
+        ]
+      }
+    },
+    "ref": "skeleton.gravity@0.6.0",
+    "role": "support",
+    "title": "重力积分与终端速度"
+  },
+  "light_shadow": {
+    "guide": "action-platformer",
+    "profile": {
+      "camera": {
+        "bounds": "viewport",
+        "effects": [
+          "none"
+        ],
+        "mode": "fixed",
+        "orientation": "fixed",
+        "projection": "orthographic",
+        "transition": "场景切换重新计算画布映射",
+        "zoom": 1
+      },
+      "input": {
+        "bindings": [
+          {
+            "action": "aim_light",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "focus_light",
+            "axis": "not_applicable",
+            "kind": "button"
+          }
+        ],
+        "buffer_ms": 0,
+        "context": "command",
+        "enabled_when": "仅在当前实例处于可操作阶段且时钟未暂停时响应",
+        "gestures": [
+          "press"
+        ],
+        "owner": "light_shadow"
+      },
+      "integration": {
+        "actions": [
+          "aim_light",
+          "focus_light"
+        ],
+        "events": [
+          {
+            "args": [
+              {
+                "name": "energy",
+                "type": "float"
+              },
+              {
+                "name": "surfaces",
+                "type": "Array"
+              }
+            ],
+            "name": "light_shadow_resolved"
+          }
+        ],
+        "observable": "关闭光源时只撤销本次投影",
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "owner": "light_shadow",
+        "save_scope": "level",
+        "serialize": [
+          "energy",
+          "surfaces",
+          "revision"
+        ],
+        "slots": [
+          {
+            "name": "light_shadow_rules",
+            "required": true,
+            "type": "Resource"
+          }
+        ],
+        "state": [
+          {
+            "name": "energy",
+            "type": "float"
+          },
+          {
+            "name": "surfaces",
+            "type": "Array"
+          },
+          {
+            "name": "revision",
+            "type": "int"
+          },
+          {
+            "name": "previewing",
+            "type": "bool"
+          }
+        ],
+        "teardown": [
+          "disable_input",
+          "unbind_events",
+          "release_resources"
+        ]
+      },
+      "loop": {
+        "advance": "遮挡测试后生成有效投影并通知宿主替换支撑面",
+        "complete": "关灯或光源失效",
+        "decision": "调节光向和焦距选择可形成落脚点的轮廓",
+        "entry": "读取光照投影与临时支撑配置及初始快照",
+        "interrupt": "finish_step",
+        "reject": "无有效投影或能量不足",
+        "respawn": {
+          "effect": "not_applicable",
+          "preserve": [
+            "energy",
+            "surfaces",
+            "revision",
+            "previewing"
+          ],
+          "restore": []
+        },
+        "restart": {
+          "effect": "恢复初始状态并重置本轮记录",
+          "preserve": [],
+          "restore": [
+            "energy",
+            "surfaces",
+            "revision",
+            "previewing"
+          ]
+        },
+        "stages": [
+          "prepare",
+          "observe",
+          "validate",
+          "resolve",
+          "light_shadow_resolved"
+        ],
+        "subcycle": "phase"
+      },
+      "motion_physics": {
+        "acceleration": "not_applicable",
+        "backend": "manual",
+        "body": "none",
+        "collision": "none",
+        "gravity": "not_applicable",
+        "grid_step": "not_applicable",
+        "ground": "not_applicable",
+        "layer": 0,
+        "mask": 0,
+        "max_speed": "not_applicable",
+        "resolution": "none",
+        "responses": [
+          "none"
+        ]
+      },
+      "resources_rules": {
+        "consume_when": "遮挡测试后生成有效投影并通知宿主替换支撑面",
+        "exclusive": "action",
+        "limit": "临时支撑面不可覆盖永久碰撞体",
+        "on_reject": "拒绝非法提交且不发成功事件，违规按失败条件处理",
+        "priority": [
+          "validate",
+          "reserve",
+          "resolve",
+          "commit",
+          "notify"
+        ],
+        "reset": {
+          "effect": "阶段退出清除临时标记 previewing",
+          "preserve": [
+            "energy",
+            "surfaces",
+            "revision"
+          ],
+          "restore": [
+            "previewing"
+          ]
+        },
+        "resource": "energy",
+        "stack": "reject"
+      },
+      "space": {
+        "cell_size": "not_applicable",
+        "coordinates": "world",
+        "dimension": "2D",
+        "origin": "画布左上为原点，指针先还原到逻辑像素",
+        "perspective": "side",
+        "regions": "single",
+        "topology": "continuous",
+        "unit": "px"
+      },
+      "time": {
+        "clocks": [
+          "simulation",
+          "presentation"
+        ],
+        "fixed_hz": 60,
+        "mode": "realtime",
+        "pause": "freeze_all",
+        "presentation": "simulation",
+        "scale": "locked",
+        "scheduler": "fixed",
+        "timers": [
+          "duration"
+        ]
+      }
+    },
+    "ref": "skeleton.light_shadow@0.6.0",
+    "role": "support",
+    "title": "光照投影与临时支撑"
+  },
+  "paint": {
+    "guide": "action-platformer",
+    "profile": {
+      "camera": {
+        "bounds": "viewport",
+        "effects": [
+          "none"
+        ],
+        "mode": "fixed",
+        "orientation": "fixed",
+        "projection": "orthographic",
+        "transition": "场景切换重新计算画布映射",
+        "zoom": 1
+      },
+      "input": {
+        "bindings": [
+          {
+            "action": "spray",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "change_color",
+            "axis": "not_applicable",
+            "kind": "button"
+          }
+        ],
+        "buffer_ms": 0,
+        "context": "command",
+        "enabled_when": "仅在当前实例处于可操作阶段且时钟未暂停时响应",
+        "gestures": [
+          "press",
+          "hold"
+        ],
+        "owner": "paint"
+      },
+      "integration": {
+        "actions": [
+          "spray",
+          "change_color"
+        ],
+        "events": [
+          {
+            "args": [
+              {
+                "name": "paint_left",
+                "type": "float"
+              },
+              {
+                "name": "coverage",
+                "type": "Dictionary"
+              }
+            ],
+            "name": "paint_resolved"
+          }
+        ],
+        "observable": "同一片区域改色后旧色面积同步扣减",
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "owner": "paint",
+        "save_scope": "level",
+        "serialize": [
+          "paint_left",
+          "coverage",
+          "color"
+        ],
+        "slots": [
+          {
+            "name": "paint_rules",
+            "required": true,
+            "type": "Resource"
+          }
+        ],
+        "state": [
+          {
+            "name": "paint_left",
+            "type": "float"
+          },
+          {
+            "name": "coverage",
+            "type": "Dictionary"
+          },
+          {
+            "name": "color",
+            "type": "String"
+          },
+          {
+            "name": "spraying",
+            "type": "bool"
+          }
+        ],
+        "teardown": [
+          "disable_input",
+          "unbind_events",
+          "release_resources"
+        ]
+      },
+      "loop": {
+        "advance": "按笔刷覆盖并集更新颜色和有效面积，按实际喷涂扣料",
+        "complete": "覆盖目标达标或耗尽涂料",
+        "decision": "在面积、颜色与耗料间取舍",
+        "entry": "读取涂覆与区域覆盖配置及初始快照",
+        "interrupt": "finish_step",
+        "reject": "越出可涂区、锁定表面或余量不足",
+        "respawn": {
+          "effect": "not_applicable",
+          "preserve": [
+            "paint_left",
+            "coverage",
+            "color",
+            "spraying"
+          ],
+          "restore": []
+        },
+        "restart": {
+          "effect": "恢复初始状态并重置本轮记录",
+          "preserve": [],
+          "restore": [
+            "paint_left",
+            "coverage",
+            "color",
+            "spraying"
+          ]
+        },
+        "stages": [
+          "prepare",
+          "observe",
+          "validate",
+          "resolve",
+          "paint_resolved"
+        ],
+        "subcycle": "phase"
+      },
+      "motion_physics": {
+        "acceleration": "not_applicable",
+        "backend": "manual",
+        "body": "none",
+        "collision": "none",
+        "gravity": "not_applicable",
+        "grid_step": "not_applicable",
+        "ground": "not_applicable",
+        "layer": 0,
+        "mask": 0,
+        "max_speed": "not_applicable",
+        "resolution": "none",
+        "responses": [
+          "none"
+        ]
+      },
+      "resources_rules": {
+        "consume_when": "按笔刷覆盖并集更新颜色和有效面积，按实际喷涂扣料",
+        "exclusive": "action",
+        "limit": "重复涂抹可以耗料但不可重复增加覆盖率",
+        "on_reject": "拒绝非法提交且不发成功事件，违规按失败条件处理",
+        "priority": [
+          "validate",
+          "reserve",
+          "resolve",
+          "commit",
+          "notify"
+        ],
+        "reset": {
+          "effect": "阶段退出清除临时标记 spraying",
+          "preserve": [
+            "paint_left",
+            "coverage",
+            "color"
+          ],
+          "restore": [
+            "spraying"
+          ]
+        },
+        "resource": "paint_left",
+        "stack": "reject"
+      },
+      "space": {
+        "cell_size": "not_applicable",
+        "coordinates": "world",
+        "dimension": "2D",
+        "origin": "画布左上为原点，指针先还原到逻辑像素",
+        "perspective": "side",
+        "regions": "single",
+        "topology": "continuous",
+        "unit": "px"
+      },
+      "time": {
+        "clocks": [
+          "simulation",
+          "presentation"
+        ],
+        "fixed_hz": 60,
+        "mode": "realtime",
+        "pause": "freeze_all",
+        "presentation": "simulation",
+        "scale": "locked",
+        "scheduler": "fixed",
+        "timers": [
+          "duration"
+        ]
+      }
+    },
+    "ref": "skeleton.paint@0.6.0",
+    "role": "support",
+    "title": "涂覆与区域覆盖"
+  },
+  "proximity_attack": {
+    "guide": "survivor-arena",
+    "profile": {
+      "camera": {
+        "bounds": "viewport",
+        "effects": [
+          "none"
+        ],
+        "mode": "fixed",
+        "orientation": "fixed",
+        "projection": "orthographic",
+        "transition": "场景切换重新计算画布映射",
+        "zoom": 1
+      },
+      "input": {
+        "bindings": [
+          {
+            "action": "move_x",
+            "axis": "x",
+            "kind": "axis"
+          },
+          {
+            "action": "move_y",
+            "axis": "y",
+            "kind": "axis"
+          },
+          {
+            "action": "stance",
+            "axis": "not_applicable",
+            "kind": "button"
+          }
+        ],
+        "buffer_ms": 0,
+        "context": "combat",
+        "enabled_when": "仅在当前实例处于可操作阶段且时钟未暂停时响应",
+        "gestures": [
+          "press"
+        ],
+        "owner": "proximity_attack"
+      },
+      "integration": {
+        "actions": [
+          "move_x",
+          "move_y",
+          "stance"
+        ],
+        "events": [
+          {
+            "args": [
+              {
+                "name": "cooldown",
+                "type": "float"
+              },
+              {
+                "name": "target_id",
+                "type": "int"
+              }
+            ],
+            "name": "proximity_attack_resolved"
+          }
+        ],
+        "observable": "目标离开范围时取消前摇，返回后不会重复命中",
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "owner": "proximity_attack",
+        "save_scope": "level",
+        "serialize": [
+          "cooldown",
+          "target_id",
+          "hit_ids",
+          "position",
+          "velocity"
+        ],
+        "slots": [
+          {
+            "name": "proximity_attack_rules",
+            "required": true,
+            "type": "Resource"
+          }
+        ],
+        "state": [
+          {
+            "name": "cooldown",
+            "type": "float"
+          },
+          {
+            "name": "target_id",
+            "type": "int"
+          },
+          {
+            "name": "hit_ids",
+            "type": "Array"
+          },
+          {
+            "name": "position",
+            "type": "Vector2"
+          },
+          {
+            "name": "velocity",
+            "type": "Vector2"
+          },
+          {
+            "name": "winding",
+            "type": "bool"
+          }
+        ],
+        "teardown": [
+          "disable_input",
+          "unbind_events",
+          "release_resources"
+        ]
+      },
+      "loop": {
+        "advance": "每个物理步筛选半径内可见敌人，按距离及稳定编号锁定，前摇完成后复验距离再提交一次攻击请求并进入冷却",
+        "complete": "威胁解除或角色失去行动力",
+        "decision": "通过站位和姿态控制自动出招",
+        "entry": "读取感知范围与自动攻击配置及初始快照",
+        "interrupt": "finish_step",
+        "reject": "无合法目标、目标已离开范围或冷却未结束",
+        "respawn": {
+          "effect": "not_applicable",
+          "preserve": [
+            "cooldown",
+            "target_id",
+            "hit_ids",
+            "position",
+            "velocity",
+            "winding"
+          ],
+          "restore": []
+        },
+        "restart": {
+          "effect": "恢复初始状态并重置本轮记录",
+          "preserve": [],
+          "restore": [
+            "cooldown",
+            "target_id",
+            "hit_ids",
+            "position",
+            "velocity",
+            "winding"
+          ]
+        },
+        "stages": [
+          "prepare",
+          "observe",
+          "validate",
+          "resolve",
+          "proximity_attack_resolved"
+        ],
+        "subcycle": "phase"
+      },
+      "motion_physics": {
+        "acceleration": 900,
+        "backend": "godot_2d",
+        "body": "CharacterBody2D",
+        "collision": "body",
+        "gravity": 0,
+        "grid_step": "not_applicable",
+        "ground": "not_applicable",
+        "layer": 1,
+        "mask": 1,
+        "max_speed": 180,
+        "resolution": "body",
+        "responses": [
+          "kinematic"
+        ]
+      },
+      "resources_rules": {
+        "consume_when": "每个物理步筛选半径内可见敌人，按距离及稳定编号锁定，前摇完成后复验距离再提交一次攻击请求并进入冷却",
+        "exclusive": "action",
+        "limit": "同一攻击编号只能提交一次，伤害由宿主裁定",
+        "on_reject": "拒绝非法提交且不发成功事件，违规按失败条件处理",
+        "priority": [
+          "validate",
+          "reserve",
+          "resolve",
+          "commit",
+          "notify"
+        ],
+        "reset": {
+          "effect": "阶段退出清除临时标记 winding",
+          "preserve": [
+            "cooldown",
+            "target_id",
+            "hit_ids",
+            "position",
+            "velocity"
+          ],
+          "restore": [
+            "winding"
+          ]
+        },
+        "resource": "cooldown",
+        "stack": "reject"
+      },
+      "space": {
+        "cell_size": "not_applicable",
+        "coordinates": "world",
+        "dimension": "2D",
+        "origin": "画布左上为原点，指针先还原到逻辑像素",
+        "perspective": "top_down",
+        "regions": "single",
+        "topology": "continuous",
+        "unit": "px"
+      },
+      "time": {
+        "clocks": [
+          "simulation",
+          "presentation"
+        ],
+        "fixed_hz": 60,
+        "mode": "realtime",
+        "pause": "freeze_all",
+        "presentation": "simulation",
+        "scale": "locked",
+        "scheduler": "fixed",
+        "timers": [
+          "cooldown"
+        ]
+      }
+    },
+    "ref": "skeleton.proximity_attack@0.6.0",
+    "role": "loop",
+    "title": "感知范围与自动攻击"
+  },
+  "stunt": {
+    "guide": "racing",
+    "profile": {
+      "camera": {
+        "bounds": "viewport",
+        "effects": [
+          "none"
+        ],
+        "mode": "fixed",
+        "orientation": "fixed",
+        "projection": "orthographic",
+        "transition": "场景切换重新计算画布映射",
+        "zoom": 1
+      },
+      "input": {
+        "bindings": [
+          {
+            "action": "trick",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "balance",
+            "axis": "not_applicable",
+            "kind": "button"
+          }
+        ],
+        "buffer_ms": 0,
+        "context": "movement",
+        "enabled_when": "仅在当前实例处于可操作阶段且时钟未暂停时响应",
+        "gestures": [
+          "press"
+        ],
+        "owner": "stunt"
+      },
+      "integration": {
+        "actions": [
+          "trick",
+          "balance"
+        ],
+        "events": [
+          {
+            "args": [
+              {
+                "name": "pending_score",
+                "type": "int"
+              },
+              {
+                "name": "tricks",
+                "type": "Array"
+              }
+            ],
+            "name": "stunt_resolved"
+          }
+        ],
+        "observable": "同一次落地反复通知不会重复计分",
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "owner": "stunt",
+        "save_scope": "level",
+        "serialize": [
+          "pending_score",
+          "tricks",
+          "banked"
+        ],
+        "slots": [
+          {
+            "name": "stunt_rules",
+            "required": true,
+            "type": "Resource"
+          }
+        ],
+        "state": [
+          {
+            "name": "pending_score",
+            "type": "int"
+          },
+          {
+            "name": "tricks",
+            "type": "Array"
+          },
+          {
+            "name": "banked",
+            "type": "int"
+          },
+          {
+            "name": "airborne",
+            "type": "bool"
+          }
+        ],
+        "teardown": [
+          "disable_input",
+          "unbind_events",
+          "release_resources"
+        ]
+      },
+      "loop": {
+        "advance": "空中动作按顺序累积暂存分，落地核实姿态后一次转正",
+        "complete": "安全落地或失误",
+        "decision": "在腾空时间与安全落地间取舍",
+        "entry": "读取特技动作与落地评分配置及初始快照",
+        "interrupt": "finish_step",
+        "reject": "未腾空、重复结算或姿态非法",
+        "respawn": {
+          "effect": "not_applicable",
+          "preserve": [
+            "pending_score",
+            "tricks",
+            "banked",
+            "airborne"
+          ],
+          "restore": []
+        },
+        "restart": {
+          "effect": "恢复初始状态并重置本轮记录",
+          "preserve": [],
+          "restore": [
+            "pending_score",
+            "tricks",
+            "banked",
+            "airborne"
+          ]
+        },
+        "stages": [
+          "prepare",
+          "observe",
+          "validate",
+          "resolve",
+          "stunt_resolved"
+        ],
+        "subcycle": "phase"
+      },
+      "motion_physics": {
+        "acceleration": "not_applicable",
+        "backend": "manual",
+        "body": "none",
+        "collision": "none",
+        "gravity": "not_applicable",
+        "grid_step": "not_applicable",
+        "ground": "not_applicable",
+        "layer": 0,
+        "mask": 0,
+        "max_speed": "not_applicable",
+        "resolution": "none",
+        "responses": [
+          "none"
+        ]
+      },
+      "resources_rules": {
+        "consume_when": "空中动作按顺序累积暂存分，落地核实姿态后一次转正",
+        "exclusive": "action",
+        "limit": "失败只清空未兑现得分，姿态由宿主采样",
+        "on_reject": "拒绝非法提交且不发成功事件，违规按失败条件处理",
+        "priority": [
+          "validate",
+          "reserve",
+          "resolve",
+          "commit",
+          "notify"
+        ],
+        "reset": {
+          "effect": "阶段退出清除临时标记 airborne",
+          "preserve": [
+            "pending_score",
+            "tricks",
+            "banked"
+          ],
+          "restore": [
+            "airborne"
+          ]
+        },
+        "resource": "pending_score",
+        "stack": "reject"
+      },
+      "space": {
+        "cell_size": "not_applicable",
+        "coordinates": "world",
+        "dimension": "2D",
+        "origin": "画布左上为原点，指针先还原到逻辑像素",
+        "perspective": "side",
+        "regions": "single",
+        "topology": "continuous",
+        "unit": "px"
+      },
+      "time": {
+        "clocks": [
+          "simulation",
+          "presentation"
+        ],
+        "fixed_hz": 60,
+        "mode": "realtime",
+        "pause": "freeze_all",
+        "presentation": "simulation",
+        "scale": "locked",
+        "scheduler": "fixed",
+        "timers": [
+          "duration"
+        ]
+      }
+    },
+    "ref": "skeleton.stunt@0.6.0",
+    "role": "support",
+    "title": "特技动作与落地评分"
+  },
+  "take_away": {
+    "guide": "board-game",
+    "profile": {
+      "camera": {
+        "bounds": "viewport",
+        "effects": [
+          "none"
+        ],
+        "mode": "fixed",
+        "orientation": "fixed",
+        "projection": "canvas",
+        "transition": "换页保持选项区可见",
+        "zoom": 1
+      },
+      "input": {
+        "bindings": [
+          {
+            "action": "select_count",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "commit_turn",
+            "axis": "not_applicable",
+            "kind": "button"
+          }
+        ],
+        "buffer_ms": 0,
+        "context": "menu",
+        "enabled_when": "仅在当前实例处于可操作阶段且时钟未暂停时响应",
+        "gestures": [
+          "press"
+        ],
+        "owner": "take_away"
+      },
+      "integration": {
+        "actions": [
+          "select_count",
+          "commit_turn"
+        ],
+        "events": [
+          {
+            "args": [
+              {
+                "name": "remaining",
+                "type": "int"
+              },
+              {
+                "name": "actor",
+                "type": "int"
+              },
+              {
+                "name": "last_loses",
+                "type": "bool"
+              },
+              {
+                "name": "history",
+                "type": "Array"
+              }
+            ],
+            "name": "take_away_resolved"
+          }
+        ],
+        "observable": "同一末步在末取胜与末取负配置下产生相反结果",
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "owner": "take_away",
+        "save_scope": "level",
+        "serialize": [
+          "remaining",
+          "actor",
+          "last_loses",
+          "history"
+        ],
+        "slots": [
+          {
+            "name": "take_away_rules",
+            "required": true,
+            "type": "Resource"
+          }
+        ],
+        "state": [
+          {
+            "name": "remaining",
+            "type": "int"
+          },
+          {
+            "name": "actor",
+            "type": "int"
+          },
+          {
+            "name": "last_loses",
+            "type": "bool"
+          },
+          {
+            "name": "history",
+            "type": "Array"
+          },
+          {
+            "name": "selecting",
+            "type": "bool"
+          }
+        ],
+        "teardown": [
+          "disable_input",
+          "unbind_events",
+          "release_resources"
+        ]
+      },
+      "loop": {
+        "advance": "确认合法集合内的正整数并扣减，清空时按末取胜负规则判胜，否则换手",
+        "complete": "资源归零或无合法动作时按配置判胜",
+        "decision": "依据剩余数量和末取规则选择本轮取量",
+        "entry": "读取有限资源轮取与胜负反转配置及初始快照",
+        "interrupt": "finish_step",
+        "reject": "非当前行动者、取量越界或终局重复操作",
+        "respawn": {
+          "effect": "not_applicable",
+          "preserve": [
+            "remaining",
+            "actor",
+            "last_loses",
+            "history",
+            "selecting"
+          ],
+          "restore": []
+        },
+        "restart": {
+          "effect": "恢复初始状态并重置本轮记录",
+          "preserve": [],
+          "restore": [
+            "remaining",
+            "actor",
+            "last_loses",
+            "history",
+            "selecting"
+          ]
+        },
+        "stages": [
+          "prepare",
+          "observe",
+          "validate",
+          "resolve",
+          "take_away_resolved"
+        ],
+        "subcycle": "phase"
+      },
+      "motion_physics": {
+        "acceleration": "not_applicable",
+        "backend": "manual",
+        "body": "none",
+        "collision": "none",
+        "gravity": "not_applicable",
+        "grid_step": "not_applicable",
+        "ground": "not_applicable",
+        "layer": 0,
+        "mask": 0,
+        "max_speed": "not_applicable",
+        "resolution": "none",
+        "responses": [
+          "none"
+        ]
+      },
+      "resources_rules": {
+        "consume_when": "确认合法集合内的正整数并扣减，清空时按末取胜负规则判胜，否则换手",
+        "exclusive": "action",
+        "limit": "总取量加余量保持初值，最后一步判胜先于换手",
+        "on_reject": "拒绝非法提交且不发成功事件，违规按失败条件处理",
+        "priority": [
+          "validate",
+          "reserve",
+          "resolve",
+          "commit",
+          "notify"
+        ],
+        "reset": {
+          "effect": "阶段退出清除临时标记 selecting",
+          "preserve": [
+            "remaining",
+            "actor",
+            "last_loses",
+            "history"
+          ],
+          "restore": [
+            "selecting"
+          ]
+        },
+        "resource": "remaining",
+        "stack": "reject"
+      },
+      "space": {
+        "cell_size": "not_applicable",
+        "coordinates": "local",
+        "dimension": "2D",
+        "origin": "屏幕左上，选项按逻辑槽编号",
+        "perspective": "interface",
+        "regions": "single",
+        "topology": "slots",
+        "unit": "px"
+      },
+      "time": {
+        "clocks": [
+          "turn",
+          "presentation"
+        ],
+        "fixed_hz": "not_applicable",
+        "mode": "turn",
+        "pause": "freeze_all",
+        "presentation": "independent",
+        "scale": "locked",
+        "scheduler": "round",
+        "timers": [
+          "none"
+        ]
+      }
+    },
+    "ref": "skeleton.take_away@0.6.0",
+    "role": "loop",
+    "title": "有限资源轮取与胜负反转"
+  },
+  "tame": {
+    "guide": "simulation",
+    "profile": {
+      "camera": {
+        "bounds": "viewport",
+        "effects": [
+          "none"
+        ],
+        "mode": "fixed",
+        "orientation": "fixed",
+        "projection": "orthographic",
+        "transition": "场景切换重新计算画布映射",
+        "zoom": 1
+      },
+      "input": {
+        "bindings": [
+          {
+            "action": "observe",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "approach",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "bond",
+            "axis": "not_applicable",
+            "kind": "button"
+          }
+        ],
+        "buffer_ms": 0,
+        "context": "command",
+        "enabled_when": "仅在当前实例处于可操作阶段且时钟未暂停时响应",
+        "gestures": [
+          "press"
+        ],
+        "owner": "tame"
+      },
+      "integration": {
+        "actions": [
+          "observe",
+          "approach",
+          "bond"
+        ],
+        "events": [
+          {
+            "args": [
+              {
+                "name": "trust",
+                "type": "int"
+              },
+              {
+                "name": "animal_id",
+                "type": "int"
+              }
+            ],
+            "name": "tame_resolved"
+          }
+        ],
+        "observable": "更换目标不会继承其他个体的信任值",
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "owner": "tame",
+        "save_scope": "campaign",
+        "serialize": [
+          "trust",
+          "animal_id",
+          "mood",
+          "bond_log"
+        ],
+        "slots": [
+          {
+            "name": "tame_rules",
+            "required": true,
+            "type": "Resource"
+          }
+        ],
+        "state": [
+          {
+            "name": "trust",
+            "type": "int"
+          },
+          {
+            "name": "animal_id",
+            "type": "int"
+          },
+          {
+            "name": "mood",
+            "type": "String"
+          },
+          {
+            "name": "bond_log",
+            "type": "Array"
+          },
+          {
+            "name": "approaching",
+            "type": "bool"
+          }
+        ],
+        "teardown": [
+          "disable_input",
+          "unbind_events",
+          "release_resources"
+        ]
+      },
+      "loop": {
+        "advance": "按距离、情绪和冷却调整信任值，过阈值后只发送一次驯服证据",
+        "complete": "目标信任达标或逃离",
+        "decision": "观察情绪后选择互动方法或暂时退开",
+        "entry": "读取习性观察与驯服配置及初始快照",
+        "interrupt": "finish_step",
+        "reject": "已离开感知范围、重复互动或对象不可驯服",
+        "respawn": {
+          "effect": "not_applicable",
+          "preserve": [
+            "trust",
+            "animal_id",
+            "mood",
+            "bond_log",
+            "approaching"
+          ],
+          "restore": []
+        },
+        "restart": {
+          "effect": "恢复初始状态并重置本轮记录",
+          "preserve": [],
+          "restore": [
+            "trust",
+            "animal_id",
+            "mood",
+            "bond_log",
+            "approaching"
+          ]
+        },
+        "stages": [
+          "prepare",
+          "observe",
+          "validate",
+          "resolve",
+          "tame_resolved"
+        ],
+        "subcycle": "phase"
+      },
+      "motion_physics": {
+        "acceleration": "not_applicable",
+        "backend": "manual",
+        "body": "none",
+        "collision": "none",
+        "gravity": "not_applicable",
+        "grid_step": "not_applicable",
+        "ground": "not_applicable",
+        "layer": 0,
+        "mask": 0,
+        "max_speed": "not_applicable",
+        "resolution": "none",
+        "responses": [
+          "none"
+        ]
+      },
+      "resources_rules": {
+        "consume_when": "按距离、情绪和冷却调整信任值，过阈值后只发送一次驯服证据",
+        "exclusive": "action",
+        "limit": "每个个体独立累计，驯服与入队分开",
+        "on_reject": "拒绝非法提交且不发成功事件，违规按失败条件处理",
+        "priority": [
+          "validate",
+          "reserve",
+          "resolve",
+          "commit",
+          "notify"
+        ],
+        "reset": {
+          "effect": "阶段退出清除临时标记 approaching",
+          "preserve": [
+            "trust",
+            "animal_id",
+            "mood",
+            "bond_log"
+          ],
+          "restore": [
+            "approaching"
+          ]
+        },
+        "resource": "trust",
+        "stack": "reject"
+      },
+      "space": {
+        "cell_size": "not_applicable",
+        "coordinates": "world",
+        "dimension": "2D",
+        "origin": "画布左上为原点，指针先还原到逻辑像素",
+        "perspective": "top_down",
+        "regions": "single",
+        "topology": "continuous",
+        "unit": "px"
+      },
+      "time": {
+        "clocks": [
+          "simulation",
+          "presentation"
+        ],
+        "fixed_hz": 60,
+        "mode": "realtime",
+        "pause": "freeze_all",
+        "presentation": "simulation",
+        "scale": "locked",
+        "scheduler": "fixed",
+        "timers": [
+          "duration"
+        ]
+      }
+    },
+    "ref": "skeleton.tame@0.6.0",
+    "role": "loop",
+    "title": "习性观察与驯服"
+  },
+  "triage": {
+    "guide": "simulation",
+    "profile": {
+      "camera": {
+        "bounds": "viewport",
+        "effects": [
+          "none"
+        ],
+        "mode": "fixed",
+        "orientation": "fixed",
+        "projection": "canvas",
+        "transition": "换页保持选项区可见",
+        "zoom": 1
+      },
+      "input": {
+        "bindings": [
+          {
+            "action": "select_job",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "preempt_job",
+            "axis": "not_applicable",
+            "kind": "button"
+          }
+        ],
+        "buffer_ms": 0,
+        "context": "command",
+        "enabled_when": "仅在当前实例处于可操作阶段且时钟未暂停时响应",
+        "gestures": [
+          "press"
+        ],
+        "owner": "triage"
+      },
+      "integration": {
+        "actions": [
+          "select_job",
+          "preempt_job"
+        ],
+        "events": [
+          {
+            "args": [
+              {
+                "name": "capacity",
+                "type": "int"
+              },
+              {
+                "name": "queue",
+                "type": "Array"
+              }
+            ],
+            "name": "triage_resolved"
+          }
+        ],
+        "observable": "切换到新任务不能重置旧任务期限",
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "owner": "triage",
+        "save_scope": "level",
+        "serialize": [
+          "capacity",
+          "queue",
+          "deadlines",
+          "active_id"
+        ],
+        "slots": [
+          {
+            "name": "triage_rules",
+            "required": true,
+            "type": "Resource"
+          }
+        ],
+        "state": [
+          {
+            "name": "capacity",
+            "type": "int"
+          },
+          {
+            "name": "queue",
+            "type": "Array"
+          },
+          {
+            "name": "deadlines",
+            "type": "Dictionary"
+          },
+          {
+            "name": "active_id",
+            "type": "int"
+          },
+          {
+            "name": "switching",
+            "type": "bool"
+          }
+        ],
+        "teardown": [
+          "disable_input",
+          "unbind_events",
+          "release_resources"
+        ]
+      },
+      "loop": {
+        "advance": "时钟同时推进所有期限，按稳定顺序结算到期，再为可用工位分配有效任务",
+        "complete": "队列清空或时段结束",
+        "decision": "按期限和剩余处理量决定是否抢占任务",
+        "entry": "读取限时任务与优先调度配置及初始快照",
+        "interrupt": "finish_step",
+        "reject": "工位满且不可抢占或任务已超时",
+        "respawn": {
+          "effect": "not_applicable",
+          "preserve": [
+            "capacity",
+            "queue",
+            "deadlines",
+            "active_id",
+            "switching"
+          ],
+          "restore": []
+        },
+        "restart": {
+          "effect": "恢复初始状态并重置本轮记录",
+          "preserve": [],
+          "restore": [
+            "capacity",
+            "queue",
+            "deadlines",
+            "active_id",
+            "switching"
+          ]
+        },
+        "stages": [
+          "prepare",
+          "observe",
+          "validate",
+          "resolve",
+          "triage_resolved"
+        ],
+        "subcycle": "phase"
+      },
+      "motion_physics": {
+        "acceleration": "not_applicable",
+        "backend": "manual",
+        "body": "none",
+        "collision": "none",
+        "gravity": "not_applicable",
+        "grid_step": "not_applicable",
+        "ground": "not_applicable",
+        "layer": 0,
+        "mask": 0,
+        "max_speed": "not_applicable",
+        "resolution": "none",
+        "responses": [
+          "none"
+        ]
+      },
+      "resources_rules": {
+        "consume_when": "时钟同时推进所有期限，按稳定顺序结算到期，再为可用工位分配有效任务",
+        "exclusive": "action",
+        "limit": "被抢占任务保留进度且期限继续流逝",
+        "on_reject": "拒绝非法提交且不发成功事件，违规按失败条件处理",
+        "priority": [
+          "validate",
+          "reserve",
+          "resolve",
+          "commit",
+          "notify"
+        ],
+        "reset": {
+          "effect": "阶段退出清除临时标记 switching",
+          "preserve": [
+            "capacity",
+            "queue",
+            "deadlines",
+            "active_id"
+          ],
+          "restore": [
+            "switching"
+          ]
+        },
+        "resource": "capacity",
+        "stack": "reject"
+      },
+      "space": {
+        "cell_size": "not_applicable",
+        "coordinates": "local",
+        "dimension": "2D",
+        "origin": "屏幕左上，选项按逻辑槽编号",
+        "perspective": "interface",
+        "regions": "single",
+        "topology": "slots",
+        "unit": "px"
+      },
+      "time": {
+        "clocks": [
+          "simulation",
+          "presentation"
+        ],
+        "fixed_hz": 60,
+        "mode": "realtime",
+        "pause": "freeze_all",
+        "presentation": "simulation",
+        "scale": "locked",
+        "scheduler": "fixed",
+        "timers": [
+          "deadline"
+        ]
+      }
+    },
+    "ref": "skeleton.triage@0.6.0",
+    "role": "support",
+    "title": "限时任务与优先调度"
+  },
+  "zoning": {
+    "guide": "city-builder",
+    "profile": {
+      "camera": {
+        "bounds": "viewport",
+        "effects": [
+          "none"
+        ],
+        "mode": "fixed",
+        "orientation": "fixed",
+        "projection": "orthographic",
+        "transition": "场景切换重新计算画布映射",
+        "zoom": 1
+      },
+      "input": {
+        "bindings": [
+          {
+            "action": "draw_zone",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "set_policy",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "enact",
+            "axis": "not_applicable",
+            "kind": "button"
+          }
+        ],
+        "buffer_ms": 0,
+        "context": "command",
+        "enabled_when": "仅在当前实例处于可操作阶段且时钟未暂停时响应",
+        "gestures": [
+          "press",
+          "hold"
+        ],
+        "owner": "zoning"
+      },
+      "integration": {
+        "actions": [
+          "draw_zone",
+          "set_policy",
+          "enact"
+        ],
+        "events": [
+          {
+            "args": [
+              {
+                "name": "area_budget",
+                "type": "float"
+              },
+              {
+                "name": "regions",
+                "type": "Dictionary"
+              },
+              {
+                "name": "revision",
+                "type": "int"
+              }
+            ],
+            "name": "zoning_resolved"
+          }
+        ],
+        "observable": "重叠地块按优先级稳定解释，平级互斥规则拒绝提交",
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "owner": "zoning",
+        "save_scope": "campaign",
+        "serialize": [
+          "area_budget",
+          "regions",
+          "revision"
+        ],
+        "slots": [
+          {
+            "name": "zoning_rules",
+            "required": true,
+            "type": "Resource"
+          }
+        ],
+        "state": [
+          {
+            "name": "area_budget",
+            "type": "float"
+          },
+          {
+            "name": "regions",
+            "type": "Dictionary"
+          },
+          {
+            "name": "revision",
+            "type": "int"
+          },
+          {
+            "name": "editing",
+            "type": "bool"
+          }
+        ],
+        "teardown": [
+          "disable_input",
+          "unbind_events",
+          "release_resources"
+        ]
+      },
+      "loop": {
+        "advance": "检查闭合、重叠和总面积后原子写入新规则版本，通知区域内实体",
+        "complete": "治理周期完成或达到规划目标",
+        "decision": "绘制区域边界并设定使用权限和优先级",
+        "entry": "读取区域划分与规则施加配置及初始快照",
+        "interrupt": "finish_step",
+        "reject": "自交、面积超额、同优先级冲突或版本过期",
+        "respawn": {
+          "effect": "not_applicable",
+          "preserve": [
+            "area_budget",
+            "regions",
+            "revision",
+            "editing"
+          ],
+          "restore": []
+        },
+        "restart": {
+          "effect": "恢复初始状态并重置本轮记录",
+          "preserve": [],
+          "restore": [
+            "area_budget",
+            "regions",
+            "revision",
+            "editing"
+          ]
+        },
+        "stages": [
+          "prepare",
+          "observe",
+          "validate",
+          "resolve",
+          "zoning_resolved"
+        ],
+        "subcycle": "phase"
+      },
+      "motion_physics": {
+        "acceleration": "not_applicable",
+        "backend": "manual",
+        "body": "none",
+        "collision": "none",
+        "gravity": "not_applicable",
+        "grid_step": "not_applicable",
+        "ground": "not_applicable",
+        "layer": 0,
+        "mask": 0,
+        "max_speed": "not_applicable",
+        "resolution": "none",
+        "responses": [
+          "none"
+        ]
+      },
+      "resources_rules": {
+        "consume_when": "检查闭合、重叠和总面积后原子写入新规则版本，通知区域内实体",
+        "exclusive": "action",
+        "limit": "旧版本回执不能覆盖新政策，预览不改变生效区",
+        "on_reject": "拒绝非法提交且不发成功事件，违规按失败条件处理",
+        "priority": [
+          "validate",
+          "reserve",
+          "resolve",
+          "commit",
+          "notify"
+        ],
+        "reset": {
+          "effect": "阶段退出清除临时标记 editing",
+          "preserve": [
+            "area_budget",
+            "regions",
+            "revision"
+          ],
+          "restore": [
+            "editing"
+          ]
+        },
+        "resource": "area_budget",
+        "stack": "reject"
+      },
+      "space": {
+        "cell_size": "not_applicable",
+        "coordinates": "world",
+        "dimension": "2D",
+        "origin": "画布左上为原点，指针先还原到逻辑像素",
+        "perspective": "top_down",
+        "regions": "single",
+        "topology": "continuous",
+        "unit": "px"
+      },
+      "time": {
+        "clocks": [
+          "event",
+          "presentation"
+        ],
+        "fixed_hz": "not_applicable",
+        "mode": "event",
+        "pause": "freeze_all",
+        "presentation": "independent",
+        "scale": "locked",
+        "scheduler": "event",
+        "timers": [
+          "none"
+        ]
+      }
+    },
+    "ref": "skeleton.zoning@0.6.0",
+    "role": "loop",
+    "title": "区域划分与规则施加"
+  }
+}

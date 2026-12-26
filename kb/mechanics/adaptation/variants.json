@@ -1,0 +1,2946 @@
+{
+  "variant.deduction.graph@0.1.0": {
+    "base": "skeleton.deduction@0.5.0",
+    "base_sha256": "37ba2013868537c3c27bb1077271c3d05f8d591753c7c6727523cfbac66bd92a",
+    "condition": "按有向图传播观测信号，探测后缩小假设集",
+    "conflict": "禁止把屏幕距离当作图连通",
+    "evidence": [
+      "directed graph",
+      "node graph",
+      "有向图",
+      "节点图"
+    ],
+    "key": "deduction",
+    "profile": {
+      "camera": {
+        "bounds": "viewport",
+        "effects": [
+          "none"
+        ],
+        "mode": "fixed",
+        "orientation": "fixed",
+        "projection": "canvas",
+        "transition": "按有向图传播观测信号，探测后缩小假设集，切换时重新绑定观察范围",
+        "zoom": 1
+      },
+      "input": {
+        "bindings": [
+          {
+            "action": "test",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "probe_node",
+            "axis": "not_applicable",
+            "kind": "select"
+          }
+        ],
+        "buffer_ms": 0,
+        "context": "route",
+        "enabled_when": "按有向图传播观测信号，探测后缩小假设集，准备就绪后才处理当前操作",
+        "gestures": [
+          "press"
+        ],
+        "owner": "deduction"
+      },
+      "integration": {
+        "actions": [
+          "test",
+          "probe_node"
+        ],
+        "events": [
+          {
+            "args": [
+              {
+                "name": "guesses",
+                "type": "int"
+              },
+              {
+                "name": "hypotheses",
+                "type": "Array"
+              }
+            ],
+            "name": "deduction_resolved"
+          }
+        ],
+        "observable": "试探失败保留新证据并减少一次机会",
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "owner": "deduction",
+        "save_scope": "level",
+        "serialize": [
+          "guesses",
+          "hypotheses",
+          "evidence"
+        ],
+        "slots": [
+          {
+            "name": "deduction_rules",
+            "required": true,
+            "type": "Resource"
+          },
+          {
+            "name": "evidence_graph",
+            "required": true,
+            "type": "Resource"
+          }
+        ],
+        "state": [
+          {
+            "name": "guesses",
+            "type": "int"
+          },
+          {
+            "name": "hypotheses",
+            "type": "Array"
+          },
+          {
+            "name": "evidence",
+            "type": "Array"
+          },
+          {
+            "name": "editing",
+            "type": "bool"
+          }
+        ],
+        "teardown": [
+          "disable_input",
+          "unbind_events",
+          "release_resources"
+        ]
+      },
+      "loop": {
+        "advance": "按隐藏目标计算反馈，更新证据及剩余试次",
+        "complete": "推理成立或耗尽试次",
+        "decision": "选择一条假设并用有限试验排除可能",
+        "entry": "读取有限尝试与反馈推理配置及初始快照",
+        "interrupt": "finish_step",
+        "reject": "非法探测、重复扣次或目标已经揭示",
+        "respawn": {
+          "effect": "not_applicable",
+          "preserve": [
+            "guesses",
+            "hypotheses",
+            "evidence",
+            "editing"
+          ],
+          "restore": []
+        },
+        "restart": {
+          "effect": "恢复初始状态并重置本轮记录",
+          "preserve": [],
+          "restore": [
+            "guesses",
+            "hypotheses",
+            "evidence",
+            "editing"
+          ]
+        },
+        "stages": [
+          "prepare",
+          "observe",
+          "validate",
+          "resolve",
+          "deduction_resolved"
+        ],
+        "subcycle": "phase"
+      },
+      "motion_physics": {
+        "acceleration": "not_applicable",
+        "backend": "manual",
+        "body": "none",
+        "collision": "none",
+        "gravity": "not_applicable",
+        "grid_step": "not_applicable",
+        "ground": "not_applicable",
+        "layer": 0,
+        "mask": 0,
+        "max_speed": "not_applicable",
+        "resolution": "none",
+        "responses": [
+          "none"
+        ]
+      },
+      "resources_rules": {
+        "consume_when": "按隐藏目标计算反馈，更新证据及剩余试次",
+        "exclusive": "action",
+        "limit": "同一输入在同一隐藏状态产生相同反馈",
+        "on_reject": "拒绝非法提交且不发成功事件，违规按失败条件处理",
+        "priority": [
+          "validate",
+          "reserve",
+          "resolve",
+          "commit",
+          "notify"
+        ],
+        "reset": {
+          "effect": "阶段退出清除临时标记 editing",
+          "preserve": [
+            "guesses",
+            "hypotheses",
+            "evidence"
+          ],
+          "restore": [
+            "editing"
+          ]
+        },
+        "resource": "guesses",
+        "stack": "reject"
+      },
+      "space": {
+        "cell_size": "not_applicable",
+        "coordinates": "local",
+        "dimension": "2D",
+        "origin": "按稳定节点 ID 和有向边导航，像素位置仅用于绘制",
+        "perspective": "interface",
+        "regions": "connected",
+        "topology": "graph",
+        "unit": "px"
+      },
+      "time": {
+        "clocks": [
+          "event",
+          "presentation"
+        ],
+        "fixed_hz": "not_applicable",
+        "mode": "event",
+        "pause": "freeze_all",
+        "presentation": "independent",
+        "scale": "locked",
+        "scheduler": "event",
+        "timers": [
+          "none"
+        ]
+      }
+    },
+    "requires": "evidence_graph"
+  },
+  "variant.deduction.grid@0.1.0": {
+    "base": "skeleton.deduction@0.5.0",
+    "base_sha256": "37ba2013868537c3c27bb1077271c3d05f8d591753c7c6727523cfbac66bd92a",
+    "condition": "按格点邻域核对证据",
+    "conflict": "不按节点边跳过中间格",
+    "evidence": [
+      "grid\\b(?!\\s*(?:[:=]\\s*)?\\d+\\s*(?:tile|px))",
+      "tile board",
+      "网格",
+      "棋盘"
+    ],
+    "key": "deduction",
+    "profile": {
+      "camera": {
+        "bounds": "map",
+        "effects": [
+          "none"
+        ],
+        "mode": "fixed",
+        "orientation": "fixed",
+        "projection": "orthographic",
+        "transition": "按格点邻域核对证据，切换时重新绑定观察范围",
+        "zoom": 1
+      },
+      "input": {
+        "bindings": [
+          {
+            "action": "test",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "probe_cell",
+            "axis": "not_applicable",
+            "kind": "pointer"
+          }
+        ],
+        "buffer_ms": 0,
+        "context": "board",
+        "enabled_when": "按格点邻域核对证据，准备就绪后才处理当前操作",
+        "gestures": [
+          "press"
+        ],
+        "owner": "deduction"
+      },
+      "integration": {
+        "actions": [
+          "test",
+          "probe_cell"
+        ],
+        "events": [
+          {
+            "args": [
+              {
+                "name": "guesses",
+                "type": "int"
+              },
+              {
+                "name": "hypotheses",
+                "type": "Array"
+              }
+            ],
+            "name": "deduction_resolved"
+          }
+        ],
+        "observable": "试探失败保留新证据并减少一次机会",
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "owner": "deduction",
+        "save_scope": "level",
+        "serialize": [
+          "guesses",
+          "hypotheses",
+          "evidence"
+        ],
+        "slots": [
+          {
+            "name": "deduction_rules",
+            "required": true,
+            "type": "Resource"
+          },
+          {
+            "name": "evidence_cells",
+            "required": true,
+            "type": "Resource"
+          }
+        ],
+        "state": [
+          {
+            "name": "guesses",
+            "type": "int"
+          },
+          {
+            "name": "hypotheses",
+            "type": "Array"
+          },
+          {
+            "name": "evidence",
+            "type": "Array"
+          },
+          {
+            "name": "editing",
+            "type": "bool"
+          }
+        ],
+        "teardown": [
+          "disable_input",
+          "unbind_events",
+          "release_resources"
+        ]
+      },
+      "loop": {
+        "advance": "按隐藏目标计算反馈，更新证据及剩余试次",
+        "complete": "推理成立或耗尽试次",
+        "decision": "选择一条假设并用有限试验排除可能",
+        "entry": "读取有限尝试与反馈推理配置及初始快照",
+        "interrupt": "finish_step",
+        "reject": "非法探测、重复扣次或目标已经揭示",
+        "respawn": {
+          "effect": "not_applicable",
+          "preserve": [
+            "guesses",
+            "hypotheses",
+            "evidence",
+            "editing"
+          ],
+          "restore": []
+        },
+        "restart": {
+          "effect": "恢复初始状态并重置本轮记录",
+          "preserve": [],
+          "restore": [
+            "guesses",
+            "hypotheses",
+            "evidence",
+            "editing"
+          ]
+        },
+        "stages": [
+          "prepare",
+          "observe",
+          "validate",
+          "resolve",
+          "deduction_resolved"
+        ],
+        "subcycle": "phase"
+      },
+      "motion_physics": {
+        "acceleration": "not_applicable",
+        "backend": "manual",
+        "body": "none",
+        "collision": "occupancy",
+        "gravity": "not_applicable",
+        "grid_step": 1,
+        "ground": "not_applicable",
+        "layer": 0,
+        "mask": 0,
+        "max_speed": "not_applicable",
+        "resolution": "occupancy",
+        "responses": [
+          "none"
+        ]
+      },
+      "resources_rules": {
+        "consume_when": "按隐藏目标计算反馈，更新证据及剩余试次",
+        "exclusive": "cell",
+        "limit": "同一输入在同一隐藏状态产生相同反馈",
+        "on_reject": "拒绝非法提交且不发成功事件，违规按失败条件处理",
+        "priority": [
+          "validate",
+          "reserve",
+          "resolve",
+          "commit",
+          "notify"
+        ],
+        "reset": {
+          "effect": "阶段退出清除临时标记 editing",
+          "preserve": [
+            "guesses",
+            "hypotheses",
+            "evidence"
+          ],
+          "restore": [
+            "editing"
+          ]
+        },
+        "resource": "guesses",
+        "stack": "reject"
+      },
+      "space": {
+        "cell_size": 32,
+        "coordinates": "local_to_world",
+        "dimension": "2D",
+        "origin": "左上为零，行列映射到瓦片",
+        "perspective": "top_down",
+        "regions": "single",
+        "topology": "grid",
+        "unit": "px"
+      },
+      "time": {
+        "clocks": [
+          "event",
+          "presentation"
+        ],
+        "fixed_hz": "not_applicable",
+        "mode": "event",
+        "pause": "freeze_all",
+        "presentation": "independent",
+        "scale": "locked",
+        "scheduler": "event",
+        "timers": [
+          "none"
+        ]
+      }
+    },
+    "requires": "evidence_cells"
+  },
+  "variant.disguise.field@0.1.0": {
+    "base": "skeleton.disguise@0.5.0",
+    "base_sha256": "0594759b790de129c9b5f8f9efcba79b4df0a51161d382a2e600495044290663",
+    "condition": "连续空间按视线与区域边界核验身份",
+    "conflict": "界面预览不得重复触发目击",
+    "evidence": [
+      "top.down",
+      "free.roam",
+      "continuous space",
+      "俯视",
+      "连续空间"
+    ],
+    "key": "disguise",
+    "profile": {
+      "camera": {
+        "bounds": "map",
+        "effects": [
+          "none"
+        ],
+        "mode": "follow",
+        "orientation": "fixed",
+        "projection": "orthographic",
+        "transition": "连续空间按视线与区域边界核验身份，切换时重新绑定观察范围",
+        "zoom": 1
+      },
+      "input": {
+        "bindings": [
+          {
+            "action": "choose",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "assume",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "discard",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "probe_zone",
+            "axis": "not_applicable",
+            "kind": "pointer"
+          }
+        ],
+        "buffer_ms": 0,
+        "context": "command",
+        "enabled_when": "连续空间按视线与区域边界核验身份，准备就绪后才处理当前操作",
+        "gestures": [
+          "press"
+        ],
+        "owner": "disguise"
+      },
+      "integration": {
+        "actions": [
+          "choose",
+          "assume",
+          "discard",
+          "probe_zone"
+        ],
+        "events": [
+          {
+            "args": [
+              {
+                "name": "suspicion",
+                "type": "int"
+              },
+              {
+                "name": "identity",
+                "type": "String"
+              }
+            ],
+            "name": "disguise_resolved"
+          }
+        ],
+        "observable": "门禁只使用当前合法身份",
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "owner": "disguise",
+        "save_scope": "level",
+        "serialize": [
+          "suspicion",
+          "identity",
+          "access"
+        ],
+        "slots": [
+          {
+            "name": "disguise_rules",
+            "required": true,
+            "type": "Resource"
+          },
+          {
+            "name": "access_zones",
+            "required": true,
+            "type": "Resource"
+          }
+        ],
+        "state": [
+          {
+            "name": "suspicion",
+            "type": "int"
+          },
+          {
+            "name": "identity",
+            "type": "String"
+          },
+          {
+            "name": "access",
+            "type": "Array"
+          },
+          {
+            "name": "exposed",
+            "type": "bool"
+          }
+        ],
+        "teardown": [
+          "disable_input",
+          "unbind_events",
+          "release_resources"
+        ]
+      },
+      "loop": {
+        "advance": "根据区域权限判定通行，目击或超时增加怀疑",
+        "complete": "完成潜入或触发暴露",
+        "decision": "选择临时身份并权衡暴露风险",
+        "entry": "读取身份伪装与权限门控配置及初始快照",
+        "interrupt": "finish_step",
+        "reject": "缺少凭据或身份失效",
+        "respawn": {
+          "effect": "not_applicable",
+          "preserve": [
+            "suspicion",
+            "identity",
+            "access",
+            "exposed"
+          ],
+          "restore": []
+        },
+        "restart": {
+          "effect": "恢复初始状态并重置本轮记录",
+          "preserve": [],
+          "restore": [
+            "suspicion",
+            "identity",
+            "access",
+            "exposed"
+          ]
+        },
+        "stages": [
+          "prepare",
+          "observe",
+          "validate",
+          "resolve",
+          "disguise_resolved"
+        ],
+        "subcycle": "phase"
+      },
+      "motion_physics": {
+        "acceleration": "not_applicable",
+        "backend": "manual",
+        "body": "none",
+        "collision": "none",
+        "gravity": "not_applicable",
+        "grid_step": "not_applicable",
+        "ground": "not_applicable",
+        "layer": 0,
+        "mask": 0,
+        "max_speed": "not_applicable",
+        "resolution": "none",
+        "responses": [
+          "none"
+        ]
+      },
+      "resources_rules": {
+        "consume_when": "根据区域权限判定通行，目击或超时增加怀疑",
+        "exclusive": "action",
+        "limit": "撤换时同步撤销旧身份权限",
+        "on_reject": "拒绝非法提交且不发成功事件，违规按失败条件处理",
+        "priority": [
+          "validate",
+          "reserve",
+          "resolve",
+          "commit",
+          "notify"
+        ],
+        "reset": {
+          "effect": "阶段退出清除临时标记 exposed",
+          "preserve": [
+            "suspicion",
+            "identity",
+            "access"
+          ],
+          "restore": [
+            "exposed"
+          ]
+        },
+        "resource": "suspicion",
+        "stack": "reject"
+      },
+      "space": {
+        "cell_size": "not_applicable",
+        "coordinates": "world",
+        "dimension": "2D",
+        "origin": "画布左上为原点，指针先还原到逻辑像素",
+        "perspective": "top_down",
+        "regions": "single",
+        "topology": "continuous",
+        "unit": "px"
+      },
+      "time": {
+        "clocks": [
+          "simulation",
+          "presentation"
+        ],
+        "fixed_hz": 60,
+        "mode": "realtime",
+        "pause": "freeze_all",
+        "presentation": "simulation",
+        "scale": "locked",
+        "scheduler": "fixed",
+        "timers": [
+          "duration"
+        ]
+      }
+    },
+    "requires": "access_zones"
+  },
+  "variant.disguise.graph@0.1.0": {
+    "base": "skeleton.disguise@0.5.0",
+    "base_sha256": "0594759b790de129c9b5f8f9efcba79b4df0a51161d382a2e600495044290663",
+    "condition": "按节点通行权限在区域间切换",
+    "conflict": "禁止同时按物理穿越扣除凭证",
+    "evidence": [
+      "district graph",
+      "node.map",
+      "区域图",
+      "节点地图"
+    ],
+    "key": "disguise",
+    "profile": {
+      "camera": {
+        "bounds": "viewport",
+        "effects": [
+          "none"
+        ],
+        "mode": "fixed",
+        "orientation": "fixed",
+        "projection": "canvas",
+        "transition": "按节点通行权限在区域间切换，切换时重新绑定观察范围",
+        "zoom": 1
+      },
+      "input": {
+        "bindings": [
+          {
+            "action": "choose",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "assume",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "discard",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "choose_gate",
+            "axis": "not_applicable",
+            "kind": "select"
+          }
+        ],
+        "buffer_ms": 0,
+        "context": "route",
+        "enabled_when": "按节点通行权限在区域间切换，准备就绪后才处理当前操作",
+        "gestures": [
+          "press"
+        ],
+        "owner": "disguise"
+      },
+      "integration": {
+        "actions": [
+          "choose",
+          "assume",
+          "discard",
+          "choose_gate"
+        ],
+        "events": [
+          {
+            "args": [
+              {
+                "name": "suspicion",
+                "type": "int"
+              },
+              {
+                "name": "identity",
+                "type": "String"
+              }
+            ],
+            "name": "disguise_resolved"
+          }
+        ],
+        "observable": "门禁只使用当前合法身份",
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "owner": "disguise",
+        "save_scope": "level",
+        "serialize": [
+          "suspicion",
+          "identity",
+          "access"
+        ],
+        "slots": [
+          {
+            "name": "disguise_rules",
+            "required": true,
+            "type": "Resource"
+          },
+          {
+            "name": "district_graph",
+            "required": true,
+            "type": "Resource"
+          }
+        ],
+        "state": [
+          {
+            "name": "suspicion",
+            "type": "int"
+          },
+          {
+            "name": "identity",
+            "type": "String"
+          },
+          {
+            "name": "access",
+            "type": "Array"
+          },
+          {
+            "name": "exposed",
+            "type": "bool"
+          }
+        ],
+        "teardown": [
+          "disable_input",
+          "unbind_events",
+          "release_resources"
+        ]
+      },
+      "loop": {
+        "advance": "根据区域权限判定通行，目击或超时增加怀疑",
+        "complete": "完成潜入或触发暴露",
+        "decision": "选择临时身份并权衡暴露风险",
+        "entry": "读取身份伪装与权限门控配置及初始快照",
+        "interrupt": "finish_step",
+        "reject": "缺少凭据或身份失效",
+        "respawn": {
+          "effect": "not_applicable",
+          "preserve": [
+            "suspicion",
+            "identity",
+            "access",
+            "exposed"
+          ],
+          "restore": []
+        },
+        "restart": {
+          "effect": "恢复初始状态并重置本轮记录",
+          "preserve": [],
+          "restore": [
+            "suspicion",
+            "identity",
+            "access",
+            "exposed"
+          ]
+        },
+        "stages": [
+          "prepare",
+          "observe",
+          "validate",
+          "resolve",
+          "disguise_resolved"
+        ],
+        "subcycle": "phase"
+      },
+      "motion_physics": {
+        "acceleration": "not_applicable",
+        "backend": "manual",
+        "body": "none",
+        "collision": "none",
+        "gravity": "not_applicable",
+        "grid_step": "not_applicable",
+        "ground": "not_applicable",
+        "layer": 0,
+        "mask": 0,
+        "max_speed": "not_applicable",
+        "resolution": "none",
+        "responses": [
+          "none"
+        ]
+      },
+      "resources_rules": {
+        "consume_when": "根据区域权限判定通行，目击或超时增加怀疑",
+        "exclusive": "action",
+        "limit": "撤换时同步撤销旧身份权限",
+        "on_reject": "拒绝非法提交且不发成功事件，违规按失败条件处理",
+        "priority": [
+          "validate",
+          "reserve",
+          "resolve",
+          "commit",
+          "notify"
+        ],
+        "reset": {
+          "effect": "阶段退出清除临时标记 exposed",
+          "preserve": [
+            "suspicion",
+            "identity",
+            "access"
+          ],
+          "restore": [
+            "exposed"
+          ]
+        },
+        "resource": "suspicion",
+        "stack": "reject"
+      },
+      "space": {
+        "cell_size": "not_applicable",
+        "coordinates": "local",
+        "dimension": "2D",
+        "origin": "按稳定节点 ID 和有向边导航，像素位置仅用于绘制",
+        "perspective": "interface",
+        "regions": "connected",
+        "topology": "graph",
+        "unit": "px"
+      },
+      "time": {
+        "clocks": [
+          "simulation",
+          "presentation"
+        ],
+        "fixed_hz": 60,
+        "mode": "realtime",
+        "pause": "freeze_all",
+        "presentation": "simulation",
+        "scale": "locked",
+        "scheduler": "fixed",
+        "timers": [
+          "duration"
+        ]
+      }
+    },
+    "requires": "district_graph"
+  },
+  "variant.equipment.tools@0.1.0": {
+    "base": "skeleton.equipment@0.3.0",
+    "base_sha256": "92d6d9ebbf87340970032836478e683aa4f9a9e8de4a0c5ba7c4a1b374941d5e",
+    "condition": "同一工具槽更换作业工具并复核材质",
+    "conflict": "工具装备不结算开采损耗",
+    "evidence": [
+      "choose.{0,15}tools",
+      "tool family",
+      "tool selection",
+      "选择工具",
+      "工具选择"
+    ],
+    "key": "equipment",
+    "profile": {
+      "camera": {
+        "bounds": "viewport",
+        "effects": [
+          "none"
+        ],
+        "mode": "fixed",
+        "orientation": "fixed",
+        "projection": "canvas",
+        "transition": "同一工具槽更换作业工具并复核材质，切换时重新绑定观察范围",
+        "zoom": 1
+      },
+      "input": {
+        "bindings": [
+          {
+            "action": "choose_tool",
+            "axis": "not_applicable",
+            "kind": "select"
+          }
+        ],
+        "buffer_ms": 0,
+        "context": "menu",
+        "enabled_when": "同一工具槽更换作业工具并复核材质，准备就绪后才处理当前操作",
+        "gestures": [
+          "press"
+        ],
+        "owner": "equipment"
+      },
+      "integration": {
+        "actions": [
+          "choose_tool"
+        ],
+        "events": [
+          {
+            "args": [
+              {
+                "name": "capacity",
+                "type": "int"
+              }
+            ],
+            "name": "gear_changed"
+          }
+        ],
+        "observable": "装备与负重同步刷新",
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "owner": "equipment",
+        "save_scope": "campaign",
+        "serialize": [
+          "capacity",
+          "bag",
+          "slots"
+        ],
+        "slots": [
+          {
+            "name": "items",
+            "required": true,
+            "type": "Resource"
+          },
+          {
+            "name": "tool_grades",
+            "required": true,
+            "type": "Resource"
+          }
+        ],
+        "state": [
+          {
+            "name": "capacity",
+            "type": "int"
+          },
+          {
+            "name": "bag",
+            "type": "Array"
+          },
+          {
+            "name": "slots",
+            "type": "Dictionary"
+          },
+          {
+            "name": "selected",
+            "type": "StringName"
+          }
+        ],
+        "teardown": [
+          "disable_input",
+          "unbind_events",
+          "release_resources"
+        ]
+      },
+      "loop": {
+        "advance": "按工具等级和材质校验后一次替换，不扣除采掘消耗",
+        "complete": "本次变更提交完成",
+        "decision": "选择工具槽中的作业工具",
+        "entry": "读取items配置与当前背包与装备槽状态",
+        "interrupt": "rollback",
+        "reject": "类型不符或卸下后无空间",
+        "respawn": {
+          "effect": "not_applicable",
+          "preserve": [
+            "capacity",
+            "bag",
+            "slots",
+            "selected"
+          ],
+          "restore": []
+        },
+        "restart": {
+          "effect": "恢复本次背包与装备槽的初始快照",
+          "preserve": [],
+          "restore": [
+            "capacity",
+            "bag",
+            "slots",
+            "selected"
+          ]
+        },
+        "stages": [
+          "prepare",
+          "equip",
+          "validate",
+          "gear_changed"
+        ],
+        "subcycle": "none"
+      },
+      "motion_physics": {
+        "acceleration": "not_applicable",
+        "backend": "manual",
+        "body": "none",
+        "collision": "none",
+        "gravity": "not_applicable",
+        "grid_step": "not_applicable",
+        "ground": "not_applicable",
+        "layer": 0,
+        "mask": 0,
+        "max_speed": "not_applicable",
+        "resolution": "none",
+        "responses": [
+          "none"
+        ]
+      },
+      "resources_rules": {
+        "consume_when": "只在替换成功后更新占用容量",
+        "exclusive": "account",
+        "limit": "物品不能同时在背包和装备槽中",
+        "on_reject": "本次请求不写入capacity，不发出gear_changed",
+        "priority": [
+          "validate",
+          "reserve",
+          "resolve",
+          "commit",
+          "notify"
+        ],
+        "reset": {
+          "effect": "退出面板取消选择",
+          "preserve": [
+            "capacity",
+            "bag",
+            "slots"
+          ],
+          "restore": [
+            "selected"
+          ]
+        },
+        "resource": "capacity",
+        "stack": "replace"
+      },
+      "space": {
+        "cell_size": "not_applicable",
+        "coordinates": "local",
+        "dimension": "2D",
+        "origin": "屏幕左上，选项按逻辑槽编号",
+        "perspective": "interface",
+        "regions": "single",
+        "topology": "slots",
+        "unit": "px"
+      },
+      "time": {
+        "clocks": [
+          "event",
+          "presentation"
+        ],
+        "fixed_hz": "not_applicable",
+        "mode": "event",
+        "pause": "freeze_all",
+        "presentation": "independent",
+        "scale": "locked",
+        "scheduler": "event",
+        "timers": [
+          "none"
+        ]
+      }
+    },
+    "requires": "tool_grades"
+  },
+  "variant.equipment.upgrade@0.1.0": {
+    "base": "skeleton.equipment@0.3.0",
+    "base_sha256": "92d6d9ebbf87340970032836478e683aa4f9a9e8de4a0c5ba7c4a1b374941d5e",
+    "condition": "固定装备位只升级等级，不交换物品实例",
+    "conflict": "不可重复扣除装备和升级费用",
+    "evidence": [
+      "fixed equipment",
+      "equipment tier",
+      "upgrade.{0,12}equipment",
+      "装备升级",
+      "固定装备"
+    ],
+    "key": "equipment",
+    "profile": {
+      "camera": {
+        "bounds": "viewport",
+        "effects": [
+          "none"
+        ],
+        "mode": "fixed",
+        "orientation": "fixed",
+        "projection": "canvas",
+        "transition": "固定装备位只升级等级，不交换物品实例，切换时重新绑定观察范围",
+        "zoom": 1
+      },
+      "input": {
+        "bindings": [
+          {
+            "action": "upgrade_gear",
+            "axis": "not_applicable",
+            "kind": "select"
+          }
+        ],
+        "buffer_ms": 0,
+        "context": "menu",
+        "enabled_when": "固定装备位只升级等级，不交换物品实例，准备就绪后才处理当前操作",
+        "gestures": [
+          "press"
+        ],
+        "owner": "equipment"
+      },
+      "integration": {
+        "actions": [
+          "upgrade_gear"
+        ],
+        "events": [
+          {
+            "args": [
+              {
+                "name": "capacity",
+                "type": "int"
+              }
+            ],
+            "name": "gear_changed"
+          }
+        ],
+        "observable": "升级成功后等级增加，失败不扣费",
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "owner": "equipment",
+        "save_scope": "campaign",
+        "serialize": [
+          "capacity",
+          "bag",
+          "slots"
+        ],
+        "slots": [
+          {
+            "name": "items",
+            "required": true,
+            "type": "Resource"
+          },
+          {
+            "name": "upgrade_costs",
+            "required": true,
+            "type": "Resource"
+          }
+        ],
+        "state": [
+          {
+            "name": "capacity",
+            "type": "int"
+          },
+          {
+            "name": "bag",
+            "type": "Array"
+          },
+          {
+            "name": "slots",
+            "type": "Dictionary"
+          },
+          {
+            "name": "selected",
+            "type": "StringName"
+          }
+        ],
+        "teardown": [
+          "disable_input",
+          "unbind_events",
+          "release_resources"
+        ]
+      },
+      "loop": {
+        "advance": "校验等级和预算后一次生效",
+        "complete": "本次变更提交完成",
+        "decision": "按成本选择固定装备位升级",
+        "entry": "读取items配置与当前背包与装备槽状态",
+        "interrupt": "rollback",
+        "reject": "满级、余额不足或重复升级",
+        "respawn": {
+          "effect": "not_applicable",
+          "preserve": [
+            "capacity",
+            "bag",
+            "slots",
+            "selected"
+          ],
+          "restore": []
+        },
+        "restart": {
+          "effect": "恢复本次背包与装备槽的初始快照",
+          "preserve": [],
+          "restore": [
+            "capacity",
+            "bag",
+            "slots",
+            "selected"
+          ]
+        },
+        "stages": [
+          "prepare",
+          "equip",
+          "validate",
+          "gear_changed"
+        ],
+        "subcycle": "none"
+      },
+      "motion_physics": {
+        "acceleration": "not_applicable",
+        "backend": "manual",
+        "body": "none",
+        "collision": "none",
+        "gravity": "not_applicable",
+        "grid_step": "not_applicable",
+        "ground": "not_applicable",
+        "layer": 0,
+        "mask": 0,
+        "max_speed": "not_applicable",
+        "resolution": "none",
+        "responses": [
+          "none"
+        ]
+      },
+      "resources_rules": {
+        "consume_when": "核准升级时一次扣费",
+        "exclusive": "account",
+        "limit": "装备实例和背包容量不变",
+        "on_reject": "本次请求不写入capacity，不发出gear_changed",
+        "priority": [
+          "validate",
+          "reserve",
+          "resolve",
+          "commit",
+          "notify"
+        ],
+        "reset": {
+          "effect": "退出面板取消选择",
+          "preserve": [
+            "capacity",
+            "bag",
+            "slots"
+          ],
+          "restore": [
+            "selected"
+          ]
+        },
+        "resource": "capacity",
+        "stack": "replace"
+      },
+      "space": {
+        "cell_size": "not_applicable",
+        "coordinates": "local",
+        "dimension": "2D",
+        "origin": "屏幕左上，选项按逻辑槽编号",
+        "perspective": "interface",
+        "regions": "single",
+        "topology": "slots",
+        "unit": "px"
+      },
+      "time": {
+        "clocks": [
+          "event",
+          "presentation"
+        ],
+        "fixed_hz": "not_applicable",
+        "mode": "event",
+        "pause": "freeze_all",
+        "presentation": "independent",
+        "scale": "locked",
+        "scheduler": "event",
+        "timers": [
+          "none"
+        ]
+      }
+    },
+    "requires": "upgrade_costs"
+  },
+  "variant.recall.field@0.1.0": {
+    "base": "skeleton.recall@0.5.0",
+    "base_sha256": "23875a9161714d14ff3444eda75093ed8de40c316ddc750b06951585b2b9a1f5",
+    "condition": "在画布内按坐标容差复现",
+    "conflict": "容差判定不能叠加格位纠偏",
+    "evidence": [
+      "free.position",
+      "continuous space",
+      "pointer location",
+      "连续空间",
+      "自由位置"
+    ],
+    "key": "recall",
+    "profile": {
+      "camera": {
+        "bounds": "viewport",
+        "effects": [
+          "none"
+        ],
+        "mode": "fixed",
+        "orientation": "fixed",
+        "projection": "orthographic",
+        "transition": "在画布内按坐标容差复现，切换时重新绑定观察范围",
+        "zoom": 1
+      },
+      "input": {
+        "bindings": [
+          {
+            "action": "submit",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "point_answer",
+            "axis": "not_applicable",
+            "kind": "pointer"
+          }
+        ],
+        "buffer_ms": 0,
+        "context": "command",
+        "enabled_when": "在画布内按坐标容差复现，准备就绪后才处理当前操作",
+        "gestures": [
+          "press"
+        ],
+        "owner": "recall"
+      },
+      "integration": {
+        "actions": [
+          "submit",
+          "point_answer"
+        ],
+        "events": [
+          {
+            "args": [
+              {
+                "name": "rounds",
+                "type": "int"
+              },
+              {
+                "name": "sequence",
+                "type": "Array"
+              }
+            ],
+            "name": "recall_resolved"
+          }
+        ],
+        "observable": "展示结束才能接收答案",
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "owner": "recall",
+        "save_scope": "level",
+        "serialize": [
+          "rounds",
+          "sequence",
+          "answer"
+        ],
+        "slots": [
+          {
+            "name": "recall_rules",
+            "required": true,
+            "type": "Resource"
+          },
+          {
+            "name": "position_tolerance",
+            "required": true,
+            "type": "Resource"
+          }
+        ],
+        "state": [
+          {
+            "name": "rounds",
+            "type": "int"
+          },
+          {
+            "name": "sequence",
+            "type": "Array"
+          },
+          {
+            "name": "answer",
+            "type": "Array"
+          },
+          {
+            "name": "shown",
+            "type": "bool"
+          }
+        ],
+        "teardown": [
+          "disable_input",
+          "unbind_events",
+          "release_resources"
+        ]
+      },
+      "loop": {
+        "advance": "关闭展示后按顺序或位置对照隐藏快照",
+        "complete": "回合耗尽或超过容错上限",
+        "decision": "记住观察阶段的信息并在遮蔽后复现",
+        "entry": "读取观察遮蔽与记忆复现配置及初始快照",
+        "interrupt": "finish_step",
+        "reject": "展示期间作答或重复提交",
+        "respawn": {
+          "effect": "not_applicable",
+          "preserve": [
+            "rounds",
+            "sequence",
+            "answer",
+            "shown"
+          ],
+          "restore": []
+        },
+        "restart": {
+          "effect": "恢复初始状态并重置本轮记录",
+          "preserve": [],
+          "restore": [
+            "rounds",
+            "sequence",
+            "answer",
+            "shown"
+          ]
+        },
+        "stages": [
+          "prepare",
+          "observe",
+          "validate",
+          "resolve",
+          "recall_resolved"
+        ],
+        "subcycle": "phase"
+      },
+      "motion_physics": {
+        "acceleration": "not_applicable",
+        "backend": "manual",
+        "body": "none",
+        "collision": "none",
+        "gravity": "not_applicable",
+        "grid_step": "not_applicable",
+        "ground": "not_applicable",
+        "layer": 0,
+        "mask": 0,
+        "max_speed": "not_applicable",
+        "resolution": "none",
+        "responses": [
+          "none"
+        ]
+      },
+      "resources_rules": {
+        "consume_when": "关闭展示后按顺序或位置对照隐藏快照",
+        "exclusive": "action",
+        "limit": "答题时不重写原序列，重播与提交互斥",
+        "on_reject": "拒绝非法提交且不发成功事件，违规按失败条件处理",
+        "priority": [
+          "validate",
+          "reserve",
+          "resolve",
+          "commit",
+          "notify"
+        ],
+        "reset": {
+          "effect": "阶段退出清除临时标记 shown",
+          "preserve": [
+            "rounds",
+            "sequence",
+            "answer"
+          ],
+          "restore": [
+            "shown"
+          ]
+        },
+        "resource": "rounds",
+        "stack": "reject"
+      },
+      "space": {
+        "cell_size": "not_applicable",
+        "coordinates": "world",
+        "dimension": "2D",
+        "origin": "画布左上为原点，指针先还原到逻辑像素",
+        "perspective": "top_down",
+        "regions": "single",
+        "topology": "continuous",
+        "unit": "px"
+      },
+      "time": {
+        "clocks": [
+          "simulation",
+          "presentation"
+        ],
+        "fixed_hz": 60,
+        "mode": "realtime",
+        "pause": "freeze_all",
+        "presentation": "simulation",
+        "scale": "locked",
+        "scheduler": "fixed",
+        "timers": [
+          "duration"
+        ]
+      }
+    },
+    "requires": "position_tolerance"
+  },
+  "variant.recall.grid@0.1.0": {
+    "base": "skeleton.recall@0.5.0",
+    "base_sha256": "23875a9161714d14ff3444eda75093ed8de40c316ddc750b06951585b2b9a1f5",
+    "condition": "先显示格位，遮蔽后按行列复现",
+    "conflict": "不接受像素近似代替格位",
+    "evidence": [
+      "grid\\b(?!\\s*(?:[:=]\\s*)?\\d+\\s*(?:tile|px))",
+      "tile board",
+      "格子",
+      "网格"
+    ],
+    "key": "recall",
+    "profile": {
+      "camera": {
+        "bounds": "map",
+        "effects": [
+          "none"
+        ],
+        "mode": "fixed",
+        "orientation": "fixed",
+        "projection": "orthographic",
+        "transition": "先显示格位，遮蔽后按行列复现，切换时重新绑定观察范围",
+        "zoom": 1
+      },
+      "input": {
+        "bindings": [
+          {
+            "action": "submit",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "select_cell",
+            "axis": "not_applicable",
+            "kind": "pointer"
+          }
+        ],
+        "buffer_ms": 0,
+        "context": "board",
+        "enabled_when": "先显示格位，遮蔽后按行列复现，准备就绪后才处理当前操作",
+        "gestures": [
+          "press"
+        ],
+        "owner": "recall"
+      },
+      "integration": {
+        "actions": [
+          "submit",
+          "select_cell"
+        ],
+        "events": [
+          {
+            "args": [
+              {
+                "name": "rounds",
+                "type": "int"
+              },
+              {
+                "name": "sequence",
+                "type": "Array"
+              }
+            ],
+            "name": "recall_resolved"
+          }
+        ],
+        "observable": "展示结束才能接收答案",
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "owner": "recall",
+        "save_scope": "level",
+        "serialize": [
+          "rounds",
+          "sequence",
+          "answer"
+        ],
+        "slots": [
+          {
+            "name": "recall_rules",
+            "required": true,
+            "type": "Resource"
+          },
+          {
+            "name": "recall_cells",
+            "required": true,
+            "type": "Resource"
+          }
+        ],
+        "state": [
+          {
+            "name": "rounds",
+            "type": "int"
+          },
+          {
+            "name": "sequence",
+            "type": "Array"
+          },
+          {
+            "name": "answer",
+            "type": "Array"
+          },
+          {
+            "name": "shown",
+            "type": "bool"
+          }
+        ],
+        "teardown": [
+          "disable_input",
+          "unbind_events",
+          "release_resources"
+        ]
+      },
+      "loop": {
+        "advance": "关闭展示后按顺序或位置对照隐藏快照",
+        "complete": "回合耗尽或超过容错上限",
+        "decision": "记住观察阶段的信息并在遮蔽后复现",
+        "entry": "读取观察遮蔽与记忆复现配置及初始快照",
+        "interrupt": "finish_step",
+        "reject": "展示期间作答或重复提交",
+        "respawn": {
+          "effect": "not_applicable",
+          "preserve": [
+            "rounds",
+            "sequence",
+            "answer",
+            "shown"
+          ],
+          "restore": []
+        },
+        "restart": {
+          "effect": "恢复初始状态并重置本轮记录",
+          "preserve": [],
+          "restore": [
+            "rounds",
+            "sequence",
+            "answer",
+            "shown"
+          ]
+        },
+        "stages": [
+          "prepare",
+          "observe",
+          "validate",
+          "resolve",
+          "recall_resolved"
+        ],
+        "subcycle": "phase"
+      },
+      "motion_physics": {
+        "acceleration": "not_applicable",
+        "backend": "manual",
+        "body": "none",
+        "collision": "occupancy",
+        "gravity": "not_applicable",
+        "grid_step": 1,
+        "ground": "not_applicable",
+        "layer": 0,
+        "mask": 0,
+        "max_speed": "not_applicable",
+        "resolution": "occupancy",
+        "responses": [
+          "none"
+        ]
+      },
+      "resources_rules": {
+        "consume_when": "关闭展示后按顺序或位置对照隐藏快照",
+        "exclusive": "cell",
+        "limit": "答题时不重写原序列，重播与提交互斥",
+        "on_reject": "拒绝非法提交且不发成功事件，违规按失败条件处理",
+        "priority": [
+          "validate",
+          "reserve",
+          "resolve",
+          "commit",
+          "notify"
+        ],
+        "reset": {
+          "effect": "阶段退出清除临时标记 shown",
+          "preserve": [
+            "rounds",
+            "sequence",
+            "answer"
+          ],
+          "restore": [
+            "shown"
+          ]
+        },
+        "resource": "rounds",
+        "stack": "reject"
+      },
+      "space": {
+        "cell_size": 32,
+        "coordinates": "local_to_world",
+        "dimension": "2D",
+        "origin": "左上为零，行列映射到瓦片",
+        "perspective": "top_down",
+        "regions": "single",
+        "topology": "grid",
+        "unit": "px"
+      },
+      "time": {
+        "clocks": [
+          "simulation",
+          "presentation"
+        ],
+        "fixed_hz": 60,
+        "mode": "realtime",
+        "pause": "freeze_all",
+        "presentation": "simulation",
+        "scale": "locked",
+        "scheduler": "fixed",
+        "timers": [
+          "duration"
+        ]
+      }
+    },
+    "requires": "recall_cells"
+  },
+  "variant.survival_cycle.field@0.1.0": {
+    "base": "skeleton.survival_cycle@0.5.0",
+    "base_sha256": "51b2b3a2578dcbe4cb918c9a7e588c4d4457df9c85cc6eb103d851a0c93c3493",
+    "condition": "连续场地中按区域检测庇护",
+    "conflict": "不能同时按节点扣除旅费",
+    "evidence": [
+      "continuous .{0,16}field",
+      "open.world",
+      "free.roam",
+      "连续场地",
+      "开放世界"
+    ],
+    "key": "survival_cycle",
+    "profile": {
+      "camera": {
+        "bounds": "map",
+        "effects": [
+          "none"
+        ],
+        "mode": "follow",
+        "orientation": "fixed",
+        "projection": "orthographic",
+        "transition": "连续场地中按区域检测庇护，切换时重新绑定观察范围",
+        "zoom": 1
+      },
+      "input": {
+        "bindings": [
+          {
+            "action": "gather",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "prepare",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "advance",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "inspect_camp",
+            "axis": "not_applicable",
+            "kind": "pointer"
+          }
+        ],
+        "buffer_ms": 0,
+        "context": "command",
+        "enabled_when": "连续场地中按区域检测庇护，准备就绪后才处理当前操作",
+        "gestures": [
+          "press"
+        ],
+        "owner": "survival_cycle"
+      },
+      "integration": {
+        "actions": [
+          "gather",
+          "prepare",
+          "advance",
+          "inspect_camp"
+        ],
+        "events": [
+          {
+            "args": [
+              {
+                "name": "days",
+                "type": "int"
+              },
+              {
+                "name": "supplies",
+                "type": "int"
+              }
+            ],
+            "name": "survival_cycle_resolved"
+          }
+        ],
+        "observable": "暂停重开不重复日切",
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "owner": "survival_cycle",
+        "save_scope": "level",
+        "serialize": [
+          "days",
+          "supplies",
+          "shelter"
+        ],
+        "slots": [
+          {
+            "name": "survival_cycle_rules",
+            "required": true,
+            "type": "Resource"
+          },
+          {
+            "name": "camp_regions",
+            "required": true,
+            "type": "Resource"
+          }
+        ],
+        "state": [
+          {
+            "name": "days",
+            "type": "int"
+          },
+          {
+            "name": "supplies",
+            "type": "int"
+          },
+          {
+            "name": "shelter",
+            "type": "int"
+          },
+          {
+            "name": "preparing",
+            "type": "bool"
+          }
+        ],
+        "teardown": [
+          "disable_input",
+          "unbind_events",
+          "release_resources"
+        ]
+      },
+      "loop": {
+        "advance": "阶段切换时按库存与避难条件结算损耗",
+        "complete": "存活到目标日期或补给耗尽",
+        "decision": "日间收集并决定夜间避难或消耗补给",
+        "entry": "读取昼夜生存与准备配置及初始快照",
+        "interrupt": "finish_step",
+        "reject": "缺少材料或重复日切",
+        "respawn": {
+          "effect": "not_applicable",
+          "preserve": [
+            "days",
+            "supplies",
+            "shelter",
+            "preparing"
+          ],
+          "restore": []
+        },
+        "restart": {
+          "effect": "恢复初始状态并重置本轮记录",
+          "preserve": [],
+          "restore": [
+            "days",
+            "supplies",
+            "shelter",
+            "preparing"
+          ]
+        },
+        "stages": [
+          "prepare",
+          "observe",
+          "validate",
+          "resolve",
+          "survival_cycle_resolved"
+        ],
+        "subcycle": "phase"
+      },
+      "motion_physics": {
+        "acceleration": "not_applicable",
+        "backend": "manual",
+        "body": "none",
+        "collision": "none",
+        "gravity": "not_applicable",
+        "grid_step": "not_applicable",
+        "ground": "not_applicable",
+        "layer": 0,
+        "mask": 0,
+        "max_speed": "not_applicable",
+        "resolution": "none",
+        "responses": [
+          "none"
+        ]
+      },
+      "resources_rules": {
+        "consume_when": "阶段切换时按库存与避难条件结算损耗",
+        "exclusive": "action",
+        "limit": "夜间损耗按日期只记一次",
+        "on_reject": "拒绝非法提交且不发成功事件，违规按失败条件处理",
+        "priority": [
+          "validate",
+          "reserve",
+          "resolve",
+          "commit",
+          "notify"
+        ],
+        "reset": {
+          "effect": "阶段退出清除临时标记 preparing",
+          "preserve": [
+            "days",
+            "supplies",
+            "shelter"
+          ],
+          "restore": [
+            "preparing"
+          ]
+        },
+        "resource": "days",
+        "stack": "reject"
+      },
+      "space": {
+        "cell_size": "not_applicable",
+        "coordinates": "world",
+        "dimension": "2D",
+        "origin": "画布左上为原点，指针先还原到逻辑像素",
+        "perspective": "top_down",
+        "regions": "single",
+        "topology": "continuous",
+        "unit": "px"
+      },
+      "time": {
+        "clocks": [
+          "simulation",
+          "presentation"
+        ],
+        "fixed_hz": 60,
+        "mode": "realtime",
+        "pause": "freeze_all",
+        "presentation": "independent",
+        "scale": "locked",
+        "scheduler": "fixed",
+        "timers": [
+          "duration"
+        ]
+      }
+    },
+    "requires": "camp_regions"
+  },
+  "variant.survival_cycle.graph@0.1.0": {
+    "base": "skeleton.survival_cycle@0.5.0",
+    "base_sha256": "51b2b3a2578dcbe4cb918c9a7e588c4d4457df9c85cc6eb103d851a0c93c3493",
+    "condition": "节点图中的营地迁移按边结算",
+    "conflict": "同一路程不能叠加逐帧扣费",
+    "evidence": [
+      "node.map",
+      "region graph",
+      "节点地图",
+      "区域图"
+    ],
+    "key": "survival_cycle",
+    "profile": {
+      "camera": {
+        "bounds": "viewport",
+        "effects": [
+          "none"
+        ],
+        "mode": "fixed",
+        "orientation": "fixed",
+        "projection": "canvas",
+        "transition": "节点图中的营地迁移按边结算，切换时重新绑定观察范围",
+        "zoom": 1
+      },
+      "input": {
+        "bindings": [
+          {
+            "action": "gather",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "prepare",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "advance",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "choose_camp",
+            "axis": "not_applicable",
+            "kind": "select"
+          }
+        ],
+        "buffer_ms": 0,
+        "context": "route",
+        "enabled_when": "节点图中的营地迁移按边结算，准备就绪后才处理当前操作",
+        "gestures": [
+          "press"
+        ],
+        "owner": "survival_cycle"
+      },
+      "integration": {
+        "actions": [
+          "gather",
+          "prepare",
+          "advance",
+          "choose_camp"
+        ],
+        "events": [
+          {
+            "args": [
+              {
+                "name": "days",
+                "type": "int"
+              },
+              {
+                "name": "supplies",
+                "type": "int"
+              }
+            ],
+            "name": "survival_cycle_resolved"
+          }
+        ],
+        "observable": "暂停重开不重复日切",
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "owner": "survival_cycle",
+        "save_scope": "level",
+        "serialize": [
+          "days",
+          "supplies",
+          "shelter"
+        ],
+        "slots": [
+          {
+            "name": "survival_cycle_rules",
+            "required": true,
+            "type": "Resource"
+          },
+          {
+            "name": "camp_graph",
+            "required": true,
+            "type": "Resource"
+          }
+        ],
+        "state": [
+          {
+            "name": "days",
+            "type": "int"
+          },
+          {
+            "name": "supplies",
+            "type": "int"
+          },
+          {
+            "name": "shelter",
+            "type": "int"
+          },
+          {
+            "name": "preparing",
+            "type": "bool"
+          }
+        ],
+        "teardown": [
+          "disable_input",
+          "unbind_events",
+          "release_resources"
+        ]
+      },
+      "loop": {
+        "advance": "阶段切换时按库存与避难条件结算损耗",
+        "complete": "存活到目标日期或补给耗尽",
+        "decision": "日间收集并决定夜间避难或消耗补给",
+        "entry": "读取昼夜生存与准备配置及初始快照",
+        "interrupt": "finish_step",
+        "reject": "缺少材料或重复日切",
+        "respawn": {
+          "effect": "not_applicable",
+          "preserve": [
+            "days",
+            "supplies",
+            "shelter",
+            "preparing"
+          ],
+          "restore": []
+        },
+        "restart": {
+          "effect": "恢复初始状态并重置本轮记录",
+          "preserve": [],
+          "restore": [
+            "days",
+            "supplies",
+            "shelter",
+            "preparing"
+          ]
+        },
+        "stages": [
+          "prepare",
+          "observe",
+          "validate",
+          "resolve",
+          "survival_cycle_resolved"
+        ],
+        "subcycle": "phase"
+      },
+      "motion_physics": {
+        "acceleration": "not_applicable",
+        "backend": "manual",
+        "body": "none",
+        "collision": "none",
+        "gravity": "not_applicable",
+        "grid_step": "not_applicable",
+        "ground": "not_applicable",
+        "layer": 0,
+        "mask": 0,
+        "max_speed": "not_applicable",
+        "resolution": "none",
+        "responses": [
+          "none"
+        ]
+      },
+      "resources_rules": {
+        "consume_when": "阶段切换时按库存与避难条件结算损耗",
+        "exclusive": "action",
+        "limit": "夜间损耗按日期只记一次",
+        "on_reject": "拒绝非法提交且不发成功事件，违规按失败条件处理",
+        "priority": [
+          "validate",
+          "reserve",
+          "resolve",
+          "commit",
+          "notify"
+        ],
+        "reset": {
+          "effect": "阶段退出清除临时标记 preparing",
+          "preserve": [
+            "days",
+            "supplies",
+            "shelter"
+          ],
+          "restore": [
+            "preparing"
+          ]
+        },
+        "resource": "days",
+        "stack": "reject"
+      },
+      "space": {
+        "cell_size": "not_applicable",
+        "coordinates": "local",
+        "dimension": "2D",
+        "origin": "按稳定节点 ID 和有向边导航，像素位置仅用于绘制",
+        "perspective": "interface",
+        "regions": "connected",
+        "topology": "graph",
+        "unit": "px"
+      },
+      "time": {
+        "clocks": [
+          "simulation",
+          "presentation"
+        ],
+        "fixed_hz": 60,
+        "mode": "realtime",
+        "pause": "freeze_all",
+        "presentation": "independent",
+        "scale": "locked",
+        "scheduler": "fixed",
+        "timers": [
+          "duration"
+        ]
+      }
+    },
+    "requires": "camp_graph"
+  },
+  "variant.survival_cycle.side@0.1.0": {
+    "base": "skeleton.survival_cycle@0.5.0",
+    "base_sha256": "51b2b3a2578dcbe4cb918c9a7e588c4d4457df9c85cc6eb103d851a0c93c3493",
+    "condition": "横向连续地形，宿主提供昼夜安全区",
+    "conflict": "禁止按离散格重复结算庇护",
+    "evidence": [
+      "side.scroll",
+      "side.view",
+      "横版",
+      "侧视",
+      "side.scroller",
+      "横向卷轴"
+    ],
+    "key": "survival_cycle",
+    "profile": {
+      "camera": {
+        "bounds": "map",
+        "effects": [
+          "none"
+        ],
+        "mode": "follow",
+        "orientation": "fixed",
+        "projection": "orthographic",
+        "transition": "横向连续地形，宿主提供昼夜安全区，切换时重新绑定观察范围",
+        "zoom": 1
+      },
+      "input": {
+        "bindings": [
+          {
+            "action": "gather",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "prepare",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "advance",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "query_shelter",
+            "axis": "not_applicable",
+            "kind": "pointer"
+          }
+        ],
+        "buffer_ms": 0,
+        "context": "command",
+        "enabled_when": "横向连续地形，宿主提供昼夜安全区，准备就绪后才处理当前操作",
+        "gestures": [
+          "press"
+        ],
+        "owner": "survival_cycle"
+      },
+      "integration": {
+        "actions": [
+          "gather",
+          "prepare",
+          "advance",
+          "query_shelter"
+        ],
+        "events": [
+          {
+            "args": [
+              {
+                "name": "days",
+                "type": "int"
+              },
+              {
+                "name": "supplies",
+                "type": "int"
+              }
+            ],
+            "name": "survival_cycle_resolved"
+          }
+        ],
+        "observable": "暂停重开不重复日切",
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "owner": "survival_cycle",
+        "save_scope": "level",
+        "serialize": [
+          "days",
+          "supplies",
+          "shelter"
+        ],
+        "slots": [
+          {
+            "name": "survival_cycle_rules",
+            "required": true,
+            "type": "Resource"
+          },
+          {
+            "name": "shelter_zones",
+            "required": true,
+            "type": "Resource"
+          }
+        ],
+        "state": [
+          {
+            "name": "days",
+            "type": "int"
+          },
+          {
+            "name": "supplies",
+            "type": "int"
+          },
+          {
+            "name": "shelter",
+            "type": "int"
+          },
+          {
+            "name": "preparing",
+            "type": "bool"
+          }
+        ],
+        "teardown": [
+          "disable_input",
+          "unbind_events",
+          "release_resources"
+        ]
+      },
+      "loop": {
+        "advance": "阶段切换时按库存与避难条件结算损耗",
+        "complete": "存活到目标日期或补给耗尽",
+        "decision": "日间收集并决定夜间避难或消耗补给",
+        "entry": "读取昼夜生存与准备配置及初始快照",
+        "interrupt": "finish_step",
+        "reject": "缺少材料或重复日切",
+        "respawn": {
+          "effect": "not_applicable",
+          "preserve": [
+            "days",
+            "supplies",
+            "shelter",
+            "preparing"
+          ],
+          "restore": []
+        },
+        "restart": {
+          "effect": "恢复初始状态并重置本轮记录",
+          "preserve": [],
+          "restore": [
+            "days",
+            "supplies",
+            "shelter",
+            "preparing"
+          ]
+        },
+        "stages": [
+          "prepare",
+          "observe",
+          "validate",
+          "resolve",
+          "survival_cycle_resolved"
+        ],
+        "subcycle": "phase"
+      },
+      "motion_physics": {
+        "acceleration": "not_applicable",
+        "backend": "manual",
+        "body": "none",
+        "collision": "none",
+        "gravity": "not_applicable",
+        "grid_step": "not_applicable",
+        "ground": "not_applicable",
+        "layer": 0,
+        "mask": 0,
+        "max_speed": "not_applicable",
+        "resolution": "none",
+        "responses": [
+          "none"
+        ]
+      },
+      "resources_rules": {
+        "consume_when": "阶段切换时按库存与避难条件结算损耗",
+        "exclusive": "action",
+        "limit": "夜间损耗按日期只记一次",
+        "on_reject": "拒绝非法提交且不发成功事件，违规按失败条件处理",
+        "priority": [
+          "validate",
+          "reserve",
+          "resolve",
+          "commit",
+          "notify"
+        ],
+        "reset": {
+          "effect": "阶段退出清除临时标记 preparing",
+          "preserve": [
+            "days",
+            "supplies",
+            "shelter"
+          ],
+          "restore": [
+            "preparing"
+          ]
+        },
+        "resource": "days",
+        "stack": "reject"
+      },
+      "space": {
+        "cell_size": "not_applicable",
+        "coordinates": "world",
+        "dimension": "2D",
+        "origin": "画布左上为原点，指针先还原到逻辑像素",
+        "perspective": "side",
+        "regions": "single",
+        "topology": "continuous",
+        "unit": "px"
+      },
+      "time": {
+        "clocks": [
+          "simulation",
+          "presentation"
+        ],
+        "fixed_hz": 60,
+        "mode": "realtime",
+        "pause": "freeze_all",
+        "presentation": "independent",
+        "scale": "locked",
+        "scheduler": "fixed",
+        "timers": [
+          "duration"
+        ]
+      }
+    },
+    "requires": "shelter_zones"
+  },
+  "variant.waves.field@0.1.0": {
+    "base": "skeleton.waves@0.3.0",
+    "base_sha256": "8d39fd966abc5e862e678537f328389c5f20db06306b4e9944b866534f5bdfa1",
+    "condition": "敌人按世界坐标逼近目标，宿主提供落点与射程",
+    "conflict": "禁用同波离散占格扣费",
+    "evidence": [
+      "free.aim",
+      "continuous space",
+      "continuous field",
+      "projectile trajector",
+      "falling trajectory",
+      "连续空间",
+      "自由瞄准",
+      "弹道轨迹",
+      "top.down.{0,70}(?:shoot|aim|gunner)",
+      "俯视射击"
+    ],
+    "key": "waves",
+    "profile": {
+      "camera": {
+        "bounds": "arena",
+        "effects": [
+          "none"
+        ],
+        "mode": "fixed",
+        "orientation": "fixed",
+        "projection": "orthographic",
+        "transition": "敌人按世界坐标逼近目标，宿主提供落点与射程，切换时重新绑定观察范围",
+        "zoom": 1
+      },
+      "input": {
+        "bindings": [
+          {
+            "action": "start_wave",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "aim_defense",
+            "axis": "not_applicable",
+            "kind": "pointer"
+          }
+        ],
+        "buffer_ms": 0,
+        "context": "command",
+        "enabled_when": "敌人按世界坐标逼近目标，宿主提供落点与射程，准备就绪后才处理当前操作",
+        "gestures": [
+          "press"
+        ],
+        "owner": "waves"
+      },
+      "integration": {
+        "actions": [
+          "start_wave",
+          "aim_defense"
+        ],
+        "events": [
+          {
+            "args": [
+              {
+                "name": "budget",
+                "type": "int"
+              }
+            ],
+            "name": "wave_finished"
+          }
+        ],
+        "observable": "剩余敌数和基地生命可追踪",
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "owner": "waves",
+        "save_scope": "encounter",
+        "serialize": [
+          "budget",
+          "lives",
+          "paths",
+          "enemies"
+        ],
+        "slots": [
+          {
+            "name": "wave_table",
+            "required": true,
+            "type": "Resource"
+          },
+          {
+            "name": "spawn_regions",
+            "required": true,
+            "type": "Resource"
+          }
+        ],
+        "state": [
+          {
+            "name": "budget",
+            "type": "int"
+          },
+          {
+            "name": "lives",
+            "type": "int"
+          },
+          {
+            "name": "paths",
+            "type": "Array"
+          },
+          {
+            "name": "enemies",
+            "type": "Array"
+          },
+          {
+            "name": "targets",
+            "type": "Dictionary"
+          }
+        ],
+        "teardown": [
+          "disable_input",
+          "unbind_events",
+          "release_resources"
+        ]
+      },
+      "loop": {
+        "advance": "按波表派发敌人，按有效到达事件扣除生命",
+        "complete": "最后一波清空或基地失守",
+        "decision": "选择防守区域与清除目标的先后次序",
+        "entry": "读取wave_table配置与当前波次寻路与塔防状态",
+        "interrupt": "finish_step",
+        "reject": "波次未就绪或路径无效",
+        "respawn": {
+          "effect": "not_applicable",
+          "preserve": [
+            "budget",
+            "lives",
+            "paths",
+            "enemies",
+            "targets"
+          ],
+          "restore": []
+        },
+        "restart": {
+          "effect": "恢复本次波次寻路与塔防的初始快照",
+          "preserve": [],
+          "restore": [
+            "budget",
+            "lives",
+            "paths",
+            "enemies",
+            "targets"
+          ]
+        },
+        "stages": [
+          "prepare",
+          "start_wave",
+          "validate",
+          "wave_finished"
+        ],
+        "subcycle": "wave"
+      },
+      "motion_physics": {
+        "acceleration": "not_applicable",
+        "backend": "manual",
+        "body": "none",
+        "collision": "none",
+        "gravity": "not_applicable",
+        "grid_step": "not_applicable",
+        "ground": "not_applicable",
+        "layer": 0,
+        "mask": 0,
+        "max_speed": "not_applicable",
+        "resolution": "none",
+        "responses": [
+          "none"
+        ]
+      },
+      "resources_rules": {
+        "consume_when": "按配置消耗防守预算并记录唯一到达事件",
+        "exclusive": "action",
+        "limit": "每名敌人只能按击杀或漏过结算一次",
+        "on_reject": "本次请求不写入budget，不发出wave_finished",
+        "priority": [
+          "validate",
+          "reserve",
+          "resolve",
+          "commit",
+          "notify"
+        ],
+        "reset": {
+          "effect": "波次结束清空目标锁定",
+          "preserve": [
+            "budget",
+            "lives",
+            "paths",
+            "enemies"
+          ],
+          "restore": [
+            "targets"
+          ]
+        },
+        "resource": "budget",
+        "stack": "reject"
+      },
+      "space": {
+        "cell_size": "not_applicable",
+        "coordinates": "world",
+        "dimension": "2D",
+        "origin": "画布左上为原点，指针先还原到逻辑像素",
+        "perspective": "top_down",
+        "regions": "single",
+        "topology": "continuous",
+        "unit": "px"
+      },
+      "time": {
+        "clocks": [
+          "simulation",
+          "presentation"
+        ],
+        "fixed_hz": 60,
+        "mode": "realtime",
+        "pause": "freeze_all",
+        "presentation": "independent",
+        "scale": "scaled",
+        "scheduler": "fixed",
+        "timers": [
+          "none"
+        ]
+      }
+    },
+    "requires": "spawn_regions"
+  },
+  "variant.waves.graph@0.1.0": {
+    "base": "skeleton.waves@0.3.0",
+    "base_sha256": "8d39fd966abc5e862e678537f328389c5f20db06306b4e9944b866534f5bdfa1",
+    "condition": "敌人沿固定节点边推进，分支由图控制",
+    "conflict": "禁止双重寻路和重复漏怪结算",
+    "evidence": [
+      "path network",
+      "waypoint graph",
+      "node.graph",
+      "路径网络",
+      "节点图"
+    ],
+    "key": "waves",
+    "profile": {
+      "camera": {
+        "bounds": "viewport",
+        "effects": [
+          "none"
+        ],
+        "mode": "fixed",
+        "orientation": "fixed",
+        "projection": "canvas",
+        "transition": "敌人沿固定节点边推进，分支由图控制，切换时重新绑定观察范围",
+        "zoom": 1
+      },
+      "input": {
+        "bindings": [
+          {
+            "action": "start_wave",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "choose_lane",
+            "axis": "not_applicable",
+            "kind": "select"
+          }
+        ],
+        "buffer_ms": 0,
+        "context": "route",
+        "enabled_when": "敌人沿固定节点边推进，分支由图控制，准备就绪后才处理当前操作",
+        "gestures": [
+          "press"
+        ],
+        "owner": "waves"
+      },
+      "integration": {
+        "actions": [
+          "start_wave",
+          "choose_lane"
+        ],
+        "events": [
+          {
+            "args": [
+              {
+                "name": "budget",
+                "type": "int"
+              }
+            ],
+            "name": "wave_finished"
+          }
+        ],
+        "observable": "剩余敌数和基地生命可追踪",
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "owner": "waves",
+        "save_scope": "encounter",
+        "serialize": [
+          "budget",
+          "lives",
+          "paths",
+          "enemies"
+        ],
+        "slots": [
+          {
+            "name": "wave_table",
+            "required": true,
+            "type": "Resource"
+          },
+          {
+            "name": "wave_graph",
+            "required": true,
+            "type": "Resource"
+          }
+        ],
+        "state": [
+          {
+            "name": "budget",
+            "type": "int"
+          },
+          {
+            "name": "lives",
+            "type": "int"
+          },
+          {
+            "name": "paths",
+            "type": "Array"
+          },
+          {
+            "name": "enemies",
+            "type": "Array"
+          },
+          {
+            "name": "targets",
+            "type": "Dictionary"
+          }
+        ],
+        "teardown": [
+          "disable_input",
+          "unbind_events",
+          "release_resources"
+        ]
+      },
+      "loop": {
+        "advance": "按波表派发敌人，按有效到达事件扣除生命",
+        "complete": "最后一波清空或基地失守",
+        "decision": "选择防守区域与清除目标的先后次序",
+        "entry": "读取wave_table配置与当前波次寻路与塔防状态",
+        "interrupt": "finish_step",
+        "reject": "波次未就绪或路径无效",
+        "respawn": {
+          "effect": "not_applicable",
+          "preserve": [
+            "budget",
+            "lives",
+            "paths",
+            "enemies",
+            "targets"
+          ],
+          "restore": []
+        },
+        "restart": {
+          "effect": "恢复本次波次寻路与塔防的初始快照",
+          "preserve": [],
+          "restore": [
+            "budget",
+            "lives",
+            "paths",
+            "enemies",
+            "targets"
+          ]
+        },
+        "stages": [
+          "prepare",
+          "start_wave",
+          "validate",
+          "wave_finished"
+        ],
+        "subcycle": "wave"
+      },
+      "motion_physics": {
+        "acceleration": "not_applicable",
+        "backend": "manual",
+        "body": "none",
+        "collision": "none",
+        "gravity": "not_applicable",
+        "grid_step": "not_applicable",
+        "ground": "not_applicable",
+        "layer": 0,
+        "mask": 0,
+        "max_speed": "not_applicable",
+        "resolution": "none",
+        "responses": [
+          "none"
+        ]
+      },
+      "resources_rules": {
+        "consume_when": "按配置消耗防守预算并记录唯一到达事件",
+        "exclusive": "action",
+        "limit": "每名敌人只能按击杀或漏过结算一次",
+        "on_reject": "本次请求不写入budget，不发出wave_finished",
+        "priority": [
+          "validate",
+          "reserve",
+          "resolve",
+          "commit",
+          "notify"
+        ],
+        "reset": {
+          "effect": "波次结束清空目标锁定",
+          "preserve": [
+            "budget",
+            "lives",
+            "paths",
+            "enemies"
+          ],
+          "restore": [
+            "targets"
+          ]
+        },
+        "resource": "budget",
+        "stack": "reject"
+      },
+      "space": {
+        "cell_size": "not_applicable",
+        "coordinates": "local",
+        "dimension": "2D",
+        "origin": "按稳定节点 ID 和有向边导航，像素位置仅用于绘制",
+        "perspective": "interface",
+        "regions": "connected",
+        "topology": "graph",
+        "unit": "px"
+      },
+      "time": {
+        "clocks": [
+          "simulation",
+          "presentation"
+        ],
+        "fixed_hz": 60,
+        "mode": "realtime",
+        "pause": "freeze_all",
+        "presentation": "independent",
+        "scale": "scaled",
+        "scheduler": "fixed",
+        "timers": [
+          "none"
+        ]
+      }
+    },
+    "requires": "wave_graph"
+  }
+}

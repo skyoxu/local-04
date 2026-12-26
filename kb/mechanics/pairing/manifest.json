@@ -1,0 +1,9 @@
+{
+  "base": "d49d1a1d3cdd05c7385ff742c2f574f8305707f578f3a1b5f4adcfc9732c7821",
+  "files": {
+    "pairs.json": "48ce38f4837fae04e72b9f1d7445583ab24a6552825a465f60edc1c7384b481e",
+    "priority.json": "02475290810c7cb3d6dd54e8a9784f4f694a9a9982da800744d1dbe0b218e29f"
+  },
+  "h2_eligible": false,
+  "version": "1.2.0"
+}
