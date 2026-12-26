@@ -1,17 +1,49 @@
-# 八维机制候选包 3.0.0
+# 八维机制候选包 4.0.0
 
-默认读取 [v3 清单](v3/manifest.json)。[44 份指南、27 套骨架与检索对照表](guide-expansion.md) 收录全部 100 条指南到骨架的对应关系，使用前先看具体条件和限制。[ADR-0051](../../docs/adr/ADR-0051-guide-expansion.md) 规定版本和校验方式。所有项保持候选，H2 关闭。
+[44 份指南、39 套骨架、16 套组合](depth.md) · [清单](v4/manifest.json) · [八维结构](../contracts/local-kb-mechanic-profile.v4.schema.json) · [ADR-0052](../../docs/adr/ADR-0052-mechanics-depth.md)
+
+默认 4.0.0，共 39 套骨架和 6 个轻预设。使用 Python 3.11+ 从 Local 04 仓根执行。依赖 v3 及其下列固定材料。通用只读导出不包含独立候选工具。主目录指针不变，全部机制仅供对照，H2 关闭。
+
+```powershell
+python -B kb/tool/mechanic_candidates.py verify
+python -B kb/tool/mechanic_candidates.py guide sports@0.1.0
+python -B kb/tool/mechanic_candidates.py open skeleton.ball@0.4.0
+python -B kb/tool/mechanic_candidates.py filter --response rigid --effect multi_target
+python -B kb/tool/mechanic_candidates.py trace skeleton.projectile@0.4.0
+python -B kb/tool/mechanic_candidates.py combinations --member skeleton.projectile@0.4.0
+python -B kb/tool/mechanic_candidates.py compose arena_run@0.1.0
+python -B kb/tool/mechanic_candidates.py compose arena_run@0.1.0 --without skeleton.growth@0.3.0
+```
+
+先用 `guide` 查看关联条件，按需要组合 `filter` 条件，使用 `open` 读取参数和缺口。`trace` 查相邻关系，`combinations` 列出示例，`compose` 读取一份固定方案。只允许通过 `--without` 移除可选成员。移除后不保留悬空接线。
+
+例如俯视弹道生存局按选路、战场、奖励切换阶段。战场内移动和发射分别使用移动轴与瞄准开火，宿主提供发射点。命中仅报告接触，宿主核实击败和奖励去重后再发放成长点。不可让同一发再经射线结算。导出的 `routes` 以接收成员为键，`guard` 是待核实的宿主条件。阶段切换与条件都需要项目代码实现。
+
+| 维度 | 可叠加的查询参数 | 示例值 |
+|---|---|---|
+| 空间 | `--coordinates`、`--regions` | local_to_world、layered、connected |
+| 时间 | `--timer`、`--scale` | duration、cooldown、scaled |
+| 输入 | `--gesture` | sequence、chord、hold、buffered |
+| 运动 | `--response` | rigid、vehicle、bounce、knockback、projectile |
+| 镜头 | `--effect` | dynamic_zoom、multi_target、target_lock、shake |
+| 集成 | `--serialize` | science、position |
+| 循环 | `--subcycle`、`--interrupt` | encounter、chain、rollback |
+| 资源 | `--stack`、`--exclusive` | capped、account |
+
+## 历史版 3.0.0
+
+指定版本读取 [v3 清单](v3/manifest.json)。[44 份指南、27 套骨架与检索对照表](guide-expansion.md) 收录全部 100 条指南到骨架的对应关系，使用前先看具体条件和限制。[ADR-0051](../../docs/adr/ADR-0051-guide-expansion.md) 规定版本和校验方式。所有项保持候选，H2 关闭。
 
 在仓库根目录用 Python 3.11+ 运行。通用只读副本可查 44 份指南，完整的机制工具还依赖历史 v2 包及其快照、[当前固定快照](../snapshots/kbs-b380cd49fe1cb66f/catalog.json)、契约和 [v2.6 创作版](../releases/v2.6/author/receipt.json)。不可拿隔离评测包代替。
 
 ```powershell
 python -B kb/tool/local_kb.py query --kind type-guide --filter "steam_genre=角色扮演" --limit 50
-python -B kb/tool/mechanic_candidates.py verify
-python -B kb/tool/mechanic_candidates.py guide first-person-shooter@0.2.0
-python -B kb/tool/mechanic_candidates.py filter --perspective first_person --resolution raycast
-python -B kb/tool/mechanic_candidates.py open skeleton.ranged@0.3.0
-python -B kb/tool/mechanic_candidates.py trace gear.reload@0.1.0
-python -B kb/tool/mechanic_candidates.py trace recipe.timer_score_display@0.1.0
+python -B kb/tool/mechanic_candidates.py verify --package-version 3.0.0
+python -B kb/tool/mechanic_candidates.py guide first-person-shooter@0.2.0 --package-version 3.0.0
+python -B kb/tool/mechanic_candidates.py filter --perspective first_person --resolution raycast --package-version 3.0.0
+python -B kb/tool/mechanic_candidates.py open skeleton.ranged@0.3.0 --package-version 3.0.0
+python -B kb/tool/mechanic_candidates.py trace gear.reload@0.1.0 --package-version 3.0.0
+python -B kb/tool/mechanic_candidates.py trace recipe.timer_score_display@0.1.0 --package-version 3.0.0
 ```
 
 - `guide` 显示章节与条件。原件直接依据见历史版说明。新增关联采用编辑复核的规则作为锚点，条件不成立时不能采用。

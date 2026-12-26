@@ -1,0 +1,2193 @@
+{
+  "skeleton.auto@0.4.0": {
+    "conflicts": [
+      "同一实例的rounds只能由auto结算"
+    ],
+    "dependencies": [
+      "auto_rules"
+    ],
+    "design_boundary": "只处理离散战斗，商店和掉落另算",
+    "profile": {
+      "camera": {
+        "bounds": "map",
+        "mode": "fixed",
+        "orientation": "fixed",
+        "projection": "orthographic",
+        "transition": "换区重设边界并清空预览",
+        "zoom": 1
+      },
+      "input": {
+        "bindings": [
+          {
+            "action": "deploy",
+            "axis": "not_applicable",
+            "kind": "select"
+          },
+          {
+            "action": "lock_team",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "inspect",
+            "axis": "not_applicable",
+            "kind": "button"
+          }
+        ],
+        "context": "command",
+        "enabled_when": "编队与锁定只接受备战输入，战斗中仅允许查看",
+        "owner": "auto"
+      },
+      "integration": {
+        "actions": [
+          "deploy",
+          "lock_team",
+          "inspect"
+        ],
+        "events": [
+          {
+            "args": [
+              {
+                "name": "rounds",
+                "type": "int"
+              },
+              {
+                "name": "units",
+                "type": "Dictionary"
+              }
+            ],
+            "name": "round_resolved"
+          }
+        ],
+        "observable": "重放同一阵容得到相同目标序列",
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "owner": "auto",
+        "save_scope": "encounter",
+        "slots": [
+          {
+            "name": "auto_rules",
+            "required": true,
+            "type": "Resource"
+          }
+        ],
+        "state": [
+          {
+            "name": "rounds",
+            "type": "int"
+          },
+          {
+            "name": "units",
+            "type": "Dictionary"
+          },
+          {
+            "name": "target_id",
+            "type": "int"
+          },
+          {
+            "name": "evaluating",
+            "type": "bool"
+          }
+        ]
+      },
+      "loop": {
+        "advance": "按威胁评分与稳定编号选合法目标，依次结算直到回合结束",
+        "complete": "一方退场或到达回合上限",
+        "decision": "确定站位与目标偏好后锁定阵容",
+        "entry": "挂载自动战斗与目标选择规则并读取encounter初态",
+        "reject": "阵容未锁定或目标失效时提交攻击",
+        "respawn": {
+          "effect": "not_applicable",
+          "preserve": [
+            "rounds",
+            "units",
+            "target_id",
+            "evaluating"
+          ],
+          "restore": []
+        },
+        "restart": {
+          "effect": "回到本次自动战斗与目标选择初始快照",
+          "preserve": [],
+          "restore": [
+            "rounds",
+            "units",
+            "target_id",
+            "evaluating"
+          ]
+        },
+        "stages": [
+          "prepare",
+          "validate",
+          "commit",
+          "round_resolved"
+        ]
+      },
+      "motion_physics": {
+        "acceleration": "not_applicable",
+        "backend": "manual",
+        "body": "none",
+        "collision": "occupancy",
+        "gravity": "not_applicable",
+        "grid_step": 1,
+        "ground": "not_applicable",
+        "layer": 0,
+        "mask": 0,
+        "max_speed": "not_applicable",
+        "resolution": "occupancy"
+      },
+      "resources_rules": {
+        "consume_when": "按威胁评分与稳定编号选合法目标，依次结算直到回合结束",
+        "limit": "无目标转为等待，平分时顺序可复现",
+        "on_reject": "不变更rounds，不发送round_resolved",
+        "reset": {
+          "effect": "每次选定目标后关闭评估标记",
+          "preserve": [
+            "rounds",
+            "units",
+            "target_id"
+          ],
+          "restore": [
+            "evaluating"
+          ]
+        },
+        "resource": "rounds"
+      },
+      "space": {
+        "cell_size": 32,
+        "dimension": "2D",
+        "origin": "左上为零，行列映射到瓦片",
+        "perspective": "top_down",
+        "topology": "grid",
+        "unit": "px"
+      },
+      "time": {
+        "fixed_hz": "not_applicable",
+        "mode": "turn",
+        "pause": "freeze_all",
+        "presentation": "independent",
+        "scheduler": "round"
+      }
+    },
+    "role": "loop",
+    "scope": "command.auto",
+    "title": "自动战斗与目标选择"
+  },
+  "skeleton.ball@0.4.0": {
+    "conflicts": [
+      "同一实例的possession只能由ball结算"
+    ],
+    "dependencies": [
+      "ball_rules"
+    ],
+    "design_boundary": "俯视平面球类，立体高吊球另验",
+    "profile": {
+      "camera": {
+        "bounds": "arena",
+        "mode": "follow",
+        "orientation": "fixed",
+        "projection": "orthographic",
+        "transition": "镜头跟随球与接应点的中点，出界后回中",
+        "zoom": 1
+      },
+      "input": {
+        "bindings": [
+          {
+            "action": "aim",
+            "axis": "not_applicable",
+            "kind": "pointer"
+          },
+          {
+            "action": "pass",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "receive",
+            "axis": "not_applicable",
+            "kind": "button"
+          }
+        ],
+        "context": "sports",
+        "enabled_when": "比赛进行中按持球权启用传球或接球，裁判复核时停用",
+        "owner": "ball"
+      },
+      "integration": {
+        "actions": [
+          "aim",
+          "pass",
+          "receive"
+        ],
+        "events": [
+          {
+            "args": [
+              {
+                "name": "possession",
+                "type": "int"
+              },
+              {
+                "name": "contact",
+                "type": "bool"
+              },
+              {
+                "name": "position",
+                "type": "Vector2"
+              }
+            ],
+            "name": "ball_contact"
+          }
+        ],
+        "observable": "球体反弹后可被下一位队员接住",
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "owner": "ball",
+        "save_scope": "encounter",
+        "slots": [
+          {
+            "name": "ball_rules",
+            "required": true,
+            "type": "Resource"
+          }
+        ],
+        "state": [
+          {
+            "name": "possession",
+            "type": "int"
+          },
+          {
+            "name": "spin",
+            "type": "float"
+          },
+          {
+            "name": "contact",
+            "type": "bool"
+          },
+          {
+            "name": "position",
+            "type": "Vector2"
+          },
+          {
+            "name": "velocity",
+            "type": "Vector2"
+          }
+        ]
+      },
+      "loop": {
+        "advance": "释放持球权，按冲量推进并在接触时更新归属",
+        "complete": "球出界或进入球门区域",
+        "decision": "选择传球方向、力度和接球点",
+        "entry": "挂载球体运动与传接规则并读取encounter初态",
+        "reject": "无球传球或目标超出接球范围",
+        "respawn": {
+          "effect": "not_applicable",
+          "preserve": [
+            "possession",
+            "spin",
+            "contact",
+            "position",
+            "velocity"
+          ],
+          "restore": []
+        },
+        "restart": {
+          "effect": "回到本次球体运动与传接初始快照",
+          "preserve": [],
+          "restore": [
+            "possession",
+            "spin",
+            "contact",
+            "position",
+            "velocity"
+          ]
+        },
+        "stages": [
+          "prepare",
+          "validate",
+          "commit",
+          "ball_contact"
+        ]
+      },
+      "motion_physics": {
+        "acceleration": 1500,
+        "backend": "godot_2d",
+        "body": "RigidBody2D",
+        "collision": "body",
+        "gravity": 0,
+        "grid_step": "not_applicable",
+        "ground": "not_applicable",
+        "layer": 1,
+        "mask": 1,
+        "max_speed": 340,
+        "resolution": "body"
+      },
+      "resources_rules": {
+        "consume_when": "释放持球权，按冲量推进并在接触时更新归属",
+        "limit": "同一时刻最多一个持球者，碰撞不直接加分",
+        "on_reject": "不变更possession，不发送ball_contact",
+        "reset": {
+          "effect": "离开碰撞区域清除接触标记",
+          "preserve": [
+            "possession",
+            "spin",
+            "position",
+            "velocity"
+          ],
+          "restore": [
+            "contact"
+          ]
+        },
+        "resource": "possession"
+      },
+      "space": {
+        "cell_size": "not_applicable",
+        "dimension": "2D",
+        "origin": "球场中心为零，传接目标由场地坐标映射",
+        "perspective": "top_down",
+        "topology": "continuous",
+        "unit": "px"
+      },
+      "time": {
+        "fixed_hz": 60,
+        "mode": "realtime",
+        "pause": "freeze_all",
+        "presentation": "simulation",
+        "scheduler": "fixed"
+      }
+    },
+    "role": "loop",
+    "scope": "sports.ball",
+    "title": "球体运动与传接"
+  },
+  "skeleton.cascade@0.4.0": {
+    "conflicts": [
+      "同一实例的moves只能由cascade结算"
+    ],
+    "dependencies": [
+      "cascade_rules"
+    ],
+    "design_boundary": "重填序列需有种子和最大连锁上限",
+    "profile": {
+      "camera": {
+        "bounds": "map",
+        "mode": "fixed",
+        "orientation": "fixed",
+        "projection": "orthographic",
+        "transition": "换区重设边界并清空预览",
+        "zoom": 1
+      },
+      "input": {
+        "bindings": [
+          {
+            "action": "target",
+            "axis": "not_applicable",
+            "kind": "pointer"
+          },
+          {
+            "action": "swap",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "cancel",
+            "axis": "not_applicable",
+            "kind": "cancel"
+          }
+        ],
+        "context": "board",
+        "enabled_when": "盘面无待消除项且无补齐任务时接受交换",
+        "owner": "cascade"
+      },
+      "integration": {
+        "actions": [
+          "target",
+          "swap",
+          "cancel"
+        ],
+        "events": [
+          {
+            "args": [
+              {
+                "name": "moves",
+                "type": "int"
+              },
+              {
+                "name": "board",
+                "type": "Array"
+              },
+              {
+                "name": "chain",
+                "type": "int"
+              }
+            ],
+            "name": "cascade_settled"
+          }
+        ],
+        "observable": "连锁只消耗一步，连锁倍率按连续消除批次累增",
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "owner": "cascade",
+        "save_scope": "level",
+        "slots": [
+          {
+            "name": "cascade_rules",
+            "required": true,
+            "type": "Resource"
+          }
+        ],
+        "state": [
+          {
+            "name": "moves",
+            "type": "int"
+          },
+          {
+            "name": "board",
+            "type": "Array"
+          },
+          {
+            "name": "chain",
+            "type": "int"
+          }
+        ]
+      },
+      "loop": {
+        "advance": "合法交换扣一步，同批去重后消除、下落、补齐并重判直至稳定",
+        "complete": "目标满足或步数耗尽且盘面稳定",
+        "decision": "交换相邻格以触发消除",
+        "entry": "挂载消除与连锁规则并读取level初态",
+        "reject": "非邻格、无匹配或动画锁定时交换",
+        "respawn": {
+          "effect": "not_applicable",
+          "preserve": [
+            "moves",
+            "board",
+            "chain"
+          ],
+          "restore": []
+        },
+        "restart": {
+          "effect": "回到本次消除与连锁初始快照",
+          "preserve": [],
+          "restore": [
+            "moves",
+            "board",
+            "chain"
+          ]
+        },
+        "stages": [
+          "prepare",
+          "validate",
+          "commit",
+          "cascade_settled"
+        ]
+      },
+      "motion_physics": {
+        "acceleration": "not_applicable",
+        "backend": "manual",
+        "body": "none",
+        "collision": "occupancy",
+        "gravity": "not_applicable",
+        "grid_step": 1,
+        "ground": "not_applicable",
+        "layer": 0,
+        "mask": 0,
+        "max_speed": "not_applicable",
+        "resolution": "occupancy"
+      },
+      "resources_rules": {
+        "consume_when": "合法交换扣一步，同批去重后消除、下落、补齐并重判直至稳定",
+        "limit": "十字交叉只计一次，无效交换回滚且不扣步",
+        "on_reject": "不变更moves，不发送cascade_settled",
+        "reset": {
+          "effect": "下次有效交换前清零连锁数",
+          "preserve": [
+            "moves",
+            "board"
+          ],
+          "restore": [
+            "chain"
+          ]
+        },
+        "resource": "moves"
+      },
+      "space": {
+        "cell_size": 32,
+        "dimension": "2D",
+        "origin": "左上为零，行列映射到瓦片",
+        "perspective": "top_down",
+        "topology": "grid",
+        "unit": "px"
+      },
+      "time": {
+        "fixed_hz": "not_applicable",
+        "mode": "event",
+        "pause": "freeze_all",
+        "presentation": "independent",
+        "scheduler": "event"
+      }
+    },
+    "role": "loop",
+    "scope": "board.cascade",
+    "title": "消除与连锁"
+  },
+  "skeleton.combo@0.4.0": {
+    "conflicts": [
+      "同一实例的stamina只能由combo结算"
+    ],
+    "dependencies": [
+      "combo_rules"
+    ],
+    "design_boundary": "依赖宿主判定帧与命中回执，不产生伤害",
+    "profile": {
+      "camera": {
+        "bounds": "viewport",
+        "mode": "fixed",
+        "orientation": "fixed",
+        "projection": "canvas",
+        "transition": "换页保持选项区可见",
+        "zoom": 1
+      },
+      "input": {
+        "bindings": [
+          {
+            "action": "light",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "heavy",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "cancel",
+            "axis": "not_applicable",
+            "kind": "cancel"
+          }
+        ],
+        "context": "combat",
+        "enabled_when": "主攻击有效且处于缓冲或取消窗口，暂停不计帧",
+        "owner": "combo"
+      },
+      "integration": {
+        "actions": [
+          "light",
+          "heavy",
+          "cancel"
+        ],
+        "events": [
+          {
+            "args": [
+              {
+                "name": "stamina",
+                "type": "int"
+              },
+              {
+                "name": "step",
+                "type": "int"
+              }
+            ],
+            "name": "branch_accepted"
+          }
+        ],
+        "observable": "空挥无法跳过收招",
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "owner": "combo",
+        "save_scope": "encounter",
+        "slots": [
+          {
+            "name": "combo_rules",
+            "required": true,
+            "type": "Resource"
+          }
+        ],
+        "state": [
+          {
+            "name": "stamina",
+            "type": "int"
+          },
+          {
+            "name": "step",
+            "type": "int"
+          },
+          {
+            "name": "window",
+            "type": "int"
+          },
+          {
+            "name": "buffered",
+            "type": "bool"
+          }
+        ]
+      },
+      "loop": {
+        "advance": "在判定帧校验命中、体力快照与分支，提交唯一后续请求，由宿主统一扣费",
+        "complete": "收招结束或被打断",
+        "decision": "在命中确认窗口接续招式或取消",
+        "entry": "挂载攻击连段与取消规则并读取encounter初态",
+        "reject": "窗口外、未命中或体力不足",
+        "respawn": {
+          "effect": "not_applicable",
+          "preserve": [
+            "stamina",
+            "step",
+            "window",
+            "buffered"
+          ],
+          "restore": []
+        },
+        "restart": {
+          "effect": "回到本次攻击连段与取消初始快照",
+          "preserve": [],
+          "restore": [
+            "stamina",
+            "step",
+            "window",
+            "buffered"
+          ]
+        },
+        "stages": [
+          "prepare",
+          "validate",
+          "commit",
+          "branch_accepted"
+        ]
+      },
+      "motion_physics": {
+        "acceleration": "not_applicable",
+        "backend": "manual",
+        "body": "none",
+        "collision": "none",
+        "gravity": "not_applicable",
+        "grid_step": "not_applicable",
+        "ground": "not_applicable",
+        "layer": 0,
+        "mask": 0,
+        "max_speed": "not_applicable",
+        "resolution": "none"
+      },
+      "resources_rules": {
+        "consume_when": "按帧检查命中、资源与分支，消费一次缓冲并切换阶段",
+        "limit": "本地体力为宿主余量快照，仅宿主扣费，取消优先且每次只消费一个缓冲",
+        "on_reject": "不变更stamina，不发送branch_accepted",
+        "reset": {
+          "effect": "窗口关闭时清除缓冲",
+          "preserve": [
+            "stamina",
+            "step",
+            "window"
+          ],
+          "restore": [
+            "buffered"
+          ]
+        },
+        "resource": "stamina"
+      },
+      "space": {
+        "cell_size": "not_applicable",
+        "dimension": "2D",
+        "origin": "屏幕左上，选项按逻辑槽编号",
+        "perspective": "interface",
+        "topology": "slots",
+        "unit": "px"
+      },
+      "time": {
+        "fixed_hz": 60,
+        "mode": "realtime",
+        "pause": "freeze_all",
+        "presentation": "simulation",
+        "scheduler": "fixed"
+      }
+    },
+    "role": "support",
+    "scope": "combat.combo",
+    "title": "攻击连段与取消"
+  },
+  "skeleton.market@0.4.0": {
+    "conflicts": [
+      "同一实例的cash只能由market结算"
+    ],
+    "dependencies": [
+      "market_rules"
+    ],
+    "design_boundary": "单市场整数报价，不处理跨服结算",
+    "profile": {
+      "camera": {
+        "bounds": "viewport",
+        "mode": "fixed",
+        "orientation": "fixed",
+        "projection": "canvas",
+        "transition": "换页保持选项区可见",
+        "zoom": 1
+      },
+      "input": {
+        "bindings": [
+          {
+            "action": "quote",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "buy",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "sell",
+            "axis": "not_applicable",
+            "kind": "button"
+          }
+        ],
+        "context": "menu",
+        "enabled_when": "市场开放且订单无待处理事务时接受报价或成交",
+        "owner": "market"
+      },
+      "integration": {
+        "actions": [
+          "quote",
+          "buy",
+          "sell"
+        ],
+        "events": [
+          {
+            "args": [
+              {
+                "name": "cash",
+                "type": "int"
+              },
+              {
+                "name": "quote_id",
+                "type": "int"
+              },
+              {
+                "name": "stock",
+                "type": "int"
+              }
+            ],
+            "name": "trade_settled"
+          }
+        ],
+        "observable": "重复提交同一订单只成交一次",
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "owner": "market",
+        "save_scope": "campaign",
+        "slots": [
+          {
+            "name": "market_rules",
+            "required": true,
+            "type": "Resource"
+          }
+        ],
+        "state": [
+          {
+            "name": "cash",
+            "type": "int"
+          },
+          {
+            "name": "stock",
+            "type": "int"
+          },
+          {
+            "name": "quote_id",
+            "type": "int"
+          },
+          {
+            "name": "pending",
+            "type": "bool"
+          }
+        ]
+      },
+      "loop": {
+        "advance": "锁定报价并原子转移货物和货币，成交后再更新价格",
+        "complete": "当期闭市并完成对账",
+        "decision": "比较报价与库存后买卖",
+        "entry": "挂载市场交易与价格规则并读取campaign初态",
+        "reject": "过期报价、负数量、库存或余额不足",
+        "respawn": {
+          "effect": "not_applicable",
+          "preserve": [
+            "cash",
+            "stock",
+            "quote_id",
+            "pending"
+          ],
+          "restore": []
+        },
+        "restart": {
+          "effect": "回到本次市场交易与价格初始快照",
+          "preserve": [],
+          "restore": [
+            "cash",
+            "stock",
+            "quote_id",
+            "pending"
+          ]
+        },
+        "stages": [
+          "prepare",
+          "validate",
+          "commit",
+          "trade_settled"
+        ]
+      },
+      "motion_physics": {
+        "acceleration": "not_applicable",
+        "backend": "manual",
+        "body": "none",
+        "collision": "none",
+        "gravity": "not_applicable",
+        "grid_step": "not_applicable",
+        "ground": "not_applicable",
+        "layer": 0,
+        "mask": 0,
+        "max_speed": "not_applicable",
+        "resolution": "none"
+      },
+      "resources_rules": {
+        "consume_when": "锁定报价并原子转移货物和货币，成交后再更新价格",
+        "limit": "拒绝时双方余额和库存不变，价格有上下界",
+        "on_reject": "不变更cash，不发送trade_settled",
+        "reset": {
+          "effect": "交易结束清除待确认标记",
+          "preserve": [
+            "cash",
+            "stock",
+            "quote_id"
+          ],
+          "restore": [
+            "pending"
+          ]
+        },
+        "resource": "cash"
+      },
+      "space": {
+        "cell_size": "not_applicable",
+        "dimension": "2D",
+        "origin": "屏幕左上，选项按逻辑槽编号",
+        "perspective": "interface",
+        "topology": "slots",
+        "unit": "px"
+      },
+      "time": {
+        "fixed_hz": "not_applicable",
+        "mode": "event",
+        "pause": "freeze_all",
+        "presentation": "independent",
+        "scheduler": "event"
+      }
+    },
+    "role": "loop",
+    "scope": "menu.market",
+    "title": "市场交易与价格"
+  },
+  "skeleton.match@0.4.0": {
+    "conflicts": [
+      "同一实例的score只能由match结算"
+    ],
+    "dependencies": [
+      "match_rules"
+    ],
+    "design_boundary": "宿主提供比赛钟与裁判证据，不判断物理碰撞",
+    "profile": {
+      "camera": {
+        "bounds": "viewport",
+        "mode": "fixed",
+        "orientation": "fixed",
+        "projection": "canvas",
+        "transition": "换页保持选项区可见",
+        "zoom": 1
+      },
+      "input": {
+        "bindings": [
+          {
+            "action": "start_period",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "review",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "resume",
+            "axis": "not_applicable",
+            "kind": "button"
+          }
+        ],
+        "context": "sports",
+        "enabled_when": "仅裁判控制阶段切换或复核，复核期间暂停比赛钟",
+        "owner": "match"
+      },
+      "integration": {
+        "actions": [
+          "start_period",
+          "review",
+          "resume"
+        ],
+        "events": [
+          {
+            "args": [
+              {
+                "name": "score",
+                "type": "int"
+              },
+              {
+                "name": "period",
+                "type": "int"
+              }
+            ],
+            "name": "score_confirmed"
+          }
+        ],
+        "observable": "恢复后比分与已裁定事件一致",
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "owner": "match",
+        "save_scope": "encounter",
+        "slots": [
+          {
+            "name": "match_rules",
+            "required": true,
+            "type": "Resource"
+          }
+        ],
+        "state": [
+          {
+            "name": "score",
+            "type": "int"
+          },
+          {
+            "name": "period",
+            "type": "int"
+          },
+          {
+            "name": "awards",
+            "type": "Dictionary"
+          },
+          {
+            "name": "pending",
+            "type": "bool"
+          }
+        ]
+      },
+      "loop": {
+        "advance": "裁判确认有效进球后按事件编号记分，时间到后比较比分",
+        "complete": "末节结束并完成平分处理",
+        "decision": "按赛制选择开球、复核或恢复",
+        "entry": "挂载比赛阶段与判分规则并读取encounter初态",
+        "reject": "重复进球编号、越界球或非比赛时段",
+        "respawn": {
+          "effect": "not_applicable",
+          "preserve": [
+            "score",
+            "period",
+            "awards",
+            "pending"
+          ],
+          "restore": []
+        },
+        "restart": {
+          "effect": "回到本次比赛阶段与判分初始快照",
+          "preserve": [],
+          "restore": [
+            "score",
+            "period",
+            "awards",
+            "pending"
+          ]
+        },
+        "stages": [
+          "prepare",
+          "validate",
+          "commit",
+          "score_confirmed"
+        ]
+      },
+      "motion_physics": {
+        "acceleration": "not_applicable",
+        "backend": "manual",
+        "body": "none",
+        "collision": "none",
+        "gravity": "not_applicable",
+        "grid_step": "not_applicable",
+        "ground": "not_applicable",
+        "layer": 0,
+        "mask": 0,
+        "max_speed": "not_applicable",
+        "resolution": "none"
+      },
+      "resources_rules": {
+        "consume_when": "裁判确认有效进球后按事件编号记分，时间到后比较比分",
+        "limit": "一球只记一次，争议期间冻结计分",
+        "on_reject": "不变更score，不发送score_confirmed",
+        "reset": {
+          "effect": "复核完毕清除待判标记",
+          "preserve": [
+            "score",
+            "period",
+            "awards"
+          ],
+          "restore": [
+            "pending"
+          ]
+        },
+        "resource": "score"
+      },
+      "space": {
+        "cell_size": "not_applicable",
+        "dimension": "2D",
+        "origin": "屏幕左上，选项按逻辑槽编号",
+        "perspective": "interface",
+        "topology": "slots",
+        "unit": "px"
+      },
+      "time": {
+        "fixed_hz": 60,
+        "mode": "realtime",
+        "pause": "freeze_all",
+        "presentation": "simulation",
+        "scheduler": "fixed"
+      }
+    },
+    "role": "loop",
+    "scope": "sports.match",
+    "title": "比赛阶段与判分"
+  },
+  "skeleton.projectile@0.4.0": {
+    "conflicts": [
+      "同一实例的ammunition只能由projectile结算"
+    ],
+    "dependencies": [
+      "projectile_rules"
+    ],
+    "design_boundary": "二维非穿透弹，伤害由接收方裁定",
+    "profile": {
+      "camera": {
+        "bounds": "arena",
+        "mode": "fixed",
+        "orientation": "fixed",
+        "projection": "orthographic",
+        "transition": "弹体无权抢占场景镜头",
+        "zoom": 1
+      },
+      "input": {
+        "bindings": [
+          {
+            "action": "aim",
+            "axis": "not_applicable",
+            "kind": "pointer"
+          },
+          {
+            "action": "fire",
+            "axis": "not_applicable",
+            "kind": "button"
+          }
+        ],
+        "context": "combat",
+        "enabled_when": "处于交火范围且未暂停，宿主提供合法发射点",
+        "owner": "projectile"
+      },
+      "integration": {
+        "actions": [
+          "aim",
+          "fire"
+        ],
+        "events": [
+          {
+            "args": [
+              {
+                "name": "ammunition",
+                "type": "int"
+              },
+              {
+                "name": "position",
+                "type": "Vector2"
+              },
+              {
+                "name": "contacts",
+                "type": "Dictionary"
+              }
+            ],
+            "name": "impact_resolved"
+          }
+        ],
+        "observable": "高速穿越薄墙仍在首个接触点终止",
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "owner": "projectile",
+        "save_scope": "encounter",
+        "slots": [
+          {
+            "name": "projectile_rules",
+            "required": true,
+            "type": "Resource"
+          }
+        ],
+        "state": [
+          {
+            "name": "ammunition",
+            "type": "int"
+          },
+          {
+            "name": "lifetime",
+            "type": "float"
+          },
+          {
+            "name": "contacts",
+            "type": "Dictionary"
+          },
+          {
+            "name": "impact",
+            "type": "bool"
+          },
+          {
+            "name": "position",
+            "type": "Vector2"
+          },
+          {
+            "name": "velocity",
+            "type": "Vector2"
+          }
+        ]
+      },
+      "loop": {
+        "advance": "成功生成后扣弹，逐步扫掠路径，首次有效接触提交命中",
+        "complete": "命中、越界或寿命耗尽回收",
+        "decision": "预判移动路径选择发射点和方向",
+        "entry": "挂载弹体飞行与碰撞规则并读取encounter初态",
+        "reject": "无弹、冷却中或枪口被遮挡",
+        "respawn": {
+          "effect": "not_applicable",
+          "preserve": [
+            "ammunition",
+            "lifetime",
+            "contacts",
+            "impact",
+            "position",
+            "velocity"
+          ],
+          "restore": []
+        },
+        "restart": {
+          "effect": "回到本次弹体飞行与碰撞初始快照",
+          "preserve": [],
+          "restore": [
+            "ammunition",
+            "lifetime",
+            "contacts",
+            "impact",
+            "position",
+            "velocity"
+          ]
+        },
+        "stages": [
+          "prepare",
+          "validate",
+          "commit",
+          "impact_resolved"
+        ]
+      },
+      "motion_physics": {
+        "acceleration": 1500,
+        "backend": "godot_2d",
+        "body": "CharacterBody2D",
+        "collision": "body",
+        "gravity": 0,
+        "grid_step": "not_applicable",
+        "ground": "not_applicable",
+        "layer": 1,
+        "mask": 1,
+        "max_speed": 340,
+        "resolution": "body"
+      },
+      "resources_rules": {
+        "consume_when": "成功生成后扣弹，逐步扫掠路径，首次有效接触提交命中",
+        "limit": "同一弹体仅结算一次，禁止射线同步补伤",
+        "on_reject": "不变更ammunition，不发送impact_resolved",
+        "reset": {
+          "effect": "回收时清除命中表现",
+          "preserve": [
+            "ammunition",
+            "lifetime",
+            "contacts",
+            "position",
+            "velocity"
+          ],
+          "restore": [
+            "impact"
+          ]
+        },
+        "resource": "ammunition"
+      },
+      "space": {
+        "cell_size": "not_applicable",
+        "dimension": "2D",
+        "origin": "场地中心为零，瞄准点转换到世界坐标",
+        "perspective": "top_down",
+        "topology": "continuous",
+        "unit": "px"
+      },
+      "time": {
+        "fixed_hz": 60,
+        "mode": "realtime",
+        "pause": "freeze_all",
+        "presentation": "simulation",
+        "scheduler": "fixed"
+      }
+    },
+    "role": "loop",
+    "scope": "combat.projectile",
+    "title": "弹体飞行与碰撞"
+  },
+  "skeleton.push@0.4.0": {
+    "conflicts": [
+      "同一实例的steps只能由push结算"
+    ],
+    "dependencies": [
+      "push_rules"
+    ],
+    "design_boundary": "正交单格推动，不含拉箱或自动解题",
+    "profile": {
+      "camera": {
+        "bounds": "map",
+        "mode": "fixed",
+        "orientation": "fixed",
+        "projection": "orthographic",
+        "transition": "换区重设边界并清空预览",
+        "zoom": 1
+      },
+      "input": {
+        "bindings": [
+          {
+            "action": "move_x",
+            "axis": "x",
+            "kind": "axis"
+          },
+          {
+            "action": "move_y",
+            "axis": "y",
+            "kind": "axis"
+          },
+          {
+            "action": "undo",
+            "axis": "not_applicable",
+            "kind": "button"
+          }
+        ],
+        "context": "board",
+        "enabled_when": "棋盘稳定时接受方向或撤销请求，位移动画中不重复提交",
+        "owner": "push"
+      },
+      "integration": {
+        "actions": [
+          "move_x",
+          "move_y",
+          "undo"
+        ],
+        "events": [
+          {
+            "args": [
+              {
+                "name": "steps",
+                "type": "int"
+              },
+              {
+                "name": "crates",
+                "type": "Array"
+              }
+            ],
+            "name": "push_committed"
+          }
+        ],
+        "observable": "撞墙不产生历史记录",
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "owner": "push",
+        "save_scope": "level",
+        "slots": [
+          {
+            "name": "push_rules",
+            "required": true,
+            "type": "Resource"
+          }
+        ],
+        "state": [
+          {
+            "name": "steps",
+            "type": "int"
+          },
+          {
+            "name": "cell",
+            "type": "Vector2i"
+          },
+          {
+            "name": "crates",
+            "type": "Array"
+          },
+          {
+            "name": "history",
+            "type": "Array"
+          },
+          {
+            "name": "blocked",
+            "type": "bool"
+          }
+        ]
+      },
+      "loop": {
+        "advance": "前格有箱且后格为空时原子提交人箱位置和历史",
+        "complete": "所有目标格均由箱体覆盖",
+        "decision": "在走位、推箱与撤销间选择",
+        "entry": "挂载推箱与目标占格规则并读取level初态",
+        "reject": "墙体、越界或连续两箱",
+        "respawn": {
+          "effect": "not_applicable",
+          "preserve": [
+            "steps",
+            "cell",
+            "crates",
+            "history",
+            "blocked"
+          ],
+          "restore": []
+        },
+        "restart": {
+          "effect": "回到本次推箱与目标占格初始快照",
+          "preserve": [],
+          "restore": [
+            "steps",
+            "cell",
+            "crates",
+            "history",
+            "blocked"
+          ]
+        },
+        "stages": [
+          "prepare",
+          "validate",
+          "commit",
+          "push_committed"
+        ]
+      },
+      "motion_physics": {
+        "acceleration": "not_applicable",
+        "backend": "manual",
+        "body": "none",
+        "collision": "occupancy",
+        "gravity": "not_applicable",
+        "grid_step": 1,
+        "ground": "not_applicable",
+        "layer": 0,
+        "mask": 0,
+        "max_speed": "not_applicable",
+        "resolution": "occupancy"
+      },
+      "resources_rules": {
+        "consume_when": "前格有箱且后格为空时原子提交人箱位置和历史",
+        "limit": "一次只推一箱，撤销同步还原步数与占格",
+        "on_reject": "不变更steps，不发送push_committed",
+        "reset": {
+          "effect": "下次合法移动清除阻塞标记",
+          "preserve": [
+            "steps",
+            "cell",
+            "crates",
+            "history"
+          ],
+          "restore": [
+            "blocked"
+          ]
+        },
+        "resource": "steps"
+      },
+      "space": {
+        "cell_size": 32,
+        "dimension": "2D",
+        "origin": "左上为零，行列映射到瓦片",
+        "perspective": "top_down",
+        "topology": "grid",
+        "unit": "px"
+      },
+      "time": {
+        "fixed_hz": "not_applicable",
+        "mode": "event",
+        "pause": "freeze_all",
+        "presentation": "independent",
+        "scheduler": "event"
+      }
+    },
+    "role": "loop",
+    "scope": "board.push",
+    "title": "推箱与目标占格"
+  },
+  "skeleton.ranking@0.4.0": {
+    "conflicts": [
+      "同一实例的lap只能由ranking结算"
+    ],
+    "dependencies": [
+      "ranking_rules"
+    ],
+    "design_boundary": "需赛道进度和有效计时源，不提供驾驶",
+    "profile": {
+      "camera": {
+        "bounds": "viewport",
+        "mode": "fixed",
+        "orientation": "fixed",
+        "projection": "canvas",
+        "transition": "换页保持选项区可见",
+        "zoom": 1
+      },
+      "input": {
+        "bindings": [
+          {
+            "action": "inspect_rank",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "compare_time",
+            "axis": "not_applicable",
+            "kind": "button"
+          }
+        ],
+        "context": "drive",
+        "enabled_when": "榜单可见时仅允许查看或比较，不接受改写成绩",
+        "owner": "ranking"
+      },
+      "integration": {
+        "actions": [
+          "inspect_rank",
+          "compare_time"
+        ],
+        "events": [
+          {
+            "args": [
+              {
+                "name": "lap",
+                "type": "int"
+              },
+              {
+                "name": "finishes",
+                "type": "Dictionary"
+              }
+            ],
+            "name": "rank_updated"
+          }
+        ],
+        "observable": "漏门不提升排名，赛后只用更优的有效完赛时间刷新个人纪录",
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "owner": "ranking",
+        "save_scope": "level",
+        "slots": [
+          {
+            "name": "ranking_rules",
+            "required": true,
+            "type": "Resource"
+          }
+        ],
+        "state": [
+          {
+            "name": "lap",
+            "type": "int"
+          },
+          {
+            "name": "gate",
+            "type": "int"
+          },
+          {
+            "name": "distance",
+            "type": "float"
+          },
+          {
+            "name": "finishes",
+            "type": "Dictionary"
+          },
+          {
+            "name": "overtaken",
+            "type": "bool"
+          }
+        ]
+      },
+      "loop": {
+        "advance": "先比较完赛时间，未完赛按有效圈、检查点、段内距离排序",
+        "complete": "全员完赛或截止并锁榜",
+        "decision": "查看有效差距并选择超车时机",
+        "entry": "挂载竞赛排名与超车规则并读取level初态",
+        "reject": "逆向过门、漏门或较旧采样",
+        "respawn": {
+          "effect": "not_applicable",
+          "preserve": [
+            "lap",
+            "gate",
+            "distance",
+            "finishes",
+            "overtaken"
+          ],
+          "restore": []
+        },
+        "restart": {
+          "effect": "回到本次竞赛排名与超车初始快照",
+          "preserve": [],
+          "restore": [
+            "lap",
+            "gate",
+            "distance",
+            "finishes",
+            "overtaken"
+          ]
+        },
+        "stages": [
+          "prepare",
+          "validate",
+          "commit",
+          "rank_updated"
+        ]
+      },
+      "motion_physics": {
+        "acceleration": "not_applicable",
+        "backend": "manual",
+        "body": "none",
+        "collision": "none",
+        "gravity": "not_applicable",
+        "grid_step": "not_applicable",
+        "ground": "not_applicable",
+        "layer": 0,
+        "mask": 0,
+        "max_speed": "not_applicable",
+        "resolution": "none"
+      },
+      "resources_rules": {
+        "consume_when": "先比较完赛时间，未完赛按有效圈、检查点、段内距离排序",
+        "limit": "同进度按稳定编号展示并列名次，终局成绩不可改写",
+        "on_reject": "不变更lap，不发送rank_updated",
+        "reset": {
+          "effect": "下一帧清除超车提示",
+          "preserve": [
+            "lap",
+            "gate",
+            "distance",
+            "finishes"
+          ],
+          "restore": [
+            "overtaken"
+          ]
+        },
+        "resource": "lap"
+      },
+      "space": {
+        "cell_size": "not_applicable",
+        "dimension": "2D",
+        "origin": "屏幕左上，选项按逻辑槽编号",
+        "perspective": "interface",
+        "topology": "slots",
+        "unit": "px"
+      },
+      "time": {
+        "fixed_hz": "not_applicable",
+        "mode": "event",
+        "pause": "freeze_all",
+        "presentation": "independent",
+        "scheduler": "event"
+      }
+    },
+    "role": "support",
+    "scope": "drive.ranking",
+    "title": "竞赛排名与超车"
+  },
+  "skeleton.research@0.4.0": {
+    "conflicts": [
+      "同一实例的science只能由research结算"
+    ],
+    "dependencies": [
+      "research_rules"
+    ],
+    "design_boundary": "离散研究轮次，科研产出由宿主传入",
+    "profile": {
+      "camera": {
+        "bounds": "viewport",
+        "mode": "fixed",
+        "orientation": "fixed",
+        "projection": "canvas",
+        "transition": "换页保持选项区可见",
+        "zoom": 1
+      },
+      "input": {
+        "bindings": [
+          {
+            "action": "select_node",
+            "axis": "not_applicable",
+            "kind": "select"
+          },
+          {
+            "action": "start_research",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "cancel",
+            "axis": "not_applicable",
+            "kind": "cancel"
+          }
+        ],
+        "context": "route",
+        "enabled_when": "研究面板可用时选择节点，完成结算期间锁定投入",
+        "owner": "research"
+      },
+      "integration": {
+        "actions": [
+          "select_node",
+          "start_research",
+          "cancel"
+        ],
+        "events": [
+          {
+            "args": [
+              {
+                "name": "science",
+                "type": "int"
+              },
+              {
+                "name": "unlocked",
+                "type": "Array"
+              }
+            ],
+            "name": "technology_unlocked"
+          }
+        ],
+        "observable": "解锁后仅直接后继重新计算资格",
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "owner": "research",
+        "save_scope": "campaign",
+        "slots": [
+          {
+            "name": "research_rules",
+            "required": true,
+            "type": "Resource"
+          }
+        ],
+        "state": [
+          {
+            "name": "science",
+            "type": "int"
+          },
+          {
+            "name": "unlocked",
+            "type": "Array"
+          },
+          {
+            "name": "active",
+            "type": "String"
+          },
+          {
+            "name": "previewing",
+            "type": "bool"
+          }
+        ]
+      },
+      "loop": {
+        "advance": "校验无环图与前置，累计研究点并在阈值处一次解锁",
+        "complete": "目标科技链已完成",
+        "decision": "选择前置已满足且负担得起的科技",
+        "entry": "挂载科技研究与解锁规则并读取campaign初态",
+        "reject": "循环依赖、前置缺失或重复研究",
+        "respawn": {
+          "effect": "not_applicable",
+          "preserve": [
+            "science",
+            "unlocked",
+            "active",
+            "previewing"
+          ],
+          "restore": []
+        },
+        "restart": {
+          "effect": "回到本次科技研究与解锁初始快照",
+          "preserve": [],
+          "restore": [
+            "science",
+            "unlocked",
+            "active",
+            "previewing"
+          ]
+        },
+        "stages": [
+          "prepare",
+          "validate",
+          "commit",
+          "technology_unlocked"
+        ]
+      },
+      "motion_physics": {
+        "acceleration": "not_applicable",
+        "backend": "manual",
+        "body": "none",
+        "collision": "none",
+        "gravity": "not_applicable",
+        "grid_step": "not_applicable",
+        "ground": "not_applicable",
+        "layer": 0,
+        "mask": 0,
+        "max_speed": "not_applicable",
+        "resolution": "none"
+      },
+      "resources_rules": {
+        "consume_when": "校验无环图与前置，累计研究点并在阈值处一次解锁",
+        "limit": "研究点不能透支，同一节点只生效一次",
+        "on_reject": "不变更science，不发送technology_unlocked",
+        "reset": {
+          "effect": "关闭预览不清除研究进度",
+          "preserve": [
+            "science",
+            "unlocked",
+            "active"
+          ],
+          "restore": [
+            "previewing"
+          ]
+        },
+        "resource": "science"
+      },
+      "space": {
+        "cell_size": "not_applicable",
+        "dimension": "2D",
+        "origin": "按稳定节点 ID 和有向边导航，像素位置仅用于绘制",
+        "perspective": "interface",
+        "topology": "graph",
+        "unit": "px"
+      },
+      "time": {
+        "fixed_hz": "not_applicable",
+        "mode": "turn",
+        "pause": "freeze_all",
+        "presentation": "independent",
+        "scheduler": "round"
+      }
+    },
+    "role": "support",
+    "scope": "route.research",
+    "title": "科技研究与解锁"
+  },
+  "skeleton.schedule@0.4.0": {
+    "conflicts": [
+      "同一实例的capacity只能由schedule结算"
+    ],
+    "dependencies": [
+      "schedule_rules"
+    ],
+    "design_boundary": "依赖日历与产物接收方，不推断离线收益",
+    "profile": {
+      "camera": {
+        "bounds": "viewport",
+        "mode": "fixed",
+        "orientation": "fixed",
+        "projection": "canvas",
+        "transition": "进入详情保留仪表位置",
+        "zoom": 1
+      },
+      "input": {
+        "bindings": [
+          {
+            "action": "enqueue",
+            "axis": "not_applicable",
+            "kind": "button"
+          },
+          {
+            "action": "assign",
+            "axis": "not_applicable",
+            "kind": "select"
+          },
+          {
+            "action": "cancel",
+            "axis": "not_applicable",
+            "kind": "cancel"
+          }
+        ],
+        "context": "menu",
+        "enabled_when": "排班开放且不在日切结算时允许调整队列",
+        "owner": "schedule"
+      },
+      "integration": {
+        "actions": [
+          "enqueue",
+          "assign",
+          "cancel"
+        ],
+        "events": [
+          {
+            "args": [
+              {
+                "name": "capacity",
+                "type": "int"
+              },
+              {
+                "name": "completed",
+                "type": "Dictionary"
+              }
+            ],
+            "name": "task_completed"
+          }
+        ],
+        "observable": "暂停后恢复剩余工时，已完成任务不重放",
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "owner": "schedule",
+        "save_scope": "campaign",
+        "slots": [
+          {
+            "name": "schedule_rules",
+            "required": true,
+            "type": "Resource"
+          }
+        ],
+        "state": [
+          {
+            "name": "capacity",
+            "type": "int"
+          },
+          {
+            "name": "queue",
+            "type": "Array"
+          },
+          {
+            "name": "completed",
+            "type": "Dictionary"
+          },
+          {
+            "name": "blocked",
+            "type": "bool"
+          }
+        ]
+      },
+      "loop": {
+        "advance": "到期按优先级及入队顺序占用容量，完成后释放工位并登记产物",
+        "complete": "当日任务全部结算或顺延",
+        "decision": "选择工位、顺序与开工时间",
+        "entry": "挂载日程与生产任务规则并读取campaign初态",
+        "reject": "日程冲突、工位已满或重复完成",
+        "respawn": {
+          "effect": "not_applicable",
+          "preserve": [
+            "capacity",
+            "queue",
+            "completed",
+            "blocked"
+          ],
+          "restore": []
+        },
+        "restart": {
+          "effect": "回到本次日程与生产任务初始快照",
+          "preserve": [],
+          "restore": [
+            "capacity",
+            "queue",
+            "completed",
+            "blocked"
+          ]
+        },
+        "stages": [
+          "prepare",
+          "validate",
+          "commit",
+          "task_completed"
+        ]
+      },
+      "motion_physics": {
+        "acceleration": "not_applicable",
+        "backend": "manual",
+        "body": "none",
+        "collision": "none",
+        "gravity": "not_applicable",
+        "grid_step": "not_applicable",
+        "ground": "not_applicable",
+        "layer": 0,
+        "mask": 0,
+        "max_speed": "not_applicable",
+        "resolution": "none"
+      },
+      "resources_rules": {
+        "consume_when": "到期按优先级及入队顺序占用容量，完成后释放工位并登记产物",
+        "limit": "同一工位同时只处理一项任务，重复日切不重发奖励",
+        "on_reject": "不变更capacity，不发送task_completed",
+        "reset": {
+          "effect": "资源恢复时清除等待标记",
+          "preserve": [
+            "capacity",
+            "queue",
+            "completed"
+          ],
+          "restore": [
+            "blocked"
+          ]
+        },
+        "resource": "capacity"
+      },
+      "space": {
+        "cell_size": "not_applicable",
+        "dimension": "2D",
+        "origin": "仪表区域左上，按设施槽定位",
+        "perspective": "interface",
+        "topology": "slots",
+        "unit": "px"
+      },
+      "time": {
+        "fixed_hz": 1,
+        "mode": "realtime",
+        "pause": "freeze_all",
+        "presentation": "independent",
+        "scheduler": "periodic"
+      }
+    },
+    "role": "loop",
+    "scope": "menu.schedule",
+    "title": "日程与生产任务"
+  },
+  "skeleton.vehicle@0.4.0": {
+    "conflicts": [
+      "同一实例的fuel只能由vehicle结算"
+    ],
+    "dependencies": [
+      "vehicle_rules"
+    ],
+    "design_boundary": "平面街机车辆，悬挂与轮胎仿真另验",
+    "profile": {
+      "camera": {
+        "bounds": "track",
+        "mode": "follow",
+        "orientation": "velocity",
+        "projection": "orthographic",
+        "transition": "复位时对准赛道切线，静止沿用前一朝向",
+        "zoom": 1
+      },
+      "input": {
+        "bindings": [
+          {
+            "action": "steer",
+            "axis": "x",
+            "kind": "axis"
+          },
+          {
+            "action": "throttle",
+            "axis": "y",
+            "kind": "axis"
+          },
+          {
+            "action": "brake",
+            "axis": "not_applicable",
+            "kind": "button"
+          }
+        ],
+        "context": "drive",
+        "enabled_when": "发车信号后至完赛前使用转向、油门和制动，暂停时冻结",
+        "owner": "vehicle"
+      },
+      "integration": {
+        "actions": [
+          "steer",
+          "throttle",
+          "brake"
+        ],
+        "events": [
+          {
+            "args": [
+              {
+                "name": "fuel",
+                "type": "float"
+              },
+              {
+                "name": "position",
+                "type": "Vector2"
+              },
+              {
+                "name": "velocity",
+                "type": "Vector2"
+              }
+            ],
+            "name": "vehicle_advanced"
+          }
+        ],
+        "observable": "同样舵量下高速转弯半径更大",
+        "order": [
+          "mount_resources",
+          "restore_state",
+          "bind_events",
+          "setup_camera",
+          "enable_input"
+        ],
+        "owner": "vehicle",
+        "save_scope": "level",
+        "slots": [
+          {
+            "name": "vehicle_rules",
+            "required": true,
+            "type": "Resource"
+          }
+        ],
+        "state": [
+          {
+            "name": "fuel",
+            "type": "float"
+          },
+          {
+            "name": "heading",
+            "type": "float"
+          },
+          {
+            "name": "slip",
+            "type": "bool"
+          },
+          {
+            "name": "position",
+            "type": "Vector2"
+          },
+          {
+            "name": "velocity",
+            "type": "Vector2"
+          }
+        ]
+      },
+      "loop": {
+        "advance": "先限幅转向，施加牵引与制动，再积分车速并扣燃料",
+        "complete": "抵达终点控制区或车辆退出",
+        "decision": "权衡入弯制动与出弯加速",
+        "entry": "挂载车辆操控与动力规则并读取level初态",
+        "reject": "暂停时输入或燃料耗尽时请求牵引",
+        "respawn": {
+          "effect": "not_applicable",
+          "preserve": [
+            "fuel",
+            "heading",
+            "slip",
+            "position",
+            "velocity"
+          ],
+          "restore": []
+        },
+        "restart": {
+          "effect": "回到本次车辆操控与动力初始快照",
+          "preserve": [],
+          "restore": [
+            "fuel",
+            "heading",
+            "slip",
+            "position",
+            "velocity"
+          ]
+        },
+        "stages": [
+          "prepare",
+          "validate",
+          "commit",
+          "vehicle_advanced"
+        ]
+      },
+      "motion_physics": {
+        "acceleration": 360,
+        "backend": "godot_2d",
+        "body": "CharacterBody2D",
+        "collision": "body",
+        "gravity": 0,
+        "grid_step": "not_applicable",
+        "ground": "not_applicable",
+        "layer": 1,
+        "mask": 1,
+        "max_speed": 720,
+        "resolution": "body"
+      },
+      "resources_rules": {
+        "consume_when": "先限幅转向，施加牵引与制动，再积分车速并扣燃料",
+        "limit": "无油仍可滑行与制动，制动不倒加燃料",
+        "on_reject": "不变更fuel，不发送vehicle_advanced",
+        "reset": {
+          "effect": "恢复抓地后结束侧滑",
+          "preserve": [
+            "fuel",
+            "heading",
+            "position",
+            "velocity"
+          ],
+          "restore": [
+            "slip"
+          ]
+        },
+        "resource": "fuel"
+      },
+      "space": {
+        "cell_size": "not_applicable",
+        "dimension": "2D",
+        "origin": "起跑线中心为零，按赛道顺序编号",
+        "perspective": "top_down",
+        "topology": "continuous",
+        "unit": "px"
+      },
+      "time": {
+        "fixed_hz": 60,
+        "mode": "realtime",
+        "pause": "freeze_all",
+        "presentation": "simulation",
+        "scheduler": "fixed"
+      }
+    },
+    "role": "loop",
+    "scope": "drive.vehicle",
+    "title": "车辆操控与动力"
+  }
+}

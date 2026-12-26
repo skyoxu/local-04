@@ -18,7 +18,7 @@ def numeric(value, label, *, zero=False, unknown=False):
             f"invalid {label}")
 
 
-def check_motion(space, motion):
+def check_motion(space, motion, *, depth=False):
     grid = space["topology"] == "grid"
     three = space["dimension"] == "3D"
     require((space["unit"] == "m") == three, "world unit mismatch")
@@ -45,7 +45,10 @@ def check_motion(space, motion):
         suffix = space["dimension"]
         require(space["topology"] == "continuous" and motion["collision"] == "body",
                 "physics requires continuous space")
-        require(motion["body"] == "CharacterBody" + suffix and
+        bodies = {"CharacterBody" + suffix}
+        if depth and suffix == "2D":
+            bodies.add("RigidBody2D")
+        require(motion["body"] in bodies and
                 motion["backend"] == "godot_" + suffix.lower(), "physics dimension mismatch")
         for key in ("mask", "layer"):
             require(0 < motion[key] <= 0xffffffff, "invalid collision bits")
@@ -56,21 +59,23 @@ def check_motion(space, motion):
             require(motion["ground"] != NA, "gravity requires ground policy")
 
 
-def validate_profile(profile, *, revised=None, expanded=False):
+def validate_profile(profile, *, revised=None, expanded=False, depth_schema=None):
+    if depth_schema is not None:
+        revised = expanded = True
     if revised is None:
         loop = profile.get("loop") if isinstance(profile, dict) else None
         revised = isinstance(loop, dict) and "respawn" in loop
     if revised:
         edition = "v3" if expanded else "v2"
         schema = ROOT / f"contracts/local-kb-mechanic-profile.{edition}.schema.json"
-        validate(profile, parse(schema.read_bytes()))
+        validate(profile, depth_schema if depth_schema is not None else parse(schema.read_bytes()))
         check_binding(profile)
         if expanded:
             check_expanded(profile)
     else:
         validate(profile, "mechanic-profile")
     require(set(profile) == DIMENSIONS, "profile dimensions mismatch")
-    check_motion(profile["space"], profile["motion_physics"])
+    check_motion(profile["space"], profile["motion_physics"], depth=depth_schema is not None)
     clock = profile["time"]
     if clock["fixed_hz"] != NA:
         numeric(clock["fixed_hz"], "fixed_hz", unknown=True)

@@ -1,0 +1,128 @@
+[
+  {
+    "anchor": "碰撞与判罚分别处理",
+    "basis": "conditional",
+    "condition": "选择传球方向、力度和接球点",
+    "guide": "sports@0.1.0",
+    "limit": "俯视平面球类，立体高吊球另验",
+    "section": "Physics and Realism",
+    "skeleton": "skeleton.ball@0.4.0"
+  },
+  {
+    "anchor": "阶段结束比较比分",
+    "basis": "conditional",
+    "condition": "按赛制选择开球、复核或恢复",
+    "guide": "sports@0.1.0",
+    "limit": "宿主提供比赛钟与裁判证据，不判断物理碰撞",
+    "section": "Match Structure",
+    "skeleton": "skeleton.match@0.4.0"
+  },
+  {
+    "anchor": "转向受速度影响",
+    "basis": "conditional",
+    "condition": "权衡入弯制动与出弯加速",
+    "guide": "racing@0.1.0",
+    "limit": "平面街机车辆，悬挂与轮胎仿真另验",
+    "section": "Vehicle Handling and Physics",
+    "skeleton": "skeleton.vehicle@0.4.0"
+  },
+  {
+    "anchor": "计时和对抗分别排名",
+    "basis": "conditional",
+    "condition": "查看有效差距并选择超车时机",
+    "guide": "racing@0.1.0",
+    "limit": "需赛道进度和有效计时源，不提供驾驶",
+    "section": "Game Modes",
+    "skeleton": "skeleton.ranking@0.4.0"
+  },
+  {
+    "anchor": "下落补齐后继续判定",
+    "basis": "conditional",
+    "condition": "交换相邻格以触发消除",
+    "guide": "match-3@0.2.0",
+    "limit": "重填序列需有种子和最大连锁上限",
+    "section": "Boundary and recovery",
+    "skeleton": "skeleton.cascade@0.4.0"
+  },
+  {
+    "anchor": "操作变换保持约束",
+    "basis": "conditional",
+    "condition": "在走位、推箱与撤销间选择",
+    "guide": "puzzle@0.1.0",
+    "limit": "正交单格推动，不含拉箱或自动解题",
+    "section": "Core Puzzle Mechanics",
+    "skeleton": "skeleton.push@0.4.0"
+  },
+  {
+    "anchor": "区分即时射线与飞行弹体",
+    "basis": "conditional",
+    "condition": "预判移动路径选择发射点和方向",
+    "guide": "shooter@0.1.0",
+    "limit": "二维非穿透弹，伤害由接收方裁定",
+    "section": "Weapon Systems",
+    "skeleton": "skeleton.projectile@0.4.0"
+  },
+  {
+    "anchor": "视觉轮廓和有效碰撞区分离",
+    "basis": "conditional",
+    "condition": "预判移动路径选择发射点和方向",
+    "guide": "bullet-hell@0.2.0",
+    "limit": "二维非穿透弹，伤害由接收方裁定",
+    "section": "State transition",
+    "skeleton": "skeleton.projectile@0.4.0"
+  },
+  {
+    "anchor": "命中确认后允许取消",
+    "basis": "conditional",
+    "condition": "在命中确认窗口接续招式或取消",
+    "guide": "fighting@0.1.0",
+    "limit": "依赖宿主判定帧与命中回执，不产生伤害",
+    "section": "Combo System",
+    "skeleton": "skeleton.combo@0.4.0"
+  },
+  {
+    "anchor": "战斗锁定编队快照",
+    "basis": "conditional",
+    "condition": "确定站位与目标偏好后锁定阵容",
+    "guide": "auto-battler@0.2.0",
+    "limit": "只处理离散战斗，商店和掉落另算",
+    "section": "State transition",
+    "skeleton": "skeleton.auto@0.4.0"
+  },
+  {
+    "anchor": "科技依赖不可成环",
+    "basis": "conditional",
+    "condition": "选择前置已满足且负担得起的科技",
+    "guide": "strategy@0.1.0",
+    "limit": "离散研究轮次，科研产出由宿主传入",
+    "section": "Technology and Progression",
+    "skeleton": "skeleton.research@0.4.0"
+  },
+  {
+    "anchor": "供需约束实际成交",
+    "basis": "conditional",
+    "condition": "比较报价与库存后买卖",
+    "guide": "management@0.2.0",
+    "limit": "单市场整数报价，不处理跨服结算",
+    "section": "State transition",
+    "skeleton": "skeleton.market@0.4.0"
+  },
+  {
+    "anchor": "日切结算一次生长",
+    "basis": "conditional",
+    "condition": "选择工位、顺序与开工时间",
+    "guide": "farming@0.2.0",
+    "limit": "依赖日历与产物接收方，不推断离线收益",
+    "section": "State transition",
+    "skeleton": "skeleton.schedule@0.4.0"
+  },
+  {
+    "anchor": "阻塞解除后按序恢复",
+    "basis": "conditional",
+    "condition": "选择工位、顺序与开工时间",
+    "guide": "factory@0.2.0",
+    "limit": "依赖日历与产物接收方，不推断离线收益",
+    "section": "Boundary and recovery",
+    "skeleton": "skeleton.schedule@0.4.0"
+  }
+]

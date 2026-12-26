@@ -2,7 +2,7 @@
 
 [Local 02 M00 双语言交付及兼容读取](docs/workflows/local-02-m00.md) · [M00–M15 分模块联调对账表](docs/workflows/local-02-module-tracking.md)
 
-[27 套机制骨架与 44 份类型指南对照](kb/mechanics/README.md) · 仅供本地查询，H2 保持关闭。
+[39 套机制骨架、44 份类型指南与 16 套组合对照](kb/mechanics/README.md) · 仅供本地查询，H2 保持关闭。
 
 [离线发布包与校验命令](kb/releases/README.md) 包括 GDD v1 和 Capability v2.0 至 v2.6，各自提供创作与隔离评测两种模式。
 

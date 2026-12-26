@@ -1,0 +1,2696 @@
+{
+  "preset.card_battle@0.1.0": {
+    "camera": {
+      "effects": [
+        "none"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "hand",
+        "discard"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "finish_step",
+      "subcycle": "turn"
+    },
+    "motion_physics": {
+      "responses": [
+        "none"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "action",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "reject"
+    },
+    "space": {
+      "coordinates": "local",
+      "regions": "single"
+    },
+    "time": {
+      "clocks": [
+        "turn",
+        "presentation"
+      ],
+      "scale": "locked",
+      "timers": [
+        "none"
+      ]
+    }
+  },
+  "preset.card_focus@0.1.0": {
+    "camera": {
+      "effects": [
+        "none"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "hand",
+        "discard"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "finish_step",
+      "subcycle": "turn"
+    },
+    "motion_physics": {
+      "responses": [
+        "none"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "action",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "reject"
+    },
+    "space": {
+      "coordinates": "local",
+      "regions": "single"
+    },
+    "time": {
+      "clocks": [
+        "turn",
+        "presentation"
+      ],
+      "scale": "locked",
+      "timers": [
+        "none"
+      ]
+    }
+  },
+  "preset.compact_factory@0.3.0": {
+    "camera": {
+      "effects": [
+        "none"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "stock",
+        "capacity",
+        "transit",
+        "demand"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "resume",
+      "subcycle": "batch"
+    },
+    "motion_physics": {
+      "responses": [
+        "none"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "cell",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "accumulate"
+    },
+    "space": {
+      "coordinates": "local_to_world",
+      "regions": "connected"
+    },
+    "time": {
+      "clocks": [
+        "simulation",
+        "presentation"
+      ],
+      "scale": "scaled",
+      "timers": [
+        "none"
+      ]
+    }
+  },
+  "preset.grid_explore@0.1.0": {
+    "camera": {
+      "effects": [
+        "none"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "cell",
+        "visible",
+        "occupancy"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "finish_step",
+      "subcycle": "encounter"
+    },
+    "motion_physics": {
+      "responses": [
+        "none"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "cell",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "reject"
+    },
+    "space": {
+      "coordinates": "local_to_world",
+      "regions": "single"
+    },
+    "time": {
+      "clocks": [
+        "turn",
+        "presentation"
+      ],
+      "scale": "locked",
+      "timers": [
+        "none"
+      ]
+    }
+  },
+  "preset.shooting_tick@0.3.0": {
+    "camera": {
+      "effects": [
+        "shake"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press",
+        "hold"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "magazine",
+        "reserve",
+        "hit_points",
+        "position",
+        "velocity"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "finish_step",
+      "subcycle": "none"
+    },
+    "motion_physics": {
+      "responses": [
+        "kinematic"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "target",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "reject"
+    },
+    "space": {
+      "coordinates": "world",
+      "regions": "single"
+    },
+    "time": {
+      "clocks": [
+        "simulation",
+        "presentation"
+      ],
+      "scale": "scaled",
+      "timers": [
+        "cooldown",
+        "duration"
+      ]
+    }
+  },
+  "preset.tactical_zoom@0.3.0": {
+    "camera": {
+      "effects": [
+        "dynamic_zoom"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "ap",
+        "cell",
+        "units"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "finish_step",
+      "subcycle": "turn"
+    },
+    "motion_physics": {
+      "responses": [
+        "none"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "cell",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "reject"
+    },
+    "space": {
+      "coordinates": "local_to_world",
+      "regions": "layered"
+    },
+    "time": {
+      "clocks": [
+        "turn",
+        "presentation"
+      ],
+      "scale": "locked",
+      "timers": [
+        "none"
+      ]
+    }
+  },
+  "skeleton.aim_evade@0.2.0": {
+    "camera": {
+      "effects": [
+        "none"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "stamina",
+        "velocity",
+        "cooldown",
+        "position"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "finish_step",
+      "subcycle": "none"
+    },
+    "motion_physics": {
+      "responses": [
+        "kinematic"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "action",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "reject"
+    },
+    "space": {
+      "coordinates": "world",
+      "regions": "single"
+    },
+    "time": {
+      "clocks": [
+        "simulation",
+        "presentation"
+      ],
+      "scale": "scaled",
+      "timers": [
+        "none"
+      ]
+    }
+  },
+  "skeleton.auto@0.4.0": {
+    "camera": {
+      "effects": [
+        "multi_target"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "rounds",
+        "units",
+        "target_id"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "finish_step",
+      "subcycle": "turn"
+    },
+    "motion_physics": {
+      "responses": [
+        "none"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "cell",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "reject"
+    },
+    "space": {
+      "coordinates": "local_to_world",
+      "regions": "single"
+    },
+    "time": {
+      "clocks": [
+        "turn",
+        "presentation"
+      ],
+      "scale": "locked",
+      "timers": [
+        "duration"
+      ]
+    }
+  },
+  "skeleton.ball@0.4.0": {
+    "camera": {
+      "effects": [
+        "multi_target",
+        "dynamic_zoom"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press",
+        "hold"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "possession",
+        "spin",
+        "position",
+        "velocity"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "finish_step",
+      "subcycle": "none"
+    },
+    "motion_physics": {
+      "responses": [
+        "rigid",
+        "bounce"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "target",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "reject"
+    },
+    "space": {
+      "coordinates": "world",
+      "regions": "single"
+    },
+    "time": {
+      "clocks": [
+        "simulation",
+        "presentation"
+      ],
+      "scale": "scaled",
+      "timers": [
+        "none"
+      ]
+    }
+  },
+  "skeleton.beat_window@0.2.0": {
+    "camera": {
+      "effects": [
+        "none"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press",
+        "sequence"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "notes_left",
+        "cursor",
+        "score"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "finish_step",
+      "subcycle": "none"
+    },
+    "motion_physics": {
+      "responses": [
+        "none"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "action",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "reject"
+    },
+    "space": {
+      "coordinates": "local",
+      "regions": "single"
+    },
+    "time": {
+      "clocks": [
+        "simulation",
+        "audio"
+      ],
+      "scale": "locked",
+      "timers": [
+        "deadline"
+      ]
+    }
+  },
+  "skeleton.branch_choice@0.2.0": {
+    "camera": {
+      "effects": [
+        "none"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "flags",
+        "history"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "finish_step",
+      "subcycle": "none"
+    },
+    "motion_physics": {
+      "responses": [
+        "none"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "action",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "reject"
+    },
+    "space": {
+      "coordinates": "local",
+      "regions": "single"
+    },
+    "time": {
+      "clocks": [
+        "event",
+        "presentation"
+      ],
+      "scale": "locked",
+      "timers": [
+        "none"
+      ]
+    }
+  },
+  "skeleton.card_battle@0.1.0": {
+    "camera": {
+      "effects": [
+        "none"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "hand",
+        "discard"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "finish_step",
+      "subcycle": "turn"
+    },
+    "motion_physics": {
+      "responses": [
+        "none"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "action",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "reject"
+    },
+    "space": {
+      "coordinates": "local",
+      "regions": "single"
+    },
+    "time": {
+      "clocks": [
+        "turn",
+        "presentation"
+      ],
+      "scale": "locked",
+      "timers": [
+        "none"
+      ]
+    }
+  },
+  "skeleton.cascade@0.4.0": {
+    "camera": {
+      "effects": [
+        "none"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "moves",
+        "board"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "rollback",
+      "subcycle": "chain"
+    },
+    "motion_physics": {
+      "responses": [
+        "none"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "cell",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "accumulate"
+    },
+    "space": {
+      "coordinates": "local_to_world",
+      "regions": "single"
+    },
+    "time": {
+      "clocks": [
+        "event",
+        "presentation"
+      ],
+      "scale": "locked",
+      "timers": [
+        "none"
+      ]
+    }
+  },
+  "skeleton.circuit_drive@0.2.0": {
+    "camera": {
+      "effects": [
+        "none"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "laps",
+        "next_gate",
+        "heading",
+        "position"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "finish_step",
+      "subcycle": "phase"
+    },
+    "motion_physics": {
+      "responses": [
+        "kinematic"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "action",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "reject"
+    },
+    "space": {
+      "coordinates": "world",
+      "regions": "single"
+    },
+    "time": {
+      "clocks": [
+        "simulation",
+        "presentation"
+      ],
+      "scale": "scaled",
+      "timers": [
+        "none"
+      ]
+    }
+  },
+  "skeleton.combo@0.4.0": {
+    "camera": {
+      "effects": [
+        "none"
+      ]
+    },
+    "input": {
+      "buffer_ms": 100,
+      "gestures": [
+        "press",
+        "sequence",
+        "buffered"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "stamina",
+        "step",
+        "window"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "finish_step",
+      "subcycle": "chain"
+    },
+    "motion_physics": {
+      "responses": [
+        "none"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "target",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "reject"
+    },
+    "space": {
+      "coordinates": "local",
+      "regions": "single"
+    },
+    "time": {
+      "clocks": [
+        "simulation",
+        "presentation"
+      ],
+      "scale": "scaled",
+      "timers": [
+        "cooldown",
+        "duration"
+      ]
+    }
+  },
+  "skeleton.constraints@0.3.0": {
+    "camera": {
+      "effects": [
+        "none"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "moves",
+        "board",
+        "history"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "finish_step",
+      "subcycle": "none"
+    },
+    "motion_physics": {
+      "responses": [
+        "none"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "cell",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "reject"
+    },
+    "space": {
+      "coordinates": "local_to_world",
+      "regions": "single"
+    },
+    "time": {
+      "clocks": [
+        "event",
+        "presentation"
+      ],
+      "scale": "locked",
+      "timers": [
+        "none"
+      ]
+    }
+  },
+  "skeleton.craft@0.3.0": {
+    "camera": {
+      "effects": [
+        "none"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "stock",
+        "recipes",
+        "output"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "rollback",
+      "subcycle": "batch"
+    },
+    "motion_physics": {
+      "responses": [
+        "none"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "account",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "capped"
+    },
+    "space": {
+      "coordinates": "local",
+      "regions": "single"
+    },
+    "time": {
+      "clocks": [
+        "event",
+        "presentation"
+      ],
+      "scale": "locked",
+      "timers": [
+        "duration"
+      ]
+    }
+  },
+  "skeleton.deck_cycle@0.3.0": {
+    "camera": {
+      "effects": [
+        "none"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "energy",
+        "deck",
+        "hand",
+        "discard"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "finish_step",
+      "subcycle": "turn"
+    },
+    "motion_physics": {
+      "responses": [
+        "none"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "action",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "capped"
+    },
+    "space": {
+      "coordinates": "local",
+      "regions": "single"
+    },
+    "time": {
+      "clocks": [
+        "turn",
+        "presentation"
+      ],
+      "scale": "locked",
+      "timers": [
+        "none"
+      ]
+    }
+  },
+  "skeleton.equipment@0.3.0": {
+    "camera": {
+      "effects": [
+        "none"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "capacity",
+        "bag",
+        "slots"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "rollback",
+      "subcycle": "none"
+    },
+    "motion_physics": {
+      "responses": [
+        "none"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "account",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "replace"
+    },
+    "space": {
+      "coordinates": "local",
+      "regions": "single"
+    },
+    "time": {
+      "clocks": [
+        "event",
+        "presentation"
+      ],
+      "scale": "locked",
+      "timers": [
+        "none"
+      ]
+    }
+  },
+  "skeleton.grid_explore@0.1.0": {
+    "camera": {
+      "effects": [
+        "none"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "cell",
+        "visible",
+        "occupancy"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "finish_step",
+      "subcycle": "encounter"
+    },
+    "motion_physics": {
+      "responses": [
+        "none"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "cell",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "reject"
+    },
+    "space": {
+      "coordinates": "local_to_world",
+      "regions": "single"
+    },
+    "time": {
+      "clocks": [
+        "turn",
+        "presentation"
+      ],
+      "scale": "locked",
+      "timers": [
+        "none"
+      ]
+    }
+  },
+  "skeleton.grid_place@0.2.0": {
+    "camera": {
+      "effects": [
+        "none"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "budget",
+        "occupancy"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "rollback",
+      "subcycle": "none"
+    },
+    "motion_physics": {
+      "responses": [
+        "none"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "cell",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "reject"
+    },
+    "space": {
+      "coordinates": "local_to_world",
+      "regions": "layered"
+    },
+    "time": {
+      "clocks": [
+        "event",
+        "presentation"
+      ],
+      "scale": "locked",
+      "timers": [
+        "none"
+      ]
+    }
+  },
+  "skeleton.growth@0.3.0": {
+    "camera": {
+      "effects": [
+        "none"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "points",
+        "level",
+        "attributes"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "finish_step",
+      "subcycle": "none"
+    },
+    "motion_physics": {
+      "responses": [
+        "none"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "account",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "accumulate"
+    },
+    "space": {
+      "coordinates": "local",
+      "regions": "single"
+    },
+    "time": {
+      "clocks": [
+        "event",
+        "presentation"
+      ],
+      "scale": "locked",
+      "timers": [
+        "none"
+      ]
+    }
+  },
+  "skeleton.logistics@0.3.0": {
+    "camera": {
+      "effects": [
+        "none"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "stock",
+        "capacity",
+        "transit",
+        "demand"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "resume",
+      "subcycle": "batch"
+    },
+    "motion_physics": {
+      "responses": [
+        "none"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "cell",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "accumulate"
+    },
+    "space": {
+      "coordinates": "local_to_world",
+      "regions": "connected"
+    },
+    "time": {
+      "clocks": [
+        "simulation",
+        "presentation"
+      ],
+      "scale": "scaled",
+      "timers": [
+        "none"
+      ]
+    }
+  },
+  "skeleton.market@0.4.0": {
+    "camera": {
+      "effects": [
+        "none"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "cash",
+        "stock",
+        "quote_id"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "rollback",
+      "subcycle": "batch"
+    },
+    "motion_physics": {
+      "responses": [
+        "none"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "account",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "reject"
+    },
+    "space": {
+      "coordinates": "local",
+      "regions": "single"
+    },
+    "time": {
+      "clocks": [
+        "event",
+        "presentation"
+      ],
+      "scale": "locked",
+      "timers": [
+        "none"
+      ]
+    }
+  },
+  "skeleton.match@0.4.0": {
+    "camera": {
+      "effects": [
+        "none"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "score",
+        "period",
+        "awards"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "finish_step",
+      "subcycle": "phase"
+    },
+    "motion_physics": {
+      "responses": [
+        "none"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "action",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "accumulate"
+    },
+    "space": {
+      "coordinates": "local",
+      "regions": "single"
+    },
+    "time": {
+      "clocks": [
+        "simulation",
+        "presentation"
+      ],
+      "scale": "locked",
+      "timers": [
+        "deadline"
+      ]
+    }
+  },
+  "skeleton.melee@0.3.0": {
+    "camera": {
+      "effects": [
+        "target_lock",
+        "shake"
+      ]
+    },
+    "input": {
+      "buffer_ms": 100,
+      "gestures": [
+        "press",
+        "chord",
+        "buffered"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "stamina",
+        "hp",
+        "phase",
+        "position",
+        "velocity"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "finish_step",
+      "subcycle": "none"
+    },
+    "motion_physics": {
+      "responses": [
+        "kinematic",
+        "knockback"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "target",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "reject"
+    },
+    "space": {
+      "coordinates": "world",
+      "regions": "single"
+    },
+    "time": {
+      "clocks": [
+        "simulation",
+        "presentation"
+      ],
+      "scale": "scaled",
+      "timers": [
+        "cooldown",
+        "duration"
+      ]
+    }
+  },
+  "skeleton.needs@0.3.0": {
+    "camera": {
+      "effects": [
+        "none"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "food",
+        "exposure",
+        "health"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "finish_step",
+      "subcycle": "none"
+    },
+    "motion_physics": {
+      "responses": [
+        "none"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "action",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "capped"
+    },
+    "space": {
+      "coordinates": "local",
+      "regions": "single"
+    },
+    "time": {
+      "clocks": [
+        "simulation",
+        "presentation"
+      ],
+      "scale": "scaled",
+      "timers": [
+        "duration"
+      ]
+    }
+  },
+  "skeleton.orders@0.3.0": {
+    "camera": {
+      "effects": [
+        "multi_target"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press",
+        "chord"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "supply",
+        "units",
+        "orders"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "finish_step",
+      "subcycle": "none"
+    },
+    "motion_physics": {
+      "responses": [
+        "none"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "cell",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "replace"
+    },
+    "space": {
+      "coordinates": "local_to_world",
+      "regions": "layered"
+    },
+    "time": {
+      "clocks": [
+        "simulation",
+        "presentation"
+      ],
+      "scale": "scaled",
+      "timers": [
+        "none"
+      ]
+    }
+  },
+  "skeleton.platform_jump@0.2.0": {
+    "camera": {
+      "effects": [
+        "none"
+      ]
+    },
+    "input": {
+      "buffer_ms": 100,
+      "gestures": [
+        "press",
+        "buffered"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "position",
+        "velocity",
+        "grounded",
+        "checkpoint"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "finish_step",
+      "subcycle": "none"
+    },
+    "motion_physics": {
+      "responses": [
+        "kinematic"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "action",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "reject"
+    },
+    "space": {
+      "coordinates": "world",
+      "regions": "single"
+    },
+    "time": {
+      "clocks": [
+        "simulation",
+        "presentation"
+      ],
+      "scale": "scaled",
+      "timers": [
+        "none"
+      ]
+    }
+  },
+  "skeleton.production@0.2.0": {
+    "camera": {
+      "effects": [
+        "none"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "balance",
+        "tier",
+        "tick"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "resume",
+      "subcycle": "batch"
+    },
+    "motion_physics": {
+      "responses": [
+        "none"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "action",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "accumulate"
+    },
+    "space": {
+      "coordinates": "local",
+      "regions": "single"
+    },
+    "time": {
+      "clocks": [
+        "simulation",
+        "presentation"
+      ],
+      "scale": "scaled",
+      "timers": [
+        "deadline"
+      ]
+    }
+  },
+  "skeleton.projectile@0.4.0": {
+    "camera": {
+      "effects": [
+        "none"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press",
+        "hold"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "ammunition",
+        "lifetime",
+        "contacts",
+        "position",
+        "velocity"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "finish_step",
+      "subcycle": "none"
+    },
+    "motion_physics": {
+      "responses": [
+        "projectile",
+        "kinematic"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "target",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "reject"
+    },
+    "space": {
+      "coordinates": "world",
+      "regions": "single"
+    },
+    "time": {
+      "clocks": [
+        "simulation",
+        "presentation"
+      ],
+      "scale": "scaled",
+      "timers": [
+        "cooldown",
+        "duration"
+      ]
+    }
+  },
+  "skeleton.pursuit@0.3.0": {
+    "camera": {
+      "effects": [
+        "target_lock"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "alert",
+        "last_seen",
+        "phase",
+        "position",
+        "velocity"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "finish_step",
+      "subcycle": "none"
+    },
+    "motion_physics": {
+      "responses": [
+        "kinematic"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "action",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "reject"
+    },
+    "space": {
+      "coordinates": "world",
+      "regions": "single"
+    },
+    "time": {
+      "clocks": [
+        "simulation",
+        "presentation"
+      ],
+      "scale": "scaled",
+      "timers": [
+        "none"
+      ]
+    }
+  },
+  "skeleton.push@0.4.0": {
+    "camera": {
+      "effects": [
+        "none"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "steps",
+        "cell",
+        "crates",
+        "history"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "rollback",
+      "subcycle": "none"
+    },
+    "motion_physics": {
+      "responses": [
+        "none"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "cell",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "reject"
+    },
+    "space": {
+      "coordinates": "local_to_world",
+      "regions": "single"
+    },
+    "time": {
+      "clocks": [
+        "event",
+        "presentation"
+      ],
+      "scale": "locked",
+      "timers": [
+        "none"
+      ]
+    }
+  },
+  "skeleton.quest@0.3.0": {
+    "camera": {
+      "effects": [
+        "none"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "progress",
+        "flags",
+        "claims"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "resume",
+      "subcycle": "encounter"
+    },
+    "motion_physics": {
+      "responses": [
+        "none"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "action",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "reject"
+    },
+    "space": {
+      "coordinates": "local",
+      "regions": "connected"
+    },
+    "time": {
+      "clocks": [
+        "event",
+        "presentation"
+      ],
+      "scale": "locked",
+      "timers": [
+        "none"
+      ]
+    }
+  },
+  "skeleton.ranged@0.3.0": {
+    "camera": {
+      "effects": [
+        "shake"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press",
+        "hold"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "magazine",
+        "reserve",
+        "hit_points",
+        "position",
+        "velocity"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "finish_step",
+      "subcycle": "none"
+    },
+    "motion_physics": {
+      "responses": [
+        "kinematic"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "target",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "reject"
+    },
+    "space": {
+      "coordinates": "world",
+      "regions": "single"
+    },
+    "time": {
+      "clocks": [
+        "simulation",
+        "presentation"
+      ],
+      "scale": "scaled",
+      "timers": [
+        "cooldown",
+        "duration"
+      ]
+    }
+  },
+  "skeleton.ranking@0.4.0": {
+    "camera": {
+      "effects": [
+        "none"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "lap",
+        "gate",
+        "distance",
+        "finishes"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "finish_step",
+      "subcycle": "phase"
+    },
+    "motion_physics": {
+      "responses": [
+        "none"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "action",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "replace"
+    },
+    "space": {
+      "coordinates": "local",
+      "regions": "single"
+    },
+    "time": {
+      "clocks": [
+        "event",
+        "presentation"
+      ],
+      "scale": "locked",
+      "timers": [
+        "none"
+      ]
+    }
+  },
+  "skeleton.research@0.4.0": {
+    "camera": {
+      "effects": [
+        "none"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "science",
+        "unlocked",
+        "active"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "resume",
+      "subcycle": "phase"
+    },
+    "motion_physics": {
+      "responses": [
+        "none"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "action",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "accumulate"
+    },
+    "space": {
+      "coordinates": "local",
+      "regions": "connected"
+    },
+    "time": {
+      "clocks": [
+        "turn",
+        "presentation"
+      ],
+      "scale": "locked",
+      "timers": [
+        "duration"
+      ]
+    }
+  },
+  "skeleton.run_build@0.3.0": {
+    "camera": {
+      "effects": [
+        "none"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "choices",
+        "seed",
+        "route",
+        "relics"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "resume",
+      "subcycle": "encounter"
+    },
+    "motion_physics": {
+      "responses": [
+        "none"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "action",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "reject"
+    },
+    "space": {
+      "coordinates": "local",
+      "regions": "connected"
+    },
+    "time": {
+      "clocks": [
+        "turn",
+        "presentation"
+      ],
+      "scale": "locked",
+      "timers": [
+        "none"
+      ]
+    }
+  },
+  "skeleton.schedule@0.4.0": {
+    "camera": {
+      "effects": [
+        "none"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "capacity",
+        "queue",
+        "completed"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "resume",
+      "subcycle": "batch"
+    },
+    "motion_physics": {
+      "responses": [
+        "none"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "action",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "reject"
+    },
+    "space": {
+      "coordinates": "local",
+      "regions": "single"
+    },
+    "time": {
+      "clocks": [
+        "simulation",
+        "presentation"
+      ],
+      "scale": "scaled",
+      "timers": [
+        "deadline"
+      ]
+    }
+  },
+  "skeleton.tactics@0.3.0": {
+    "camera": {
+      "effects": [
+        "dynamic_zoom"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "ap",
+        "cell",
+        "units"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "finish_step",
+      "subcycle": "turn"
+    },
+    "motion_physics": {
+      "responses": [
+        "none"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "cell",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "reject"
+    },
+    "space": {
+      "coordinates": "local_to_world",
+      "regions": "layered"
+    },
+    "time": {
+      "clocks": [
+        "turn",
+        "presentation"
+      ],
+      "scale": "locked",
+      "timers": [
+        "none"
+      ]
+    }
+  },
+  "skeleton.third_person@0.2.0": {
+    "camera": {
+      "effects": [
+        "none"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "checkpoints",
+        "position",
+        "grounded",
+        "yaw"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "finish_step",
+      "subcycle": "none"
+    },
+    "motion_physics": {
+      "responses": [
+        "kinematic"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "action",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "reject"
+    },
+    "space": {
+      "coordinates": "world",
+      "regions": "single"
+    },
+    "time": {
+      "clocks": [
+        "simulation",
+        "presentation"
+      ],
+      "scale": "scaled",
+      "timers": [
+        "none"
+      ]
+    }
+  },
+  "skeleton.topdown_move@0.2.0": {
+    "camera": {
+      "effects": [
+        "none"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "visited",
+        "position"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "finish_step",
+      "subcycle": "none"
+    },
+    "motion_physics": {
+      "responses": [
+        "kinematic"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "action",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "reject"
+    },
+    "space": {
+      "coordinates": "world",
+      "regions": "single"
+    },
+    "time": {
+      "clocks": [
+        "simulation",
+        "presentation"
+      ],
+      "scale": "scaled",
+      "timers": [
+        "none"
+      ]
+    }
+  },
+  "skeleton.turn_combat@0.3.0": {
+    "camera": {
+      "effects": [
+        "none"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "energy",
+        "initiative",
+        "hp"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "finish_step",
+      "subcycle": "turn"
+    },
+    "motion_physics": {
+      "responses": [
+        "none"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "action",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "reject"
+    },
+    "space": {
+      "coordinates": "local",
+      "regions": "single"
+    },
+    "time": {
+      "clocks": [
+        "turn",
+        "presentation"
+      ],
+      "scale": "locked",
+      "timers": [
+        "none"
+      ]
+    }
+  },
+  "skeleton.vehicle@0.4.0": {
+    "camera": {
+      "effects": [
+        "dynamic_zoom"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press",
+        "hold"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "fuel",
+        "heading",
+        "position",
+        "velocity"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "finish_step",
+      "subcycle": "none"
+    },
+    "motion_physics": {
+      "responses": [
+        "vehicle",
+        "kinematic"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "action",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "reject"
+    },
+    "space": {
+      "coordinates": "world",
+      "regions": "single"
+    },
+    "time": {
+      "clocks": [
+        "simulation",
+        "presentation"
+      ],
+      "scale": "scaled",
+      "timers": [
+        "none"
+      ]
+    }
+  },
+  "skeleton.waves@0.3.0": {
+    "camera": {
+      "effects": [
+        "none"
+      ]
+    },
+    "input": {
+      "buffer_ms": 0,
+      "gestures": [
+        "press"
+      ]
+    },
+    "integration": {
+      "serialize": [
+        "budget",
+        "lives",
+        "paths",
+        "enemies"
+      ],
+      "teardown": [
+        "disable_input",
+        "unbind_events",
+        "release_resources"
+      ]
+    },
+    "loop": {
+      "interrupt": "finish_step",
+      "subcycle": "wave"
+    },
+    "motion_physics": {
+      "responses": [
+        "none"
+      ]
+    },
+    "resources_rules": {
+      "exclusive": "cell",
+      "priority": [
+        "validate",
+        "reserve",
+        "resolve",
+        "commit",
+        "notify"
+      ],
+      "stack": "reject"
+    },
+    "space": {
+      "coordinates": "local_to_world",
+      "regions": "layered"
+    },
+    "time": {
+      "clocks": [
+        "simulation",
+        "presentation"
+      ],
+      "scale": "scaled",
+      "timers": [
+        "none"
+      ]
+    }
+  }
+}

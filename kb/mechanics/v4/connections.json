@@ -1,0 +1,191 @@
+{
+  "capabilities": {
+    "skeleton.auto@0.4.0": [
+      "ai.utility@0.1.0",
+      "combat.target@0.1.0"
+    ],
+    "skeleton.ball@0.4.0": [
+      "motion.ball@0.1.0",
+      "physics.force@0.1.0"
+    ],
+    "skeleton.cascade@0.4.0": [
+      "puzzle.match@0.1.0",
+      "score.chain@0.1.0"
+    ],
+    "skeleton.combo@0.4.0": [
+      "combat.chain@0.1.0"
+    ],
+    "skeleton.market@0.4.0": [
+      "economy.price@0.1.0",
+      "economy.trade@0.1.0"
+    ],
+    "skeleton.match@0.4.0": [
+      "session.objective@0.1.0"
+    ],
+    "skeleton.projectile@0.4.0": [
+      "combat.shot@0.1.0",
+      "attack.ranged@0.1.0"
+    ],
+    "skeleton.push@0.4.0": [
+      "puzzle.arrange@0.1.0",
+      "world.plate@0.1.0"
+    ],
+    "skeleton.ranking@0.4.0": [
+      "score.best@0.1.0"
+    ],
+    "skeleton.research@0.4.0": [
+      "progress.gate@0.1.0",
+      "progress.upgrade@0.1.0"
+    ],
+    "skeleton.schedule@0.4.0": [
+      "world.schedule@0.1.0",
+      "economy.queue@0.1.0"
+    ],
+    "skeleton.vehicle@0.4.0": [
+      "vehicle.brake@0.1.0",
+      "vehicle.throttle@0.1.0",
+      "vehicle.drift@0.1.0"
+    ]
+  },
+  "definitions": {
+    "ai.utility@0.1.0": {
+      "behavior": "Score alternatives and commit to the best. Unlike goal planning this requires ranking.",
+      "examples": [
+        "definition.o:utility_scoring@0.1.0"
+      ],
+      "sha256": "170537195aee1189b25034dbf07c80c019c311eafa708c66f10b3a88ae9d35f0",
+      "title": "Utility scoring"
+    },
+    "combat.chain@0.1.0": {
+      "behavior": "Both link attacks through timing or cancellation windows. Hit requirements vary by move.",
+      "examples": [
+        "definition.g:combo-chain-system@0.1.0",
+        "definition.o:combo_chain@0.1.0"
+      ],
+      "sha256": "f78901254a1a868da0c722ccb003991469f71f1c50e5e69e8051bb8d26060d5a",
+      "title": "Combo chaining"
+    },
+    "combat.shot@0.1.0": {
+      "behavior": "Advance a projectile through flight and resolve contact independently of its launch.",
+      "examples": [
+        "task.repo_youtd2_projectile_engine@0.2.0"
+      ],
+      "sha256": "5a19f2d3710edd5a5df6be2c292915cc4b13e12acc01f7ab0809c5c5d99a3ac8",
+      "title": "Projectile motion"
+    },
+    "economy.price@0.1.0": {
+      "behavior": "Vary prices with context. Formula and trade execution separate.",
+      "examples": [
+        "definition.o:dynamic_pricing@0.1.0"
+      ],
+      "sha256": "43674ae2f91a9fb36ed7a10480de679f34c19cc36e4ec5cc5ef945141bd54f42",
+      "title": "Dynamic pricing"
+    },
+    "economy.queue@0.1.0": {
+      "behavior": "Queue orders and track their progress to completion.",
+      "examples": [
+        "definition.c:queue_refund@0.1.0",
+        "definition.o:crafting_queue@0.1.1",
+        "task.atom_production_queue@0.2.0"
+      ],
+      "sha256": "26a928b85ca8dbb2381bd5892c0626bb7f605470668f6ed6e6026d8a8decd46e",
+      "title": "Production queue"
+    },
+    "economy.trade@0.1.0": {
+      "behavior": "Exchange assets through an offer. Negotiation optional.",
+      "examples": [
+        "definition.g:crafting-economy-loop@0.1.0",
+        "definition.g:open-world-trading-economy@0.1.0",
+        "definition.g:purchase-gated-upgrade@0.1.0",
+        "definition.g:vehicle-tuning-economy@0.1.0",
+        "definition.o:shop@0.1.0",
+        "definition.o:shop_between_levels@0.1.0",
+        "definition.o:trading@0.1.0"
+      ],
+      "sha256": "72d2ec249818580d9312fe28960c2f3e5391aaaf84f9521719eda37e8f26640f",
+      "title": "Trading"
+    },
+    "motion.ball@0.1.0": {
+      "behavior": "Advance ball flight, bounce and roll. Surface response is local.",
+      "examples": [
+        "task.combo_magnus_roll_3d@0.2.0"
+      ],
+      "sha256": "b7a8eb55d5a2af1d9ae0a4a4f941258c375b15c0ddfc15b8e7e77ba138bf3cce",
+      "title": "Ball motion"
+    },
+    "physics.force@0.1.0": {
+      "behavior": "Apply a force to affected bodies. Direction and magnitude are local.",
+      "examples": [
+        "definition.c:polarity_flip@0.1.0",
+        "definition.g:magnetic-field-combat@0.1.0",
+        "definition.o:wind_force@0.1.0"
+      ],
+      "sha256": "2c59096a93ba05db0e0f4c8fb01df2110065ff212eb4cc6bad8c6ed7893edb7b",
+      "title": "External force"
+    },
+    "puzzle.match@0.1.0": {
+      "behavior": "Exchange neighbors to form matching lines. Removal unstated.",
+      "examples": [
+        "definition.g:match-three-grid@0.1.0"
+      ],
+      "sha256": "b21336ac3607df999267311d2e47351f87b132966d72444aa0a2761516e764f2",
+      "title": "Match three swap"
+    },
+    "score.best@0.1.0": {
+      "behavior": "Replay to improve recorded result. Rating thresholds local.",
+      "examples": [
+        "definition.g:score-challenge-replay@0.1.0"
+      ],
+      "sha256": "ab70f48a103566f32729583aa73429df1dce3691db8e17c5390d17dd6d524e4d",
+      "title": "Personal best"
+    },
+    "score.chain@0.1.0": {
+      "behavior": "Consecutive successes increase a scoring factor without implying extra attacks.",
+      "examples": [
+        "definition.g:combo-trick-scoring@0.1.0",
+        "definition.g:score-chain-multiplier@0.1.0"
+      ],
+      "sha256": "576b47992943710f800a00dd5e85009892b96dd1483c252b5a57405adad10299",
+      "title": "Score multiplier chain"
+    },
+    "session.objective@0.1.0": {
+      "behavior": "Aggregate team contributions toward completion. Scoring varies.",
+      "examples": [
+        "definition.o:team_objective@0.1.0"
+      ],
+      "sha256": "de657530db0dee967bf5811965a61aeeb9241ba475b0f41693d848239e0624e8",
+      "title": "Team objective"
+    },
+    "vehicle.drift@0.1.0": {
+      "behavior": "Retain steering during intentional loss of grip. Traction local.",
+      "examples": [
+        "definition.g:vehicle-physics-racing@0.1.0",
+        "definition.o:drifting@0.1.0"
+      ],
+      "sha256": "245575f87931983d4a0ab75058e9cf5b8d6b5e38d7c3ad1da94089ed2e337598",
+      "title": "Drifting"
+    },
+    "world.plate@0.1.0": {
+      "behavior": "Activate on sufficient occupancy. Body filter local.",
+      "examples": [
+        "definition.o:pressure_plate@0.1.0"
+      ],
+      "sha256": "e74953bd0f2fae5e7421c03b9b157fa4195a248aadf75d31e3e4fcd8f01d25c6",
+      "title": "Pressure plate"
+    },
+    "world.schedule@0.1.0": {
+      "behavior": "Both schedule activities by time of day. Keep each game's gates and phase lengths local.",
+      "examples": [
+        "definition.g:daily-routine-simulation@0.1.0",
+        "definition.g:day-night-schedule-loop@0.1.0",
+        "definition.g:farming-crop-cycle@0.1.0",
+        "definition.g:social-link-calendar@0.1.0",
+        "definition.g:virtual-pet-care@0.1.0",
+        "definition.o:day_night_schedule@0.1.0",
+        "task.repo_valley_day_engine@0.2.0"
+      ],
+      "sha256": "a597b7dee530014019412b67a4fe12c0c34d56b2a85f2679afa827d290ff8051",
+      "title": "Day night schedule"
+    }
+  }
+}

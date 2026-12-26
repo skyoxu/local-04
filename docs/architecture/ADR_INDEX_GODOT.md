@@ -41,6 +41,8 @@
 
 - ADR-0051 双语类型检索与机制候选包 v3 — `docs/adr/ADR-0051-guide-expansion.md`
 
+- ADR-0052 八维机制深化与组合校验 — `docs/adr/ADR-0052-mechanics-depth.md`
+
 ## 附录（Addenda）
 - ADR-0005 Addendum: Godot+C# 质量门禁补充 — `docs/adr/addenda/ADR-0005-godot-quality-gates-addendum.md`
 - ADR-0006 Addendum: Godot 数据存储补充 — `docs/adr/addenda/ADR-0006-godot-data-storage-addendum.md`

@@ -1,0 +1,13 @@
+{
+  "base_sha256": "f1616dba81b90100c110d6704bae0f9303434de33f4b1df096af09b283f52ebb",
+  "files": {
+    "associations.json": "4f14d05a30735c9e11187ad8680defc353c49ed9598bb1e9b594288e48a8efd7",
+    "combinations.json": "92860fe44ff48aad865a6b76971f23d62736dbba60192809688166c43a98edf1",
+    "connections.json": "51baba30a55c179019d4791ed5053ede98315261d832b95f433aad1ca80519f1",
+    "extensions.json": "7d04b6b8139cea2712890b7893aae922ba851bac412adf7a9ee47b4c4815cd91",
+    "skeletons.json": "a0932e501f3a7759926d4c28d61423b213a5577d941aa49b4e38ddec945d1934"
+  },
+  "h2_eligible": false,
+  "profile_schema_sha256": "39b2f553e80d3d95403486fd72e6c49a3e84f29b13d65b2ac05c89a8614f17d2",
+  "version": "4.0.0"
+}

@@ -1,0 +1,1919 @@
+{
+  "arena_run@0.1.0": {
+    "clock_owner": "host",
+    "condition": "节点选择后进入俯视战场，清场后才返回选路",
+    "conflict_reason": "同一发弹不能同时交给射线和弹体判定",
+    "destroy": [
+      "skeleton.growth@0.3.0",
+      "skeleton.projectile@0.4.0",
+      "skeleton.topdown_move@0.2.0",
+      "skeleton.run_build@0.3.0"
+    ],
+    "excludes": [
+      "skeleton.ranged@0.3.0"
+    ],
+    "id": "arena_run",
+    "input_owner": "host",
+    "members": [
+      {
+        "actions": [
+          "pick",
+          "travel"
+        ],
+        "clock": "round",
+        "phase": "route",
+        "ref": "skeleton.run_build@0.3.0",
+        "slots": [
+          "run_build.pool"
+        ],
+        "state": [
+          "run_build.choices",
+          "run_build.seed",
+          "run_build.route",
+          "run_build.relics",
+          "run_build.offers"
+        ]
+      },
+      {
+        "actions": [
+          "move_x",
+          "move_y",
+          "interact"
+        ],
+        "clock": "fixed",
+        "phase": "field",
+        "ref": "skeleton.topdown_move@0.2.0",
+        "slots": [
+          "topdown_move.actor"
+        ],
+        "state": [
+          "topdown_move.visited",
+          "topdown_move.position",
+          "topdown_move.velocity"
+        ]
+      },
+      {
+        "actions": [
+          "aim",
+          "fire"
+        ],
+        "clock": "fixed",
+        "phase": "field",
+        "ref": "skeleton.projectile@0.4.0",
+        "slots": [
+          "projectile.projectile_rules"
+        ],
+        "state": [
+          "projectile.ammunition",
+          "projectile.lifetime",
+          "projectile.contacts",
+          "projectile.impact",
+          "projectile.position",
+          "projectile.velocity"
+        ]
+      },
+      {
+        "actions": [
+          "allocate",
+          "refund"
+        ],
+        "clock": "event",
+        "phase": "reward",
+        "ref": "skeleton.growth@0.3.0",
+        "slots": [
+          "growth.curve"
+        ],
+        "state": [
+          "growth.points",
+          "growth.level",
+          "growth.attributes",
+          "growth.selection"
+        ]
+      }
+    ],
+    "optional": [
+      "skeleton.growth@0.3.0"
+    ],
+    "root": "skeleton.run_build@0.3.0",
+    "routes": {
+      "skeleton.growth@0.3.0": {
+        "from": "skeleton.projectile@0.4.0",
+        "guard": "宿主确认击败且奖励唯一后才分配成长点，命中本身不等于击败",
+        "signal": {
+          "args": [
+            {
+              "name": "ammunition",
+              "type": "int"
+            },
+            {
+              "name": "position",
+              "type": "Vector2"
+            },
+            {
+              "name": "contacts",
+              "type": "Dictionary"
+            }
+          ],
+          "name": "impact_resolved"
+        }
+      },
+      "skeleton.projectile@0.4.0": {
+        "from": "skeleton.topdown_move@0.2.0",
+        "guard": "进入交火区才允许发射，发射点从移动实例只读取得",
+        "signal": {
+          "args": [
+            {
+              "name": "area_id",
+              "type": "StringName"
+            }
+          ],
+          "name": "area_reached"
+        }
+      },
+      "skeleton.topdown_move@0.2.0": {
+        "from": "skeleton.run_build@0.3.0",
+        "guard": "选中战斗节点后由宿主映射出生区，冻结路线输入",
+        "signal": {
+          "args": [
+            {
+              "name": "choices",
+              "type": "int"
+            }
+          ],
+          "name": "node_resolved"
+        }
+      }
+    },
+    "settlement": [
+      "skeleton.run_build@0.3.0",
+      "skeleton.topdown_move@0.2.0",
+      "skeleton.projectile@0.4.0",
+      "skeleton.growth@0.3.0"
+    ],
+    "title": "俯视弹道生存局"
+  },
+  "card_run@0.1.0": {
+    "clock_owner": "host",
+    "condition": "按节点装载卡牌遭遇，清场后回到路线",
+    "conflict_reason": "战斗回合只由卡牌流程推进",
+    "destroy": [
+      "skeleton.growth@0.3.0",
+      "skeleton.card_battle@0.1.0",
+      "skeleton.run_build@0.3.0"
+    ],
+    "excludes": [
+      "skeleton.turn_combat@0.3.0"
+    ],
+    "id": "card_run",
+    "input_owner": "host",
+    "members": [
+      {
+        "actions": [
+          "pick",
+          "travel"
+        ],
+        "clock": "round",
+        "phase": "route",
+        "ref": "skeleton.run_build@0.3.0",
+        "slots": [
+          "run_build.pool"
+        ],
+        "state": [
+          "run_build.choices",
+          "run_build.seed",
+          "run_build.route",
+          "run_build.relics",
+          "run_build.offers"
+        ]
+      },
+      {
+        "actions": [
+          "pick_card",
+          "ui_accept",
+          "ui_cancel"
+        ],
+        "clock": "round",
+        "phase": "battle",
+        "ref": "skeleton.card_battle@0.1.0",
+        "slots": [
+          "card_battle.card_face"
+        ],
+        "state": [
+          "card_battle.energy",
+          "card_battle.hand",
+          "card_battle.discard"
+        ]
+      },
+      {
+        "actions": [
+          "allocate",
+          "refund"
+        ],
+        "clock": "event",
+        "phase": "reward",
+        "ref": "skeleton.growth@0.3.0",
+        "slots": [
+          "growth.curve"
+        ],
+        "state": [
+          "growth.points",
+          "growth.level",
+          "growth.attributes",
+          "growth.selection"
+        ]
+      }
+    ],
+    "optional": [
+      "skeleton.growth@0.3.0"
+    ],
+    "root": "skeleton.run_build@0.3.0",
+    "routes": {
+      "skeleton.card_battle@0.1.0": {
+        "from": "skeleton.run_build@0.3.0",
+        "guard": "宿主把对应节点配置装入战斗，冻结地图输入",
+        "signal": {
+          "args": [
+            {
+              "name": "choices",
+              "type": "int"
+            }
+          ],
+          "name": "node_resolved"
+        }
+      },
+      "skeleton.growth@0.3.0": {
+        "from": "skeleton.card_battle@0.1.0",
+        "guard": "出牌结算后核实终局，胜利时才开放局内成长",
+        "signal": {
+          "args": [
+            {
+              "name": "card_id",
+              "type": "StringName"
+            },
+            {
+              "name": "remaining",
+              "type": "int"
+            }
+          ],
+          "name": "card_played"
+        }
+      }
+    },
+    "settlement": [
+      "skeleton.run_build@0.3.0",
+      "skeleton.card_battle@0.1.0",
+      "skeleton.growth@0.3.0"
+    ],
+    "title": "选路卡牌战斗"
+  },
+  "court_match@0.1.0": {
+    "clock_owner": "host",
+    "condition": "裁判独占计分与比赛钟，球体只报告接触",
+    "conflict_reason": "淘汰计分不采用赛道排序",
+    "destroy": [
+      "skeleton.quest@0.3.0",
+      "skeleton.ball@0.4.0",
+      "skeleton.match@0.4.0"
+    ],
+    "excludes": [
+      "skeleton.ranking@0.4.0"
+    ],
+    "id": "court_match",
+    "input_owner": "host",
+    "members": [
+      {
+        "actions": [
+          "start_period",
+          "review",
+          "resume"
+        ],
+        "clock": "fixed",
+        "phase": "referee",
+        "ref": "skeleton.match@0.4.0",
+        "slots": [
+          "match.match_rules"
+        ],
+        "state": [
+          "match.score",
+          "match.period",
+          "match.awards",
+          "match.pending"
+        ]
+      },
+      {
+        "actions": [
+          "aim",
+          "pass",
+          "receive"
+        ],
+        "clock": "fixed",
+        "phase": "field",
+        "ref": "skeleton.ball@0.4.0",
+        "slots": [
+          "ball.ball_rules"
+        ],
+        "state": [
+          "ball.possession",
+          "ball.spin",
+          "ball.contact",
+          "ball.position",
+          "ball.velocity"
+        ]
+      },
+      {
+        "actions": [
+          "accept",
+          "submit"
+        ],
+        "clock": "event",
+        "phase": "reward",
+        "ref": "skeleton.quest@0.3.0",
+        "slots": [
+          "quest.objectives"
+        ],
+        "state": [
+          "quest.progress",
+          "quest.flags",
+          "quest.claims",
+          "quest.selection"
+        ]
+      }
+    ],
+    "optional": [
+      "skeleton.quest@0.3.0"
+    ],
+    "root": "skeleton.match@0.4.0",
+    "routes": {
+      "skeleton.ball@0.4.0": {
+        "from": "skeleton.match@0.4.0",
+        "guard": "开场由宿主发球，判分后重置球权，复核期间冻结物理",
+        "signal": {
+          "args": [
+            {
+              "name": "score",
+              "type": "int"
+            },
+            {
+              "name": "period",
+              "type": "int"
+            }
+          ],
+          "name": "score_confirmed"
+        }
+      },
+      "skeleton.quest@0.3.0": {
+        "from": "skeleton.match@0.4.0",
+        "guard": "终局裁定后按赛事编号提交一次目标",
+        "signal": {
+          "args": [
+            {
+              "name": "score",
+              "type": "int"
+            },
+            {
+              "name": "period",
+              "type": "int"
+            }
+          ],
+          "name": "score_confirmed"
+        }
+      }
+    },
+    "settlement": [
+      "skeleton.match@0.4.0",
+      "skeleton.ball@0.4.0",
+      "skeleton.quest@0.3.0"
+    ],
+    "title": "球场分节赛"
+  },
+  "crate_rooms@0.1.0": {
+    "clock_owner": "host",
+    "condition": "人箱移动和撤销共享唯一历史，判胜由目标格决定",
+    "conflict_reason": "固定箱位不允许下落重填",
+    "destroy": [
+      "skeleton.branch_choice@0.2.0",
+      "skeleton.quest@0.3.0",
+      "skeleton.push@0.4.0"
+    ],
+    "excludes": [
+      "skeleton.cascade@0.4.0"
+    ],
+    "id": "crate_rooms",
+    "input_owner": "host",
+    "members": [
+      {
+        "actions": [
+          "move_x",
+          "move_y",
+          "undo"
+        ],
+        "clock": "event",
+        "phase": "board",
+        "ref": "skeleton.push@0.4.0",
+        "slots": [
+          "push.push_rules"
+        ],
+        "state": [
+          "push.steps",
+          "push.cell",
+          "push.crates",
+          "push.history",
+          "push.blocked"
+        ]
+      },
+      {
+        "actions": [
+          "accept",
+          "submit"
+        ],
+        "clock": "event",
+        "phase": "goal",
+        "ref": "skeleton.quest@0.3.0",
+        "slots": [
+          "quest.objectives"
+        ],
+        "state": [
+          "quest.progress",
+          "quest.flags",
+          "quest.claims",
+          "quest.selection"
+        ]
+      },
+      {
+        "actions": [
+          "point",
+          "choose",
+          "cancel"
+        ],
+        "clock": "event",
+        "phase": "story",
+        "ref": "skeleton.branch_choice@0.2.0",
+        "slots": [
+          "branch_choice.story",
+          "branch_choice.panel"
+        ],
+        "state": [
+          "branch_choice.flags",
+          "branch_choice.node",
+          "branch_choice.history"
+        ]
+      }
+    ],
+    "optional": [
+      "skeleton.branch_choice@0.2.0"
+    ],
+    "root": "skeleton.push@0.4.0",
+    "routes": {
+      "skeleton.branch_choice@0.2.0": {
+        "from": "skeleton.quest@0.3.0",
+        "guard": "已提交且不可撤销的房间完成后才解锁出口",
+        "signal": {
+          "args": [
+            {
+              "name": "progress",
+              "type": "int"
+            }
+          ],
+          "name": "objective_changed"
+        }
+      },
+      "skeleton.quest@0.3.0": {
+        "from": "skeleton.push@0.4.0",
+        "guard": "宿主比对所有箱位，覆盖完整才提交通过证明",
+        "signal": {
+          "args": [
+            {
+              "name": "steps",
+              "type": "int"
+            },
+            {
+              "name": "crates",
+              "type": "Array"
+            }
+          ],
+          "name": "push_committed"
+        }
+      }
+    },
+    "settlement": [
+      "skeleton.push@0.4.0",
+      "skeleton.quest@0.3.0",
+      "skeleton.branch_choice@0.2.0"
+    ],
+    "title": "推箱解谜室"
+  },
+  "draft_auto@0.1.0": {
+    "clock_owner": "host",
+    "condition": "备战时编辑阵容，锁定后按稳定顺序自动结算",
+    "conflict_reason": "锁阵后不接受即时改令",
+    "destroy": [
+      "skeleton.market@0.4.0",
+      "skeleton.grid_place@0.2.0",
+      "skeleton.auto@0.4.0"
+    ],
+    "excludes": [
+      "skeleton.orders@0.3.0"
+    ],
+    "id": "draft_auto",
+    "input_owner": "host",
+    "members": [
+      {
+        "actions": [
+          "deploy",
+          "lock_team",
+          "inspect"
+        ],
+        "clock": "round",
+        "phase": "battle",
+        "ref": "skeleton.auto@0.4.0",
+        "slots": [
+          "auto.auto_rules"
+        ],
+        "state": [
+          "auto.rounds",
+          "auto.units",
+          "auto.target_id",
+          "auto.evaluating"
+        ]
+      },
+      {
+        "actions": [
+          "target",
+          "place",
+          "cancel"
+        ],
+        "clock": "event",
+        "phase": "setup",
+        "ref": "skeleton.grid_place@0.2.0",
+        "slots": [
+          "grid_place.piece",
+          "grid_place.tiles"
+        ],
+        "state": [
+          "grid_place.budget",
+          "grid_place.occupancy",
+          "grid_place.preview"
+        ]
+      },
+      {
+        "actions": [
+          "quote",
+          "buy",
+          "sell"
+        ],
+        "clock": "event",
+        "phase": "shop",
+        "ref": "skeleton.market@0.4.0",
+        "slots": [
+          "market.market_rules"
+        ],
+        "state": [
+          "market.cash",
+          "market.stock",
+          "market.quote_id",
+          "market.pending"
+        ]
+      }
+    ],
+    "optional": [
+      "skeleton.market@0.4.0"
+    ],
+    "root": "skeleton.auto@0.4.0",
+    "routes": {
+      "skeleton.grid_place@0.2.0": {
+        "from": "skeleton.auto@0.4.0",
+        "guard": "初始进入备战，轮次完成且非终局才解锁下一次摆位",
+        "signal": {
+          "args": [
+            {
+              "name": "rounds",
+              "type": "int"
+            },
+            {
+              "name": "units",
+              "type": "Dictionary"
+            }
+          ],
+          "name": "round_resolved"
+        }
+      },
+      "skeleton.market@0.4.0": {
+        "from": "skeleton.auto@0.4.0",
+        "guard": "回合结束按胜负发放商店额度，战斗期间停用交易",
+        "signal": {
+          "args": [
+            {
+              "name": "rounds",
+              "type": "int"
+            },
+            {
+              "name": "units",
+              "type": "Dictionary"
+            }
+          ],
+          "name": "round_resolved"
+        }
+      }
+    },
+    "settlement": [
+      "skeleton.auto@0.4.0",
+      "skeleton.grid_place@0.2.0",
+      "skeleton.market@0.4.0"
+    ],
+    "title": "部署自走棋"
+  },
+  "duel@0.1.0": {
+    "clock_owner": "host",
+    "condition": "近战扣体力并结算命中，连段只检查只读余量及取消窗口",
+    "conflict_reason": "同一出招不再按射线结算",
+    "destroy": [
+      "skeleton.growth@0.3.0",
+      "skeleton.combo@0.4.0",
+      "skeleton.melee@0.3.0"
+    ],
+    "excludes": [
+      "skeleton.ranged@0.3.0"
+    ],
+    "id": "duel",
+    "input_owner": "host",
+    "members": [
+      {
+        "actions": [
+          "move_x",
+          "move_y",
+          "attack",
+          "dodge"
+        ],
+        "clock": "fixed",
+        "phase": "combat",
+        "ref": "skeleton.melee@0.3.0",
+        "slots": [
+          "melee.moves"
+        ],
+        "state": [
+          "melee.stamina",
+          "melee.hp",
+          "melee.hit_ids",
+          "melee.phase",
+          "melee.position",
+          "melee.velocity"
+        ]
+      },
+      {
+        "actions": [
+          "light",
+          "heavy",
+          "cancel"
+        ],
+        "clock": "fixed",
+        "phase": "combat",
+        "ref": "skeleton.combo@0.4.0",
+        "slots": [
+          "combo.combo_rules"
+        ],
+        "state": [
+          "combo.stamina",
+          "combo.step",
+          "combo.window",
+          "combo.buffered"
+        ]
+      },
+      {
+        "actions": [
+          "allocate",
+          "refund"
+        ],
+        "clock": "event",
+        "phase": "reward",
+        "ref": "skeleton.growth@0.3.0",
+        "slots": [
+          "growth.curve"
+        ],
+        "state": [
+          "growth.points",
+          "growth.level",
+          "growth.attributes",
+          "growth.selection"
+        ]
+      }
+    ],
+    "optional": [
+      "skeleton.growth@0.3.0"
+    ],
+    "root": "skeleton.melee@0.3.0",
+    "routes": {
+      "skeleton.combo@0.4.0": {
+        "from": "skeleton.melee@0.3.0",
+        "guard": "结合宿主命中回执和判定帧开启后续窗口，连段体力只用快照不重复扣除",
+        "signal": {
+          "args": [
+            {
+              "name": "stamina",
+              "type": "int"
+            }
+          ],
+          "name": "strike_resolved"
+        }
+      },
+      "skeleton.growth@0.3.0": {
+        "from": "skeleton.melee@0.3.0",
+        "guard": "整场裁定胜利后由宿主发放升级点",
+        "signal": {
+          "args": [
+            {
+              "name": "stamina",
+              "type": "int"
+            }
+          ],
+          "name": "strike_resolved"
+        }
+      }
+    },
+    "settlement": [
+      "skeleton.melee@0.3.0",
+      "skeleton.combo@0.4.0",
+      "skeleton.growth@0.3.0"
+    ],
+    "title": "近战连段对决"
+  },
+  "empire@0.1.0": {
+    "clock_owner": "host",
+    "condition": "探索只提供区域证据，研究独占科技进度",
+    "conflict_reason": "该地图只接受离散回合指令",
+    "destroy": [
+      "skeleton.quest@0.3.0",
+      "skeleton.research@0.4.0",
+      "skeleton.grid_explore@0.1.0"
+    ],
+    "excludes": [
+      "skeleton.orders@0.3.0"
+    ],
+    "id": "empire",
+    "input_owner": "host",
+    "members": [
+      {
+        "actions": [
+          "ui_left",
+          "ui_right",
+          "ui_up",
+          "ui_down",
+          "ui_accept",
+          "ui_cancel"
+        ],
+        "clock": "round",
+        "phase": "map",
+        "ref": "skeleton.grid_explore@0.1.0",
+        "slots": [
+          "grid_explore.tiles"
+        ],
+        "state": [
+          "grid_explore.moves",
+          "grid_explore.cell",
+          "grid_explore.visible",
+          "grid_explore.occupancy"
+        ]
+      },
+      {
+        "actions": [
+          "select_node",
+          "start_research",
+          "cancel"
+        ],
+        "clock": "round",
+        "phase": "lab",
+        "ref": "skeleton.research@0.4.0",
+        "slots": [
+          "research.research_rules"
+        ],
+        "state": [
+          "research.science",
+          "research.unlocked",
+          "research.active",
+          "research.previewing"
+        ]
+      },
+      {
+        "actions": [
+          "accept",
+          "submit"
+        ],
+        "clock": "event",
+        "phase": "goal",
+        "ref": "skeleton.quest@0.3.0",
+        "slots": [
+          "quest.objectives"
+        ],
+        "state": [
+          "quest.progress",
+          "quest.flags",
+          "quest.claims",
+          "quest.selection"
+        ]
+      }
+    ],
+    "optional": [
+      "skeleton.quest@0.3.0"
+    ],
+    "root": "skeleton.grid_explore@0.1.0",
+    "routes": {
+      "skeleton.quest@0.3.0": {
+        "from": "skeleton.research@0.4.0",
+        "guard": "核实已解锁节点标识后推进文明目标",
+        "signal": {
+          "args": [
+            {
+              "name": "science",
+              "type": "int"
+            },
+            {
+              "name": "unlocked",
+              "type": "Array"
+            }
+          ],
+          "name": "technology_unlocked"
+        }
+      },
+      "skeleton.research@0.4.0": {
+        "from": "skeleton.grid_explore@0.1.0",
+        "guard": "本轮首次发现科研点时经宿主计入研究池",
+        "signal": {
+          "args": [
+            {
+              "name": "cell",
+              "type": "Vector2i"
+            }
+          ],
+          "name": "cell_entered"
+        }
+      }
+    },
+    "settlement": [
+      "skeleton.grid_explore@0.1.0",
+      "skeleton.research@0.4.0",
+      "skeleton.quest@0.3.0"
+    ],
+    "title": "领地科技发展"
+  },
+  "gem_route@0.1.0": {
+    "clock_owner": "host",
+    "condition": "整次消除稳定后才判定目标",
+    "conflict_reason": "同一盘面不可混用推箱占格规则",
+    "destroy": [
+      "skeleton.branch_choice@0.2.0",
+      "skeleton.quest@0.3.0",
+      "skeleton.cascade@0.4.0"
+    ],
+    "excludes": [
+      "skeleton.push@0.4.0"
+    ],
+    "id": "gem_route",
+    "input_owner": "host",
+    "members": [
+      {
+        "actions": [
+          "target",
+          "swap",
+          "cancel"
+        ],
+        "clock": "event",
+        "phase": "board",
+        "ref": "skeleton.cascade@0.4.0",
+        "slots": [
+          "cascade.cascade_rules"
+        ],
+        "state": [
+          "cascade.moves",
+          "cascade.board",
+          "cascade.chain"
+        ]
+      },
+      {
+        "actions": [
+          "accept",
+          "submit"
+        ],
+        "clock": "event",
+        "phase": "goal",
+        "ref": "skeleton.quest@0.3.0",
+        "slots": [
+          "quest.objectives"
+        ],
+        "state": [
+          "quest.progress",
+          "quest.flags",
+          "quest.claims",
+          "quest.selection"
+        ]
+      },
+      {
+        "actions": [
+          "point",
+          "choose",
+          "cancel"
+        ],
+        "clock": "event",
+        "phase": "story",
+        "ref": "skeleton.branch_choice@0.2.0",
+        "slots": [
+          "branch_choice.story",
+          "branch_choice.panel"
+        ],
+        "state": [
+          "branch_choice.flags",
+          "branch_choice.node",
+          "branch_choice.history"
+        ]
+      }
+    ],
+    "optional": [
+      "skeleton.branch_choice@0.2.0"
+    ],
+    "root": "skeleton.cascade@0.4.0",
+    "routes": {
+      "skeleton.branch_choice@0.2.0": {
+        "from": "skeleton.quest@0.3.0",
+        "guard": "达标后按目标编号解锁下一段剧情",
+        "signal": {
+          "args": [
+            {
+              "name": "progress",
+              "type": "int"
+            }
+          ],
+          "name": "objective_changed"
+        }
+      },
+      "skeleton.quest@0.3.0": {
+        "from": "skeleton.cascade@0.4.0",
+        "guard": "连锁完全结束并核对目标统计后递交关卡进度",
+        "signal": {
+          "args": [
+            {
+              "name": "moves",
+              "type": "int"
+            },
+            {
+              "name": "board",
+              "type": "Array"
+            },
+            {
+              "name": "chain",
+              "type": "int"
+            }
+          ],
+          "name": "cascade_settled"
+        }
+      }
+    },
+    "settlement": [
+      "skeleton.cascade@0.4.0",
+      "skeleton.quest@0.3.0",
+      "skeleton.branch_choice@0.2.0"
+    ],
+    "title": "关卡三消"
+  },
+  "merchant@0.1.0": {
+    "clock_owner": "host",
+    "condition": "先完成市场对账，再进入研究面板",
+    "conflict_reason": "该商店不按周期凭空增加余额",
+    "destroy": [
+      "skeleton.quest@0.3.0",
+      "skeleton.research@0.4.0",
+      "skeleton.market@0.4.0"
+    ],
+    "excludes": [
+      "skeleton.production@0.2.0"
+    ],
+    "id": "merchant",
+    "input_owner": "host",
+    "members": [
+      {
+        "actions": [
+          "quote",
+          "buy",
+          "sell"
+        ],
+        "clock": "event",
+        "phase": "shop",
+        "ref": "skeleton.market@0.4.0",
+        "slots": [
+          "market.market_rules"
+        ],
+        "state": [
+          "market.cash",
+          "market.stock",
+          "market.quote_id",
+          "market.pending"
+        ]
+      },
+      {
+        "actions": [
+          "select_node",
+          "start_research",
+          "cancel"
+        ],
+        "clock": "round",
+        "phase": "lab",
+        "ref": "skeleton.research@0.4.0",
+        "slots": [
+          "research.research_rules"
+        ],
+        "state": [
+          "research.science",
+          "research.unlocked",
+          "research.active",
+          "research.previewing"
+        ]
+      },
+      {
+        "actions": [
+          "accept",
+          "submit"
+        ],
+        "clock": "event",
+        "phase": "goal",
+        "ref": "skeleton.quest@0.3.0",
+        "slots": [
+          "quest.objectives"
+        ],
+        "state": [
+          "quest.progress",
+          "quest.flags",
+          "quest.claims",
+          "quest.selection"
+        ]
+      }
+    ],
+    "optional": [
+      "skeleton.quest@0.3.0"
+    ],
+    "root": "skeleton.market@0.4.0",
+    "routes": {
+      "skeleton.quest@0.3.0": {
+        "from": "skeleton.research@0.4.0",
+        "guard": "研究解锁后核对当前经营目标",
+        "signal": {
+          "args": [
+            {
+              "name": "science",
+              "type": "int"
+            },
+            {
+              "name": "unlocked",
+              "type": "Array"
+            }
+          ],
+          "name": "technology_unlocked"
+        }
+      },
+      "skeleton.research@0.4.0": {
+        "from": "skeleton.market@0.4.0",
+        "guard": "结账后将已划拨的利润换算为研究点",
+        "signal": {
+          "args": [
+            {
+              "name": "cash",
+              "type": "int"
+            },
+            {
+              "name": "quote_id",
+              "type": "int"
+            },
+            {
+              "name": "stock",
+              "type": "int"
+            }
+          ],
+          "name": "trade_settled"
+        }
+      }
+    },
+    "settlement": [
+      "skeleton.market@0.4.0",
+      "skeleton.research@0.4.0",
+      "skeleton.quest@0.3.0"
+    ],
+    "title": "经营与科技"
+  },
+  "siege@0.1.0": {
+    "clock_owner": "host",
+    "condition": "塔位和费用由防守循环拥有，波间才开放研究",
+    "conflict_reason": "同一塔位不可两次占格或扣费",
+    "destroy": [
+      "skeleton.quest@0.3.0",
+      "skeleton.research@0.4.0",
+      "skeleton.waves@0.3.0"
+    ],
+    "excludes": [
+      "skeleton.grid_place@0.2.0"
+    ],
+    "id": "siege",
+    "input_owner": "host",
+    "members": [
+      {
+        "actions": [
+          "target",
+          "build",
+          "start_wave"
+        ],
+        "clock": "fixed",
+        "phase": "defense",
+        "ref": "skeleton.waves@0.3.0",
+        "slots": [
+          "waves.wave_table"
+        ],
+        "state": [
+          "waves.budget",
+          "waves.lives",
+          "waves.paths",
+          "waves.enemies",
+          "waves.targets"
+        ]
+      },
+      {
+        "actions": [
+          "select_node",
+          "start_research",
+          "cancel"
+        ],
+        "clock": "round",
+        "phase": "lab",
+        "ref": "skeleton.research@0.4.0",
+        "slots": [
+          "research.research_rules"
+        ],
+        "state": [
+          "research.science",
+          "research.unlocked",
+          "research.active",
+          "research.previewing"
+        ]
+      },
+      {
+        "actions": [
+          "accept",
+          "submit"
+        ],
+        "clock": "event",
+        "phase": "goal",
+        "ref": "skeleton.quest@0.3.0",
+        "slots": [
+          "quest.objectives"
+        ],
+        "state": [
+          "quest.progress",
+          "quest.flags",
+          "quest.claims",
+          "quest.selection"
+        ]
+      }
+    ],
+    "optional": [
+      "skeleton.quest@0.3.0"
+    ],
+    "root": "skeleton.waves@0.3.0",
+    "routes": {
+      "skeleton.quest@0.3.0": {
+        "from": "skeleton.waves@0.3.0",
+        "guard": "守住最后一波后递交终局证明",
+        "signal": {
+          "args": [
+            {
+              "name": "budget",
+              "type": "int"
+            }
+          ],
+          "name": "wave_finished"
+        }
+      },
+      "skeleton.research@0.4.0": {
+        "from": "skeleton.waves@0.3.0",
+        "guard": "波次结束检查存活与科研奖励，应用升级从下一波开始",
+        "signal": {
+          "args": [
+            {
+              "name": "budget",
+              "type": "int"
+            }
+          ],
+          "name": "wave_finished"
+        }
+      }
+    },
+    "settlement": [
+      "skeleton.waves@0.3.0",
+      "skeleton.research@0.4.0",
+      "skeleton.quest@0.3.0"
+    ],
+    "title": "波次塔防与升级"
+  },
+  "stealth_route@0.1.0": {
+    "clock_owner": "host",
+    "condition": "追踪和躲藏共用一套移动权，目标另行检查",
+    "conflict_reason": "同角色移动轴不得被二次消费",
+    "destroy": [
+      "skeleton.branch_choice@0.2.0",
+      "skeleton.quest@0.3.0",
+      "skeleton.pursuit@0.3.0"
+    ],
+    "excludes": [
+      "skeleton.topdown_move@0.2.0"
+    ],
+    "id": "stealth_route",
+    "input_owner": "host",
+    "members": [
+      {
+        "actions": [
+          "move_x",
+          "move_y",
+          "hide",
+          "distract"
+        ],
+        "clock": "fixed",
+        "phase": "field",
+        "ref": "skeleton.pursuit@0.3.0",
+        "slots": [
+          "pursuit.sensors"
+        ],
+        "state": [
+          "pursuit.alert",
+          "pursuit.last_seen",
+          "pursuit.phase",
+          "pursuit.noise",
+          "pursuit.position",
+          "pursuit.velocity"
+        ]
+      },
+      {
+        "actions": [
+          "accept",
+          "submit"
+        ],
+        "clock": "event",
+        "phase": "goal",
+        "ref": "skeleton.quest@0.3.0",
+        "slots": [
+          "quest.objectives"
+        ],
+        "state": [
+          "quest.progress",
+          "quest.flags",
+          "quest.claims",
+          "quest.selection"
+        ]
+      },
+      {
+        "actions": [
+          "point",
+          "choose",
+          "cancel"
+        ],
+        "clock": "event",
+        "phase": "story",
+        "ref": "skeleton.branch_choice@0.2.0",
+        "slots": [
+          "branch_choice.story",
+          "branch_choice.panel"
+        ],
+        "state": [
+          "branch_choice.flags",
+          "branch_choice.node",
+          "branch_choice.history"
+        ]
+      }
+    ],
+    "optional": [
+      "skeleton.branch_choice@0.2.0"
+    ],
+    "root": "skeleton.pursuit@0.3.0",
+    "routes": {
+      "skeleton.branch_choice@0.2.0": {
+        "from": "skeleton.quest@0.3.0",
+        "guard": "目标完成后根据暴露记录解锁后续分支",
+        "signal": {
+          "args": [
+            {
+              "name": "progress",
+              "type": "int"
+            }
+          ],
+          "name": "objective_changed"
+        }
+      },
+      "skeleton.quest@0.3.0": {
+        "from": "skeleton.pursuit@0.3.0",
+        "guard": "宿主检查已脱离警戒且到达撤离点后提交目标",
+        "signal": {
+          "args": [
+            {
+              "name": "alert",
+              "type": "float"
+            }
+          ],
+          "name": "alert_changed"
+        }
+      }
+    },
+    "settlement": [
+      "skeleton.pursuit@0.3.0",
+      "skeleton.quest@0.3.0",
+      "skeleton.branch_choice@0.2.0"
+    ],
+    "title": "潜行任务"
+  },
+  "story_party@0.1.0": {
+    "clock_owner": "host",
+    "condition": "行动队列清空后才允许结算任务",
+    "conflict_reason": "战斗期间拒绝实时换令",
+    "destroy": [
+      "skeleton.growth@0.3.0",
+      "skeleton.quest@0.3.0",
+      "skeleton.turn_combat@0.3.0"
+    ],
+    "excludes": [
+      "skeleton.orders@0.3.0"
+    ],
+    "id": "story_party",
+    "input_owner": "host",
+    "members": [
+      {
+        "actions": [
+          "choose",
+          "guard"
+        ],
+        "clock": "initiative",
+        "phase": "battle",
+        "ref": "skeleton.turn_combat@0.3.0",
+        "slots": [
+          "turn_combat.skills"
+        ],
+        "state": [
+          "turn_combat.energy",
+          "turn_combat.initiative",
+          "turn_combat.hp",
+          "turn_combat.selected"
+        ]
+      },
+      {
+        "actions": [
+          "accept",
+          "submit"
+        ],
+        "clock": "event",
+        "phase": "goal",
+        "ref": "skeleton.quest@0.3.0",
+        "slots": [
+          "quest.objectives"
+        ],
+        "state": [
+          "quest.progress",
+          "quest.flags",
+          "quest.claims",
+          "quest.selection"
+        ]
+      },
+      {
+        "actions": [
+          "allocate",
+          "refund"
+        ],
+        "clock": "event",
+        "phase": "reward",
+        "ref": "skeleton.growth@0.3.0",
+        "slots": [
+          "growth.curve"
+        ],
+        "state": [
+          "growth.points",
+          "growth.level",
+          "growth.attributes",
+          "growth.selection"
+        ]
+      }
+    ],
+    "optional": [
+      "skeleton.growth@0.3.0"
+    ],
+    "root": "skeleton.turn_combat@0.3.0",
+    "routes": {
+      "skeleton.growth@0.3.0": {
+        "from": "skeleton.quest@0.3.0",
+        "guard": "任务奖励只在首次完成时领取",
+        "signal": {
+          "args": [
+            {
+              "name": "progress",
+              "type": "int"
+            }
+          ],
+          "name": "objective_changed"
+        }
+      },
+      "skeleton.quest@0.3.0": {
+        "from": "skeleton.turn_combat@0.3.0",
+        "guard": "宿主确认敌方清空与战斗结束后一次提交",
+        "signal": {
+          "args": [
+            {
+              "name": "energy",
+              "type": "int"
+            }
+          ],
+          "name": "turn_resolved"
+        }
+      }
+    },
+    "settlement": [
+      "skeleton.turn_combat@0.3.0",
+      "skeleton.quest@0.3.0",
+      "skeleton.growth@0.3.0"
+    ],
+    "title": "小队剧情战斗"
+  },
+  "street_race@0.1.0": {
+    "clock_owner": "host",
+    "condition": "车辆只负责运动，过门由宿主采样，排名独立",
+    "conflict_reason": "同车不得重复积分或响应油门",
+    "destroy": [
+      "skeleton.growth@0.3.0",
+      "skeleton.ranking@0.4.0",
+      "skeleton.vehicle@0.4.0"
+    ],
+    "excludes": [
+      "skeleton.circuit_drive@0.2.0"
+    ],
+    "id": "street_race",
+    "input_owner": "host",
+    "members": [
+      {
+        "actions": [
+          "steer",
+          "throttle",
+          "brake"
+        ],
+        "clock": "fixed",
+        "phase": "drive",
+        "ref": "skeleton.vehicle@0.4.0",
+        "slots": [
+          "vehicle.vehicle_rules"
+        ],
+        "state": [
+          "vehicle.fuel",
+          "vehicle.heading",
+          "vehicle.slip",
+          "vehicle.position",
+          "vehicle.velocity"
+        ]
+      },
+      {
+        "actions": [
+          "inspect_rank",
+          "compare_time"
+        ],
+        "clock": "event",
+        "phase": "board",
+        "ref": "skeleton.ranking@0.4.0",
+        "slots": [
+          "ranking.ranking_rules"
+        ],
+        "state": [
+          "ranking.lap",
+          "ranking.gate",
+          "ranking.distance",
+          "ranking.finishes",
+          "ranking.overtaken"
+        ]
+      },
+      {
+        "actions": [
+          "allocate",
+          "refund"
+        ],
+        "clock": "event",
+        "phase": "reward",
+        "ref": "skeleton.growth@0.3.0",
+        "slots": [
+          "growth.curve"
+        ],
+        "state": [
+          "growth.points",
+          "growth.level",
+          "growth.attributes",
+          "growth.selection"
+        ]
+      }
+    ],
+    "optional": [
+      "skeleton.growth@0.3.0"
+    ],
+    "root": "skeleton.vehicle@0.4.0",
+    "routes": {
+      "skeleton.growth@0.3.0": {
+        "from": "skeleton.ranking@0.4.0",
+        "guard": "完赛锁榜后按唯一赛事结果分配奖励",
+        "signal": {
+          "args": [
+            {
+              "name": "lap",
+              "type": "int"
+            },
+            {
+              "name": "finishes",
+              "type": "Dictionary"
+            }
+          ],
+          "name": "rank_updated"
+        }
+      },
+      "skeleton.ranking@0.4.0": {
+        "from": "skeleton.vehicle@0.4.0",
+        "guard": "收到车辆步进后读取宿主的有效圈、检查点、区段距离与计时",
+        "signal": {
+          "args": [
+            {
+              "name": "fuel",
+              "type": "float"
+            },
+            {
+              "name": "position",
+              "type": "Vector2"
+            },
+            {
+              "name": "velocity",
+              "type": "Vector2"
+            }
+          ],
+          "name": "vehicle_advanced"
+        }
+      }
+    },
+    "settlement": [
+      "skeleton.vehicle@0.4.0",
+      "skeleton.ranking@0.4.0",
+      "skeleton.growth@0.3.0"
+    ],
+    "title": "街道超车赛"
+  },
+  "supply_chain@0.1.0": {
+    "clock_owner": "host",
+    "condition": "到货入库后按生产日历派工",
+    "conflict_reason": "工单完成前禁止同批被动结算",
+    "destroy": [
+      "skeleton.market@0.4.0",
+      "skeleton.schedule@0.4.0",
+      "skeleton.logistics@0.3.0"
+    ],
+    "excludes": [
+      "skeleton.production@0.2.0"
+    ],
+    "id": "supply_chain",
+    "input_owner": "host",
+    "members": [
+      {
+        "actions": [
+          "target",
+          "connect",
+          "dispatch"
+        ],
+        "clock": "periodic",
+        "phase": "map",
+        "ref": "skeleton.logistics@0.3.0",
+        "slots": [
+          "logistics.routes"
+        ],
+        "state": [
+          "logistics.stock",
+          "logistics.capacity",
+          "logistics.transit",
+          "logistics.demand",
+          "logistics.preview"
+        ]
+      },
+      {
+        "actions": [
+          "enqueue",
+          "assign",
+          "cancel"
+        ],
+        "clock": "periodic",
+        "phase": "day",
+        "ref": "skeleton.schedule@0.4.0",
+        "slots": [
+          "schedule.schedule_rules"
+        ],
+        "state": [
+          "schedule.capacity",
+          "schedule.queue",
+          "schedule.completed",
+          "schedule.blocked"
+        ]
+      },
+      {
+        "actions": [
+          "quote",
+          "buy",
+          "sell"
+        ],
+        "clock": "event",
+        "phase": "shop",
+        "ref": "skeleton.market@0.4.0",
+        "slots": [
+          "market.market_rules"
+        ],
+        "state": [
+          "market.cash",
+          "market.stock",
+          "market.quote_id",
+          "market.pending"
+        ]
+      }
+    ],
+    "optional": [
+      "skeleton.market@0.4.0"
+    ],
+    "root": "skeleton.logistics@0.3.0",
+    "routes": {
+      "skeleton.market@0.4.0": {
+        "from": "skeleton.schedule@0.4.0",
+        "guard": "只接收已完工且未登记的成品批次",
+        "signal": {
+          "args": [
+            {
+              "name": "capacity",
+              "type": "int"
+            },
+            {
+              "name": "completed",
+              "type": "Dictionary"
+            }
+          ],
+          "name": "task_completed"
+        }
+      },
+      "skeleton.schedule@0.4.0": {
+        "from": "skeleton.logistics@0.3.0",
+        "guard": "收货后按批号预留原料，工位空闲时开工",
+        "signal": {
+          "args": [
+            {
+              "name": "stock",
+              "type": "Dictionary"
+            }
+          ],
+          "name": "shipment_arrived"
+        }
+      }
+    },
+    "settlement": [
+      "skeleton.logistics@0.3.0",
+      "skeleton.schedule@0.4.0",
+      "skeleton.market@0.4.0"
+    ],
+    "title": "工厂配送"
+  },
+  "time_trial@0.1.0": {
+    "clock_owner": "host",
+    "condition": "仅完整通过有序检查点的圈可入榜",
+    "conflict_reason": "计圈骨架已拥有车辆运动与制动",
+    "destroy": [
+      "skeleton.quest@0.3.0",
+      "skeleton.ranking@0.4.0",
+      "skeleton.circuit_drive@0.2.0"
+    ],
+    "excludes": [
+      "skeleton.vehicle@0.4.0"
+    ],
+    "id": "time_trial",
+    "input_owner": "host",
+    "members": [
+      {
+        "actions": [
+          "steer",
+          "throttle",
+          "brake"
+        ],
+        "clock": "fixed",
+        "phase": "drive",
+        "ref": "skeleton.circuit_drive@0.2.0",
+        "slots": [
+          "circuit_drive.vehicle",
+          "circuit_drive.track"
+        ],
+        "state": [
+          "circuit_drive.laps",
+          "circuit_drive.next_gate",
+          "circuit_drive.velocity",
+          "circuit_drive.heading",
+          "circuit_drive.position"
+        ]
+      },
+      {
+        "actions": [
+          "inspect_rank",
+          "compare_time"
+        ],
+        "clock": "event",
+        "phase": "board",
+        "ref": "skeleton.ranking@0.4.0",
+        "slots": [
+          "ranking.ranking_rules"
+        ],
+        "state": [
+          "ranking.lap",
+          "ranking.gate",
+          "ranking.distance",
+          "ranking.finishes",
+          "ranking.overtaken"
+        ]
+      },
+      {
+        "actions": [
+          "accept",
+          "submit"
+        ],
+        "clock": "event",
+        "phase": "reward",
+        "ref": "skeleton.quest@0.3.0",
+        "slots": [
+          "quest.objectives"
+        ],
+        "state": [
+          "quest.progress",
+          "quest.flags",
+          "quest.claims",
+          "quest.selection"
+        ]
+      }
+    ],
+    "optional": [
+      "skeleton.quest@0.3.0"
+    ],
+    "root": "skeleton.circuit_drive@0.2.0",
+    "routes": {
+      "skeleton.quest@0.3.0": {
+        "from": "skeleton.ranking@0.4.0",
+        "guard": "达到挑战时间后登记一次成绩证明",
+        "signal": {
+          "args": [
+            {
+              "name": "lap",
+              "type": "int"
+            },
+            {
+              "name": "finishes",
+              "type": "Dictionary"
+            }
+          ],
+          "name": "rank_updated"
+        }
+      },
+      "skeleton.ranking@0.4.0": {
+        "from": "skeleton.circuit_drive@0.2.0",
+        "guard": "有效圈完成后送入计时榜，仅刷新更快的有效纪录",
+        "signal": {
+          "args": [
+            {
+              "name": "lap",
+              "type": "int"
+            },
+            {
+              "name": "seconds",
+              "type": "float"
+            }
+          ],
+          "name": "lap_finished"
+        }
+      }
+    },
+    "settlement": [
+      "skeleton.circuit_drive@0.2.0",
+      "skeleton.ranking@0.4.0",
+      "skeleton.quest@0.3.0"
+    ],
+    "title": "赛道计时挑战"
+  },
+  "workshop@0.1.0": {
+    "clock_owner": "host",
+    "condition": "按工位推进任务，产物经独立收货单入市",
+    "conflict_reason": "相同工位不可按独立周期重复产出",
+    "destroy": [
+      "skeleton.research@0.4.0",
+      "skeleton.market@0.4.0",
+      "skeleton.schedule@0.4.0"
+    ],
+    "excludes": [
+      "skeleton.production@0.2.0"
+    ],
+    "id": "workshop",
+    "input_owner": "host",
+    "members": [
+      {
+        "actions": [
+          "enqueue",
+          "assign",
+          "cancel"
+        ],
+        "clock": "periodic",
+        "phase": "day",
+        "ref": "skeleton.schedule@0.4.0",
+        "slots": [
+          "schedule.schedule_rules"
+        ],
+        "state": [
+          "schedule.capacity",
+          "schedule.queue",
+          "schedule.completed",
+          "schedule.blocked"
+        ]
+      },
+      {
+        "actions": [
+          "quote",
+          "buy",
+          "sell"
+        ],
+        "clock": "event",
+        "phase": "shop",
+        "ref": "skeleton.market@0.4.0",
+        "slots": [
+          "market.market_rules"
+        ],
+        "state": [
+          "market.cash",
+          "market.stock",
+          "market.quote_id",
+          "market.pending"
+        ]
+      },
+      {
+        "actions": [
+          "select_node",
+          "start_research",
+          "cancel"
+        ],
+        "clock": "round",
+        "phase": "lab",
+        "ref": "skeleton.research@0.4.0",
+        "slots": [
+          "research.research_rules"
+        ],
+        "state": [
+          "research.science",
+          "research.unlocked",
+          "research.active",
+          "research.previewing"
+        ]
+      }
+    ],
+    "optional": [
+      "skeleton.research@0.4.0"
+    ],
+    "root": "skeleton.schedule@0.4.0",
+    "routes": {
+      "skeleton.market@0.4.0": {
+        "from": "skeleton.schedule@0.4.0",
+        "guard": "核对任务收据与可售数量，按任务编号一次入库",
+        "signal": {
+          "args": [
+            {
+              "name": "capacity",
+              "type": "int"
+            },
+            {
+              "name": "completed",
+              "type": "Dictionary"
+            }
+          ],
+          "name": "task_completed"
+        }
+      },
+      "skeleton.research@0.4.0": {
+        "from": "skeleton.market@0.4.0",
+        "guard": "成交净收益经结账后才按规则折算科研点",
+        "signal": {
+          "args": [
+            {
+              "name": "cash",
+              "type": "int"
+            },
+            {
+              "name": "quote_id",
+              "type": "int"
+            },
+            {
+              "name": "stock",
+              "type": "int"
+            }
+          ],
+          "name": "trade_settled"
+        }
+      }
+    },
+    "settlement": [
+      "skeleton.schedule@0.4.0",
+      "skeleton.market@0.4.0",
+      "skeleton.research@0.4.0"
+    ],
+    "title": "工坊日程与交易"
+  }
+}

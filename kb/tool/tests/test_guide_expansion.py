@@ -31,7 +31,7 @@ class ExpansionTests(unittest.TestCase):
         self.assertFalse(self.query("--text", "unlisted-fixture-type-0791"))
 
     def test_candidate_scope(self):
-        r = cli("verify", root=ROOT, script="mechanic_candidates.py")
+        r = cli("verify", "--package-version", "3.0.0", root=ROOT, script="mechanic_candidates.py")
         data = parse(r.stdout)
         self.assertEqual((data["guides"], data["skeletons"]), (44, 27))
         self.assertFalse(data["h2_eligible"])
@@ -103,7 +103,7 @@ class GraphTests(unittest.TestCase):
         cls.header, cls.rows, cls.profiles, cls.links, cls.graph = load_expanded(ROOT)
 
     def command(self, *args):
-        r = cli(*args, root=ROOT, script="mechanic_candidates.py")
+        r = cli(*args, "--package-version", "3.0.0", root=ROOT, script="mechanic_candidates.py")
         self.assertEqual(r.returncode, 0, r.stderr)
         result = parse(r.stdout)
         self.assertFalse(result["h2_eligible"])
