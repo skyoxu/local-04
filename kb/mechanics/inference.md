@@ -1,6 +1,6 @@
 # 从 GDD 到机制组合草稿（1.0.0 历史版）
 
-当前默认版本为 [1.2.0](pairing.md)。以下数量、缺口与操作示例仅适用于 1.0.0。
+当前默认版本为 [1.3.0](semantic.md)。以下数量、缺口与操作示例仅适用于 1.0.0。
 
 [推导清单](inference/manifest.json) · [设计约束](../../docs/adr/ADR-0053-mechanic-inference.md) · [百稿对照](../../assessments/mechanic-coverage/README.md)
 

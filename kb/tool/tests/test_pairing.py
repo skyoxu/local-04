@@ -17,7 +17,7 @@ from mechanic_infer import check
 
 class PairCLI(unittest.TestCase):
     def test_version(self):
-        result = cli("list", root=None, script="mechanic_infer.py")
+        result = cli("--edition", "1.2.0", "list", root=None, script="mechanic_infer.py")
         self.assertEqual(result.returncode, 0)
         self.assertEqual(parse(result.stdout)["inference_version"], "1.2.0")
 

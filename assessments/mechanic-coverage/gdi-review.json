@@ -1,0 +1,2091 @@
+[
+  {
+    "guides": {
+      "first-person-shooter": {
+        "status": "insufficient"
+      }
+    },
+    "id": "7da1fe0b045f96d954418499de71816308b1edd3b5d7af5823ec8fedd18186d8",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "a3d37577b5d79654138377fcab6d7c6feec7d60165e4800566dc74b49ae00f80",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "adventure": {
+        "span": [
+          57,
+          69
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "53829f745df5e08f1b1554b5e3c32df77e9f5d3131a303a47790711127bfc479",
+    "loops": {
+      "branch_choice": {
+        "reason": "no explicit decision or alternate path",
+        "status": "insufficient"
+      }
+    }
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "3bce1d96c3591227a810db5a5ed95254f92cd457231915dc11df593ecd2fada0",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "rpg": {
+        "span": [
+          54,
+          62
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "f4b4880fef90cb8d70df256bd05e338774998a6fc6f3789675044a7984172f36",
+    "loops": {
+      "turn_combat": {
+        "span": [
+          34,
+          52
+        ],
+        "status": "supported"
+      }
+    }
+  },
+  {
+    "guides": {
+      "strategy": {
+        "span": [
+          22,
+          38
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "f0fe21f71e178b33026840c40edfa94a8d93c7273277b10441f02c2f3c07540b",
+    "loops": {
+      "tactics": {
+        "span": [
+          5,
+          20
+        ],
+        "status": "supported"
+      },
+      "turn_combat": {
+        "reason": "grid turns do not establish battle resolution",
+        "status": "insufficient"
+      }
+    }
+  },
+  {
+    "guides": {},
+    "id": "6ab712a6ef8a710eae87d25d6fd758b3eb07fa63d82aee319046a3a901b87fbc",
+    "loops": {}
+  },
+  {
+    "guides": {},
+    "id": "390edc538252b899d89564cf3c4ee7f46760aeb9864f4c138707d3f10c3cf1ee",
+    "loops": {
+      "melee": {
+        "span": [
+          32,
+          56
+        ],
+        "status": "supported"
+      }
+    }
+  },
+  {
+    "guides": {
+      "party-game": {
+        "span": [
+          100,
+          115
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "facab1f875fc3460595d5338e4ac1d3e854c627093fa07619a63bb7508729f4b",
+    "loops": {
+      "deduction": {
+        "missing": "social_vote_resolution",
+        "scope": "partial",
+        "span": [
+          100,
+          115
+        ],
+        "status": "supported"
+      }
+    }
+  },
+  {
+    "guides": {
+      "simulation": {
+        "span": [
+          41,
+          55
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "cc4f735a9726ee5463d4afb45d834947e34ce85ff06e5346634fb465450fd06f",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "73e0ea2ea8f3655f9b2ed59b9331a77d69e3b4f2a8ebfa0836da12eb3d53c9da",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "3beeef7e16e9123e848860756de51e748b9a08dad6af497efb06322cd89944bb",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "9d755ab1ba4887ed6d5e0cfad07cd24337f83c58b924b6d3ee4f68a5e585bc74",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "skill-arcade": {
+        "span": [
+          39,
+          50
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "79af02a476a1d9c4cefab1c9d2267fc520921620198af3d5ab094dbecaca4318",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "puzzle": {
+        "span": [
+          44,
+          55
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "228dd93f5bca47a19dddc009575c0ee75c7418cb346b20f1127b6651606efac0",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "rpg": {
+        "status": "insufficient"
+      }
+    },
+    "id": "28653546073f8e0bc5e694d0661b4bdb8ee7d8d4decc4234b8b042b0326fc62e",
+    "loops": {
+      "turn_combat": {
+        "reason": "recruiting and battling do not establish turns",
+        "status": "insufficient"
+      }
+    }
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "1a09efdbf52eb6c873464be71da0f6dd9c3c09a55adc50dff39c4be5a59438e5",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "7f11a15d92a74046a408657367e8169a596d545454a8c590c0de4b7658df1915",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "shooter": {
+        "status": "insufficient"
+      },
+      "skill-arcade": {
+        "status": "insufficient"
+      }
+    },
+    "id": "510c6e547c63389d2d7fec7373e30ef82f757e45b4d0a64393b7373f9d92c01b",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "rhythm": {
+        "span": [
+          62,
+          69
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "977710fce2a325c7b4f03dc774df23c4fce43620e5de0f82eebf6fd5f5d6b7f4",
+    "loops": {
+      "beat_window": {
+        "span": [
+          62,
+          69
+        ],
+        "status": "supported"
+      }
+    }
+  },
+  {
+    "guides": {
+      "fighting": {
+        "span": [
+          24,
+          35
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "86ae6b17b43137e4453041ba84cbf9f870d01bc3c67f3181e4bbc0f953906415",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "c02c67f44ee468d4701401672bd67d145fa36e44cf276755498545da0b20e417",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-rpg": {
+        "span": [
+          60,
+          71
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "b5276871647ce9321665e7edac66614a2218350a44fdd380ba6e15f4f2af9161",
+    "loops": {
+      "turn_combat": {
+        "span": [
+          0,
+          16
+        ],
+        "status": "conflict"
+      }
+    }
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "c68fe25ee242918f5a24b8c6eb0307f68efa5b99815e7ecc2e0f6102b9418f10",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "shooter": {
+        "span": [
+          6,
+          19
+        ],
+        "status": "supported"
+      },
+      "skill-arcade": {
+        "span": [
+          67,
+          83
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "a3bc79b891ae00a3f87a1cbb182ec52e62709a57d2567bb58227fa2a7867085f",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      },
+      "metroidvania": {
+        "status": "insufficient"
+      },
+      "rpg": {
+        "span": [
+          54,
+          65
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "b209ea2d481951e390ef63edc665ff01f48e3db67f1859d67ae96ce289803f13",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "span": [
+          46,
+          57
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "6d4ab689548a4f26b945cd851cc617c80b1aabeb1b7fc085b10cd2699cb633aa",
+    "loops": {
+      "platform_jump": {
+        "span": [
+          46,
+          57
+        ],
+        "status": "supported"
+      }
+    }
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "span": [
+          48,
+          65
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "d300f89f74b60bf4307b71718b7608136318a5562f2559d77952829796be8a96",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "rts": {
+        "span": [
+          36,
+          50
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "ac59893592513c7fd18f2d134d73af61789e511b34510b8d2520f23e9f951402",
+    "loops": {
+      "orders": {
+        "span": [
+          36,
+          50
+        ],
+        "status": "supported"
+      }
+    }
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "46b0ba765a41ec2d31c9d061c49a5dd41b1cb86ec4787488db2e235e698308f8",
+    "loops": {
+      "melee": {
+        "reason": "no attack or strike described",
+        "status": "insufficient"
+      }
+    }
+  },
+  {
+    "guides": {
+      "shooter": {
+        "span": [
+          27,
+          34
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "437830911df148bb1cef3333a44d5bafc26f00884852b4ca610b9ea60ba21852",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "span": [
+          9,
+          35
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "311eea249400ab8a760f0f8b21738291fee632434f7fcbf4ce4bc93353b20c9b",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "540b94e0ca6d3d1270072077992870c79a87246ed6b5f0b4ce986817098134c3",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "815c186b1cb688da3b1383659d8e5c1fc9391f5b33e11ec2ea4b48fb5023ca7d",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "span": [
+          73,
+          91
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "30b16fe0f94c953ea219f2b8680e2ca950f8695569c8f0c7019d5ccf55f25639",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-rpg": {
+        "span": [
+          54,
+          77
+        ],
+        "status": "supported"
+      },
+      "soulslike": {
+        "span": [
+          98,
+          106
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "658b4a588a8c3920680c45d108f7f61b0e7826552db376869efc19aaef2df1d2",
+    "loops": {
+      "melee": {
+        "reason": "stamina and dodges do not establish attack range",
+        "status": "insufficient"
+      }
+    }
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "5132f32238968a3023a993c2dc49f6874c8e086e2d43dfcf26fb31acf1913aea",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "shooter": {
+        "span": [
+          6,
+          21
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "9a4a203ee7a864f256c3d3195ebd1b0ca420d8b618a06778e3c7fb6eff1f8a90",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "6a4230a903508cebfa83c74e558d927820b80f2d4eff63c982a3690646c8d448",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "f22a86d7aaefc57d468644f2a6ac82bd1aa5034baacbde0ce585893e9d381e6a",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "span": [
+          131,
+          150
+        ],
+        "status": "supported"
+      },
+      "skill-arcade": {
+        "span": [
+          25,
+          45
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "12cea1fe057d4389223753ae4b7e0687a31f070676bdfbd77c0f714abab937c9",
+    "loops": {
+      "platform_jump": {
+        "reason": "vertical climbing does not establish jumping",
+        "status": "insufficient"
+      }
+    }
+  },
+  {
+    "guides": {
+      "moba": {
+        "span": [
+          15,
+          30
+        ],
+        "status": "supported"
+      },
+      "strategy": {
+        "span": [
+          67,
+          89
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "2a138f6384ef79d4492128128c8653da608904da82cfcbc2c9d44b9eb09402f3",
+    "loops": {}
+  },
+  {
+    "guides": {},
+    "id": "bd5e921d13c381a2c9ac61e3f63ce7ee67e580e02c93e75d82fe039c7c8adf09",
+    "loops": {
+      "turn_combat": {
+        "reason": "grid and weapon triangles do not establish turns",
+        "status": "insufficient"
+      }
+    }
+  },
+  {
+    "guides": {
+      "shooter": {
+        "span": [
+          0,
+          14
+        ],
+        "status": "supported"
+      },
+      "skill-arcade": {
+        "span": [
+          77,
+          88
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "18cc733dcf5ac4b010ccb463f0d699e678582d67d4fc7f9c4618eeba0f70aa24",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "dungeon-crawler": {
+        "span": [
+          4,
+          17
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "fddd9c4f2b6f9a6286ea6313cd0a7e5e5592b6e4dbc0141b0ea5b43d6ac3cf9e",
+    "loops": {
+      "turn_combat": {
+        "reason": "dungeon exploration does not identify the combat clock",
+        "status": "insufficient"
+      }
+    }
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "e3669d3ff8e9357e6aad0ac0cca3779a6d66265c31129ef7f42148261fd06d20",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "adventure": {
+        "status": "insufficient"
+      },
+      "rpg": {
+        "span": [
+          74,
+          85
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "7a8686bcc9eb2d361812f1b932d5db4b3d02a13ecc28047d043d97e47003f4cd",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "adventure": {
+        "status": "insufficient"
+      },
+      "rpg": {
+        "span": [
+          92,
+          95
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "58231ea9ff6285e0e342aee0d9bbd324edca984c5498f7fb411bccbb17457351",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "shooter": {
+        "span": [
+          22,
+          34
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "b289b556b041a01392f4991269a186811fce102ffc589581727d9a5d2d7fa24e",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "roguelike": {
+        "status": "insufficient"
+      },
+      "simulation": {
+        "status": "insufficient"
+      },
+      "strategy": {
+        "span": [
+          28,
+          42
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "eb94cd46d639f3652dc78407f3828a79a3351705354d68d2612f26ea1ae640f1",
+    "loops": {
+      "turn_combat": {
+        "span": [
+          61,
+          87
+        ],
+        "status": "conflict"
+      }
+    }
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "a20fa861f9b59d7f5a5adb64e2e748ba2512475caea1d7339783f167d9bf819f",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "shooter": {
+        "status": "insufficient"
+      }
+    },
+    "id": "b723810eca799bede76e38f63f5beea2e523fcd6789a313e584038b74f3e7d39",
+    "loops": {
+      "pursuit": {
+        "span": [
+          106,
+          121
+        ],
+        "status": "supported"
+      }
+    }
+  },
+  {
+    "guides": {
+      "racing": {
+        "span": [
+          36,
+          41
+        ],
+        "status": "supported"
+      },
+      "simulation": {
+        "status": "insufficient"
+      }
+    },
+    "id": "a196d3fbf3477ac5e198b64f143c92ec9368fb9f0d9e056c2208b23a2bd0ca6a",
+    "loops": {}
+  },
+  {
+    "guides": {},
+    "id": "eb997b2ab7ba33800368c7e3078ea30870c91db74b13d0ce1359f410edbd880b",
+    "loops": {
+      "pursuit": {
+        "reason": "wanted level does not establish pursuit or evasion",
+        "status": "insufficient"
+      }
+    }
+  },
+  {
+    "guides": {
+      "shooter": {
+        "status": "insufficient"
+      },
+      "skill-arcade": {
+        "status": "insufficient"
+      }
+    },
+    "id": "444d45bf3158d6404674cabeb995cf386d0d38a24212001190371b282b0172e3",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "roguelike": {
+        "span": [
+          14,
+          33
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "de1b64bd3218cd033592b29c51ef388a7e0a52f9a97fb8e68cfebe8d438dd9a6",
+    "loops": {
+      "branch_choice": {
+        "reason": "selecting upgrades does not establish story branches",
+        "status": "insufficient"
+      }
+    }
+  },
+  {
+    "guides": {
+      "shooter": {
+        "span": [
+          52,
+          59
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "8703aae788b322b9348c179f09d5da662727e42b5e5be9b754c8d6c7c9b162bf",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "horror": {
+        "span": [
+          87,
+          103
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "541ef7fbc34a322989d1bdb6902bd17634a8a75c692394ceb0cfeaaabe46fb25",
+    "loops": {
+      "melee": {
+        "span": [
+          24,
+          36
+        ],
+        "status": "supported"
+      }
+    }
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      },
+      "metroidvania": {
+        "span": [
+          184,
+          195
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "1b825f7351af01a028c850c148d97214424bd2fbfffcb8119a682a5edf7a7d58",
+    "loops": {
+      "melee": {
+        "span": [
+          39,
+          49
+        ],
+        "status": "supported"
+      }
+    }
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "ba875bdd9d88354ae32665fef27edc12ba8c5df02e3401e199643573fb862dd2",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "fee5fa0a1697acfa9ba3f67f649cb0354d77b44d8921cc62e1bbc7386919026d",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "span": [
+          0,
+          11
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "d44735e37d474e8fab98569c41e73150ee2b62d6955403ec21ae08308f560e65",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "shooter": {
+        "status": "insufficient"
+      },
+      "skill-arcade": {
+        "status": "insufficient"
+      }
+    },
+    "id": "ae8583c1bef363b162adf54f8252575355579a6fef479c9bbf7bdd6af393c30a",
+    "loops": {}
+  },
+  {
+    "guides": {},
+    "id": "efbd091ff60a9c90e364454cfea5f5ac710e48710aeda09ebce2e14ccaf70395",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "moba": {
+        "span": [
+          17,
+          29
+        ],
+        "status": "supported"
+      },
+      "strategy": {
+        "span": [
+          76,
+          93
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "802e1fc34a52734ce21a5ca3dd5ed2bc47974455c428d649c14cd68c30b1a58d",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "ba8306ae054c22296aff3172ee29ca89fc8a115730c2dd7aa1556e1449c63365",
+    "loops": {
+      "melee": {
+        "span": [
+          0,
+          19
+        ],
+        "status": "supported"
+      }
+    }
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "span": [
+          50,
+          74
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "b0190200d9fe864f52f6395a21c0dcd98a9691230b9c2dd8d91c495231c2beb9",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "span": [
+          34,
+          53
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "913f338ed15a8dafdc34a79869f86194328be7e8fd834a1936f4ac9dad18ace7",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "stealth": {
+        "span": [
+          0,
+          27
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "fc38c5bb5708af02a806b9e295d5451dbb2e74234912a66601377604f0d2e0d5",
+    "loops": {
+      "pursuit": {
+        "span": [
+          0,
+          27
+        ],
+        "status": "supported"
+      }
+    }
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "c9c0cde53f3319cce1a2faa251310bdaca4e16f073b55c56bb736f70238c8b87",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "metroidvania": {
+        "span": [
+          41,
+          50
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "3f4d4bbff6b0386dd815cdc715a5122f732c32453b59f11e29a952764bb634a7",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "sandbox": {
+        "span": [
+          0,
+          11
+        ],
+        "status": "supported"
+      },
+      "survival": {
+        "span": [
+          66,
+          86
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "f258d1868a8abf5c5613e1e46df98955d42c4b2417d230c35bd184cc73600aea",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "bullet-hell": {
+        "span": [
+          76,
+          98
+        ],
+        "status": "supported"
+      },
+      "metroidvania": {
+        "span": [
+          54,
+          68
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "441c2c09516ce32f24f99510890c08f3cd70717fd936257fa91c6aae8f6aab75",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "puzzle": {
+        "span": [
+          50,
+          67
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "f1fc6af31a41024caeec2316945c9cb2f1c9e2ec881e5f0c5f2a5f9c37eb3bd2",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "shooter": {
+        "status": "insufficient"
+      },
+      "skill-arcade": {
+        "status": "insufficient"
+      }
+    },
+    "id": "752e8bf08a36a3cc1a649cba2db185931003bd8a23a9b317b50bff40b42294a4",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "fighting": {
+        "span": [
+          31,
+          37
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "de0e97eb05b00757fc0ab0e83b6d61b8ed79b4b62eeaa4449ea7f643ecf80947",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "span": [
+          0,
+          16
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "9e926558d6d610257b6e92f44d31769cc09e0976cf077e6e5e64d6df52e47db0",
+    "loops": {
+      "melee": {
+        "reason": "pilot and boss objectives omit attack range",
+        "status": "insufficient"
+      }
+    }
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "e787a2743915e2a3f1d5d638a5f0575eefbf8207be1b68c9270e63eb20cca62a",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "7e1466c0a254ea8cef22d58d5a81ed419814cc6bfe835b1d1896ae40dd2cf552",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "survival": {
+        "status": "insufficient"
+      }
+    },
+    "id": "cb71dea681da565f8ab583e333d194dfda1563e2724554f1cd7507b8a8252700",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "first-person-shooter": {
+        "status": "insufficient"
+      }
+    },
+    "id": "b770f904ca882a1dc76f8bdeb39d7cea827b85222dfe97311d0fb48633603548",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "746ff250596935d3084ae496dfb6c694e714c27d3efaa3006c1990f272f01836",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "e9d65042df22505f3db308e272f5b4ad569b9ec541cff9863e0fc7eefa717e81",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "skill-arcade": {
+        "span": [
+          32,
+          45
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "b4a430b3ee68f1abe848ee29b07cf761294204e975cd20890efef2e5b18b5da8",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "puzzle": {
+        "span": [
+          34,
+          52
+        ],
+        "status": "supported"
+      },
+      "simulation": {
+        "span": [
+          90,
+          98
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "3f5a71d9d7c10474261cab5d99f801e89ebbbc25c6edca84230b9b2982bac0d1",
+    "loops": {
+      "branch_choice": {
+        "span": [
+          151,
+          165
+        ],
+        "status": "supported"
+      }
+    }
+  },
+  {
+    "guides": {
+      "visual-novel": {
+        "status": "insufficient"
+      }
+    },
+    "id": "27ca052e869f1b92a300047b472c5d7f47f3bb12c80e36084bdfe36cd7543c3d",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "shooter": {
+        "status": "insufficient"
+      }
+    },
+    "id": "25eb39dfd67f5032355768a792f3a21f6abdaad5dceec01f0eecbf18c1a6fa73",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "adventure": {
+        "status": "insufficient"
+      },
+      "rpg": {
+        "span": [
+          64,
+          79
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "4d67355d594ae5e2a391d18b931ed1959a158aa59ed400fdff2ab4d08dc30d85",
+    "loops": {
+      "turn_combat": {
+        "reason": "type weaknesses do not establish turns",
+        "status": "insufficient"
+      }
+    }
+  },
+  {
+    "guides": {
+      "roguelike": {
+        "span": [
+          58,
+          68
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "758fee56f5a8e3d94d3b93c9e2c0f91c70a4738d3ac8dbf43b2750a9972d7cff",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "puzzle": {
+        "span": [
+          0,
+          28
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "130148f98dde2ae8c5cc8907b7f6f6a5e580f1774d79d064ca1d07c80b2661ae",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "puzzle": {
+        "span": [
+          50,
+          67
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "19efbe361d7238eaccdb71fdd0dea99abcf961582673d00dc8d25bec0d42ed47",
+    "loops": {}
+  },
+  {
+    "guides": {},
+    "id": "0056a60361cce32a597f4725f4924f240e28809c18e10b7bb30ea250ce8f0052",
+    "loops": {
+      "branch_choice": {
+        "reason": "puzzles and narrative do not establish branching",
+        "status": "insufficient"
+      }
+    }
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "59a9c80e4ab5c780cdb014fb337073d5d11dd5cbcbadd28b85efe16b6ac2cd78",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "bc48c7b8ae4a96a015557c559d1d50c3cc249cd2b4c0e614317778785a732cc7",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "730f6cc8b8e77ec03d058d65c16ab9143a7b6ba26466d532adedfcd3f5580675",
+    "loops": {
+      "melee": {
+        "reason": "fighting enemies does not identify range",
+        "status": "insufficient"
+      }
+    }
+  },
+  {
+    "guides": {},
+    "id": "452531b688e8e48b5a7ec6c71dc782739616c080c93be9cbf8ee8e003c65c2db",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "horror": {
+        "status": "insufficient"
+      },
+      "survival": {
+        "span": [
+          39,
+          51
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "f016190aca0c2f28fbb9d1402a9501c53f54cc53661e07d65277dbe9ca5607f7",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "racing": {
+        "status": "insufficient"
+      },
+      "sports": {
+        "span": [
+          84,
+          95
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "5a910aa9322f2235dedacefdb8cac123079bb7d438c31e664c459dc2e52d555f",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "5ea92d8d4665a0bf9514b8fdda8d7a8585e64f8825927d3d739fe1348a710ead",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "shooter": {
+        "span": [
+          57,
+          74
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "35216fcc4c8524c094150d6fe11bd138bf020acfb9415bc09f35b0135ba4c10d",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "roguelike": {
+        "status": "insufficient"
+      },
+      "strategy": {
+        "span": [
+          35,
+          58
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "46755ab3aa406445b7de70f28567dd65768d01ddfa03fff52e5e67efc6a974e8",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "ce29ffbfe077361c3542fadabc3e2af84ad99342245fcc0d7e77ad08e88792ba",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "1ce4e757c988fa9501f1d7ac4775c49a69f615569787d6196df004c047fabf5e",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "bcde43af144ce2e78cc14dc520559b344f03171260b2b3e9889d0247bb3b592e",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "868cd430d25574ffa865c653864a34fd7522fc5f8bf724078eeba61f55bf2d6b",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "52952eaf7f53f0d41ef584f736c49f6337c8f397e35018430c9d78ef748a1bf4",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "90738035b404c8b2fe29894d8fa87a9860f990dc877306f259c7d6cf2adcafe8",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "a5afdcb1ed74e52613254925421d8ce58ba0b470ce33454f60d7f3749e0ed436",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "span": [
+          23,
+          37
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "975c35e85a7a898785dea832d620f9c3d0e99cb9bf23d5685f3025547d326e69",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "shooter": {
+        "span": [
+          41,
+          64
+        ],
+        "status": "supported"
+      },
+      "skill-arcade": {
+        "span": [
+          0,
+          17
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "b6f3498309d8d5901b29a37f5b2df73b9cfc4dcc5e086651e1324280a9d27a63",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "shooter": {
+        "status": "insufficient"
+      },
+      "skill-arcade": {
+        "status": "insufficient"
+      }
+    },
+    "id": "e09ec5a3ddcc0877d4e93bc2386c34d78fea7b5c0d9ebe2568773ea41d1ceb11",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "53d0ac2d4e17753664a283741fc7bd46ad6a6b9098bbd2d069636a94edeb15c7",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "e7a2669d1944936c76eafd2b0758d66414226cf32c7010ef6c02d3c0ce16e982",
+    "loops": {}
+  },
+  {
+    "guides": {},
+    "id": "86fb1a2c16b4b18b887292ed40c080c166629cc6c555a6b245d3bfcc322761c9",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "life-sim": {
+        "span": [
+          17,
+          27
+        ],
+        "status": "supported"
+      },
+      "rpg": {
+        "status": "insufficient"
+      },
+      "simulation": {
+        "span": [
+          0,
+          13
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "f14b196f327d8065cf8dc185d80c7b87021bee5079b37fdc46636371614ac4be",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "turn-based-tactics": {
+        "span": [
+          48,
+          69
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "4c5f6be83a4a30da04108edf7d1b571bed69bde979b9cf00d1ced0215d876cff",
+    "loops": {
+      "tactics": {
+        "span": [
+          0,
+          35
+        ],
+        "status": "supported"
+      },
+      "turn_combat": {
+        "span": [
+          48,
+          69
+        ],
+        "status": "supported"
+      }
+    }
+  },
+  {
+    "guides": {
+      "fighting": {
+        "span": [
+          37,
+          52
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "f4d06886ec9b7b194b62dc28b246f339c0219dfd295557da709c0db50184d091",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "fighting": {
+        "span": [
+          0,
+          16
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "05cb3bc7fa8b1bc8a2984240b2ee6b57b76c4986da4e6eaeabe1f3f339b7c2a1",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "fighting": {
+        "span": [
+          54,
+          67
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "8fb5a83a4af708b6f90aaed84df952f1277cf56a2eba4724d7df68bcd746a501",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "survival": {
+        "span": [
+          45,
+          57
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "fc535cbc9437af36be7449051c4b1c8660d1c448a8fc456df09b1b397da05dfe",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "span": [
+          11,
+          40
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "9d30202dbad59e76acdd2ff21def14a6716e91b2ff87be7c75ce6a8739df0e04",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "e021ad5574707a82fb631a5e7793f26df5ebeecc7276cf8f1182ae50522de6c6",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "484b89e3f483fc8df3a5abb33f3f2dbf467ed5fd13bf49a2da1bf0feab387b9f",
+    "loops": {
+      "platform_jump": {
+        "reason": "flagpoles and collectibles do not specify jumps",
+        "status": "insufficient"
+      }
+    }
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "5b8bab94261822e79707d4fede9bd81ed1d5f8ee31593cb821190aaab1c98a1f",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "58207a265b4fd77d1a6593e26e705c8dc02eae02cb798075a143ac8e5d8db068",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "span": [
+          51,
+          78
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "03ddccdc16881dd648be428757ee91b20aba6d6b0f12f575ef0992bec3afe050",
+    "loops": {
+      "platform_jump": {
+        "span": [
+          51,
+          78
+        ],
+        "status": "supported"
+      }
+    }
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "a220302d4f07baf45a660097f189c8ecceed07a4377a542d58e09228378dec49",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "66210d2c325e49d9b6f18aefb5858acf2e25bccfe405bf5acdf0ef53d891a67b",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "0d0300f215385859c00d22b2b5327753b3d98fb20e567fe1a120ffba670fc3ac",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "party-game": {
+        "span": [
+          60,
+          72
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "5a1b830a1f757f76b4af5a9c05e341c6b620e5f24b57fdb0da8ad6ef398e825d",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "fb6fdd45bfe58af9d416db361942a2638d94599072b434ce5441b59f1847a59d",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "span": [
+          54,
+          77
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "e2e4e77960acae914f14332f2083835588993bbffd2448b1453bfb4d9b9a898c",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "shooter": {
+        "span": [
+          27,
+          53
+        ],
+        "status": "supported"
+      },
+      "skill-arcade": {
+        "status": "insufficient"
+      }
+    },
+    "id": "6b08be1091afb8b2a542cc75ed1ac071c37c5f67ef248e255a27e0913cb20d1a",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "sandbox": {
+        "status": "insufficient"
+      }
+    },
+    "id": "aeca69abbf6b0ca0625ab799298e087495f26891f1a4f9a08e09c39f37ef8eb7",
+    "loops": {
+      "melee": {
+        "reason": "boss fights alone do not identify range",
+        "status": "insufficient"
+      }
+    }
+  },
+  {
+    "guides": {
+      "puzzle": {
+        "span": [
+          34,
+          52
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "7e82d648ea5391b437cd9dbe6f2e56ee24944417298b6ea39880b18a9760e81d",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "roguelike": {
+        "span": [
+          136,
+          149
+        ],
+        "status": "supported"
+      },
+      "shooter": {
+        "status": "insufficient"
+      }
+    },
+    "id": "55f5bfef2ef828cdca80f5516bc603c20d96fd814bf1cd392d4ed0b6db17fe58",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "roguelike": {
+        "span": [
+          129,
+          139
+        ],
+        "status": "supported"
+      },
+      "shooter": {
+        "status": "insufficient"
+      }
+    },
+    "id": "54f0e154c9460579e8ccef4a0887ffdcb36396866aaad74245c905806fc88a2a",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "adventure": {
+        "span": [
+          0,
+          7
+        ],
+        "status": "supported"
+      },
+      "puzzle": {
+        "span": [
+          69,
+          81
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "2230d5316f46fc92a058db295f9007d9b5f66544a723df403b0986413b5d961d",
+    "loops": {
+      "deduction": {
+        "span": [
+          69,
+          81
+        ],
+        "status": "supported"
+      }
+    }
+  },
+  {
+    "guides": {
+      "puzzle": {
+        "span": [
+          32,
+          45
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "e3e2abd7c54fcb8194c969f8929566841f14212bac0f14ca767594f6efdc4012",
+    "loops": {
+      "deduction": {
+        "span": [
+          47,
+          58
+        ],
+        "status": "supported"
+      }
+    }
+  },
+  {
+    "guides": {
+      "rhythm": {
+        "span": [
+          30,
+          35
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "031212b04e49f6fc8d08a6cd23b5a93e4b569ded23e87085f7fb220bcd3b7131",
+    "loops": {
+      "beat_window": {
+        "span": [
+          17,
+          35
+        ],
+        "status": "supported"
+      }
+    }
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "33e2fea5c6edb7143c7c740dea2f2ab8507023c9768ece6b89db8defd2db7f46",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "sports": {
+        "span": [
+          6,
+          17
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "6b80ade56986c15afd525c280a6138eadfacdf8cd7284204e75da96bbfe21d02",
+    "loops": {}
+  },
+  {
+    "guides": {},
+    "id": "e4d6237d442e655f6e8c7c6a5707b83e806a0cc33a42b721c9f93926bfcb3249",
+    "loops": {
+      "melee": {
+        "span": [
+          78,
+          83
+        ],
+        "status": "supported"
+      }
+    }
+  },
+  {
+    "guides": {},
+    "id": "81520e36bb97fae7a6268b956db794046166b57284db14b6f8c21778817daa53",
+    "loops": {
+      "melee": {
+        "reason": "gunfights do not establish close combat",
+        "status": "insufficient"
+      }
+    }
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "8ccff567c9d119b26b7a5eb2c614c7cd07ebd5da0b82ef6587b7a905721de5a8",
+    "loops": {
+      "melee": {
+        "reason": "attack range is unspecified",
+        "status": "insufficient"
+      }
+    }
+  },
+  {
+    "guides": {
+      "strategy": {
+        "span": [
+          0,
+          11
+        ],
+        "status": "supported"
+      },
+      "turn-based-tactics": {
+        "status": "insufficient"
+      }
+    },
+    "id": "b7c36f5f68031b0111e122bdb929dedc82fcac213bb30fa02a2f4424a89274bb",
+    "loops": {
+      "tactics": {
+        "span": [
+          59,
+          73
+        ],
+        "status": "supported"
+      },
+      "turn_combat": {
+        "reason": "grid placement does not establish turn order",
+        "status": "insufficient"
+      }
+    }
+  },
+  {
+    "guides": {
+      "shooter": {
+        "span": [
+          29,
+          45
+        ],
+        "status": "supported"
+      },
+      "skill-arcade": {
+        "status": "insufficient"
+      }
+    },
+    "id": "4074532e6f0182634d198f9e187065a36d6e4edc12a5fe3e88b3be0b30d4be94",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "adventure": {
+        "span": [
+          0,
+          12
+        ],
+        "status": "supported"
+      },
+      "horror": {
+        "status": "insufficient"
+      },
+      "puzzle": {
+        "span": [
+          90,
+          103
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "e820e9b4fcb6a5f7b8b22ed5ec3784c7a8bb391baf681c6663aea3815239b9b9",
+    "loops": {
+      "deduction": {
+        "reason": "logic puzzles need not involve inference",
+        "status": "insufficient"
+      }
+    }
+  },
+  {
+    "guides": {
+      "action-platformer": {
+        "status": "insufficient"
+      }
+    },
+    "id": "1a034b1289a6e131648efd3e18866fffa09a81a741f38fbf35e39f71c451a624",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "shooter": {
+        "span": [
+          51,
+          66
+        ],
+        "status": "supported"
+      },
+      "skill-arcade": {
+        "status": "insufficient"
+      }
+    },
+    "id": "0c20f87509a8de9d532c0d809be1701aef09602dc3f7184beab7e47f4bb57392",
+    "loops": {}
+  },
+  {
+    "guides": {},
+    "id": "e6c5e5278cd2b03d8a15cdaa5c21e54ba9af9d704bcf9ce7e67ef72b86c99ff2",
+    "loops": {}
+  },
+  {
+    "guides": {
+      "adventure": {
+        "span": [
+          26,
+          40
+        ],
+        "status": "supported"
+      }
+    },
+    "id": "6f9a1d2249c3151a3fa1742a661bd69e5ccf08a5e8dd39a1aa1186f7b73132dc",
+    "loops": {}
+  }
+]

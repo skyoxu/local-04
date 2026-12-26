@@ -1,0 +1,174 @@
+[
+  {
+    "body": "午夜前把最后一班旅客送出旧港。玩家不能操舵，只能决定每班装哪些货物、送往哪座码头。每到一站先卸后装，冷藏舱只能放两箱，水产超时变质。仓库满时货物留在原处。暴雨会封闭一条航线，未交付的订单不能提前计入收入。终局按准时送达的重量结算。",
+    "guides": [
+      "management",
+      "factory"
+    ],
+    "lang": "zh",
+    "loops": [
+      "logistics"
+    ],
+    "title": "夜班渡轮"
+  },
+  {
+    "body": "透明屋顶只剩三片完好的玻璃。小机器人在温室里逐级向上，按住空格让弹簧蓄力，松手时跃过缺口，落在摇晃的花架上。高处的架子时隐时现，落空就回到上一个生根点。取得顶层的花粉再回到底部才算完成，途中不发生战斗。",
+    "guides": [
+      "action-platformer"
+    ],
+    "lang": "zh",
+    "loops": [
+      "platform_jump"
+    ],
+    "title": "玻璃温室"
+  },
+  {
+    "body": "车站值班员每天只接三通电话。玩家听一段留言，在两句回复中选择一句。承诺会改变翌日可用的对白，有人会在第三天问起第一晚的决定。读取旧存档时保持每个人知道的消息不变。第五晚结束时依照先前的承诺决定结局。",
+    "guides": [
+      "visual-novel",
+      "adventure"
+    ],
+    "lang": "zh",
+    "loops": [
+      "branch_choice"
+    ],
+    "title": "未署名的录音"
+  },
+  {
+    "body": "把灯塔重新点亮。桌上五块有刻痕的玻璃都可以用鼠标翻面。玩家旋转三角形，让三束光从不同入口同时抵达同色出口。每次操作后从光源重新计算，照到错误出口只熄灭该束光。全亮才开门。撤销不消耗剩余次数。",
+    "guides": [
+      "puzzle"
+    ],
+    "lang": "zh",
+    "loops": [
+      "geometry",
+      "constraints"
+    ],
+    "title": "棱镜厂"
+  },
+  {
+    "body": "邮差必须穿过封锁中的干船坞，把包裹交到远处的修理工手里。玩家观察反光，躲过巡逻的岗哨。躲进汽笛声里可以暂时掩盖脚步，但推车会发出噪声。被发现后先跑到遮蔽物后等待，警戒解除前不能交货。",
+    "guides": [
+      "stealth"
+    ],
+    "lang": "zh",
+    "loops": [
+      "pursuit"
+    ],
+    "title": "船坞里的脚印"
+  },
+  {
+    "body": "每位读者会依次点亮一排书脊。轮到管理员时书架自动熄灯，玩家记下顺序，再用鼠标点选对应的书。每回合会有一本书搬到相邻位置，书名不会变。答错重播当轮，连续三轮正确即完成。",
+    "guides": [
+      "memory-game"
+    ],
+    "lang": "zh",
+    "loops": [
+      "recall"
+    ],
+    "title": "藏书员"
+  },
+  {
+    "body": "屏幕中间的圆环随鼓声缩小。玩家跟着节拍敲击左右两面铜鼓，连续八拍准确才能让游行队伍进入下一街区。长音要求持续按住直至光圈消失，提前松开只扣本拍。暂停后从最近的小节线重新进入，不重复计分。",
+    "guides": [
+      "rhythm"
+    ],
+    "lang": "zh",
+    "loops": [
+      "beat_window"
+    ],
+    "title": "铜鼓祭"
+  },
+  {
+    "body": "演员们要为最后一场演出做准备。观众只知道演出可能成功也可能失败。操控方式、玩家负责的事情、成功条件和时间规则均待讨论。",
+    "guides": [],
+    "lang": "zh",
+    "loops": [],
+    "title": "临时剧场"
+  },
+  {
+    "body": "Each sailor gets one decision before the tide changes. Both crews plan turns on a hex grid. Spend the last action point to move a sailor, take cover or push a rival off the pier. Shallow water disappears on alternate rounds. Resolve contested cells in order of initiative. Keep a sailor beside the bell for two rounds to win.",
+    "guides": [
+      "turn-based-tactics",
+      "strategy"
+    ],
+    "lang": "en",
+    "loops": [
+      "tactics"
+    ],
+    "title": "Low Tide"
+  },
+  {
+    "body": "A watchmaker challenges a bell ringer to a duel. Read the shoulder movement of your opponent. Raise your guard to parry a sword strike or sidestep to gain room. A missed swing leaves the attacker exposed until the next bell. The first fighter to land three clean blows wins. The arena has no pickups.",
+    "guides": [
+      "fighting"
+    ],
+    "lang": "en",
+    "loops": [
+      "melee"
+    ],
+    "title": "The Second Bell"
+  },
+  {
+    "body": "At sunrise choose how much food and lamp oil to take beyond the ridge. Gather supplies before night and decide which of the abandoned huts to heat. Burning a map buys a warm evening but deletes a return route. Settle hunger only once as the sun rises. Keep the whole expedition alive until the thaw.",
+    "guides": [
+      "survival"
+    ],
+    "lang": "en",
+    "loops": [
+      "survival_cycle"
+    ],
+    "title": "Snow Ledger"
+  },
+  {
+    "body": "Two inventors alternate presenting prototypes. Draw cards until you have four, then spend energy to play a device or cancel a rival's patent. Each device modifies the next one in line. An empty pile is rebuilt from discarded plans. Resolve effects in the order played. The first inventor with three accepted patents wins.",
+    "guides": [
+      "card-game"
+    ],
+    "lang": "en",
+    "loops": [
+      "card_battle"
+    ],
+    "title": "Patent Office"
+  },
+  {
+    "body": "The courier has one line and one spare hook. Swing from a rope, release above the chimney, then latch onto the next anchor before the line goes slack. Wind gusts arrive on a fixed schedule. A failed landing returns the courier to the last awning. Deliver the sealed letter without touching the street.",
+    "guides": [
+      "action-platformer"
+    ],
+    "lang": "en",
+    "loops": [
+      "grappling"
+    ],
+    "title": "Ash on the Balcony"
+  },
+  {
+    "body": "A van carries a fragile radio across an icy ridge. Steer the vehicle around fallen trees and brake before downhill curves. The load shifts toward the outside of every bend. Losing a parcel adds time. Crossing the finish gate with a working radio completes the run. Restarting restores the same weather.",
+    "guides": [
+      "racing"
+    ],
+    "lang": "en",
+    "loops": [
+      "vehicle"
+    ],
+    "title": "High Pass"
+  },
+  {
+    "body": "Three rock samples have been switched during transport. Choose a test tube and compare its reaction with a recorded color. Use the clues to identify which sample came from which bay. Every test permanently consumes one drop. Offer a complete account before the final drop is gone. An incorrect account ends the session.",
+    "guides": [
+      "puzzle"
+    ],
+    "lang": "en",
+    "loops": [
+      "deduction"
+    ],
+    "title": "Ink and Salt"
+  },
+  {
+    "body": "A forest settlement is cut off from its neighbors. The prototype has a setting, a portrait and a closing image. How a player changes the story and what success means are undecided.",
+    "guides": [],
+    "lang": "en",
+    "loops": [],
+    "title": "Canopy"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "base": "f4bd8338af2ff0719acda3960054317fa8ca4393031ab2042e55b22651ab3fb5",
+  "files": {
+    "associations.json": "16932242e7e9a71bdefae4bde2c5bb93af5d4c6eebe22d88356a9d5655de520e",
+    "signals.json": "ca15d8f27fd82451c30be346c246547d5aed486d14f174a61d0bee9380fabf65"
+  },
+  "h2_eligible": false,
+  "version": "1.3.0"
+}

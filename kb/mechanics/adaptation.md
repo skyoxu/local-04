@@ -2,7 +2,7 @@
 
 [版本清单](adaptation/manifest.json) · [ADR-0054](../../docs/adr/ADR-0054-mechanic-adaptation.md) · [同稿复验](../../assessments/mechanic-coverage/adaptation.md) · [上一版规则与组合格式](inference.md)
 
-在仓库根目录使用 Python 3.11+。[当前默认版本为 1.2.0](pairing.md)。1.1.0 叠加 7 套主循环候选、6 套辅助候选，合计 77 套机制、46 份指南。13 份变体另列。所有结果供人工核实，H2 继续关闭。主目录与 v4 查询不变。
+在仓库根目录使用 Python 3.11+。[当前默认版本为 1.3.0](semantic.md)。1.1.0 叠加 7 套主循环候选、6 套辅助候选，合计 77 套机制、46 份指南。13 份变体另列。所有结果供人工核实，H2 继续关闭。主目录与 v4 查询不变。
 
 ```powershell
 python -B kb/tool/mechanic_infer.py --edition 1.1.0 list

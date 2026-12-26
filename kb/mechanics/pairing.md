@@ -2,14 +2,14 @@
 
 [规则清单](pairing/manifest.json) · [机制与变体](adaptation.md) · [设计决定](../../docs/adr/ADR-0055-mechanic-pairing.md) · [复验结果](../../assessments/mechanic-coverage/pairing.md)
 
-从仓库根目录执行，使用 Python 3.11+。沿用 77 套机制、46 份指南与 13 份变体。仅修改独立候选推导，普通目录与 H2 状态不变。
+当前默认 [1.3.0](semantic.md)。复验 1.2.0 时从仓库根目录执行，使用 Python 3.11+。沿用 77 套机制、46 份指南与 13 份变体。仅修改独立候选推导，普通目录与 H2 状态不变。
 
 ```powershell
-python -B kb/tool/mechanic_infer.py list
-python -B kb/tool/mechanic_infer.py infer C:\design\draft.md
-python -B kb/tool/mechanic_infer.py check kb/mechanics/examples/platform-owner.json
-python -B kb/tool/mechanic_infer.py check kb/mechanics/examples/survival-owner.json
-python -B kb/tool/mechanic_infer.py check kb/mechanics/examples/disguise-dialogue.json
+python -B kb/tool/mechanic_infer.py --edition 1.2.0 list
+python -B kb/tool/mechanic_infer.py --edition 1.2.0 infer C:\design\draft.md
+python -B kb/tool/mechanic_infer.py --edition 1.2.0 check kb/mechanics/examples/platform-owner.json
+python -B kb/tool/mechanic_infer.py --edition 1.2.0 check kb/mechanics/examples/survival-owner.json
+python -B kb/tool/mechanic_infer.py --edition 1.2.0 check kb/mechanics/examples/disguise-dialogue.json
 python -B kb/tool/mechanic_infer.py --edition 1.1.0 list
 ```
 

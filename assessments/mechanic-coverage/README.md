@@ -1,5 +1,7 @@
 # 100 份 GDD 的机制覆盖度回归
 
+当前见 [1.3.0 短文、跨来源与隔离设计测试](semantic.md)。
+
 本页保留 1.0.0 基线。另见 [1.1.0 同稿对照](adaptation.md) 和 [1.2.0 组合与跨来源评测](pairing.md)。
 
 [逐稿明细](cases.md) · [参考标注](reference.json) · [约束对照](compatibility.json) · [组合入口](../../kb/mechanics/inference.md)

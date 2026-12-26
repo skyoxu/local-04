@@ -1,0 +1,76 @@
+{
+  "aim_evade": [
+    "bullet-hell",
+    "shooter"
+  ],
+  "allocation": [
+    "strategy"
+  ],
+  "beat_window": [
+    "rhythm"
+  ],
+  "branch_choice": [
+    "adventure"
+  ],
+  "cascade": [
+    "match-3",
+    "puzzle"
+  ],
+  "constraints": [
+    "puzzle"
+  ],
+  "deduction": [
+    "puzzle"
+  ],
+  "grappling": [
+    "action-platformer"
+  ],
+  "grid_place": [
+    "base-building"
+  ],
+  "inertia": [
+    "skill-arcade"
+  ],
+  "match": [
+    "sports"
+  ],
+  "melee": [
+    "fighting"
+  ],
+  "orders": [
+    "rts",
+    "strategy"
+  ],
+  "platform_jump": [
+    "action-platformer"
+  ],
+  "projectile": [
+    "shooter"
+  ],
+  "pursuit": [
+    "stealth"
+  ],
+  "push": [
+    "puzzle"
+  ],
+  "ranged": [
+    "shooter"
+  ],
+  "response": [
+    "skill-arcade"
+  ],
+  "slide": [
+    "puzzle"
+  ],
+  "tactics": [
+    "turn-based-tactics",
+    "strategy"
+  ],
+  "timing": [
+    "skill-arcade"
+  ],
+  "turn_combat": [
+    "party-rpg",
+    "rpg"
+  ]
+}

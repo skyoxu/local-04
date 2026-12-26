@@ -1,0 +1,478 @@
+{
+  "archive_sha256": "69c2994d8ef3f19729a5d421b4e42310ffc55118a6c56e4a150253138783faae",
+  "brief": "intro_before_first_h2_without_title",
+  "full": "full_readme_without_title",
+  "labels": [
+    {
+      "guides": [
+        "stealth"
+      ],
+      "input": "0e5c543cf6d695d7b49eb1f5aa999f3bd2b6e338cbd844197f9447f03a21e17c",
+      "loops": [
+        "pursuit"
+      ],
+      "source": "d25938a288659ac866a377df16a81cfe17578c35fe8a01b3ba711c90ad6828cc"
+    },
+    {
+      "guides": [
+        "fighting"
+      ],
+      "input": "f153245eaaf1e2e151a604af6441608f5d3b087cb7c1bc8e767071e42f9f3742",
+      "loops": [],
+      "source": "3b0b33b9ef3a6a38612cd6e14333425799ac370ce05acb4aaecb30a6dc73b888"
+    },
+    {
+      "guides": [],
+      "input": "4f71eb6807cc6ba580e0b2e05b062a33e82853ebc8bb1884164fc1a68e3226f0",
+      "loops": [
+        "melee"
+      ],
+      "source": "579af355abcd079d418c9a97145ee40a24371a3911a27d3a4cfd77afc5face4c"
+    },
+    {
+      "guides": [
+        "stealth"
+      ],
+      "input": "4b204cb1626721467c422c9783a06e3d9099895de30abaec3dab175b4abb8cb8",
+      "loops": [
+        "pursuit"
+      ],
+      "source": "2adf85820afa7f6eecaa90f0df3f8c457b3efc018edfd798a28f4a48f056fa27"
+    },
+    {
+      "guides": [],
+      "input": "237800e290126532726b6d4c34410a514d7e47d30c3ce18f8c93dd3af2bb9ac8",
+      "loops": [
+        "route"
+      ],
+      "source": "0024dc4676f931f703945c6530b9776077616b6f6e39f30fb3136c44a67129ef"
+    },
+    {
+      "guides": [
+        "strategy"
+      ],
+      "input": "a0df5d542a30d8ceca9bb20bfe0527d06adba7184031cfecd005b2774448194b",
+      "loops": [
+        "orders"
+      ],
+      "source": "25e5d87ffcd548c3a590067e110526d372cd1fe1e357d08ab0b61b97f4af308b"
+    },
+    {
+      "guides": [],
+      "input": "a3bfece287b621b5eeee5a250ff0140f6cefa425fe4a34c07702356cfe7b0e75",
+      "loops": [],
+      "source": "1b249abf83ccdbcf6568a4627ce0efd3d9d3e7410cfa1d78a120a52d77ff4b3b"
+    },
+    {
+      "guides": [
+        "fighting"
+      ],
+      "input": "1726753e02ff2329a0cec6dbd83c5f5eb0ac400ff35e87d5f5103ecbb86e4916",
+      "loops": [
+        "melee"
+      ],
+      "source": "1bfc6f26242e7fe4198746d9ef16073113ed21817d2ebb51aa9075d7f688391a"
+    },
+    {
+      "guides": [],
+      "input": "306556c63bc8707ecf7bffc1968a4b1f6d00411dab397cf41bc820b0cd802d26",
+      "loops": [
+        "route"
+      ],
+      "source": "13fafaf676b11b657c4fde6b427a921a4e5e645dc8720c320280d14b74f0df46"
+    },
+    {
+      "guides": [
+        "auto-battler"
+      ],
+      "input": "cb4f6cf71e09335f8a1c6af9b69befcb7509aa78731fa88e9a6646aeab616317",
+      "loops": [
+        "auto"
+      ],
+      "source": "431b9fd1b1941f47ea43bce6aef8e171c99a74fed4fb0543a193c1c23e6e79e4"
+    },
+    {
+      "guides": [
+        "rts"
+      ],
+      "input": "71fd49c43fd3934b9aa742e056ba689053b8e7fd432176832365b6b5003885d9",
+      "loops": [
+        "logistics"
+      ],
+      "source": "9c0deeac1c10a0b55159d80ef4dee5ec992c12313db48a34b6f5203ede947afd"
+    },
+    {
+      "guides": [
+        "auto-battler"
+      ],
+      "input": "652136e428c08bf8ead6dcd962e1b4c627c288673b167292efe94aa90ed972cd",
+      "loops": [
+        "allocation"
+      ],
+      "source": "ec82fd53488c4fd6e89d4dcf2c5137152116b2a683e042128e2ffa8c507ec347"
+    },
+    {
+      "guides": [
+        "action-platformer"
+      ],
+      "input": "5f5bcc526e4f5915facb819812ca2cbb5699b1b38ce4e25a1ec287d07734848e",
+      "loops": [
+        "platform_jump"
+      ],
+      "source": "9471dfc3b5d35ac8cfef292ba2fcc14d82c01f9feef9d973647b9d718c34b352"
+    },
+    {
+      "guides": [
+        "action-platformer"
+      ],
+      "input": "1d7d49a05a001863537c9d459711f797a947838e86b00b7ef0a19b9ae8c74a53",
+      "loops": [
+        "platform_jump"
+      ],
+      "source": "be9ab7bba0bf7cd9856a5d25f1df418aa90ed33c1a57d73b28604d87fe3e2ee0"
+    },
+    {
+      "guides": [],
+      "input": "2a8d873265f19ce5fc6a234a909478f029566402f624c9eb7bf357ede779d026",
+      "loops": [
+        "ranged",
+        "aim_evade"
+      ],
+      "source": "6fa35dd8bb7e6df550add8116298dd5ea6b2c80e3ab6cf56a7ee1b1333f8970b"
+    },
+    {
+      "guides": [
+        "sports"
+      ],
+      "input": "afca1b8fb47d5e29bf77d2b8da929389a25b02fed17a462501fa4b49e8ec74a6",
+      "loops": [
+        "ball"
+      ],
+      "source": "81f02f58e763b555dfde440a715685ee6e2f9ecdf66c3a85e33080deeb510601"
+    },
+    {
+      "guides": [
+        "sports"
+      ],
+      "input": "eb4c197df51f532eb4482ec2032ec6ab509ed49d316a047cb626d631807a6dd9",
+      "loops": [
+        "ball"
+      ],
+      "source": "ff7d3badd67e0988fb2cd9df074e1870955f2e2874bf2017c207aaf8f4b7add1"
+    },
+    {
+      "guides": [
+        "action-platformer"
+      ],
+      "input": "b660d6016802c32ddf12030b293698c8f3d7c7774daa080977858017b28d4b91",
+      "loops": [
+        "pursuit",
+        "platform_jump"
+      ],
+      "source": "4fb0d4d3548d98ade42612a96994bd7f9a1f75adc143a978619e25f22dc659ee"
+    },
+    {
+      "guides": [
+        "puzzle"
+      ],
+      "input": "7db7d91f468231dda49e1f1364e39012fdebb53e7911932a718fa1e472d133a0",
+      "loops": [
+        "push"
+      ],
+      "source": "606f1e8b3e6d97d9b5dfb24c594c7e012377775dde373aa7bd5e5e10388aa3dd"
+    },
+    {
+      "guides": [],
+      "input": "8ebf746f786895f12ed660dfca994e3708a7df0e03351d968b5e027ce4966b93",
+      "loops": [],
+      "source": "11e336b6598253bc235e158ad7b434b34b45d1e84dbb63795c387b56de32e2e7"
+    },
+    {
+      "guides": [
+        "stealth"
+      ],
+      "input": "34fbb24b9abccfe4ca1362d6ecb91159d3076ba7a19ffbcd0092904d5e2d434d",
+      "loops": [
+        "pursuit"
+      ],
+      "source": "ed023dfeba8aeaebdf32fef07f33e178be2b9694a3899533825f02074b17e8fe"
+    },
+    {
+      "guides": [
+        "skill-arcade"
+      ],
+      "input": "30ab6a5a9ba37b7df78070f5e0031aa625957ab2115244a5a5267b0486e7018d",
+      "loops": [],
+      "source": "8024113f733b9afd17c6709eec71b44fc55e7aa0c249ea9c9db96a9b1f23a408"
+    },
+    {
+      "guides": [],
+      "input": "0859528318dfec4b4d3542ae5f9308d2a4f10c179048b469d15667e4d57918b6",
+      "loops": [
+        "orders",
+        "ranged"
+      ],
+      "source": "6e8bcb2eba68787a600b01e48cde76dab6bd05d31dfc2ebd81adbcb1d290a49f"
+    },
+    {
+      "guides": [
+        "rts"
+      ],
+      "input": "613ae229fcca4002322b50fac60c6bd3ab2dd4ce5c27c6e486397c45d59aaf44",
+      "loops": [
+        "logistics"
+      ],
+      "source": "0a160e93f2f3dcd47479d6a366dfbf65772d75c5792928a3c3b69bbde0b7bcb9"
+    },
+    {
+      "guides": [],
+      "input": "fffae6ae0245a77eae3680f83e5c819548cbf55180f78518a0279ddeebb12c84",
+      "loops": [],
+      "source": "ec44a025ab96f83f268561c5400f77baaae6819bcead1c260071bafa52fcc105"
+    },
+    {
+      "guides": [
+        "turn-based-tactics"
+      ],
+      "input": "51a82be14122440758c42725c8f16e6ab97dbc1ff95d9e90f57ca2e400686f22",
+      "loops": [
+        "tactics"
+      ],
+      "source": "cf74cd07bf3d093058f4747380c45127a2b0e920df0b6e160d4d889ff9d2ff06"
+    },
+    {
+      "guides": [
+        "fighting"
+      ],
+      "input": "2b810ac975ac01d22444639638bd8024ab6ef9c321bf9df5bc625a0e94299e7f",
+      "loops": [
+        "melee"
+      ],
+      "source": "ddcc80e8443f989c7af43c525c633976162d0e39f114d4fd35256e794c6e1a37"
+    },
+    {
+      "guides": [],
+      "input": "bb1412a9a42dac172f175cbadab89b5661f98c8313a78d184782222e76483678",
+      "loops": [],
+      "source": "706b99290572499ae23ece985851863723246cff91a0746b516e6b3764f26833"
+    },
+    {
+      "guides": [
+        "action-rpg"
+      ],
+      "input": "b17d00b761d43276955358a5468cfda07225238aca369262c58581d8360336ce",
+      "loops": [],
+      "source": "325b6188812c3e36e3e1dc0e174193afddefa2bba7e2c2fe2868c30001d4f811"
+    },
+    {
+      "guides": [],
+      "input": "7a2beccf04867415c160469ee5932d1fd59a1ff573f746fccbd1b134d5a2c1ce",
+      "loops": [
+        "third_person"
+      ],
+      "source": "d7fb1e6eb86a6cf4eca1248f4a5cdd8717ad4d1404c2d39fc1435dd6fa66dd98"
+    },
+    {
+      "guides": [
+        "strategy"
+      ],
+      "input": "0a4147721d29558dbe6afeb618e9bd630b01630c06159b9ecfb82b6e57c2a656",
+      "loops": [
+        "orders",
+        "allocation"
+      ],
+      "source": "1127cf52292930180952b8866f3793994d782adba2c0ffe6b6b2dae897b47470"
+    },
+    {
+      "guides": [
+        "puzzle"
+      ],
+      "input": "9b40aaa10956b63132f3b62009eed161e4d0497d56ab6ba32d086064143f0d80",
+      "loops": [
+        "constraints"
+      ],
+      "source": "d448f9571b8bbda24c6042ec358a54bfb31c0718e9daf752930e4543c13190d3"
+    },
+    {
+      "guides": [
+        "grand-strategy"
+      ],
+      "input": "bdf8dc3731de7a2307f625ccce32e14b7707315f86b77746bda67db84e02614a",
+      "loops": [],
+      "source": "66eed406168538b550d33cd2cbe450618be65b242fe8c88ce4120eac5d7df1da"
+    },
+    {
+      "guides": [
+        "factory",
+        "survival"
+      ],
+      "input": "867090c2c28140fdcea250356ed671bb64fe4dec1538f17913c859d7bfa1ff66",
+      "loops": [
+        "logistics"
+      ],
+      "source": "1f21168cbe686c442ffbc9c3cae3782be25fd3150c4ee988e63517a7e6ce4c2b"
+    },
+    {
+      "guides": [
+        "strategy"
+      ],
+      "input": "832e9b9e55065150cb91f5779ec249203284044b89069aa634135db39fd5d65d",
+      "loops": [],
+      "source": "a505241ed60ce346a518c6ff72788888d17895405f22e2705149d07ec2a791ca"
+    },
+    {
+      "guides": [
+        "party-rpg",
+        "rpg"
+      ],
+      "input": "f6bf96803259bbafd0e4599460472d01da0d8d8a10eb16c35dc61f462c971af0",
+      "loops": [
+        "turn_combat"
+      ],
+      "source": "8cdec897b6ba43e4526660ce9762575980ed31111ee9d2f5f4b56527cda5a855"
+    },
+    {
+      "guides": [
+        "rpg"
+      ],
+      "input": "a1078ab0b9ea8d80236e34a0c069f90f6d100bdc4f465160ae3e0bda4967ccf2",
+      "loops": [],
+      "source": "8008abc332501a56cdf0c474f5bed058b48fd65fdcee25b293d16d44a4eb0cb2"
+    },
+    {
+      "guides": [
+        "rts"
+      ],
+      "input": "f9547c33edc0d1d5d60677e19a37d7e7e315e5b13388af22225b8a95713134b2",
+      "loops": [
+        "orders"
+      ],
+      "source": "21112a26def19be9cf0e74b9c0fd6706087acce28073523b2a6208bd4c2c08ec"
+    },
+    {
+      "guides": [
+        "rts"
+      ],
+      "input": "d2ef911b21fc48d2f7cd026595e728f170290772100e38f6712d934b4a6d791c",
+      "loops": [
+        "logistics"
+      ],
+      "source": "4395f121b449a10574210f9e0980703ab4ec14738a58fb6adf803b4abe998954"
+    },
+    {
+      "guides": [
+        "card-game"
+      ],
+      "input": "421ce2621f10ef8429deb311bfd9e7c7ed47eb3f242c3f79e7ece2aa4241ce5c",
+      "loops": [],
+      "source": "8a76e596fd027eb28eff65c59980f746df14515b8c873dbd014adb01c7a1424d"
+    },
+    {
+      "guides": [
+        "card-game"
+      ],
+      "input": "c946d03469e5438590b7fb00c61a73c47274a13cc1fac6148be1a5bc22c1b91a",
+      "loops": [
+        "card_battle"
+      ],
+      "source": "962ca441c9b31d9c9acba8b15ae4de3698771a44874f813b25e88cbdafbe1506"
+    },
+    {
+      "guides": [
+        "card-game"
+      ],
+      "input": "88540db6d777516dda28c50cbafd601ed4c88b9ebd4cfe9fa27c929bc4e10b80",
+      "loops": [],
+      "source": "2b35cd5d2410a70ddf0cafcde75c917467d3bb8d10dbd0d93b5708ee97ada9b9"
+    },
+    {
+      "guides": [
+        "tower-defense"
+      ],
+      "input": "de5fcd6cc478f19acc11fb1bf860a16640e896fee98c4f9fd57b35805a0ecc73",
+      "loops": [
+        "waves"
+      ],
+      "source": "30f6e95ec3b1a542b39bca331fa0509e0aae813d0fb50348ad120ce42d915d71"
+    },
+    {
+      "guides": [
+        "puzzle"
+      ],
+      "input": "4d6f2331629062d2ff4b295882bd34a79d2af4d505f23ecfd4537176d6d6b2ac",
+      "loops": [
+        "grid_place"
+      ],
+      "source": "1edb57e26595ee87a48d9526cde0afc35a74ade6f25b228446ea21e0c62edd9b"
+    },
+    {
+      "guides": [
+        "survival",
+        "simulation"
+      ],
+      "input": "e6ed4063eed3ed9b634ab6f3381dae3c2b976f0a71d3745d9e3659f49f225d03",
+      "loops": [
+        "survival_cycle"
+      ],
+      "source": "b297b96d4befc77682484d0aab286cba69897a2b5ac497b8570668aacb01f4c5"
+    },
+    {
+      "guides": [
+        "stealth"
+      ],
+      "input": "b0cd5fac634ac19a6e9348028562369bce6afb2dfedccd4006e178c78627b32a",
+      "loops": [
+        "schedule",
+        "pursuit"
+      ],
+      "source": "a42c81027a8aac1cc7e3a6ec9dbd66073c08757a58a26219693dddb5388be8ca"
+    },
+    {
+      "guides": [
+        "grand-strategy"
+      ],
+      "input": "8d4788dc400c5e588e027676135c98f0e1195225562e0d25222a939c364b1762",
+      "loops": [],
+      "source": "f218aeae875792d9f2f08c64097f546988b8816bba0ca7ea351bc6160966dd73"
+    },
+    {
+      "guides": [
+        "turn-based-tactics"
+      ],
+      "input": "fe14872101f11f4c0fceab0042b48920816f4ade4952a82c895d9d22ec4f0ff9",
+      "loops": [
+        "tactics"
+      ],
+      "source": "1870558acb1d95bd125ab064406c9b6a42a969e3dfac853f3c1c2988ac41e579"
+    },
+    {
+      "guides": [
+        "tower-defense"
+      ],
+      "input": "c88449b7f7ddf95b0fe4bc5d070cdb65ac866d555f90aabec0e000ffc29e366d",
+      "loops": [
+        "waves"
+      ],
+      "source": "b884968737aa48ecb3d18e800c0c53ddd3bb140676c311fe370216c0467200b2"
+    },
+    {
+      "guides": [
+        "tower-defense"
+      ],
+      "input": "c12b1e7c83b93e327728705de2e0a985de43a3ac56a368a26531b0de6a1bfa4d",
+      "loops": [],
+      "source": "bdc2427996c3d66c8e48d0b1c4488e67e82eefcb5c7bc5ac8791e511c3d33baa"
+    },
+    {
+      "guides": [
+        "tower-defense"
+      ],
+      "input": "e1cd2431c42d4426f76f9af2d4349736e866dc45e2d96b107cafc7e32f391ec1",
+      "loops": [
+        "projectile"
+      ],
+      "source": "0f7e0063e14fc4dfb280dbeebcb34567420320b97118404856d6bf5c41bc3a93"
+    }
+  ],
+  "revision": "fcc0b01fcc2fd2d95998478152222e6ab916fcdf"
+}

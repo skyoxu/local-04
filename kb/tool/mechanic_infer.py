@@ -7,7 +7,9 @@ from local_kb.contracts import canonical, parse, require
 from local_kb.inference_source import prepare
 from local_kb.screening import assemble
 from local_kb.adaptation import conditions, explicit, policy_route
-from local_kb.pairing import infer, proposal
+from local_kb.pairing import proposal
+from local_kb.semantic import infer
+from local_kb.semantic_source import semantic
 from local_kb.pairing_source import latest
 from local_kb.adaptation_source import current
 
@@ -32,7 +34,7 @@ def check(data, request):
 
 
 def execute(args):
-    data = {"1.0.0": prepare, "1.1.0": current, "1.2.0": latest}[args.edition]()
+    data = {"1.0.0": prepare, "1.1.0": current, "1.2.0": latest, "1.3.0": semantic}[args.edition]()
     header = {k: data[k] for k in ("version", "manifest_sha256", "inference_sha256",
                                    "inference_version", "h2_eligible")}
     if args.command == "infer":
@@ -63,7 +65,7 @@ def execute(args):
 
 def main():
     parser = argparse.ArgumentParser(allow_abbrev=False)
-    parser.add_argument("--edition", choices=("1.0.0", "1.1.0", "1.2.0"), default="1.2.0")
+    parser.add_argument("--edition", choices=("1.0.0", "1.1.0", "1.2.0", "1.3.0"), default="1.3.0")
     cmd = parser.add_subparsers(dest="command", required=True)
     for command in ("infer", "check"):
         cmd.add_parser(command).add_argument("path", type=Path)
