@@ -1,0 +1,16 @@
+{
+  "artifacts": {
+    "catalog": "sha256:37bf021b7bd9fcb25e5c596a3f3558bb2590dae289de26408e22afac055a7577",
+    "evaluation": "sha256:2eca9a09d2a3eb3f258b2697fb3514bccf2acdbb802dcc9d89718d5c6f7d1794",
+    "exclusions": "sha256:0da8f7dfa576b01cced37dc1735728364350f57d11729273223aea6e131b1022",
+    "policies": "sha256:ad3520401383fea9cb6e9d349d040c780f3891b4d44623e25d3c4d2814f619ee",
+    "projections": "sha256:d4e27ecf93414f3105e325676dd9de3e90f039efa2a6fb450645e4bccc7ef37c",
+    "query_suite": "sha256:05b11bfccba07fcaacc17bc16de95194927f1ed7e6a44eeb1844bb02f615db90",
+    "snapshot": "sha256:a616fc6abd003799f046759de7ea231e0039fdccffbbf69c283638bc6a8395f8"
+  },
+  "authority_ref": "refs/heads/main",
+  "generation_id": "ffa455c0f899eaaac7f820adf3beea6a2e154c2242bb59ef19364e5f91a9e730",
+  "main_commit": "f57f61aca1267b80d7a2551fc361f01f02d3cb5f",
+  "schema": "godot-project-knowledge.publication-generation.v1",
+  "source_snapshot_id": "4c9c5cb7d5d93e05e83e85aa3eea0d967f3f565ba032fba421b313799001b210"
+}
