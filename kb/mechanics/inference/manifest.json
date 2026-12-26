@@ -1,0 +1,10 @@
+{
+  "base": "b8c3f9f813259bb812776d710a2f2770c8da07eb791a5bf6354b557835ab874c",
+  "files": {
+    "profiles.json": "833024f8b4a59113538ddee449d0536a1d12b63fb2ee0a4f4b3627d4eb04ead7",
+    "rules.json": "e23245d4a0b019a041e022f3fd17b92f88e25e5f1c016cb5727a2a1a91e797cd"
+  },
+  "h2_eligible": false,
+  "schema_sha256": "39b2f553e80d3d95403486fd72e6c49a3e84f29b13d65b2ac05c89a8614f17d2",
+  "version": "1.0.0"
+}

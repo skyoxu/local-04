@@ -1,0 +1,1220 @@
+{
+  "companions": {
+    "ball": [
+      "match"
+    ],
+    "beat_window": [
+      "fishing"
+    ],
+    "branch_choice": [
+      "quest",
+      "relationship"
+    ],
+    "card_battle": [
+      "deck_cycle",
+      "growth"
+    ],
+    "circuit_drive": [
+      "ranking"
+    ],
+    "constraints": [
+      "quest",
+      "packing"
+    ],
+    "grappling": [
+      "quest"
+    ],
+    "grid_explore": [
+      "research",
+      "quest"
+    ],
+    "logistics": [
+      "schedule",
+      "market"
+    ],
+    "market": [
+      "research",
+      "quest"
+    ],
+    "melee": [
+      "combo",
+      "growth",
+      "equipment"
+    ],
+    "orders": [
+      "research"
+    ],
+    "platform_jump": [
+      "growth",
+      "equipment",
+      "terrain",
+      "gravity_turn"
+    ],
+    "production": [
+      "market",
+      "craft"
+    ],
+    "projectile": [
+      "growth",
+      "equipment"
+    ],
+    "pursuit": [
+      "quest"
+    ],
+    "push": [
+      "relationship"
+    ],
+    "route": [
+      "fishing"
+    ],
+    "run_build": [
+      "growth",
+      "equipment",
+      "deck_cycle"
+    ],
+    "schedule": [
+      "market",
+      "craft"
+    ],
+    "survival_cycle": [
+      "needs",
+      "craft",
+      "market"
+    ],
+    "tactics": [
+      "equipment",
+      "growth"
+    ],
+    "topdown_move": [
+      "projectile",
+      "equipment",
+      "quest"
+    ],
+    "turn_combat": [
+      "growth",
+      "equipment",
+      "quest",
+      "capture"
+    ],
+    "vehicle": [
+      "ranking"
+    ],
+    "waves": [
+      "research",
+      "quest"
+    ]
+  },
+  "excludes": [
+    [
+      "ranged",
+      "projectile"
+    ],
+    [
+      "vehicle",
+      "circuit_drive"
+    ],
+    [
+      "orders",
+      "auto"
+    ]
+  ],
+  "genres": {
+    "action-platformer": [
+      "platformer",
+      "平台跳跃",
+      "platforming",
+      "action platformer"
+    ],
+    "action-rpg": [
+      "action.{0,14}rpg",
+      "boss rush",
+      "动作角色扮演"
+    ],
+    "adventure": [
+      "adventure",
+      "exploring",
+      "investigat",
+      "mission",
+      "冒险"
+    ],
+    "board-game": [
+      "take turns",
+      "turns removing",
+      "board game",
+      "桌游"
+    ],
+    "city-builder": [
+      "city.build",
+      "governor",
+      "城市建造"
+    ],
+    "horror": [
+      "horror",
+      "恐怖"
+    ],
+    "management": [
+      "management",
+      "tycoon",
+      "经营",
+      "delivery company",
+      "shipments"
+    ],
+    "metroidvania": [
+      "metroidvania",
+      "银河城"
+    ],
+    "party-rpg": [
+      "party rpg",
+      "小队角色扮演"
+    ],
+    "puzzle": [
+      "puzzle",
+      "解谜",
+      "draw a",
+      "draws a",
+      "route geometry"
+    ],
+    "rhythm": [
+      "rhythm",
+      "节奏"
+    ],
+    "roguelike": [
+      "rogue.?like",
+      "rogue.?lite",
+      "肉鸽"
+    ],
+    "rpg": [
+      "rpg",
+      "role.playing",
+      "角色扮演"
+    ],
+    "shooter": [
+      "shooter",
+      "archer",
+      "射击"
+    ],
+    "simulation": [
+      "simulation",
+      "sim for",
+      "模拟",
+      "sim for pc",
+      "fashion sim"
+    ],
+    "skill-arcade": [
+      "minigame",
+      "one.button",
+      "reflex",
+      "小游戏",
+      "街机",
+      "one.mouse.button",
+      "precision game",
+      "reflex",
+      "drawing game",
+      "swapping lanes"
+    ],
+    "sports": [
+      "sports",
+      "baseball",
+      "体育"
+    ],
+    "stealth": [
+      "infiltration",
+      "stealth",
+      "潜行"
+    ],
+    "strategy": [
+      "strategy",
+      "策略"
+    ],
+    "survival": [
+      "survival.crafting",
+      "winter",
+      "生存"
+    ],
+    "turn-based-tactics": [
+      "squad tactics",
+      "战棋"
+    ],
+    "visual-novel": [
+      "visual novel",
+      "视觉小说"
+    ]
+  },
+  "guides": {
+    "memory-game": {
+      "decision": "观察后在遮蔽阶段复现信息",
+      "limit": "普通按键次序不代表记忆玩法",
+      "ref": "memory-game@0.5.0",
+      "terms": [
+        "Memory Game",
+        "记忆复现"
+      ]
+    },
+    "skill-arcade": {
+      "decision": "按提示、窗口或轨迹约束操作",
+      "limit": "不因短局或单键就推断反应规则",
+      "ref": "skill-arcade@0.5.0",
+      "terms": [
+        "Arcade Skill",
+        "反应与精度小游戏"
+      ]
+    }
+  },
+  "missing": {
+    "companion": [
+      "companion creature",
+      "command a pet",
+      "指挥伙伴"
+    ],
+    "excavation": [
+      "excavat",
+      "考古"
+    ],
+    "light_shadow": [
+      "shadow.{0,35}platform",
+      "光影平台"
+    ],
+    "network_authority": [
+      "networked multiplayer",
+      "online multiplayer",
+      "netcode",
+      "network authority",
+      "联机同步"
+    ],
+    "proximity_attack": [
+      "auto.combat by position",
+      "proximity attack",
+      "自动近身攻击"
+    ],
+    "stunt": [
+      "stunt racer",
+      "特技驾驶"
+    ],
+    "take_away": [
+      "removing matches",
+      "take.{0,35}last match",
+      "取石子"
+    ],
+    "tame": [
+      "tames?\\b",
+      "tamed\\b",
+      "taming\\b",
+      "驯服"
+    ],
+    "triage": [
+      "triage",
+      "优先救治"
+    ],
+    "vr": [
+      "virtual reality",
+      "头显",
+      "体感追踪"
+    ],
+    "zoning": [
+      "zoning",
+      "development,.{0,25}conservation",
+      "区域划分"
+    ]
+  },
+  "requires": {
+    "combo": [
+      "melee"
+    ],
+    "ranking": [
+      "vehicle",
+      "circuit_drive"
+    ]
+  },
+  "secondary": {
+    "combo": [
+      "attack combo",
+      "combo attack",
+      "cancel window",
+      "cancel into",
+      "连段"
+    ],
+    "craft": [
+      "crafting recipe",
+      "crafting station",
+      "ingredients",
+      "合成配方"
+    ],
+    "deck_cycle": [
+      "discard pile",
+      "draw pile",
+      "deck.building",
+      "抽牌堆"
+    ],
+    "equipment": [
+      "equipment slots",
+      "equipped weapon",
+      "equip items",
+      "gear slot",
+      "装备栏"
+    ],
+    "growth": [
+      "level up",
+      "attribute points",
+      "成长点"
+    ],
+    "needs": [
+      "hunger meter",
+      "food supply",
+      "thirst",
+      "饥饿"
+    ],
+    "quest": [
+      "quest log",
+      "quest objective",
+      "任务链"
+    ],
+    "ranking": [
+      "other racers",
+      "race rank",
+      "overtake",
+      "超车"
+    ],
+    "research": [
+      "technology tree",
+      "tech tree",
+      "研究点"
+    ]
+  },
+  "terms": {
+    "aim_evade": {
+      "guide": "bullet-hell",
+      "terms": [
+        "bullet.hell",
+        "bullet curtain",
+        "dodg.{0,35}bullet",
+        "bullet pattern",
+        "弹幕",
+        "瞄准闪避"
+      ]
+    },
+    "allocation": {
+      "guide": "strategy",
+      "terms": [
+        "assign.{0,28}tokens",
+        "allocation",
+        "unpowered",
+        "resource distribution",
+        "预算分配",
+        "分配资源",
+        "allocate.{0,18}tokens",
+        "allocate.{0,15}budget"
+      ]
+    },
+    "auto": {
+      "guide": "auto-battler",
+      "terms": [
+        "auto.battler",
+        "automatic battle",
+        "lock the team",
+        "自走棋",
+        "自动战斗"
+      ]
+    },
+    "ball": {
+      "guide": "sports",
+      "terms": [
+        "baseball",
+        "ball game",
+        "court",
+        "pitching",
+        "batting",
+        "pass the ball",
+        "dodgeball",
+        "传球",
+        "接球"
+      ]
+    },
+    "beat_window": {
+      "guide": "rhythm",
+      "terms": [
+        "rhythm",
+        "on the beat",
+        "reference tones",
+        "sync.{0,35}music",
+        "music fragment",
+        "beat phrase",
+        "节拍",
+        "音游",
+        "节奏"
+      ]
+    },
+    "branch_choice": {
+      "guide": "visual-novel",
+      "terms": [
+        "dialogue",
+        "visual novel",
+        "selects responses",
+        "choices",
+        "relationship",
+        "branching",
+        "分支",
+        "对话选择"
+      ]
+    },
+    "capture": {
+      "guide": "rpg",
+      "terms": [
+        "taming",
+        "tame a",
+        "capture monsters",
+        "捕获",
+        "收服"
+      ]
+    },
+    "card_battle": {
+      "guide": "card-game",
+      "terms": [
+        "deck.?building",
+        "order cards",
+        "play a card",
+        "card battl",
+        "卡牌战斗",
+        "出牌"
+      ]
+    },
+    "cascade": {
+      "guide": "match-3",
+      "terms": [
+        "match.3",
+        "match three",
+        "swap adjacent",
+        "exchange adjacent",
+        "三消",
+        "连锁消除"
+      ]
+    },
+    "chain_blast": {
+      "guide": "puzzle",
+      "terms": [
+        "chain.reaction.{0,45}(?:blast|explosion|detonat)",
+        "blast.{0,65}chain reaction",
+        "chained explosions",
+        "连锁引爆",
+        "blast.{0,120}chain reaction",
+        "detonat.{0,120}cascade"
+      ]
+    },
+    "circuit_drive": {
+      "guide": "racing",
+      "terms": [
+        "lap times",
+        "circuit",
+        "checkpoints on",
+        "计圈",
+        "赛道驾驶"
+      ]
+    },
+    "combo": {
+      "guide": "fighting",
+      "terms": [
+        "link attacks",
+        "cancel window",
+        "连段",
+        "连招",
+        "attack combo",
+        "combo attack",
+        "combo chain",
+        "cancel frame"
+      ]
+    },
+    "constraints": {
+      "guide": "puzzle",
+      "terms": [
+        "puzzle",
+        "board must",
+        "nonogram",
+        "hidden pattern",
+        "matching shapes",
+        "fit the",
+        "logic grid",
+        "silhouette",
+        "without overlap",
+        "fixed board",
+        "拼图",
+        "约束",
+        "盘面",
+        "packed completely",
+        "pack the",
+        "constraint satisfaction",
+        "grid puzzle",
+        "switches",
+        "tiles",
+        "tile merge",
+        "tile puzzle",
+        "evidence cards",
+        "logic board"
+      ]
+    },
+    "craft": {
+      "guide": "survival",
+      "terms": [
+        "craft",
+        "scavenge",
+        "sewing",
+        "cook",
+        "合成",
+        "采集",
+        "制作配方"
+      ]
+    },
+    "deck_cycle": {
+      "guide": "card-game",
+      "terms": [
+        "deck.?building",
+        "draw pile",
+        "牌库",
+        "抽牌",
+        "discard pile",
+        "discard cards",
+        "recycle cards"
+      ]
+    },
+    "deduction": {
+      "guide": "puzzle",
+      "terms": [
+        "deduc",
+        "inference",
+        "hypothes",
+        "hidden symbol",
+        "investigator",
+        "reconstruct",
+        "evidence cards",
+        "causal",
+        "推理",
+        "证据卡"
+      ]
+    },
+    "disguise": {
+      "guide": "stealth",
+      "terms": [
+        "borrow.{0,35}identit",
+        "disguise",
+        "伪装"
+      ]
+    },
+    "draw_path": {
+      "guide": "puzzle",
+      "terms": [
+        "draw.{0,55}ramp",
+        "draw.{0,22}platform",
+        "draw.{0,22}path",
+        "绘制地形"
+      ]
+    },
+    "equipment": {
+      "guide": "rpg",
+      "terms": [
+        "equip",
+        "gear",
+        "backpack",
+        "inventory",
+        "parts dropped",
+        "装备",
+        "背包",
+        "attaches.{0,35}parts",
+        "equip slots"
+      ]
+    },
+    "fishing": {
+      "guide": "simulation",
+      "terms": [
+        "fishing",
+        "angler",
+        "angling",
+        "钓鱼"
+      ]
+    },
+    "geometry": {
+      "guide": "puzzle",
+      "terms": [
+        "bisection",
+        "geometry",
+        "uncross",
+        "segment intersection",
+        "vertex",
+        "vertices",
+        "silhouette composition",
+        "irregular",
+        "fold line",
+        "cut fabric",
+        "裁剪",
+        "几何",
+        "折叠"
+      ]
+    },
+    "grappling": {
+      "guide": "action-platformer",
+      "terms": [
+        "grappling",
+        "grapple hook",
+        "swing.{0,22}hook",
+        "抓钩"
+      ]
+    },
+    "gravity_turn": {
+      "guide": "metroidvania",
+      "terms": [
+        "gravity.rotation",
+        "rotate.{0,28}room",
+        "重力旋转"
+      ]
+    },
+    "grid_explore": {
+      "guide": "adventure",
+      "terms": [
+        "grid exploration",
+        "reveal adjacent",
+        "explore .{0,35}cells",
+        "格子探索",
+        "逐格"
+      ]
+    },
+    "grid_place": {
+      "guide": "base-building",
+      "terms": [
+        "place .{0,35}buildings",
+        "fortress",
+        "placing towers",
+        "drag.{0,35}slots",
+        "territory control",
+        "格子放置",
+        "建筑占格",
+        "plants?.{0,32}grid",
+        "arrang.{0,30}slots",
+        "into [0-9]+ slots",
+        "placing structures"
+      ]
+    },
+    "growth": {
+      "guide": "rpg",
+      "terms": [
+        "level up",
+        "permanent.{0,35}upgrade",
+        "attribute point",
+        "成长点",
+        "属性成长"
+      ]
+    },
+    "inertia": {
+      "guide": "skill-arcade",
+      "terms": [
+        "one-shot pointer",
+        "one-button motion",
+        "initial velocity",
+        "grip meter",
+        "holding space",
+        "slide slowly",
+        "drag vector",
+        "dock zone",
+        "inertia",
+        "惯性",
+        "停靠"
+      ]
+    },
+    "lane_switch": {
+      "guide": "skill-arcade",
+      "terms": [
+        "swap to the other",
+        "switch lanes",
+        "换轨"
+      ]
+    },
+    "logistics": {
+      "guide": "factory",
+      "terms": [
+        "logistics",
+        "factory",
+        "factories",
+        "supply chain",
+        "transport network",
+        "warehouse",
+        "pooled vehicles",
+        "物流",
+        "生产链",
+        "工厂"
+      ]
+    },
+    "market": {
+      "guide": "management",
+      "terms": [
+        "trade",
+        "trading",
+        "buy and sell",
+        "shop",
+        "tycoon",
+        "trading",
+        "报价",
+        "交易",
+        "买卖"
+      ]
+    },
+    "match": {
+      "guide": "sports",
+      "terms": [
+        "sports",
+        "playoff",
+        "round.robin",
+        "club career",
+        "比赛阶段",
+        "比分",
+        "裁判"
+      ]
+    },
+    "melee": {
+      "guide": "fighting",
+      "terms": [
+        "melee",
+        "punch",
+        "close.range",
+        "basic combo",
+        "sword",
+        "slash",
+        "近战",
+        "挥砍",
+        "拳击",
+        "basic combo",
+        "combo attack",
+        "melee attack",
+        "close combat",
+        "attack chain",
+        "strikes"
+      ]
+    },
+    "needs": {
+      "guide": "survival",
+      "terms": [
+        "hunger",
+        "hydration",
+        "survival",
+        "oxygen",
+        "饥饿",
+        "口渴"
+      ]
+    },
+    "orders": {
+      "guide": "rts",
+      "terms": [
+        "real.time strategy",
+        "rts",
+        "commander",
+        "directing",
+        "work point",
+        "issue orders",
+        "即时战略",
+        "编队指令"
+      ]
+    },
+    "packing": {
+      "guide": "puzzle",
+      "terms": [
+        "packed completely",
+        "packing",
+        "silhouette pieces",
+        "empty silhouette",
+        "形状填充"
+      ]
+    },
+    "photography": {
+      "guide": "adventure",
+      "terms": [
+        "photographer",
+        "photography",
+        "take a photo",
+        "拍照"
+      ]
+    },
+    "platform_jump": {
+      "guide": "action-platformer",
+      "terms": [
+        "platformer",
+        "platforming",
+        "metroidvania",
+        "temporary platform",
+        "jump",
+        "side.scrolling action",
+        "横版",
+        "跳跃",
+        "平台动作",
+        "grappl",
+        "platform jump",
+        "wall jump"
+      ]
+    },
+    "production": {
+      "guide": "idle-incremental",
+      "terms": [
+        "idle",
+        "clicker",
+        "incremental",
+        "automated operation",
+        "generate income",
+        "periodic output",
+        "放置收益",
+        "挂机",
+        "周期产出",
+        "automated production",
+        "production line",
+        "production and transport",
+        "production network"
+      ]
+    },
+    "projectile": {
+      "guide": "shooter",
+      "terms": [
+        "projectile",
+        "bullets?",
+        "bullet.hell",
+        "ballistic",
+        "flying shot",
+        "弹体",
+        "抛射",
+        "飞行子弹",
+        "ammunition",
+        "gunner",
+        "arrows?\\b(?![- ]?(key|button|input|control|direction))"
+      ]
+    },
+    "pursuit": {
+      "guide": "stealth",
+      "terms": [
+        "stealth",
+        "chase",
+        "evad.{0,35}light",
+        "visibility",
+        "潜行",
+        "追逐",
+        "pursued",
+        "pursuer",
+        "pursuing"
+      ]
+    },
+    "push": {
+      "guide": "puzzle",
+      "terms": [
+        "push(?:es)? .{0,35}crate",
+        "push a box",
+        "pushes? .{0,35}tokens",
+        "shoves the",
+        "sokoban",
+        "推箱",
+        "推动箱子",
+        "push.{0,42}tokens",
+        "push.{0,28}crate"
+      ]
+    },
+    "quest": {
+      "guide": "adventure",
+      "terms": [
+        "quest",
+        "objectives",
+        "mission",
+        "任务目标",
+        "任务链"
+      ]
+    },
+    "ranged": {
+      "guide": "first-person-shooter",
+      "terms": [
+        "hitscan",
+        "instant ray",
+        "ray.cast",
+        "reload",
+        "射线射击",
+        "即时射线",
+        "换弹"
+      ]
+    },
+    "ranking": {
+      "guide": "racing",
+      "terms": [
+        "overtake",
+        "rankings",
+        "超车",
+        "排名",
+        "lap record",
+        "race positions",
+        "race leaderboard"
+      ]
+    },
+    "recall": {
+      "guide": "memory-game",
+      "terms": [
+        "recall",
+        "remember",
+        "visually track",
+        "replays that order",
+        "reproduce",
+        "numerosity",
+        "comparison drill",
+        "same or different",
+        "briefly lights",
+        "记忆",
+        "复现序列",
+        "call.and.response",
+        "comparison drill",
+        "repeat the phrase",
+        "memory game",
+        "memory minigame",
+        "memorize",
+        "memory puzzle",
+        "spatial.memory"
+      ]
+    },
+    "relationship": {
+      "guide": "visual-novel",
+      "terms": [
+        "relationship",
+        "affinity",
+        "好感度",
+        "关系网"
+      ]
+    },
+    "research": {
+      "guide": "strategy",
+      "terms": [
+        "tech tree",
+        "research points",
+        "科技",
+        "研究点"
+      ]
+    },
+    "response": {
+      "guide": "skill-arcade",
+      "terms": [
+        "classif",
+        "reaction time",
+        "response time",
+        "reflex",
+        "restraint",
+        "odd or even",
+        "odd/even",
+        "category",
+        "odd one",
+        "differs by",
+        "one differs",
+        "which of the",
+        "corresponding key",
+        "symbol maps",
+        "response game",
+        "reaction-and-accuracy",
+        "identification",
+        "do not press",
+        "反应",
+        "分类按键",
+        "抑制响应",
+        "speed puzzle",
+        "classifies",
+        "reflex test"
+      ]
+    },
+    "risk_bank": {
+      "guide": "board-game",
+      "terms": [
+        "push-your-luck",
+        "roll a die",
+        "bank it",
+        "bank the",
+        "掷骰",
+        "兑现"
+      ]
+    },
+    "route": {
+      "guide": "puzzle",
+      "terms": [
+        "route.planning",
+        "draws a .{0,30}route",
+        "routing puzzle",
+        "plot a route",
+        "路径规划",
+        "航线规划",
+        "route geometry",
+        "road.bound route",
+        "delivery route"
+      ]
+    },
+    "run_build": {
+      "guide": "roguelike",
+      "terms": [
+        "rogue.like",
+        "rogue.lite",
+        "roguelike",
+        "roguelite",
+        "run.based",
+        "局内构筑",
+        "肉鸽",
+        "随机强化"
+      ]
+    },
+    "schedule": {
+      "guide": "management",
+      "terms": [
+        "schedule",
+        "appointment",
+        "production queue",
+        "multitasking",
+        "serve customers",
+        "season management",
+        "career",
+        "日程",
+        "工单",
+        "排班"
+      ]
+    },
+    "slide": {
+      "guide": "puzzle",
+      "terms": [
+        "sliding",
+        "slide until",
+        "slides in a straight",
+        "滑行至"
+      ]
+    },
+    "survival_cycle": {
+      "guide": "survival",
+      "terms": [
+        "daylight",
+        "survival.crafting",
+        "winter.prep",
+        "seasonal move",
+        "survive the night",
+        "winterground",
+        "昼夜生存",
+        "过冬"
+      ]
+    },
+    "tactics": {
+      "guide": "turn-based-tactics",
+      "terms": [
+        "squad tactics",
+        "tactics roguel",
+        "action points",
+        "tactical combat",
+        "战棋",
+        "行动点"
+      ]
+    },
+    "terrain": {
+      "guide": "action-platformer",
+      "terms": [
+        "terrain deformation",
+        "ice bridges",
+        "temporary platform",
+        "地形变形"
+      ]
+    },
+    "third_person": {
+      "guide": "adventure",
+      "terms": [
+        "third.person",
+        "over.the.shoulder",
+        "第三人称"
+      ]
+    },
+    "timing": {
+      "guide": "skill-arcade",
+      "terms": [
+        "timing",
+        "simultaneous",
+        "alignment game",
+        "judgment zone",
+        "judgement zone",
+        "release within",
+        "center zone",
+        "synchronization",
+        "descending",
+        "descend through",
+        "falls straight",
+        "sweeps",
+        "判定窗",
+        "时机",
+        "同步按键"
+      ]
+    },
+    "topdown_move": {
+      "guide": "adventure",
+      "terms": [
+        "top.down",
+        "8 directions",
+        "walk around",
+        "roam",
+        "navigate",
+        "俯视移动",
+        "俯视角",
+        "自由走位",
+        "exploring a",
+        "walk through"
+      ]
+    },
+    "tracking": {
+      "guide": "skill-arcade",
+      "terms": [
+        "pointer-tracking",
+        "pointer steadiness",
+        "inside a circle",
+        "continuous line",
+        "positional alignment",
+        "drag a translucent",
+        "keep the cursor",
+        "drag through",
+        "指针轨迹",
+        "追踪光标"
+      ]
+    },
+    "turn_combat": {
+      "guide": "party-rpg",
+      "terms": [
+        "turn.based.{0,35}rpg",
+        "turn.based combat",
+        "turn.based battle",
+        "initiative",
+        "回合战斗",
+        "先后手"
+      ]
+    },
+    "typing": {
+      "guide": "skill-arcade",
+      "terms": [
+        "typing",
+        "types the",
+        "type words",
+        "打字"
+      ]
+    },
+    "vehicle": {
+      "guide": "racing",
+      "terms": [
+        "racer",
+        "racing",
+        "accelerate",
+        "throttle",
+        "ride physics",
+        "油门",
+        "车辆",
+        "驾驶",
+        "car drift",
+        "drifting car"
+      ]
+    },
+    "waves": {
+      "guide": "tower-defense",
+      "terms": [
+        "waves of",
+        "lane defense",
+        "tower.defen",
+        "defend.{0,35}core",
+        "defend.{0,35}shelf",
+        "swarm",
+        "塔防",
+        "波次",
+        "守塔",
+        "defend.{0,35}against",
+        "incoming waves"
+      ]
+    }
+  }
+}

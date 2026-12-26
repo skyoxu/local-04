@@ -1,5 +1,7 @@
 # Local 04 · 模板内嵌知识库
 
+[整稿机制推导与组合校验](kb/mechanics/inference.md) · [100 份 GDD 对照结果](assessments/mechanic-coverage/README.md) · [逐稿明细](assessments/mechanic-coverage/cases.md)
+
 [Local 02 M00 双语言交付及兼容读取](docs/workflows/local-02-m00.md) · [M00–M15 分模块联调对账表](docs/workflows/local-02-module-tracking.md)
 
 [39 套机制骨架、44 份类型指南与 16 套组合对照](kb/mechanics/README.md) · 仅供本地查询，H2 保持关闭。

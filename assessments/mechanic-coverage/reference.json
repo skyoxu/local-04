@@ -1,0 +1,1253 @@
+[
+  {
+    "aux": "grid_place",
+    "guides": [
+      "roguelike",
+      "puzzle"
+    ],
+    "loops": [
+      "chain_blast"
+    ],
+    "path": "gdds/big/abyssal_chain.md",
+    "sha256": "a7749f508b427a3c7eae7c2f93a80dfb6666416f134534aad55e8735750ecb04",
+    "space": "grid"
+  },
+  {
+    "aux": "platform_jump",
+    "guides": [
+      "metroidvania"
+    ],
+    "loops": [
+      "proximity_attack"
+    ],
+    "path": "gdds/big/afterglow.md",
+    "sha256": "a7599967464b1f6e80a5f4969f40d1926602ea0001059eccfaf312e0ea17f250",
+    "space": "continuous"
+  },
+  {
+    "aux": "craft",
+    "guides": [
+      "survival",
+      "base-building"
+    ],
+    "loops": [
+      "survival_cycle"
+    ],
+    "path": "gdds/big/afterglow_network.md",
+    "sha256": "8ca8207acfec247144eeb6e740688a0227b488c6104260460cd6d07478ec5ed9",
+    "space": "continuous"
+  },
+  {
+    "aux": "market",
+    "guides": [
+      "management",
+      "idle-incremental"
+    ],
+    "loops": [
+      "production"
+    ],
+    "path": "gdds/big/alias_alchemy_shop.md",
+    "sha256": "d1dd02cfe539d27af5e4dc1c14ce81036ae1008cdbbc847cccdbb67b02ea7664",
+    "space": "slots"
+  },
+  {
+    "aux": "production",
+    "guides": [
+      "factory"
+    ],
+    "loops": [
+      "logistics"
+    ],
+    "path": "gdds/big/anomaly_factory.md",
+    "sha256": "be5fe62b0fdd42edbf40564a3967fa2a7eaf20d1d3f3e95ceb98c23a18803253",
+    "space": "grid"
+  },
+  {
+    "aux": "grid_place",
+    "guides": [
+      "rts",
+      "strategy"
+    ],
+    "loops": [
+      "orders"
+    ],
+    "path": "gdds/big/ashen_citadel.md",
+    "sha256": "938260c497a16a2a8a90cde636d3327559dd4163b2c15ba2b94ae4ec6ce34738",
+    "space": "grid"
+  },
+  {
+    "aux": "topdown_move",
+    "guides": [
+      "horror"
+    ],
+    "loops": [
+      "pursuit"
+    ],
+    "path": "gdds/big/backwalker_camp.md",
+    "sha256": "5c3450e5aa009fb500e1bb795f4b616e81415b29352c920a1243f2dca0699fd2",
+    "space": "continuous"
+  },
+  {
+    "aux": "route",
+    "guides": [
+      "rhythm"
+    ],
+    "loops": [
+      "beat_window"
+    ],
+    "path": "gdds/big/beat_reroute.md",
+    "sha256": "cf461f1c379517c192a65c52b95da5ccc7a1a0e895a975575519e57a975d5545",
+    "space": "slots"
+  },
+  {
+    "aux": "projectile",
+    "guides": [
+      "bullet-hell",
+      "rhythm"
+    ],
+    "loops": [
+      "aim_evade",
+      "beat_window"
+    ],
+    "path": "gdds/big/beatstorm.md",
+    "sha256": "db2ad2b6c0de3838b10d3c6314ecfa527a8b4ba8c9caea692bd88f4f8c26b980",
+    "space": "continuous"
+  },
+  {
+    "aux": "branch_choice",
+    "guides": [
+      "stealth",
+      "adventure"
+    ],
+    "loops": [
+      "disguise"
+    ],
+    "path": "gdds/big/borrowed_faces_2d.md",
+    "sha256": "54dc2fabbc29cd95a103641e97ab95c3bcfc8950bb0f82f186b320880358ac4a",
+    "space": "continuous"
+  },
+  {
+    "aux": "pursuit",
+    "guides": [
+      "puzzle",
+      "stealth"
+    ],
+    "loops": [
+      "slide"
+    ],
+    "path": "gdds/big/chameleon_slide.md",
+    "sha256": "e93805498dfdab6ad3b1b946ab1efd2f2b04d6a8ca6c8361482aec79c78558d8",
+    "space": "grid"
+  },
+  {
+    "aux": "projectile",
+    "guides": [
+      "tower-defense"
+    ],
+    "loops": [
+      "waves"
+    ],
+    "path": "gdds/big/chroma_bastion.md",
+    "sha256": "213e7156148a873b20725ba4f6328bc8a91447b53bd5db3e31c06cdf5e9c03a1",
+    "space": "continuous"
+  },
+  {
+    "aux": "light_shadow",
+    "guides": [
+      "action-platformer",
+      "puzzle"
+    ],
+    "loops": [
+      "platform_jump"
+    ],
+    "path": "gdds/big/chromashade.md",
+    "sha256": "31956d60c4e1cdd91a40807841ef6727bd8a75ce50151d319196b4679a8e44ab",
+    "space": "continuous"
+  },
+  {
+    "aux": "fishing",
+    "guides": [
+      "rhythm"
+    ],
+    "loops": [
+      "beat_window"
+    ],
+    "path": "gdds/big/cloud_cast.md",
+    "sha256": "947774792c40674a3d2cbc2725c8b0de75f992f562a925cf4bc68120994a7ff5",
+    "space": "slots"
+  },
+  {
+    "aux": "constraints",
+    "guides": [
+      "puzzle",
+      "adventure"
+    ],
+    "loops": [
+      "deduction"
+    ],
+    "path": "gdds/big/cold_case_archive.md",
+    "sha256": "ca59ea1e84b14b87c87aebd7ea4b659e3d60ca4dd7d134cbc9b55fc9fd2364f4",
+    "space": "slots"
+  },
+  {
+    "aux": "orders",
+    "guides": [
+      "action-rpg",
+      "rpg"
+    ],
+    "loops": [
+      "companion"
+    ],
+    "path": "gdds/big/dh001_echo_gate_guild.md",
+    "sha256": "a001cbe2a132857252f67b0460cef4a7ffd6a5461772b4ddeb5d5541e7ad1044",
+    "space": "continuous"
+  },
+  {
+    "aux": "relationship",
+    "guides": [
+      "puzzle"
+    ],
+    "loops": [
+      "push"
+    ],
+    "path": "gdds/big/fable_knot.md",
+    "sha256": "4bc56ad85e02c42a5d1e31d53a1211cb0c616d1dd418d68df3569458239334f8",
+    "space": "grid"
+  },
+  {
+    "aux": "fishing",
+    "guides": [
+      "puzzle",
+      "adventure"
+    ],
+    "loops": [
+      "route"
+    ],
+    "path": "gdds/big/fogfall_delivery.md",
+    "sha256": "fc4452aee173e2d3e15f0b801d96540b509b1dfcbf5a4baf3b2175109eb0087e",
+    "space": "grid"
+  },
+  {
+    "aux": "equipment",
+    "guides": [
+      "party-rpg",
+      "rpg"
+    ],
+    "loops": [
+      "turn_combat"
+    ],
+    "path": "gdds/big/four_of_the_depths.md",
+    "sha256": "fe53b922521b15ceb59a1ccbe0f9868a661702aa1d34c2f152f5253192b154d2",
+    "space": "slots"
+  },
+  {
+    "aux": "run_build",
+    "guides": [
+      "turn-based-tactics",
+      "roguelike"
+    ],
+    "loops": [
+      "tactics"
+    ],
+    "path": "gdds/big/gateline_2d.md",
+    "sha256": "93a1b170941cf1d357c0c700db363c0fc16eeedd511edd74648260cdf1801965",
+    "space": "grid"
+  },
+  {
+    "aux": "equipment",
+    "guides": [
+      "bullet-hell"
+    ],
+    "loops": [
+      "aim_evade"
+    ],
+    "path": "gdds/big/golem_workshop.md",
+    "sha256": "87d73b241db42f4bfc4db779bb734d67e88722b40c0cedea76d8f5432e1eeaa5",
+    "space": "continuous"
+  },
+  {
+    "aux": "craft",
+    "guides": [
+      "simulation"
+    ],
+    "loops": [
+      "geometry"
+    ],
+    "path": "gdds/big/grand_atelier_2d.md",
+    "sha256": "7fe70e50e2c8b1c31153a0e16b86333a0dfdb246bedf24929d98a13d2b509684",
+    "space": "continuous"
+  },
+  {
+    "aux": "schedule",
+    "guides": [
+      "adventure",
+      "life-sim"
+    ],
+    "loops": [
+      "branch_choice"
+    ],
+    "path": "gdds/big/harukaze_student_council_casebook.md",
+    "sha256": "5aa46c2bb5279347f61b6b5d8146aab6d6629c9a4cafe6d459cb65cc9e88bbdf",
+    "space": "slots"
+  },
+  {
+    "aux": "grid_place",
+    "guides": [
+      "idle-incremental",
+      "management"
+    ],
+    "loops": [
+      "production"
+    ],
+    "path": "gdds/big/hell_casino.md",
+    "sha256": "bbdf8cb4e2e48bc42c8c49f9709811430063b5b1026a7f28e3d2b9e578c81e8f",
+    "space": "slots"
+  },
+  {
+    "aux": "branch_choice",
+    "guides": [
+      "horror",
+      "adventure"
+    ],
+    "loops": [
+      "pursuit",
+      "constraints"
+    ],
+    "path": "gdds/big/last_announcement.md",
+    "sha256": "90a1a0fbdf8db3bbbd9b8d2e1424a8a497ca34725cdb561d08842f296984616b",
+    "space": "continuous"
+  },
+  {
+    "aux": "schedule",
+    "guides": [
+      "sports"
+    ],
+    "loops": [
+      "ball",
+      "match"
+    ],
+    "path": "gdds/big/last_catch.md",
+    "sha256": "bdfc467dc8d8b11f45debbcbe9c1df7a10cf883f77c85b4d46036d81b2ff58cd",
+    "space": "continuous"
+  },
+  {
+    "aux": "capture",
+    "guides": [
+      "rpg",
+      "party-rpg"
+    ],
+    "loops": [
+      "turn_combat"
+    ],
+    "path": "gdds/big/linkbound.md",
+    "sha256": "b986912bf6e55a4918b9d5955c335cb842ec4e2d90d2090d211655a9ed621407",
+    "space": "slots"
+  },
+  {
+    "aux": "waves",
+    "guides": [
+      "shooter"
+    ],
+    "loops": [
+      "projectile"
+    ],
+    "path": "gdds/big/magma_arc.md",
+    "sha256": "c98c6a03b29c1a0c5d831e1e8722670af2443ca279b35ddd21a394824be5f87d",
+    "space": "continuous"
+  },
+  {
+    "aux": "paint",
+    "guides": [
+      "action-platformer"
+    ],
+    "loops": [
+      "platform_jump"
+    ],
+    "path": "gdds/big/neon_spray.md",
+    "sha256": "26780c54218119b19f3e38af559fcc1b9e1ad53e4b244e3a177de660e5470095",
+    "space": "continuous"
+  },
+  {
+    "aux": "triage",
+    "guides": [
+      "simulation",
+      "skill-arcade"
+    ],
+    "loops": [
+      "typing"
+    ],
+    "path": "gdds/big/night_shift_rx.md",
+    "sha256": "050909ab82121c1472f5f585f1d1b7d43d0c95bd66305c7ca40d217360e5ab40",
+    "space": "slots"
+  },
+  {
+    "aux": "schedule",
+    "guides": [
+      "sports"
+    ],
+    "loops": [
+      "ball",
+      "match"
+    ],
+    "path": "gdds/big/pixel_pennant.md",
+    "sha256": "79d3c5294f205523edd3dad1ca35f37f5e02691b0da8b20e814e5bbc1e831577",
+    "space": "continuous"
+  },
+  {
+    "aux": "market",
+    "guides": [
+      "management",
+      "simulation"
+    ],
+    "loops": [
+      "tame"
+    ],
+    "path": "gdds/big/rainbow_hoof.md",
+    "sha256": "284c8cc98095c3ec5baebbe6685186c46986c8682cb5c5e8b0fdc6f9501f16d2",
+    "space": "continuous"
+  },
+  {
+    "aux": "terrain",
+    "guides": [
+      "action-platformer",
+      "puzzle"
+    ],
+    "loops": [
+      "platform_jump"
+    ],
+    "path": "gdds/big/rainwright.md",
+    "sha256": "707e6901a7f1c03d0ce3786a2215d5982dba3740420305b0262353f5f4c6b591",
+    "space": "continuous"
+  },
+  {
+    "aux": "craft",
+    "guides": [
+      "management",
+      "tower-defense"
+    ],
+    "loops": [
+      "waves",
+      "schedule"
+    ],
+    "path": "gdds/big/reef_bistro.md",
+    "sha256": "243586d32fac13a878c8b92b9f7ff3dc00368c414e62085dc9c84c137e4afe13",
+    "space": "grid"
+  },
+  {
+    "aux": "recall",
+    "guides": [
+      "rhythm"
+    ],
+    "loops": [
+      "beat_window"
+    ],
+    "path": "gdds/big/rhythm_of_response.md",
+    "sha256": "a4c913e8f7f17eaae137a240ad5332e3adc3effc02ff3ae64247afef8f03596a",
+    "space": "slots"
+  },
+  {
+    "aux": "combo",
+    "guides": [
+      "action-platformer",
+      "action-rpg"
+    ],
+    "loops": [
+      "melee"
+    ],
+    "path": "gdds/big/seamline.md",
+    "sha256": "8ad37c38790dba05550f391d8ce13f36cbfd636b74e4d4f2f389b86003e388e3",
+    "space": "continuous"
+  },
+  {
+    "aux": "deck_cycle",
+    "guides": [
+      "card-game",
+      "strategy"
+    ],
+    "loops": [
+      "card_battle"
+    ],
+    "path": "gdds/big/siege_deck_2d.md",
+    "sha256": "7af834a2f229c76bd353f7d5c67d6c4c743a07aaf25ae0e38e30145c5f3b47a6",
+    "space": "slots"
+  },
+  {
+    "aux": "gravity",
+    "guides": [
+      "skill-arcade",
+      "puzzle"
+    ],
+    "loops": [
+      "draw_path"
+    ],
+    "path": "gdds/big/snowfall_draw.md",
+    "sha256": "23ed882529b5dcb0368d689d12c7394bbc8b16ea0ac7bc0858ad17d41f076040",
+    "space": "continuous"
+  },
+  {
+    "aux": "combo",
+    "guides": [
+      "metroidvania",
+      "action-platformer"
+    ],
+    "loops": [
+      "melee",
+      "platform_jump"
+    ],
+    "path": "gdds/big/ssitgim.md",
+    "sha256": "c450b29f8dda254e76380a3ebfaf0f11c63c5b8a8674e68fb18efac87b05fe87",
+    "space": "continuous"
+  },
+  {
+    "aux": "equipment",
+    "guides": [
+      "simulation"
+    ],
+    "loops": [
+      "excavation"
+    ],
+    "path": "gdds/big/strata_keepers.md",
+    "sha256": "542e3443a3ad2f9c17e8f93c41860937ced1e4a2f1162ba13eb0281b64673bce",
+    "space": "continuous"
+  },
+  {
+    "aux": "collect",
+    "guides": [
+      "action-platformer"
+    ],
+    "loops": [
+      "grappling"
+    ],
+    "path": "gdds/big/the_librarians_hook.md",
+    "sha256": "0fd380b4515088e10c46e3aca70f1542563aad9dd6d2e452c8da42b34125cd64",
+    "space": "continuous"
+  },
+  {
+    "aux": "run_build",
+    "guides": [
+      "roguelike",
+      "action-platformer"
+    ],
+    "loops": [
+      "melee",
+      "platform_jump"
+    ],
+    "path": "gdds/big/todays_best_spot.md",
+    "sha256": "b9039bdeb62daf68c19dc33da1c1ada49e27b8dedf89997f9a7e9e72baa542c4",
+    "space": "continuous"
+  },
+  {
+    "aux": "stunt",
+    "guides": [
+      "racing"
+    ],
+    "loops": [
+      "vehicle"
+    ],
+    "path": "gdds/big/toybox_rider.md",
+    "sha256": "dbd5cfbe2eecb969a6adc6939e324a2737113042e822b1605b47fc244157dfd8",
+    "space": "continuous"
+  },
+  {
+    "aux": "gravity_turn",
+    "guides": [
+      "metroidvania"
+    ],
+    "loops": [
+      "platform_jump"
+    ],
+    "path": "gdds/big/turning_keep.md",
+    "sha256": "e523bff97b555eca3143679fa4631c2e55f0191e6ae170f35d3a19bf844c5ef2",
+    "space": "continuous"
+  },
+  {
+    "aux": "packing",
+    "guides": [
+      "puzzle"
+    ],
+    "loops": [
+      "constraints"
+    ],
+    "path": "gdds/big/u001_toyfit.md",
+    "sha256": "5f028863f0adadfe5e67ed72d730b22f9d450c3c2c4ebaefde26c41449206823",
+    "space": "grid"
+  },
+  {
+    "aux": "relationship",
+    "guides": [
+      "visual-novel"
+    ],
+    "loops": [
+      "branch_choice"
+    ],
+    "path": "gdds/big/u003_acting_human_again.md",
+    "sha256": "d3a9d7de014d5d0dcbd09e87f6dbf69d9ea44a7c2ad69ef3194a3f20426ab9b1",
+    "space": "slots"
+  },
+  {
+    "aux": "route",
+    "guides": [
+      "management",
+      "factory"
+    ],
+    "loops": [
+      "logistics"
+    ],
+    "path": "gdds/big/wham_bam_logistics.md",
+    "sha256": "4052eaf703e83fba14187682c873f69369979f6b74354628a1afdcae26a165a6",
+    "space": "grid"
+  },
+  {
+    "aux": "topdown_move",
+    "guides": [
+      "adventure"
+    ],
+    "loops": [
+      "photography"
+    ],
+    "path": "gdds/big/whispers_of_the_wild.md",
+    "sha256": "95a53f088006837a8ca0db43dfc5fef2b0a73a57d037b6941fdad9520403fc3e",
+    "space": "continuous"
+  },
+  {
+    "aux": "market",
+    "guides": [
+      "survival",
+      "simulation"
+    ],
+    "loops": [
+      "survival_cycle"
+    ],
+    "path": "gdds/big/wind_winter_camp.md",
+    "sha256": "46fe645063299c18b4f32e7c1e5b23a30d191e96fd37e14f669acd2b5ba9fbd5",
+    "space": "continuous"
+  },
+  {
+    "aux": "logistics",
+    "guides": [
+      "city-builder",
+      "simulation"
+    ],
+    "loops": [
+      "zoning"
+    ],
+    "path": "gdds/big/xl001_edens_debt.md",
+    "sha256": "b16f31eef4b79b7b84db4de58e375aa607f0078fa1f64360c4e58d61f69f99e9",
+    "space": "continuous"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "skill-arcade",
+      "rhythm"
+    ],
+    "loops": [
+      "timing"
+    ],
+    "path": "gdds/small/beat_bistro.md",
+    "sha256": "970df22a7e8eb6eddec3027fcdd7572f2f01a0d46f6f4ffd6584fd288ede35a0",
+    "space": "slots"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "skill-arcade"
+    ],
+    "loops": [
+      "response"
+    ],
+    "path": "gdds/small/bin_bit.md",
+    "sha256": "8a12bde3f2724a90f9822890e91c66d72dd7e68965ffa1cda79736da47326a97",
+    "space": "slots"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "strategy",
+      "puzzle"
+    ],
+    "loops": [
+      "allocation"
+    ],
+    "path": "gdds/small/blackout_dispatch.md",
+    "sha256": "a29166691dacacda8bc8198ba5e6eceb5cb9c8a6c0b0ef2f340264ceb5550d96",
+    "space": "slots"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "memory-game",
+      "skill-arcade"
+    ],
+    "loops": [
+      "recall"
+    ],
+    "path": "gdds/small/blink_count.md",
+    "sha256": "7d63e0da119fe1bb11db4bbb128a317c6ade29ecd97d14786ebc01cf041812d0",
+    "space": "slots"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "skill-arcade"
+    ],
+    "loops": [
+      "response"
+    ],
+    "path": "gdds/small/bloom_or_weed.md",
+    "sha256": "8e17c27278d24cbcb010bb4974b82697a591aa181b4081a662625426307886af",
+    "space": "slots"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "skill-arcade"
+    ],
+    "loops": [
+      "timing"
+    ],
+    "path": "gdds/small/centerline.md",
+    "sha256": "93c9fc92f1c5ecad618879180e822a9b67c5c3aba653559660c7a6cb71dcd27b",
+    "space": "slots"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "skill-arcade",
+      "puzzle"
+    ],
+    "loops": [
+      "tracking"
+    ],
+    "path": "gdds/small/chalk_escape.md",
+    "sha256": "605e243e81a09e4c1bb41e7896a9d222a00b1ba650cd7155f45b185d5e7cef9f",
+    "space": "continuous"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "skill-arcade"
+    ],
+    "loops": [
+      "timing"
+    ],
+    "path": "gdds/small/chord_snap.md",
+    "sha256": "6bb43ce41f10815c00e294409f2b75949aecdeff66c2720329572e47dd3f4ee4",
+    "space": "slots"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "puzzle"
+    ],
+    "loops": [
+      "deduction"
+    ],
+    "path": "gdds/small/clue_lock.md",
+    "sha256": "04cb85e3687ed0cc711af47abf27c9c2ea31d70bda03a55cd358d52541deb86a",
+    "space": "slots"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "puzzle"
+    ],
+    "loops": [
+      "constraints"
+    ],
+    "path": "gdds/small/color_flood.md",
+    "sha256": "fc3e9c48de701912b16c1a981a9e809222825cba564adaef3f4d774489c342fd",
+    "space": "grid"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "puzzle"
+    ],
+    "loops": [
+      "push"
+    ],
+    "path": "gdds/small/crate_corner.md",
+    "sha256": "eaa78defa1f039a3fa92171d6e96553f7e752ef1fc776a832e3285903cde1c7c",
+    "space": "grid"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "skill-arcade"
+    ],
+    "loops": [
+      "tracking"
+    ],
+    "path": "gdds/small/cursor_pursuit.md",
+    "sha256": "3df8a9b9204e24ab6f4dd778cda676e4207bf2d0a70bac7d9d230424c86a8c48",
+    "space": "continuous"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "memory-game"
+    ],
+    "loops": [
+      "recall"
+    ],
+    "path": "gdds/small/echo_three.md",
+    "sha256": "43fb8ee13687faa5bc1b390793d840a1a9217d15c6077d9e5fa42627a30129d1",
+    "space": "slots"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "puzzle",
+      "skill-arcade"
+    ],
+    "loops": [
+      "geometry"
+    ],
+    "path": "gdds/small/equal_slice.md",
+    "sha256": "396e2182fdb9f38454176148bfeb78923bf091779205fd6533a504a48f921207",
+    "space": "continuous"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "board-game",
+      "skill-arcade"
+    ],
+    "loops": [
+      "risk_bank"
+    ],
+    "path": "gdds/small/greedy_die.md",
+    "sha256": "d4c5d7496f59081100fb4c275f86cd5fb006ebd31ef5fcec93f399b520ed66e1",
+    "space": "slots"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "rhythm",
+      "skill-arcade"
+    ],
+    "loops": [
+      "timing",
+      "beat_window"
+    ],
+    "path": "gdds/small/half_beat_bell.md",
+    "sha256": "1b5cb5c987a332b35856619098441eca93447684f8998e9fd599e358402a427b",
+    "space": "slots"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "memory-game",
+      "puzzle"
+    ],
+    "loops": [
+      "recall"
+    ],
+    "path": "gdds/small/hidden_spot.md",
+    "sha256": "287fe99769e5109f840758ab6a1807fa80f728fc91c8e1be864937906f6afc54",
+    "space": "grid"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "memory-game"
+    ],
+    "loops": [
+      "recall"
+    ],
+    "path": "gdds/small/key_under_cups.md",
+    "sha256": "27ef5ddba83b66c0b79494133f2a9fb0f821ea49907fd4ddfbdf035e9b85b554",
+    "space": "slots"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "strategy",
+      "board-game"
+    ],
+    "loops": [
+      "take_away"
+    ],
+    "path": "gdds/small/last_match.md",
+    "sha256": "dd2701b66628681e4d6351a75be924304cefdc9b92b1c2653fb12d11ec5f03b5",
+    "space": "slots"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "puzzle"
+    ],
+    "loops": [
+      "constraints"
+    ],
+    "path": "gdds/small/lighthouse_mirrors.md",
+    "sha256": "649ef0e3190770cdd5b572d61acc0f786db69fa66fd545209bc3c71463d0a7b3",
+    "space": "grid"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "skill-arcade"
+    ],
+    "loops": [
+      "inertia"
+    ],
+    "path": "gdds/small/magnet_dock.md",
+    "sha256": "c2e20a04e7e56317b7a0eb64893c09841ff96e7854a310b4d985920b6445ee76",
+    "space": "continuous"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "puzzle"
+    ],
+    "loops": [
+      "constraints"
+    ],
+    "path": "gdds/small/mini_nonogram.md",
+    "sha256": "746b17148dc54f92bfc961e0266118757df3df902187271f636758070dfea44a",
+    "space": "grid"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "puzzle"
+    ],
+    "loops": [
+      "constraints"
+    ],
+    "path": "gdds/small/mobile_balance.md",
+    "sha256": "4fd961d23f73b3615dbd8e30cc0a012569025e4440bbe5e3f21a83930c4ab450",
+    "space": "grid"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "skill-arcade"
+    ],
+    "loops": [
+      "response"
+    ],
+    "path": "gdds/small/no_response_test.md",
+    "sha256": "3e59ae38a70b20b979dfa2af4c3e88634ad847492cffe5a09ba0dcc54b99a632",
+    "space": "slots"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "skill-arcade"
+    ],
+    "loops": [
+      "response"
+    ],
+    "path": "gdds/small/odd_even_flash.md",
+    "sha256": "8f55eaebb75a224717677bb399baee0109f1eaaebcd3bf9d6d65654c298b36e0",
+    "space": "slots"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "puzzle",
+      "skill-arcade"
+    ],
+    "loops": [
+      "response"
+    ],
+    "path": "gdds/small/odd_patch.md",
+    "sha256": "e1b1945a352d1083e9459356802bfe841ad14f788801d35fbb738a0b7078bd7c",
+    "space": "slots"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "puzzle"
+    ],
+    "loops": [
+      "geometry"
+    ],
+    "path": "gdds/small/one_fold_letter.md",
+    "sha256": "adaf92f1cc253938d1b286a7deffdff4776d1e442b0b8c313899a6adc96d9c27",
+    "space": "continuous"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "puzzle"
+    ],
+    "loops": [
+      "constraints"
+    ],
+    "path": "gdds/small/one_segment_equation.md",
+    "sha256": "5d0a6cb996e6449c753b65ca31f0917b1a9001c5f2525b1c0581bec90c6b0f94",
+    "space": "grid"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "skill-arcade"
+    ],
+    "loops": [
+      "timing"
+    ],
+    "path": "gdds/small/ooga_ooga_tower.md",
+    "sha256": "9a0be5b056500f325397b5e1491843d34ee1cc306a32c6a98db263f135e7be69",
+    "space": "slots"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "skill-arcade"
+    ],
+    "loops": [
+      "lane_switch"
+    ],
+    "path": "gdds/small/orbit.md",
+    "sha256": "d92a2790c1542611d180b3066789300cc2ce1f627dd2c37399c4bde56a1ac7c3",
+    "space": "continuous"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "skill-arcade"
+    ],
+    "loops": [
+      "timing"
+    ],
+    "path": "gdds/small/ozone_dash.md",
+    "sha256": "a73c888ec903dbbfe81c1bd26b6a91f3047dcaebaaaa39c2d75885cd31faa0da",
+    "space": "slots"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "puzzle"
+    ],
+    "loops": [
+      "constraints"
+    ],
+    "path": "gdds/small/pancake_prefix.md",
+    "sha256": "f798b770423d115abb1cdfcbb3476f8240f5f90595b8231aab9e95b44073992b",
+    "space": "grid"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "puzzle",
+      "board-game"
+    ],
+    "loops": [
+      "constraints"
+    ],
+    "path": "gdds/small/peg_garden.md",
+    "sha256": "4863752bb807b661a569d4a0267c3fcc54ae0cedee3515b961d6bbe5b523351e",
+    "space": "grid"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "sports",
+      "skill-arcade"
+    ],
+    "loops": [
+      "inertia"
+    ],
+    "path": "gdds/small/pocket_curling.md",
+    "sha256": "5af57e61ee820e6908d5bee8bfe52850646b20f84b26482e9d251d24129cc56e",
+    "space": "continuous"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "skill-arcade"
+    ],
+    "loops": [
+      "response"
+    ],
+    "path": "gdds/small/reaction_test.md",
+    "sha256": "983289fae734b5e39816c1eb78fdebaaa19db3fa9ac2355240a4fed3d7930b07",
+    "space": "slots"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "skill-arcade"
+    ],
+    "loops": [
+      "timing"
+    ],
+    "path": "gdds/small/rooftop_rumble.md",
+    "sha256": "861a7a901d6828b575f00ccf405069f62842724cf18d252c189a4e91207d0d09",
+    "space": "slots"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "skill-arcade"
+    ],
+    "loops": [
+      "timing"
+    ],
+    "path": "gdds/small/safe_dial.md",
+    "sha256": "6fa64ef2ee61702bd00bdd4dc0203c13a1f169626fb7c1671ad5b5047224d15d",
+    "space": "slots"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "memory-game",
+      "skill-arcade"
+    ],
+    "loops": [
+      "recall"
+    ],
+    "path": "gdds/small/same_or_shift.md",
+    "sha256": "91e1344075efefdad1c2345b8ffec2b35c91eb7f9a6853abe6459755ddcbd5a7",
+    "space": "slots"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "puzzle"
+    ],
+    "loops": [
+      "geometry",
+      "constraints"
+    ],
+    "path": "gdds/small/shadow_pair.md",
+    "sha256": "54060d5a673a7dfa5eb42f69f19620259296b04f01ca19c64d4b78825d7a469a",
+    "space": "continuous"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "skill-arcade"
+    ],
+    "loops": [
+      "tracking"
+    ],
+    "path": "gdds/small/stamp_register.md",
+    "sha256": "9304486736a28f354b935ad26f5f8a15d94b87d3eb7aae82d5f9bb63d0936cb5",
+    "space": "continuous"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "skill-arcade"
+    ],
+    "loops": [
+      "tracking"
+    ],
+    "path": "gdds/small/still_cursor.md",
+    "sha256": "e3a8102fc7b025e7c2acdfa3eb9fefedc6fcd6b702afaa848d046bbe795460a9",
+    "space": "continuous"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "skill-arcade"
+    ],
+    "loops": [
+      "response"
+    ],
+    "path": "gdds/small/three_letter_delivery.md",
+    "sha256": "2e02d820be373b19165a107d7eae46491f5a342250b847d25c89c400ad16ce35",
+    "space": "slots"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "puzzle"
+    ],
+    "loops": [
+      "constraints"
+    ],
+    "path": "gdds/small/three_switches.md",
+    "sha256": "7cf5478b320425d09003a6684514f163cb6681bfac8beec9c92888aa614faf05",
+    "space": "grid"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "puzzle"
+    ],
+    "loops": [
+      "constraints"
+    ],
+    "path": "gdds/small/tile_merge.md",
+    "sha256": "ab4c3c24195c7168ddbfb7a729c0d2f8ceeeea26724514a36f6fa03f64c8321c",
+    "space": "grid"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "puzzle"
+    ],
+    "loops": [
+      "constraints"
+    ],
+    "path": "gdds/small/tiny_moving_van.md",
+    "sha256": "385e0c0944c39127a0218f8795145098b3077c800985b3e51965187c81d4c1be",
+    "space": "grid"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "puzzle"
+    ],
+    "loops": [
+      "deduction"
+    ],
+    "path": "gdds/small/traces_left.md",
+    "sha256": "73451e251cf70164a4da0759ada58817f40505c414ff1774f34b861a9a5a851c",
+    "space": "graph"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "puzzle"
+    ],
+    "loops": [
+      "geometry"
+    ],
+    "path": "gdds/small/untangled_cords.md",
+    "sha256": "a4af0d221476ea2e0825c10aaea3df18193bb98dccb195f81ee40a6f8429c86e",
+    "space": "continuous"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "skill-arcade"
+    ],
+    "loops": [
+      "inertia"
+    ],
+    "path": "gdds/small/warm_ascent.md",
+    "sha256": "2beecd681f248e26437de379b754537f5b2ec9597def706bd48a95072da9f8ba",
+    "space": "continuous"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "skill-arcade"
+    ],
+    "loops": [
+      "response"
+    ],
+    "path": "gdds/small/wheel_steps.md",
+    "sha256": "1f9c52e9b359a869d67cd0223d4edeaf31d2482e21771517ca3f4fcddffac14b",
+    "space": "slots"
+  },
+  {
+    "aux": "-",
+    "guides": [
+      "skill-arcade"
+    ],
+    "loops": [
+      "response"
+    ],
+    "path": "gdds/small/whisper_compass.md",
+    "sha256": "0c9052c9e1c62b48c85a3d14601dcb72305253dd722600adc5253081c7262b91",
+    "space": "slots"
+  }
+]

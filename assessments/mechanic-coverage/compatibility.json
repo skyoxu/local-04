@@ -1,0 +1,222 @@
+[
+  {
+    "expected": "review",
+    "members": [
+      "vehicle",
+      "ranking"
+    ],
+    "phases": {}
+  },
+  {
+    "expected": "review",
+    "members": [
+      "melee",
+      "combo"
+    ],
+    "phases": {}
+  },
+  {
+    "expected": "review",
+    "members": [
+      "platform_jump",
+      "projectile"
+    ],
+    "phases": {}
+  },
+  {
+    "expected": "review",
+    "members": [
+      "ball",
+      "match"
+    ],
+    "phases": {}
+  },
+  {
+    "expected": "review",
+    "members": [
+      "market",
+      "schedule"
+    ],
+    "phases": {}
+  },
+  {
+    "expected": "review",
+    "members": [
+      "turn_combat",
+      "growth"
+    ],
+    "phases": {}
+  },
+  {
+    "expected": "review",
+    "members": [
+      "card_battle",
+      "deck_cycle"
+    ],
+    "phases": {}
+  },
+  {
+    "expected": "review",
+    "members": [
+      "grid_place",
+      "waves"
+    ],
+    "phases": {
+      "waves": "later"
+    }
+  },
+  {
+    "expected": "review",
+    "members": [
+      "branch_choice",
+      "relationship"
+    ],
+    "phases": {}
+  },
+  {
+    "expected": "review",
+    "members": [
+      "topdown_move",
+      "melee"
+    ],
+    "phases": {
+      "melee": "later"
+    }
+  },
+  {
+    "expected": "review",
+    "members": [
+      "constraints",
+      "packing"
+    ],
+    "phases": {}
+  },
+  {
+    "expected": "review",
+    "members": [
+      "response",
+      "timing"
+    ],
+    "phases": {}
+  },
+  {
+    "expected": "exclusive",
+    "members": [
+      "ranged",
+      "projectile"
+    ]
+  },
+  {
+    "expected": "exclusive",
+    "members": [
+      "vehicle",
+      "circuit_drive"
+    ]
+  },
+  {
+    "expected": "exclusive",
+    "members": [
+      "orders",
+      "auto"
+    ]
+  },
+  {
+    "expected": "input",
+    "members": [
+      "grid_place",
+      "waves"
+    ]
+  },
+  {
+    "expected": "camera",
+    "members": [
+      "topdown_move",
+      "melee"
+    ]
+  },
+  {
+    "expected": "clock",
+    "members": [
+      "tactics",
+      "melee"
+    ]
+  },
+  {
+    "expected": "input",
+    "members": [
+      "topdown_move",
+      "combo"
+    ]
+  },
+  {
+    "expected": "provider",
+    "members": [
+      "market",
+      "ranking"
+    ]
+  },
+  {
+    "expected": "camera",
+    "members": [
+      "ball",
+      "vehicle"
+    ]
+  },
+  {
+    "bindings": {
+      "response": {
+        "inputs": {
+          "answer": "shared"
+        }
+      },
+      "timing": {
+        "inputs": {
+          "tap": "shared"
+        }
+      }
+    },
+    "expected": "input",
+    "members": [
+      "response",
+      "timing"
+    ]
+  },
+  {
+    "bindings": {
+      "response": {
+        "state": {
+          "trials": "shared"
+        }
+      },
+      "timing": {
+        "state": {
+          "attempts": "shared"
+        }
+      }
+    },
+    "expected": "state",
+    "members": [
+      "response",
+      "timing"
+    ]
+  },
+  {
+    "bindings": {
+      "response": {
+        "slots": {
+          "response_rules": "shared"
+        }
+      },
+      "timing": {
+        "slots": {
+          "timing_rules": "shared"
+        }
+      }
+    },
+    "expected": "slot",
+    "members": [
+      "response",
+      "timing"
+    ]
+  }
+]

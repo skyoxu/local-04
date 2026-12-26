@@ -43,6 +43,8 @@
 
 - ADR-0052 八维机制深化与组合校验 — `docs/adr/ADR-0052-mechanics-depth.md`
 
+- ADR-0053 独立的机制候选推导和同稿评测 — `docs/adr/ADR-0053-mechanic-inference.md`
+
 ## 附录（Addenda）
 - ADR-0005 Addendum: Godot+C# 质量门禁补充 — `docs/adr/addenda/ADR-0005-godot-quality-gates-addendum.md`
 - ADR-0006 Addendum: Godot 数据存储补充 — `docs/adr/addenda/ADR-0006-godot-data-storage-addendum.md`

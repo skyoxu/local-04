@@ -1,5 +1,7 @@
 # 八维机制候选包 4.0.0
 
+[独立的整稿推导入口](inference.md) 复用本包并另行读取 25 套机制和两份指南。下列统计只针对原包。
+
 [44 份指南、39 套骨架、16 套组合](depth.md) · [清单](v4/manifest.json) · [八维结构](../contracts/local-kb-mechanic-profile.v4.schema.json) · [ADR-0052](../../docs/adr/ADR-0052-mechanics-depth.md)
 
 默认 4.0.0，共 39 套骨架和 6 个轻预设。使用 Python 3.11+ 从 Local 04 仓根执行。依赖 v3 及其下列固定材料。通用只读导出不包含独立候选工具。主目录指针不变，全部机制仅供对照，H2 关闭。
