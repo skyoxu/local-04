@@ -2,13 +2,13 @@
 
 [候选清单](semantic/manifest.json) · [组合复核](pairing.md) · [ADR-0056](../../docs/adr/ADR-0056-mechanic-semantic.md) · [分组评测](../../assessments/mechanic-coverage/semantic.md)
 
-从仓库根目录，用 Python 3.11+ 运行。当前默认 1.3.0。继续使用 77 套机制、46 份指南和 13 份条件变体。每套机制至少有一组中文、一组英文检索条件。规则为 Local 04 自编，版本清单固定原件。沿用原条目来源、角色和许可。无需网络或评测语料。
+从仓库根目录，用 Python 3.11+ 运行。当前默认 [1.4.0](hybrid.md)。复验 1.3.0 时指定版本。继续使用 77 套机制、46 份指南和 13 份条件变体。每套机制至少有一组中文、一组英文检索条件。规则为 Local 04 自编，版本清单固定原件。沿用原条目来源、角色和许可。无需网络或评测语料。
 
 ```powershell
-python -B kb/tool/mechanic_infer.py list
-python -B kb/tool/mechanic_infer.py infer C:\design\brief.md
+python -B kb/tool/mechanic_infer.py --edition 1.3.0 list
+python -B kb/tool/mechanic_infer.py --edition 1.3.0 infer C:\design\brief.md
 python -B kb/tool/mechanic_infer.py --edition 1.2.0 infer C:\design\brief.md
-python -B kb/tool/mechanic_infer.py check kb/mechanics/examples/platform-owner.json
+python -B kb/tool/mechanic_infer.py --edition 1.3.0 check kb/mechanics/examples/platform-owner.json
 ```
 
 ## 判断一条建议是否可靠

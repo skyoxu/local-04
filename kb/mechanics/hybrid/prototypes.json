@@ -1,0 +1,498 @@
+{
+  "guides": {
+    "action-platformer": {
+      "en": "Run and jump between ledges, collect treasures in themed stages and cross hazardous gaps to reach the exit.",
+      "zh": "跑跳闯关，跨越断崖，穿行平台收集宝物抵达终点。"
+    },
+    "action-rpg": {
+      "en": "Fight in real time, dodge attacks and improve a hero through better gear and abilities.",
+      "zh": "实时战斗与闪避，依靠装备和技能养成角色。"
+    },
+    "adventure": {
+      "en": "Investigate locations, talk to strangers, combine items and uncover a story through exploration.",
+      "zh": "探索场景，交谈调查，组合道具解开故事。"
+    },
+    "auto-battler": {
+      "en": "Recruit allies and arrange their formation, then watch automated combat between teams.",
+      "zh": "招募队友布置阵型，开战后自动对决。"
+    },
+    "base-building": {
+      "en": "Expand a settlement by placing structures around a core and managing construction costs.",
+      "zh": "安排建筑占地与造价，扩张营地。"
+    },
+    "board-game": {
+      "en": "Take turns with tokens, pieces and dice under rules shared by all seats.",
+      "zh": "轮流移动棋子，按桌面规则结算骰子。"
+    },
+    "bullet-hell": {
+      "en": "Dodge dense spreads of bullets, weave through gaps and retaliate against a boss.",
+      "zh": "密集火力中穿过空隙，一面闪避一面反击。"
+    },
+    "card-game": {
+      "en": "Draw from a deck, choose a hand to play and resolve card effects in sequence.",
+      "zh": "抽牌组牌，消耗手牌并顺序结算效果。"
+    },
+    "city-builder": {
+      "en": "Plan districts and public services for a growing population and balance the city budget.",
+      "zh": "规划街区公共设施，平衡人口与城市预算。"
+    },
+    "dungeon-crawler": {
+      "en": "Explore a maze of dangerous rooms, map floors and defeat monsters for treasure.",
+      "zh": "逐层探索迷宫，击败怪物寻找宝藏。"
+    },
+    "experimental": {
+      "en": "Discover unexpected interaction rules through playful manipulation of an abstract space.",
+      "zh": "在抽象空间探索非常规交互规则。"
+    },
+    "factory": {
+      "en": "Automate assembly, process raw resources and transport products between machines.",
+      "zh": "流水线加工原材料，自动输送成品。"
+    },
+    "farming": {
+      "en": "Sow seeds, tend crops and raise livestock through seasonal harvests.",
+      "zh": "播种浇水收割，饲养牲畜，随季节耕作。"
+    },
+    "fighting": {
+      "en": "Duel an opponent across rounds by chaining strikes, blocking blows and punishing mistakes.",
+      "zh": "双方格斗，连招格挡并抓住反击时机。"
+    },
+    "first-person-shooter": {
+      "en": "Look through a weapon sight, fire from cover and reload in a first person view.",
+      "zh": "第一视角瞄准射击，利用掩体换弹。"
+    },
+    "grand-strategy": {
+      "en": "Lead a nation across a world map through diplomacy, military conquest and a long campaign.",
+      "zh": "统领国家，外交结盟与战略征服。"
+    },
+    "horror": {
+      "en": "Evade unsettling threats, endure fear and explore terrifying dark environments with limited supplies.",
+      "zh": "恐惧压迫中避开威胁，探索阴暗场景。"
+    },
+    "idle-incremental": {
+      "en": "Earn passive income over time and reinvest it in faster automated output.",
+      "zh": "离线收益用于升级产能和自动生产。"
+    },
+    "life-sim": {
+      "en": "Plan daily routines, nurture friendships, work and care for a household.",
+      "zh": "生活作息，照料家庭，工作和社交。"
+    },
+    "management": {
+      "en": "Schedule employees, allocate a limited budget and keep a business profitable.",
+      "zh": "排班调度，预算分配和经营利润。"
+    },
+    "match-3": {
+      "en": "Swap adjacent tiles to clear matching colors in chains of three or more.",
+      "zh": "交换相邻格，同色三连消除。"
+    },
+    "memory-game": {
+      "en": "Study an arrangement, hide it and reproduce its positions or order.",
+      "zh": "记下排列，遮挡后复原位置或顺序。"
+    },
+    "metroidvania": {
+      "en": "Return to previously blocked routes after gaining movement abilities in an interconnected world.",
+      "zh": "获得移动能力后折返，解锁相连区域。"
+    },
+    "moba": {
+      "en": "Control a champion in team fights, farm minions in lanes and destroy an opposing base.",
+      "zh": "分路补兵，控制英雄团战推塔拆基地。"
+    },
+    "party-game": {
+      "en": "Friends compete in quick challenges or debate hidden roles and vote together.",
+      "zh": "好友轮换小游戏，推理身份并投票。"
+    },
+    "party-rpg": {
+      "en": "Choose complementary roles for a party and command allies in battles with distinct abilities.",
+      "zh": "队伍职业互补，指挥伙伴轮流施放技能。"
+    },
+    "puzzle": {
+      "en": "Manipulate pieces or reason from clues to find a solution that satisfies every constraint.",
+      "zh": "推理线索，调整机关，满足条件解谜。"
+    },
+    "racing": {
+      "en": "Overtake rivals on a track and finish the race with the fastest lap.",
+      "zh": "赛道驾驶超车，比拼圈速。"
+    },
+    "rhythm": {
+      "en": "Time inputs to music and keep a streak by hitting notes on the beat.",
+      "zh": "跟随音乐节拍敲击音符保持连击。"
+    },
+    "roguelike": {
+      "en": "Adapt a build to procedural encounters and random upgrades before permanent death resets the run.",
+      "zh": "随机路线与局内构筑，死亡后重开。"
+    },
+    "rpg": {
+      "en": "Improve character statistics, learn skills and equip a party while advancing through quests.",
+      "zh": "角色属性成长，学习技能，穿戴装备完成任务。"
+    },
+    "rts": {
+      "en": "Command an army in real time while workers collect resources and construct a base.",
+      "zh": "实时调兵，工人采集资源并建立基地。"
+    },
+    "sandbox": {
+      "en": "Gather materials, build freely and reshape an open environment without prescribed goals.",
+      "zh": "自由采集建造，改造开放世界。"
+    },
+    "shooter": {
+      "en": "Aim at targets, fire shots and destroy enemy formations while avoiding incoming projectiles.",
+      "zh": "开火击中目标，摧毁敌人编队，躲避飞弹。"
+    },
+    "simulation": {
+      "en": "Model interacting systems whose changing conditions and feedback determine outcomes.",
+      "zh": "模拟多个系统相互影响的动态结果。"
+    },
+    "skill-arcade": {
+      "en": "React quickly, time precise inputs and chase a high score during short sessions with limited lives.",
+      "zh": "短局限命，快速反应并争夺高分。"
+    },
+    "soulslike": {
+      "en": "Manage stamina during demanding fights and return from a checkpoint to recover lost progress.",
+      "zh": "消耗精力迎战强敌，从存档点复活找回损失。"
+    },
+    "sports": {
+      "en": "Pass a ball between teammates, defend a goal and score against an opposing team.",
+      "zh": "球队配合传球防守，比拼得分。"
+    },
+    "stealth": {
+      "en": "Avoid detection, hide from patrolling guards and escape alarms by breaking line of sight.",
+      "zh": "躲避巡逻警卫，离开视线解除警报。"
+    },
+    "strategy": {
+      "en": "Plan resource commitments, anticipate rival decisions and outmaneuver opposing forces.",
+      "zh": "筹划资源，预判敌人决策并调度兵力。"
+    },
+    "survival": {
+      "en": "Gather scarce supplies, manage exposure and stay alive through hostile conditions.",
+      "zh": "搜集稀缺补给，恶劣环境中维持生命。"
+    },
+    "survivor-arena": {
+      "en": "Reposition continuously while automatic weapons clear crowds and choices improve the build.",
+      "zh": "走位避开敌群，自动攻击并选择升级。"
+    },
+    "text-based": {
+      "en": "Read descriptions and type commands to interact with locations and objects.",
+      "zh": "阅读文字描述，输入指令操作物品。"
+    },
+    "tower-defense": {
+      "en": "Place defenses along a path to stop waves of invaders before they reach the base.",
+      "zh": "沿路线部署防御塔，阻挡多波来敌。"
+    },
+    "turn-based-tactics": {
+      "en": "Move a squad on a grid in alternating turns using cover and action points.",
+      "zh": "回合制战棋，移动小队利用掩体和行动点。"
+    },
+    "visual-novel": {
+      "en": "Read branching dialogue, make relationship choices and unlock different endings.",
+      "zh": "阅读对话分支，选择关系与结局。"
+    }
+  },
+  "items": {
+    "aim_evade": {
+      "en": "Weave through an incoming barrage while aiming at the gaps in a moving formation and dodging patterns of hostile fire.",
+      "zh": "在瞄准攻击和躲开威胁之间选择。避开危险区后取得下一次攻击窗口"
+    },
+    "allocation": {
+      "en": "Divide a scarce allowance between competing priorities before distributing the remaining budget to cover shortages.",
+      "zh": "将有限预算分配给多个目标以避免损失。锁定分配，先保护再扣损耗并结算下轮"
+    },
+    "auto": {
+      "en": "Commit a formation before combat then watch allies engage enemies automatically without direct control.",
+      "zh": "确定站位与目标偏好后锁定阵容。按威胁评分与稳定编号选合法目标，依次结算直到回合结束"
+    },
+    "autonomy": {
+      "en": "Simulated residents independently weigh personal needs against available jobs and reserve shared facilities.",
+      "zh": "调整服务与激励并观察个体需求变化。决策步读取有效规则快照，按需求和代价评分，原子预留资源并在行动结束后更新需求"
+    },
+    "ball": {
+      "en": "Redirect a rolling ball with a pass or tackle then shoot past the defender to score a goal.",
+      "zh": "选择传球方向、力度和接球点。释放持球权，按冲量推进并在接触时更新归属"
+    },
+    "beat_window": {
+      "en": "Synchronize a strike to the pulse of the soundtrack and grade each musical cue by its timing error.",
+      "zh": "判断何时按下对应轨道按键。按音频游标判定并推进下一音符"
+    },
+    "branch_choice": {
+      "en": "A decision changes who trusts the speaker and unlocks alternate scenes with consequences in a later chapter.",
+      "zh": "从满足条件的选项中作出选择。写入选择标记并进入目标节点"
+    },
+    "capture": {
+      "en": "Weaken a creature and attempt to recruit it to an available roster slot.",
+      "zh": "在资格和容量限制下选择收服对象。先核验目标状态与空位再转移阵营"
+    },
+    "card_battle": {
+      "en": "Spend energy to play a card from the hand and resolve its effect against an opponent before ending the turn.",
+      "zh": "选牌并确认目标。扣费一次并结算有效牌"
+    },
+    "cascade": {
+      "en": "Align neighboring pieces by color so a completed group disappears and falling replacements trigger another clear.",
+      "zh": "交换相邻格以触发消除。合法交换扣一步，同批去重后消除、下落、补齐并重判直至稳定"
+    },
+    "chain_blast": {
+      "en": "Arm a charge and let its blast trigger nearby explosives while avoiding duplicate detonations.",
+      "zh": "选择布置点与引爆时机。按距离逐层扩展影响范围，触发相邻对象并登记访问集合"
+    },
+    "circuit_drive": {
+      "en": "Race across successive gates in order to finish a lap, reduce split times and reach the finish line.",
+      "zh": "选择入弯路线和制动点。按序通过全部检查门后过线计圈"
+    },
+    "collect": {
+      "en": "Pick up a scattered item and record each unique collectible once.",
+      "zh": "选择接近或拾取可收集对象。核对唯一实例编号与容量，先提交入库回执，再移除场景对象"
+    },
+    "combo": {
+      "en": "Cancel a strike into a follow up during the allowed window to continue a chain of hits.",
+      "zh": "在命中确认窗口接续招式或取消。在判定帧校验命中、体力快照与分支，提交唯一后续请求，由宿主统一扣费"
+    },
+    "companion": {
+      "en": "Issue a command to a bonded ally and wait for the helper to report back from the assigned work site.",
+      "zh": "在可控伙伴之间切换并指派工作地点。验证归属与可达性，预留工位再派发命令，收到同编号回执后释放工位"
+    },
+    "constraints": {
+      "en": "Rearrange interlocking pieces under fixed rules until each switch, connection and target satisfies the puzzle.",
+      "zh": "选择合法变换或撤销一步。保存前态后扣步并重新检查全局约束，撤销回滚"
+    },
+    "craft": {
+      "en": "Combine ingredients according to a recipe and consume the required material once.",
+      "zh": "选材料与配方并确认批量。采集入库，制作时先验容量再一起扣料入库"
+    },
+    "deck_cycle": {
+      "en": "Shuffle a discard pile back into the draw stack when the hand needs new cards.",
+      "zh": "挑选出牌顺序并控制抽弃循环。支付费用，按队列结算后移入弃牌堆，抽空时按规则回洗"
+    },
+    "deduction": {
+      "en": "Compare testimony and observed evidence to eliminate possibilities, infer hidden rules and identify the only consistent explanation.",
+      "zh": "选择一条假设并用有限试验排除可能。按隐藏目标计算反馈，更新证据及剩余试次"
+    },
+    "disguise": {
+      "en": "Wear a stolen uniform to assume another identity, deceive witnesses and pass a restricted checkpoint.",
+      "zh": "选择临时身份并权衡暴露风险。根据区域权限判定通行，目击或超时增加怀疑"
+    },
+    "draw_path": {
+      "en": "Trace a stroke with the pointer to build a temporary ramp and redirect a moving object along the painted curve.",
+      "zh": "在可用预算内绘制一段通行曲线。按有效长度扣费并将曲线交给宿主运动求解器"
+    },
+    "equipment": {
+      "en": "Swap weapons or armor between inventory and loadout slots to modify the wearer's statistics.",
+      "zh": "选择穿戴、替换或使用物品。先验槽位与容量再原子交换，使用时扣除数量"
+    },
+    "excavation": {
+      "en": "Choose pressure and tools to expose buried artifacts layer by layer without damaging fragile material.",
+      "zh": "辨认材料后选择工具、施力和清理顺序。逐笔检测当前层遮挡与材质，按力度移除覆盖层并扣除完整度，暴露目标后提交采集"
+    },
+    "fishing": {
+      "en": "Cast a line and reel in the catch while keeping tension below the breaking limit.",
+      "zh": "在张力限制下决定收线或松线。逐步结算距离和脱钩风险"
+    },
+    "geometry": {
+      "en": "Rotate shapes around a pivot or reflect them across an axis until edges overlap the outline.",
+      "zh": "选择切线、顶点或变换使图形满足约束。预览合法后原子更新几何并计算目标误差"
+    },
+    "grappling": {
+      "en": "Fire a hook toward an anchor and swing on a taut cable, releasing to carry momentum over a gap.",
+      "zh": "选择可达锚点与松钩时机。固定步按绳长约束位置，松开保留切向速度"
+    },
+    "gravity": {
+      "en": "A falling body gains downward velocity until reaching terminal speed or touching the floor.",
+      "zh": "选择释放时点改变落点。沿重力方向按固定步积分并限速，扫掠地面接触后消除法向速度"
+    },
+    "gravity_turn": {
+      "en": "Invert the pull of gravity and reinterpret which surface is the floor.",
+      "zh": "选择旋转区域和时机。在固定步边界更新方向并重新检查支撑"
+    },
+    "grid_explore": {
+      "en": "Visit adjacent cells and reveal unexplored rooms of a maze while recording the map.",
+      "zh": "选择一个相邻格。合法移动推进一回合并揭示区域"
+    },
+    "grid_place": {
+      "en": "Select a valid footprint on a board, rotate the building and occupy free squares without overlap.",
+      "zh": "决定建造的格子和时机。合法放置时同步扣费并登记占用"
+    },
+    "growth": {
+      "en": "Earn experience from a victory and spend skill points to improve persistent attributes.",
+      "zh": "选择本级的属性投入。消耗可用点并重算派生属性"
+    },
+    "inertia": {
+      "en": "Accelerate along a rail and coast toward a narrow stop, braking before momentum carries the marker too far.",
+      "zh": "通过按住和释放控制速度及停止点。按固定步积分速度，检查目标区间与静止阈值"
+    },
+    "lane_switch": {
+      "en": "Shift sideways to another lane to thread through traffic and avoid incoming barriers.",
+      "zh": "判断障碍逼近时间并选择换道。固定步更新位置并测试过渡段扫掠碰撞"
+    },
+    "light_shadow": {
+      "en": "Project a shadow that hardens into a temporary foothold under a moving light.",
+      "zh": "调节光向和焦距选择可形成落脚点的轮廓。遮挡测试后生成有效投影并通知宿主替换支撑面"
+    },
+    "logistics": {
+      "en": "Haul supplies between a depot and a workshop, scheduling shipments through routes with limited capacity.",
+      "zh": "分配原料与运力满足下游订单。预留目的地容量，出库转在途，到货入账"
+    },
+    "market": {
+      "en": "Buy low and resell stock as demand shifts, tracking currency, exchange prices and profit.",
+      "zh": "比较报价与库存后买卖。锁定报价并原子转移货物和货币，成交后再更新价格"
+    },
+    "match": {
+      "en": "Opposing teams compete through timed halves with a scoreboard, tied rounds and a final winner.",
+      "zh": "按赛制选择开球、复核或恢复。裁判确认有效进球后按事件编号记分，时间到后比较比分"
+    },
+    "melee": {
+      "en": "Close the distance, strike a rival within reach, then block a counterblow during recovery and chain a follow up.",
+      "zh": "权衡近身攻击与闪避。攻击起手扣耐力，生效帧按目标去重结算"
+    },
+    "needs": {
+      "en": "Track hunger and fatigue while food and sleep restore essential reserves.",
+      "zh": "选择补给或暂避恶劣环境。按固定周期扣饱食并结算暴露伤害，补给恢复存量"
+    },
+    "orders": {
+      "en": "Select several units and dispatch the group to a destination, issuing commands while the battle keeps running.",
+      "zh": "框选可控编队并指定目标格。按路径推动编队，占点后结算补给"
+    },
+    "packing": {
+      "en": "Fit oddly shaped objects into the remaining space of a backpack without overlapping other contents.",
+      "zh": "选择朝向和落点完成形状覆盖。逐格验证边界及重叠后一次占用"
+    },
+    "paint": {
+      "en": "Spray pigment onto a surface until enough area changes color.",
+      "zh": "在面积、颜色与耗料间取舍。按笔刷覆盖并集更新颜色和有效面积，按实际喷涂扣料"
+    },
+    "photography": {
+      "en": "Center a subject in the viewfinder, adjust framing and capture a picture when it is visible.",
+      "zh": "选择拍摄角度与曝光时机。将可见目标投射到取景框并评估清晰度"
+    },
+    "platform_jump": {
+      "en": "Launch from a ledge and control height in midair to land safely on a moving surface above a gap.",
+      "zh": "选择起跳时机和空中横移。跨越间隙并落到下一平台"
+    },
+    "production": {
+      "en": "Turn raw inputs into finished products in repeated batches, expanding capacity as processing completes.",
+      "zh": "比较保留余额与购买升级。每个新周期按已生效速率结算一次"
+    },
+    "projectile": {
+      "en": "Launch a missile toward a moving target and integrate flight until impact, collision or expiry.",
+      "zh": "预判移动路径选择发射点和方向。成功生成后扣弹，逐步扫掠路径，首次有效接触提交命中"
+    },
+    "proximity_attack": {
+      "en": "Move into range and let a nearby foe trigger an automatic strike when the cooldown is ready.",
+      "zh": "通过站位和姿态控制自动出招。每个物理步筛选半径内可见敌人，按距离及稳定编号锁定，前摇完成后复验距离再提交一次攻击请求并进入冷却"
+    },
+    "pursuit": {
+      "en": "A sentry patrols a route, spots an intruder and gives chase until the trail goes cold and alert subsides.",
+      "zh": "在视线遮挡和发声诱导之间取舍。视野或噪声累积警觉，失去线索后搜索并衰减"
+    },
+    "push": {
+      "en": "Shove a heavy block from behind onto a marked square without trapping it against a wall.",
+      "zh": "在走位、推箱与撤销间选择。前格有箱且后格为空时原子提交人箱位置和历史"
+    },
+    "quest": {
+      "en": "Accept a mission, check each objective and collect the reward at the quest giver.",
+      "zh": "选择已解锁的目标并提交完成证据。核对前置与计数后登记领取并开放后续节点"
+    },
+    "ranged": {
+      "en": "Line up a shot on a distant target, fire the weapon, retreat to cover and reload before the next burst.",
+      "zh": "选择开火或利用掩体换弹。发射扣一发，射线击中后结算，换弹从备弹转移"
+    },
+    "ranking": {
+      "en": "Compare finish times and update the leaderboard after the result becomes final.",
+      "zh": "查看有效差距并选择超车时机。先比较完赛时间，未完赛按有效圈、检查点、段内距离排序"
+    },
+    "recall": {
+      "en": "Observe a pattern during a brief preview and reproduce the hidden sequence from memory after it vanishes.",
+      "zh": "记住观察阶段的信息并在遮蔽后复现。关闭展示后按顺序或位置对照隐藏快照"
+    },
+    "relationship": {
+      "en": "Earn trust or lose affinity with a character by keeping promises.",
+      "zh": "确认互动对指定关系的影响。按目标及事件编号累计变化，跨越阈值时解锁对应选项"
+    },
+    "research": {
+      "en": "Invest resources to unlock a technology after all prerequisite discoveries are complete.",
+      "zh": "选择前置已满足且负担得起的科技。校验无环图与前置，累计研究点并在阈值处一次解锁"
+    },
+    "response": {
+      "en": "Wait for a signal, respond with the matching button, and withhold the response to a decoy.",
+      "zh": "按提示选择对应按键或保持不动。提示到期或首次响应时按分类规则计一次结果"
+    },
+    "risk_bank": {
+      "en": "Decide whether to secure accumulated winnings or gamble on another draw and risk losing the entire stake.",
+      "zh": "选择继续承受风险或兑现暂存收益。按结果增长或清空暂存分数，兑现后结束本轮"
+    },
+    "route": {
+      "en": "Connect a sequence of waypoints to form a valid path around obstacles before committing to the journey.",
+      "zh": "在可见图上依次选取通行点。先验证连通性，再逐段扣除成本并揭示邻域"
+    },
+    "run_build": {
+      "en": "Pick a different upgrade between encounters, combine random rewards for the current run and start over on defeat.",
+      "zh": "从当前可达节点挑选风险和奖励。按种子生成候选，选定后扣一次选择并写入本局构筑"
+    },
+    "schedule": {
+      "en": "Reserve a time slot for a task, assign a worker and prevent overlapping appointments before the deadline.",
+      "zh": "选择工位、顺序与开工时间。到期按优先级及入队顺序占用容量，完成后释放工位并登记产物"
+    },
+    "slide": {
+      "en": "Commit to a direction and glide in a straight line until a solid obstacle stops the motion.",
+      "zh": "选择一条可通行方向。逐格探测直至阻挡，一次提交整段路径"
+    },
+    "stunt": {
+      "en": "Perform an aerial trick and score it only after a clean landing.",
+      "zh": "在腾空时间与安全落地间取舍。空中动作按顺序累积暂存分，落地核实姿态后一次转正"
+    },
+    "survival_cycle": {
+      "en": "During daylight gather supplies and maintain shelter through the night, spending provisions at dawn.",
+      "zh": "日间收集并决定夜间避难或消耗补给。阶段切换时按库存与避难条件结算损耗"
+    },
+    "tactics": {
+      "en": "Plan where each squad member ends a turn on a battlefield of hexes, spend action points and flank from cover.",
+      "zh": "比较掩体移动与射程攻击。按实际路径或合法攻击扣点，结束时轮换单位"
+    },
+    "take_away": {
+      "en": "Alternate removing a limited number of tokens from a heap until the last token decides the winner.",
+      "zh": "依据剩余数量和末取规则选择本轮取量。确认合法集合内的正整数并扣减，清空时按末取胜负规则判胜，否则换手"
+    },
+    "tame": {
+      "en": "Read a wild animal's mood and patiently build a bond until it accepts the handler.",
+      "zh": "观察情绪后选择互动方法或暂时退开。按距离、情绪和冷却调整信任值，过阈值后只发送一次驯服证据"
+    },
+    "terrain": {
+      "en": "Modify the ground and safely remove temporary platforms beneath standing characters.",
+      "zh": "选择地点改变地表通行规则。登记有效期并通知宿主更新通行图"
+    },
+    "third_person": {
+      "en": "Guide a character through a three dimensional scene relative to an orbiting camera behind the avatar.",
+      "zh": "转动视角并决定前进与跳跃方向。穿越高度差并按顺序触发路标"
+    },
+    "timing": {
+      "en": "Release a held input as a moving marker passes through a narrow interval to earn a perfect judgment.",
+      "zh": "观察移动标记或预告，选择按下或松开的时点。按单调仿真钟比较输入边沿和目标窗"
+    },
+    "topdown_move": {
+      "en": "Steer an avatar in two axes from above, avoid obstacles and interact with nearby scenery.",
+      "zh": "选择绕行方向和交互位置。穿过可行区域并触及目标点"
+    },
+    "tracking": {
+      "en": "Keep a reticle centered on an erratic moving object until the required tracking time elapses.",
+      "zh": "移动或保持指针以满足连续区域约束。逐段采样路径并累计越界或偏差"
+    },
+    "triage": {
+      "en": "Sort urgent requests and treat a critical patient before the remaining waiting time expires.",
+      "zh": "按期限和剩余处理量决定是否抢占任务。时钟同时推进所有期限，按稳定顺序结算到期，再为可用工位分配有效任务"
+    },
+    "turn_combat": {
+      "en": "Resolve party commands in initiative order, choose attacks and healing for each round, then let opponents act.",
+      "zh": "按行动顺序选择技能与目标。结算技能费用和效果后移交行动权"
+    },
+    "typing": {
+      "en": "Enter the displayed words on the keyboard, correcting letters before the timer expires.",
+      "zh": "选择目标并输入对应字符。按顺序比对输入，完整匹配后一次确认"
+    },
+    "vehicle": {
+      "en": "Control steering and throttle on a winding road, applying the brakes to prevent a skid around a corner.",
+      "zh": "权衡入弯制动与出弯加速。先限幅转向，施加牵引与制动，再积分车速并扣燃料"
+    },
+    "waves": {
+      "en": "Defend a base as successive groups of enemies advance toward it, clearing attackers before the next wave.",
+      "zh": "安排塔位和索敌优先级。保留路径才扣费落塔，按波生成，敌人到达终点扣生命"
+    },
+    "zoning": {
+      "en": "Draw a district boundary and regulate which activities are allowed within each region.",
+      "zh": "绘制区域边界并设定使用权限和优先级。检查闭合、重叠和总面积后原子写入新规则版本，通知区域内实体"
+    }
+  }
+}

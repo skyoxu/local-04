@@ -9,7 +9,7 @@ else:
 
 class RetrievalCLI(unittest.TestCase):
     def test_default(self):
-        result = cli("list", root=None, script="mechanic_infer.py")
+        result = cli("--edition", "1.3.0", "list", root=None, script="mechanic_infer.py")
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertEqual(parse(result.stdout)["inference_version"], "1.3.0")
 

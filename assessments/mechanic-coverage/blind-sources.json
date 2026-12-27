@@ -1,0 +1,65 @@
+[
+  {
+    "coverage": "Briefing, interactive simulation and mission debrief.",
+    "file": "doc0.md",
+    "license": "cc-by-4.0",
+    "project": "BREACH",
+    "revision": "b0b621ec84246a6c56225ce28bf99418a48feac2",
+    "sha256": "3ce6495a4c5df4b3b270715a4ff96bb7947123a48a053a48c44db0283b78eb88",
+    "url": "https://github.com/breach-game/docs/blob/b0b621ec84246a6c56225ce28bf99418a48feac2/gdd/game-design-document.en.md"
+  },
+  {
+    "coverage": "Flight, collision, combat and mission goals.",
+    "file": "doc19.md",
+    "license": "mit",
+    "project": "Paper Star",
+    "revision": "7269501b81a4db9496bc23308e2285a0599b3cef",
+    "sha256": "cfc5b5f0ec9cfdc4ed6e24053780e5340a7ba5316a4e54b6f37ccb609056e069",
+    "url": "https://github.com/PaperStar/GDD/blob/7269501b81a4db9496bc23308e2285a0599b3cef/README.md"
+  },
+  {
+    "coverage": "Non-lethal moves, resource cycle and loss conditions.",
+    "file": "doc40.md",
+    "license": "cc-by-4.0",
+    "project": "STRAIN",
+    "revision": "f28148c6bedf2bc25ac6cc56a86b059a55e6e8bc",
+    "sha256": "fa4620959c95484b80fb8d66ee9eb1948367302d6f81d0ba21de61a37dfe6728",
+    "url": "https://github.com/poleaxe0224/STRAIN-Game-Design-Document/blob/f28148c6bedf2bc25ac6cc56a86b059a55e6e8bc/README.md"
+  },
+  {
+    "coverage": "Preparation, escalating threats and optional endings.",
+    "file": "doc54.md",
+    "license": "apache-2.0",
+    "project": "The Others",
+    "revision": "4839b192ed75e3a34bc8e94ce82e00a795eeaa63",
+    "sha256": "2841d6d2df4388c66547865cd7bca3e38a1d2d5e6098687cbafab1ae55176e93",
+    "url": "https://github.com/glitch144420/game-design-documents/blob/4839b192ed75e3a34bc8e94ce82e00a795eeaa63/the-others.md"
+  },
+  {
+    "coverage": "Voting, crew state and critical thresholds.",
+    "file": "doc55.md",
+    "license": "apache-2.0",
+    "project": "The Lone Engineer",
+    "revision": "4839b192ed75e3a34bc8e94ce82e00a795eeaa63",
+    "sha256": "e9b0b1ebf3b1948479a62b48e6e94b0da77241df486e51ba9f20fa26738a6832",
+    "url": "https://github.com/glitch144420/game-design-documents/blob/4839b192ed75e3a34bc8e94ce82e00a795eeaa63/lone-engineer.md"
+  },
+  {
+    "coverage": "Choices, hidden values and branching endings.",
+    "file": "doc56.md",
+    "license": "apache-2.0",
+    "project": "The University",
+    "revision": "4839b192ed75e3a34bc8e94ce82e00a795eeaa63",
+    "sha256": "d56522d519855049c560e075ff964253de0d9317ac38b3dcae2c4d4dd7358023",
+    "url": "https://github.com/glitch144420/game-design-documents/blob/4839b192ed75e3a34bc8e94ce82e00a795eeaa63/the-university.md"
+  },
+  {
+    "coverage": "Hook timing, resource payout and level targets.",
+    "file": "doc61.md",
+    "license": "mit",
+    "project": "Pixel Gold Miner",
+    "revision": "1a18b59582b4886db5c14aef100326eeca35adc8",
+    "sha256": "ef08dfde9d06fa63459c6f92c73c879ff1be674ddfedef697c651139bc1a9092",
+    "url": "https://github.com/jangyoyo/yuanquanquan-cocos-minigame/blob/1a18b59582b4886db5c14aef100326eeca35adc8/skills/yuanquanquan-cocos-minigame/assets/examples/pixel-gold-miner/GDD-%E5%83%8F%E7%B4%A0%E6%B7%98%E9%87%91%E7%8E%8B.md"
+  }
+]

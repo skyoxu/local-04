@@ -1,0 +1,191 @@
+{
+  "alias": "643e56798e4b0be6ee5008711b7b633c24d33e41487d257c83015cdde76aa2e8",
+  "archives": {
+    "glb": "69c2994d8ef3f19729a5d421b4e42310ffc55118a6c56e4a150253138783faae",
+    "ogm": "96c21b5cc202714a006098182f7beab3c0f24101659422b200a38fcb9a71f7b7"
+  },
+  "fields": [
+    "description",
+    "game/README.md"
+  ],
+  "ogm": {
+    "aim_down_sights": "ranged",
+    "beat_matching": "beat_window",
+    "branching_dialogue": "branch_choice",
+    "color_matching": "match",
+    "combo_chain": "melee",
+    "coyote_time": "platform_jump",
+    "dialogue_choice": "branch_choice",
+    "double_jump": "platform_jump",
+    "drifting": "vehicle",
+    "drop_through_platform": "platform_jump",
+    "dynamic_pricing": "market",
+    "grappling_hook": "grappling",
+    "guard_break": "melee",
+    "jump_buffering": "platform_jump",
+    "melee_attack": "melee",
+    "moving_platform": "platform_jump",
+    "note_lane": "beat_window",
+    "one_way_platform": "platform_jump",
+    "parry": "melee",
+    "physics_push_pull": "push",
+    "pick_one_upgrade_choice": "run_build",
+    "ranged_attack": "ranged",
+    "relic_synergy": "run_build",
+    "reload": "ranged",
+    "reputation_choice": "branch_choice",
+    "rhythm_timing": "beat_window",
+    "run_based_progression": "run_build",
+    "sequence_memory": "recall",
+    "shop": "market",
+    "sliding_block": "slide",
+    "sync_window": "beat_window",
+    "trading": "market",
+    "variable_jump_height": "platform_jump",
+    "vehicle_acceleration": "vehicle",
+    "vehicle_boost": "vehicle",
+    "vehicle_braking": "vehicle",
+    "wall_jump": "platform_jump"
+  },
+  "tasks": [
+    {
+      "guides": [],
+      "loops": [
+        "melee"
+      ],
+      "task": "11e512f96ad57d9f4d39ae97903f7756d23893553a6ffe1c554d13346c75235d"
+    },
+    {
+      "guides": [],
+      "loops": [],
+      "task": "58311048d74e3edb735a11628d60c4630678aff3b420edc4b893a697cc70a442"
+    },
+    {
+      "guides": [],
+      "loops": [],
+      "task": "5949c2b8b7ef68030bd0125bb7dcd9aa11e3324d34f9dded8dfb9cde69a80cfa"
+    },
+    {
+      "guides": [],
+      "loops": [],
+      "task": "5efa1cb1751bf53c836c37fcab754c3100e0d87bca4d97f049b8c11c973667d4"
+    },
+    {
+      "guides": [],
+      "loops": [],
+      "task": "5a075558a231337a570a56c5610b8dad3bebda478d3d0b80e2a1fd1129f64a3d"
+    },
+    {
+      "guides": [
+        "sports"
+      ],
+      "loops": [
+        "aim_evade"
+      ],
+      "task": "1e1c45ae350f426dd1adfb65ea79ccb4b87797b926a04a635a64909850e3d0c4"
+    },
+    {
+      "guides": [],
+      "loops": [],
+      "task": "b2f5a364c9036414151024b89ab05c04e4668d759f3f634979eb4db5940da33b"
+    },
+    {
+      "guides": [
+        "fighting"
+      ],
+      "loops": [
+        "melee"
+      ],
+      "task": "ff90b844fdf39240c428981932196b9deda5f6c1ad4de365a92b9fc3a77d11d1"
+    },
+    {
+      "guides": [],
+      "loops": [],
+      "task": "5de22245cc39c7bd72a681ea49db04b0ef7822c15ef01eb2c4f8046b06c76993"
+    },
+    {
+      "guides": [
+        "action-platformer"
+      ],
+      "loops": [
+        "platform_jump"
+      ],
+      "task": "3774283526462626b7948123202113728e0498e5d21a1c042ee21937b808cef7"
+    },
+    {
+      "guides": [
+        "sports"
+      ],
+      "loops": [
+        "ball"
+      ],
+      "task": "6f4b4464f5006d7775cb5deaff1190f5ac59186abf30ad91b3352ae86984904a"
+    },
+    {
+      "guides": [],
+      "loops": [],
+      "task": "385a061e86bd0390ca98e9d6b9fc1f848ec56137330c694177faeae2c1db01ed"
+    },
+    {
+      "guides": [],
+      "loops": [],
+      "task": "fb48bd5bd3b666143f78b8edc2d07c84aad3680671d923c89a619a53703300ab"
+    },
+    {
+      "guides": [],
+      "loops": [],
+      "task": "a32ff40f0799b71e8f9c8ce466950769161cb94ba80d3d2f386ae8ca07acac32"
+    },
+    {
+      "guides": [],
+      "loops": [],
+      "task": "a8da13b55e2f695280001cecf9319f402784a627d668bb097ed41d3090bf3874"
+    },
+    {
+      "guides": [
+        "action-platformer"
+      ],
+      "loops": [],
+      "task": "3b7693e252dd5217fdff2a88080d0238339d84d2596ff28e8253501abd454868"
+    },
+    {
+      "guides": [
+        "survival"
+      ],
+      "loops": [
+        "survival_cycle"
+      ],
+      "task": "4fbcf6bec589a044cec318501c919d325f6a5144a8809bf08ceb2b4b4385116f"
+    },
+    {
+      "guides": [
+        "action-platformer"
+      ],
+      "loops": [
+        "platform_jump"
+      ],
+      "task": "52e1513800d025eb71c31baf61a16236558f7cae1011d842c9b26f4126b685ab"
+    },
+    {
+      "guides": [
+        "rts"
+      ],
+      "loops": [
+        "production"
+      ],
+      "task": "180cc4f1421f4bd8678cb31777d57cf4daccd6f60d385fd9ebbd8dade3f9fbf0"
+    },
+    {
+      "guides": [],
+      "loops": [],
+      "task": "dbdfb0e4c50e4bd399f55a477946fa730542815ecc60656f0cd4191378d95f7e"
+    },
+    {
+      "guides": [],
+      "loops": [
+        "tracking"
+      ],
+      "task": "bca94bfd0da758ac37ba73fc456e0e884f19825669aaeb6fb2fd8e4549dc29d7"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "modes": [
+    "rules",
+    "lexical",
+    "hybrid"
+  ],
+  "negative": "a0db5d133b59f74718ddcb2012420871a25f180b10721e584e6b45daf1161801",
+  "pin": "d344ad7eadd6da632d922d1d2ac2672b83a1a8bcc1d052ccec2a365594b0a259",
+  "projection": "eab8e2f8267df9f25556df1e21b3c329c731694da025bad6f4ad1453f5d95396",
+  "reader": {
+    "adaptation.py": "c87e73a6108fff791e2baf03d1e79f4a2d7287d2a7a54e0cce0a112ac85a2740",
+    "concept_index.py": "f10636ca6ee630617f66dea14a5cb8f6d59afd20ad2438b7af2e783705568734",
+    "hybrid.py": "54240d35eeb2448b05e151080e6f4daab7941373672849d067c463ec90a16123",
+    "pairing.py": "01f3c98c4a6fbb783917bfb86d41ff7442772f52e793f76d54284432306dc1f4",
+    "screening.py": "4529776b85260898de9ff21bbe613b5a5e183631884bc52eabf7643a8a32e60d",
+    "semantic.py": "62ad5fdb6e3f18d85b674ee7202d71365292c7e5f537419131729634f9cbe280"
+  }
+}
