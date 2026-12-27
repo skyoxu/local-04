@@ -1,0 +1,110 @@
+[
+  {
+    "coverage": "Mechanism-stratified project design or gameplay documentation (en).",
+    "file": "design8002.md",
+    "license": "mit",
+    "project": "ItsYasser/zip-puzzle-game",
+    "revision": "b0d87610454856a6ccc4a90d416cd43facd6dc9b",
+    "sha256": "07c1adc0fd8b9e2a6d61f1b92f88eddf04ee9e30f849be5cc66c6313ec7cc4b6",
+    "url": "https://github.com/ItsYasser/zip-puzzle-game/blob/b0d87610454856a6ccc4a90d416cd43facd6dc9b/README.md"
+  },
+  {
+    "coverage": "Mechanism-stratified project design or gameplay documentation (en).",
+    "file": "design8081.md",
+    "license": "mit",
+    "project": "TeacherEvan/ShapeKeeper",
+    "revision": "f0fe5fd5a247200a3d1ed1a6da3a97e9bb227ca7",
+    "sha256": "334721d1bd5c1e1a1e3b4a20b4c264b58f7b34f86c6897954bac57bdf8a7ca19",
+    "url": "https://github.com/TeacherEvan/ShapeKeeper/blob/f0fe5fd5a247200a3d1ed1a6da3a97e9bb227ca7/README.md"
+  },
+  {
+    "coverage": "Mechanism-stratified project design or gameplay documentation (en).",
+    "file": "design7097.md",
+    "license": "mit",
+    "project": "sxfoster/auto-battler",
+    "revision": "bdfe0352a805c2daf62f2a6455e82a2e79ee6728",
+    "sha256": "3d4126d7167d6e44f84018f94273cf1eb4f37887a152b4570e70bf0a27ec324b",
+    "url": "https://github.com/sxfoster/auto-battler/blob/bdfe0352a805c2daf62f2a6455e82a2e79ee6728/docs/gdd.md"
+  },
+  {
+    "coverage": "Mechanism-stratified project design or gameplay documentation (en).",
+    "file": "design7168.md",
+    "license": "mit",
+    "project": "Mandalorian007/hearth-wild",
+    "revision": "a6582a7bdbc03ea5a66f2c7f1c83446382470fa9",
+    "sha256": "433cf96ad671ea2b5b7b27de601dacb93a7a2b87d349447299157402ace8fc24",
+    "url": "https://github.com/Mandalorian007/hearth-wild/blob/a6582a7bdbc03ea5a66f2c7f1c83446382470fa9/docs/design/game-design.md"
+  },
+  {
+    "coverage": "Mechanism-stratified project design or gameplay documentation (en).",
+    "file": "design9031.md",
+    "license": "mit",
+    "project": "YI-TING-EE13/Pushbox-Pygame",
+    "revision": "94f89d8e5a10617cc419c1ed8616ab34218e6985",
+    "sha256": "4f6a13c75fe26c6c66f6b60030463326197474de8479fd0e306e3fc20eb9a66e",
+    "url": "https://github.com/YI-TING-EE13/Pushbox-Pygame/blob/94f89d8e5a10617cc419c1ed8616ab34218e6985/README.md"
+  },
+  {
+    "coverage": "Mechanism-stratified project design or gameplay documentation (en).",
+    "file": "design6046.md",
+    "license": "mit",
+    "project": "shimakaze09/TacticsRPG",
+    "revision": "8bf4bb3bca7f91457801a080df44eb45d8937df4",
+    "sha256": "60dc59f2bccca9d9d9ffaddad0840eff5fc70c571f736e53c4b0718f0d7871ea",
+    "url": "https://github.com/shimakaze09/TacticsRPG/blob/8bf4bb3bca7f91457801a080df44eb45d8937df4/Docs/GDD.md"
+  },
+  {
+    "coverage": "Mechanism-stratified project design or gameplay documentation (en).",
+    "file": "design7082.md",
+    "license": "mit",
+    "project": "fatbald-Games/2d-soulslike",
+    "revision": "117de8009df0386a2d5e8e42d8b49aaed15a90d8",
+    "sha256": "61c8cec2b349c83ca0862c6ebaa0d2e1745ac7521b61fe1c3471dae7c36e4870",
+    "url": "https://github.com/fatbald-Games/2d-soulslike/blob/117de8009df0386a2d5e8e42d8b49aaed15a90d8/README.md"
+  },
+  {
+    "coverage": "Mechanism-stratified project design or gameplay documentation (en).",
+    "file": "design7193.md",
+    "license": "mit",
+    "project": "FishRaposo/double-shift",
+    "revision": "022476d4a04178c2dcce937036222374c0bbc151",
+    "sha256": "69176001179ca8956c4e7bfc614e2bd0d7b91425740fec0554e86d04458209d1",
+    "url": "https://github.com/FishRaposo/double-shift/blob/022476d4a04178c2dcce937036222374c0bbc151/docs/GDD.md"
+  },
+  {
+    "coverage": "Mechanism-stratified project design or gameplay documentation (en).",
+    "file": "design9337.md",
+    "license": "mit",
+    "project": "zhameersheraz/Noctis-GP",
+    "revision": "b665f134b3d01d27d70ab7d44202718d30f3e302",
+    "sha256": "93275d5e02f50743efaf48bcf1017b32ee13795ea61d09d0e906692da5cf44cb",
+    "url": "https://github.com/zhameersheraz/Noctis-GP/blob/b665f134b3d01d27d70ab7d44202718d30f3e302/README.md"
+  },
+  {
+    "coverage": "Mechanism-stratified project design or gameplay documentation (en).",
+    "file": "design7066.md",
+    "license": "mit",
+    "project": "hannnnnnnny/ti-idle-arpg",
+    "revision": "f67084e6ca1879f1011e2c9d11e5450de4c7dcf1",
+    "sha256": "a9af399f74541517b17823ec9a2711e8b0f99c00995259bb225245b53d76320a",
+    "url": "https://github.com/hannnnnnnny/ti-idle-arpg/blob/f67084e6ca1879f1011e2c9d11e5450de4c7dcf1/README.md"
+  },
+  {
+    "coverage": "Mechanism-stratified project design or gameplay documentation (en).",
+    "file": "design9309.md",
+    "license": "mit",
+    "project": "virgilvox/pedal-drive",
+    "revision": "447e00222eb5704ee1edea842c85d3dba46ea365",
+    "sha256": "d866b22b9a2d691289660ef766eba5e70b3ff1293fe6f11aa81995038b77e28a",
+    "url": "https://github.com/virgilvox/pedal-drive/blob/447e00222eb5704ee1edea842c85d3dba46ea365/game/README.md"
+  },
+  {
+    "coverage": "Mechanism-stratified project design or gameplay documentation (en).",
+    "file": "design7147.md",
+    "license": "mit",
+    "project": "nihilistau/the-masters-shadow",
+    "revision": "ea23bc2fb9e6989da9645464fd0a80189c2d2cf1",
+    "sha256": "f5271f1f74ae2747b4915e487ced6e43948941607636e4dcf65d7731855502ff",
+    "url": "https://github.com/nihilistau/the-masters-shadow/blob/ea23bc2fb9e6989da9645464fd0a80189c2d2cf1/docs/GAME_DESIGN.md"
+  }
+]

@@ -1,0 +1,218 @@
+[
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design2030.md",
+    "license": "mit",
+    "project": "Vetsou/lost-in-space",
+    "revision": "5dc98664d879907aadb5d14058f996dc35a52c7a",
+    "sha256": "0e99922d772df80d912e36341f84c9b6484212aa57187c0c727a4c5f53617f3d",
+    "url": "https://github.com/Vetsou/lost-in-space/blob/5dc98664d879907aadb5d14058f996dc35a52c7a/docs/GDD.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design2141.md",
+    "license": "mit",
+    "project": "blakefren/jbot",
+    "revision": "663a7b402243dc086ee98373e460ccf794a25f82",
+    "sha256": "102249ed8c9551e08d5da66baa9ca0f09cc86fc78517f8cbedbf733c806b6bfc",
+    "url": "https://github.com/blakefren/jbot/blob/663a7b402243dc086ee98373e460ccf794a25f82/docs/game_design.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design2095.md",
+    "license": "mit",
+    "project": "jpconstantineau/HerbieGo",
+    "revision": "5d67f8a0ab0839e84da16018c9ab00ce5a4f39f7",
+    "sha256": "14639741ec239900ea984918591f1851806573b08abe40c22e45348f271b9567",
+    "url": "https://github.com/jpconstantineau/HerbieGo/blob/5d67f8a0ab0839e84da16018c9ab00ce5a4f39f7/docs/mvp-game-design.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design2146.md",
+    "license": "mit",
+    "project": "rihaans/Meltdown",
+    "revision": "f683559f6f40297785a6ab2321f0aa2d535822c3",
+    "sha256": "17627d91806969380b4fc3c94cddfe765a9de1a4459fbe7bb4f88cad9276d714",
+    "url": "https://github.com/rihaans/Meltdown/blob/f683559f6f40297785a6ab2321f0aa2d535822c3/docs/GAME_DESIGN.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design2199.md",
+    "license": "mit",
+    "project": "Wenjix/Mr-Jacobs-Office",
+    "revision": "b9d4a0da2169a760c053ad6028dba4fa30152c8b",
+    "sha256": "19b5e864a9714cabcec13dc0495679e966bea0797a3e96975bb1bce8156610fd",
+    "url": "https://github.com/Wenjix/Mr-Jacobs-Office/blob/b9d4a0da2169a760c053ad6028dba4fa30152c8b/docs/game-design-document.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design2137.md",
+    "license": "mit",
+    "project": "shifty81/sdltoast",
+    "revision": "d11ce9ca0504116773a83b9718635923767d1ad2",
+    "sha256": "1e204da0e39ae5c28fd20621447c22614ba267c6294e493a30c24e3c77c3b32e",
+    "url": "https://github.com/shifty81/sdltoast/blob/d11ce9ca0504116773a83b9718635923767d1ad2/GAME_DESIGN.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design2143.md",
+    "license": "mit",
+    "project": "jkalend/jev-realms",
+    "revision": "cbd1c596bcd90a246d35814716c4a0adc92c5536",
+    "sha256": "447206b172131acb7b6ae3922280a2299aea4bbd4976d5db8192ab5ea7307b28",
+    "url": "https://github.com/jkalend/jev-realms/blob/cbd1c596bcd90a246d35814716c4a0adc92c5536/docs/GAME_DESIGN.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design2034.md",
+    "license": "mit",
+    "project": "TheFern2/AntSimulacrum2",
+    "revision": "8c4da81154644aae02306c13f667a7f747ee8e70",
+    "sha256": "4ebb1ddd8e1d79fbd4567e7818a730383bffac1ab7c6f60311f9f69d76023a4f",
+    "url": "https://github.com/TheFern2/AntSimulacrum2/blob/8c4da81154644aae02306c13f667a7f747ee8e70/docs/gdd.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design2090.md",
+    "license": "mit",
+    "project": "gustavoamigo/wheek",
+    "revision": "197ab22d95673348424fb826b80fbafa09faa587",
+    "sha256": "56f597d1635ac31c9ca98af4e0b8677e7b2511dbc3257e7ed4e4b4f545cbd242",
+    "url": "https://github.com/gustavoamigo/wheek/blob/197ab22d95673348424fb826b80fbafa09faa587/docs/game-design.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design2020.md",
+    "license": "mit",
+    "project": "jaovito/manilha-maldita",
+    "revision": "1962ff1cd420297b9c2fd7a0e9ec20e5ca26f70b",
+    "sha256": "6087e52f1b22f22a6ff531df679ad0ea5d5bfa468b477167b00a15891a6205c3",
+    "url": "https://github.com/jaovito/manilha-maldita/blob/1962ff1cd420297b9c2fd7a0e9ec20e5ca26f70b/GDD.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design2016.md",
+    "license": "mit",
+    "project": "mirandaurban/Videojuego",
+    "revision": "6e1d183b662b2174b9815d0f161c8468d6b7c680",
+    "sha256": "641ecea90d3690c4246850a4ede8fdddc04ffa3219cb00b72a6ed9d7359d22e9",
+    "url": "https://github.com/mirandaurban/Videojuego/blob/6e1d183b662b2174b9815d0f161c8468d6b7c680/GDD.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design2153.md",
+    "license": "mit",
+    "project": "RAMRePro/GameNongkrong",
+    "revision": "c55f07e5892fa395b17ee01528a844b516f9c26b",
+    "sha256": "719526f71f6b7fccf32d037664ced53089b669f3604cd4d0f1f9fe7a16d3f1a3",
+    "url": "https://github.com/RAMRePro/GameNongkrong/blob/c55f07e5892fa395b17ee01528a844b516f9c26b/docs/01_GAME_DESIGN.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design5065.md",
+    "license": "mit",
+    "project": "crazywoola/fork-or-profit",
+    "revision": "47312e168f8bce88721455ed5b61a3c6c473dcd8",
+    "sha256": "1233d5c9abb68c4bf3047e43adc99bdb4c90ba7bb681df62a28f073f359cfd29",
+    "url": "https://github.com/crazywoola/fork-or-profit/blob/47312e168f8bce88721455ed5b61a3c6c473dcd8/design/overview.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design1052.md",
+    "license": "mit",
+    "project": "MengLeiFudge/MLJ_DSPmods",
+    "revision": "9165407daab82be560bd0556179f949219d3a6ff",
+    "sha256": "1e980fa9019dc4b730c528a1fac1ab41befc6834ae981b91ce73dd172ccb36d4",
+    "url": "https://github.com/MengLeiFudge/MLJ_DSPmods/blob/9165407daab82be560bd0556179f949219d3a6ff/FractionateEverything/GAME_DESIGN.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design5023.md",
+    "license": "mit",
+    "project": "zsutxz/AICodingWithBMad",
+    "revision": "e4754abee82cfc973155d903e4a4613bbc7127ac",
+    "sha256": "48f895e09aa8a7c57fd0b0db3e8e82a7b2a74cf8ecc0af51259adecfd4ca7a8c",
+    "url": "https://github.com/zsutxz/AICodingWithBMad/blob/e4754abee82cfc973155d903e4a4613bbc7127ac/docs/prd_zh.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design3094.md",
+    "license": "mit",
+    "project": "2778277877778/gal",
+    "revision": "5ade0615a470932d68da38d5fd96bb110000b858",
+    "sha256": "4eec694883d90fe2f59483f30c7170fa5bf600017e6c86574e5d1ea8060d1200",
+    "url": "https://github.com/2778277877778/gal/blob/5ade0615a470932d68da38d5fd96bb110000b858/%E9%AB%98%E4%B8%AD%E6%A0%A1%E5%9B%AD%E7%89%A9%E8%AF%AD/%E6%B8%B8%E6%88%8F%E8%AE%BE%E5%AE%9A%E6%80%BB%E8%A1%A8_v2.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design1138.md",
+    "license": "mit",
+    "project": "WorkInTheDark/WorkInTheDark.github.io",
+    "revision": "ef8217039862b92df73cc225d275486c740c75e9",
+    "sha256": "5d21fb044f9e12caa6874b80c7369844d167c06d95c89d82e7416205c5b064a0",
+    "url": "https://github.com/WorkInTheDark/WorkInTheDark.github.io/blob/ef8217039862b92df73cc225d275486c740c75e9/docs/guard-the-secret/design.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design1213.md",
+    "license": "mit",
+    "project": "m-rui001/darkest-hour",
+    "revision": "bc2ffa79b13e2fe993fa6bd16356f7cf580d6698",
+    "sha256": "9cb63698ea589c59226f09200c01258d4c58da10d6dfd4c33772dc79228b9c94",
+    "url": "https://github.com/m-rui001/darkest-hour/blob/bc2ffa79b13e2fe993fa6bd16356f7cf580d6698/docs/01_%E6%B8%B8%E6%88%8F%E8%AE%BE%E8%AE%A1%E6%80%BB%E7%BA%B2.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design3017.md",
+    "license": "mit",
+    "project": "gungwang/home-game",
+    "revision": "d7498a6e4bbf9db286d5500dd9f212460278b117",
+    "sha256": "c0d80ceb0d773c94a6b3ba40859842bc7fec791d2ba34becb2d1ccb9b8d7f99b",
+    "url": "https://github.com/gungwang/home-game/blob/d7498a6e4bbf9db286d5500dd9f212460278b117/docs/superpowers/specs/2026-03-27-dragon-game-design.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design4090.md",
+    "license": "mit",
+    "project": "XXiaer/darkwell-dungeon",
+    "revision": "3d9ec0aeda342ec42e7d54b6a7e550031f0613cf",
+    "sha256": "c1a95038bfe903c346c3f4445ea6c729f7cda0c11d5057ecf653f51a8c5881a7",
+    "url": "https://github.com/XXiaer/darkwell-dungeon/blob/3d9ec0aeda342ec42e7d54b6a7e550031f0613cf/docs/01-design.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design5173.md",
+    "license": "mit",
+    "project": "jiz148/wujiang_game",
+    "revision": "7ad8672ae2f69a2dac76a220c2062c0f83e4d35a",
+    "sha256": "d1473d3044bb450ec538433aca5bf4b9f1c0c39eed38d679f1069f47ec5ae704",
+    "url": "https://github.com/jiz148/wujiang_game/blob/7ad8672ae2f69a2dac76a220c2062c0f83e4d35a/docs/%E6%AD%A6%E5%B0%86%E6%B8%B8%E6%88%8F%E8%A7%84%E5%88%99.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design3032.md",
+    "license": "mit",
+    "project": "KevenGe/Snake-Game",
+    "revision": "1f79080b3c63741b7ec9bfa413870ef667efe773",
+    "sha256": "d912060f9d0be91f53e34e326c9744e684f71922498fcb66761245dd4d8a2954",
+    "url": "https://github.com/KevenGe/Snake-Game/blob/1f79080b3c63741b7ec9bfa413870ef667efe773/docs/superpowers/specs/2026-04-12-snake-game-cyberpunk-design.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design1102.md",
+    "license": "mit",
+    "project": "fish2lab/clawd-game",
+    "revision": "3974cff341b05e5d1ae851128f2b912bb26fd13e",
+    "sha256": "ef9b15c61f533efb7388430f84a1c769ff6a589ca4ca3102045cb351439a52a6",
+    "url": "https://github.com/fish2lab/clawd-game/blob/3974cff341b05e5d1ae851128f2b912bb26fd13e/docs/DESIGN.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design4098.md",
+    "license": "mit",
+    "project": "aozainkmc/aozaink-sigillum",
+    "revision": "34ebc3e75d55a482b4fc8e7888b2babddd6cd6b6",
+    "sha256": "f91d82ccec6033fc972d833e7dbfcac679261b507dd547436d5ee55079a6cb46",
+    "url": "https://github.com/aozainkmc/aozaink-sigillum/blob/34ebc3e75d55a482b4fc8e7888b2babddd6cd6b6/DESIGN.md"
+  }
+]

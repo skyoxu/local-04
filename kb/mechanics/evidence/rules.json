@@ -1,0 +1,852 @@
+[
+  {
+    "agency": "player",
+    "guide": "puzzle",
+    "id": "draw_enclosure",
+    "key": "draw_path",
+    "links": [
+      [
+        "action",
+        "path",
+        25
+      ],
+      [
+        "path",
+        "result",
+        48
+      ],
+      [
+        "result",
+        "target",
+        30
+      ]
+    ],
+    "slots": [
+      [
+        "action",
+        [
+          "draw",
+          "trace",
+          "sketch",
+          "paint",
+          "划线",
+          "画线",
+          "绘制",
+          "画出",
+          "勾勒"
+        ]
+      ],
+      [
+        "path",
+        [
+          "line",
+          "path",
+          "boundary",
+          "loop",
+          "线条",
+          "边界",
+          "轨迹",
+          "圈出",
+          "围住",
+          "封闭",
+          "闭合"
+        ]
+      ],
+      [
+        "result",
+        [
+          "claim",
+          "capture",
+          "enclose",
+          "secure",
+          "occupy",
+          "圈定",
+          "占领",
+          "占据",
+          "夺取",
+          "围出",
+          "占地"
+        ]
+      ],
+      [
+        "target",
+        [
+          "territory",
+          "land",
+          "area",
+          "region",
+          "space",
+          "zones",
+          "区域",
+          "土地",
+          "领土",
+          "地盘",
+          "地块",
+          "面积"
+        ]
+      ]
+    ]
+  },
+  {
+    "agency": "player",
+    "guide": "puzzle",
+    "id": "connected_stroke",
+    "key": "draw_path",
+    "links": [
+      [
+        "draw",
+        "path",
+        33
+      ],
+      [
+        "path",
+        "join",
+        48
+      ],
+      [
+        "join",
+        "points",
+        32
+      ]
+    ],
+    "slots": [
+      [
+        "draw",
+        [
+          "draw",
+          "trace",
+          "绘制",
+          "画出",
+          "拖动",
+          "划出"
+        ]
+      ],
+      [
+        "path",
+        [
+          "path",
+          "line",
+          "stroke",
+          "route",
+          "curve",
+          "路径",
+          "连线",
+          "线路",
+          "线段",
+          "曲线"
+        ]
+      ],
+      [
+        "join",
+        [
+          "connect",
+          "link",
+          "join",
+          "连接",
+          "连通",
+          "连起"
+        ]
+      ],
+      [
+        "points",
+        [
+          "dot",
+          "endpoint",
+          "node",
+          "pair",
+          "points",
+          "起点",
+          "终点",
+          "节点",
+          "端点",
+          "圆点"
+        ]
+      ]
+    ]
+  },
+  {
+    "agency": "player",
+    "guide": "simulation",
+    "id": "ship_handling",
+    "key": "vehicle",
+    "links": [
+      [
+        "drive",
+        "body",
+        32
+      ],
+      [
+        "body",
+        "control",
+        72
+      ],
+      [
+        "control",
+        "motion",
+        54
+      ]
+    ],
+    "slots": [
+      [
+        "drive",
+        [
+          "fly",
+          "pilot",
+          "drive",
+          "steer",
+          "maneuver",
+          "驾驶",
+          "操控",
+          "操纵"
+        ]
+      ],
+      [
+        "body",
+        [
+          "ship",
+          "spaceship",
+          "spacecraft",
+          "fighter jet",
+          "plane",
+          "starship",
+          "rover",
+          "truck",
+          "car",
+          "vehicle",
+          "飞船",
+          "战机",
+          "太空船",
+          "舰船",
+          "星舰",
+          "赛车",
+          "卡车",
+          "载具",
+          "汽车"
+        ]
+      ],
+      [
+        "control",
+        [
+          "steer",
+          "turn",
+          "brake",
+          "accelerate",
+          "maneuver",
+          "roll",
+          "thrust",
+          "yaw",
+          "accelerator",
+          "throttle",
+          "manage speed",
+          "航向",
+          "方向",
+          "转向",
+          "加速",
+          "刹车",
+          "油门",
+          "推进器"
+        ]
+      ],
+      [
+        "motion",
+        [
+          "dock",
+          "brake",
+          "move",
+          "turn",
+          "roll",
+          "boost",
+          "avoid",
+          "dodge",
+          "throttle",
+          "accelerate",
+          "speed",
+          "velocity",
+          "drift",
+          "减速",
+          "速度",
+          "停靠",
+          "漂移",
+          "避开",
+          "躲避",
+          "刹车",
+          "推进",
+          "起飞"
+        ]
+      ]
+    ]
+  },
+  {
+    "agency": "player",
+    "guide": "simulation",
+    "id": "direct_flight",
+    "key": "vehicle",
+    "links": [
+      [
+        "actor",
+        "control",
+        27
+      ],
+      [
+        "body",
+        "control",
+        40
+      ],
+      [
+        "control",
+        "view",
+        58
+      ]
+    ],
+    "slots": [
+      [
+        "actor",
+        [
+          "you",
+          "player",
+          "玩家",
+          "你"
+        ]
+      ],
+      [
+        "body",
+        [
+          "ship",
+          "spacecraft",
+          "plane",
+          "fighter jet",
+          "spaceship",
+          "aircraft",
+          "飞船",
+          "战机",
+          "飞机",
+          "载具",
+          "舰船"
+        ]
+      ],
+      [
+        "control",
+        [
+          "directly fly",
+          "directly control",
+          "directly pilot",
+          "manually fly",
+          "manually pilot",
+          "亲自驾驶",
+          "直接操控",
+          "手动驾驶"
+        ]
+      ],
+      [
+        "view",
+        [
+          "first person",
+          "third person",
+          "cockpit",
+          "first or third person",
+          "座舱",
+          "第一人称",
+          "第三人称",
+          "驾驶舱"
+        ]
+      ]
+    ]
+  },
+  {
+    "agency": "system",
+    "guide": "auto-battler",
+    "id": "automatic_actor",
+    "key": "auto",
+    "links": [
+      [
+        "subject",
+        "automation",
+        32
+      ],
+      [
+        "automation",
+        "combat",
+        76
+      ],
+      [
+        "motion",
+        "combat",
+        47
+      ]
+    ],
+    "slots": [
+      [
+        "subject",
+        [
+          "hero",
+          "character",
+          "party",
+          "unit",
+          "squad",
+          "heroes",
+          "knight",
+          "champion",
+          "英雄",
+          "队伍",
+          "角色",
+          "骑士",
+          "小队",
+          "单位"
+        ]
+      ],
+      [
+        "automation",
+        [
+          "autonomous",
+          "automatically",
+          "independently",
+          "auto",
+          "on their own",
+          "自主",
+          "自行",
+          "自动",
+          "独立"
+        ]
+      ],
+      [
+        "combat",
+        [
+          "attack",
+          "battle",
+          "fight",
+          "combat",
+          "攻击",
+          "作战",
+          "战斗",
+          "打怪",
+          "杀敌"
+        ]
+      ],
+      [
+        "motion",
+        [
+          "pathfind",
+          "walk",
+          "move",
+          "move forward",
+          "loot",
+          "advance",
+          "explore",
+          "寻路",
+          "前进",
+          "拾取",
+          "移动",
+          "探索",
+          "搜集"
+        ]
+      ]
+    ]
+  },
+  {
+    "agency": "system",
+    "guide": "simulation",
+    "id": "seek_need",
+    "key": "autonomy",
+    "links": [
+      [
+        "need",
+        "decision",
+        72
+      ],
+      [
+        "decision",
+        "resource",
+        44
+      ],
+      [
+        "signal",
+        "decision",
+        68
+      ]
+    ],
+    "slots": [
+      [
+        "need",
+        [
+          "low energy",
+          "low health",
+          "hungry",
+          "hunger",
+          "thirsty",
+          "thirst",
+          "fatigue",
+          "饥饿",
+          "口渴",
+          "饥渴",
+          "疲劳",
+          "体力不足",
+          "低能量"
+        ]
+      ],
+      [
+        "decision",
+        [
+          "seek",
+          "find",
+          "search for",
+          "look for",
+          "寻找",
+          "搜寻",
+          "前往",
+          "选择",
+          "觅食"
+        ]
+      ],
+      [
+        "resource",
+        [
+          "food",
+          "water",
+          "energy sources",
+          "shelter",
+          "rest",
+          "meal",
+          "食物",
+          "水源",
+          "住所",
+          "床铺",
+          "补给"
+        ]
+      ],
+      [
+        "signal",
+        [
+          "villager",
+          "resident",
+          "agent",
+          "autonomous",
+          "actively",
+          "known",
+          "creature",
+          "person",
+          "animal",
+          "citizen",
+          "居民",
+          "村民",
+          "动物",
+          "生物",
+          "市民",
+          "自主",
+          "主动"
+        ]
+      ]
+    ]
+  },
+  {
+    "agency": "player",
+    "guide": "action-rpg",
+    "id": "attack_chain",
+    "key": "melee",
+    "links": [
+      [
+        "action",
+        "control",
+        51
+      ],
+      [
+        "control",
+        "effect",
+        57
+      ],
+      [
+        "trigger",
+        "effect",
+        45
+      ]
+    ],
+    "slots": [
+      [
+        "action",
+        [
+          "attack",
+          "strike",
+          "punch",
+          "slash",
+          "hit",
+          "攻击",
+          "击打",
+          "斩击",
+          "普攻",
+          "挥击"
+        ]
+      ],
+      [
+        "control",
+        [
+          "press",
+          "button",
+          "input",
+          "key",
+          "tap",
+          "按键",
+          "按下",
+          "点击",
+          "输入"
+        ]
+      ],
+      [
+        "effect",
+        [
+          "combo",
+          "chain attacks",
+          "chain strikes",
+          "连击",
+          "连招",
+          "连续攻击"
+        ]
+      ],
+      [
+        "trigger",
+        [
+          "timing",
+          "time",
+          "trigger",
+          "chain",
+          "melee",
+          "close-range",
+          "衔接",
+          "时机",
+          "触发",
+          "近战",
+          "连续"
+        ]
+      ]
+    ]
+  },
+  {
+    "agency": "system",
+    "guide": "party-rpg",
+    "id": "initiative_order",
+    "key": "turn_combat",
+    "links": [
+      [
+        "phase",
+        "fight",
+        58
+      ],
+      [
+        "stat",
+        "order",
+        37
+      ],
+      [
+        "fight",
+        "stat",
+        76
+      ]
+    ],
+    "slots": [
+      [
+        "phase",
+        [
+          "turn-based",
+          "turn based",
+          "turn order",
+          "each turn",
+          "回合制",
+          "每回合",
+          "行动顺序",
+          "回合内"
+        ]
+      ],
+      [
+        "fight",
+        [
+          "combat",
+          "battle",
+          "party",
+          "enemy",
+          "attack",
+          "战斗",
+          "出战",
+          "攻击",
+          "对战",
+          "敌我",
+          "出手"
+        ]
+      ],
+      [
+        "stat",
+        [
+          "speed",
+          "initiative",
+          "agility",
+          "速度",
+          "敏捷",
+          "先攻",
+          "行动值"
+        ]
+      ],
+      [
+        "order",
+        [
+          "determine",
+          "sort",
+          "decide",
+          "order",
+          "排序",
+          "决定",
+          "先后",
+          "顺序",
+          "排列"
+        ]
+      ]
+    ]
+  },
+  {
+    "agency": "player",
+    "guide": "puzzle",
+    "id": "piece_constraint",
+    "key": "constraints",
+    "links": [
+      [
+        "piece",
+        "condition",
+        39
+      ],
+      [
+        "condition",
+        "blocked",
+        25
+      ],
+      [
+        "blocked",
+        "combine",
+        54
+      ]
+    ],
+    "slots": [
+      [
+        "piece",
+        [
+          "piece",
+          "tile",
+          "block",
+          "棋子",
+          "色块",
+          "方块",
+          "棋块"
+        ]
+      ],
+      [
+        "condition",
+        [
+          "same color",
+          "same colour",
+          "matching color",
+          "同色",
+          "颜色相同",
+          "同类"
+        ]
+      ],
+      [
+        "blocked",
+        [
+          "block",
+          "obstruct",
+          "阻挡",
+          "阻塞",
+          "挡住",
+          "无法移动"
+        ]
+      ],
+      [
+        "combine",
+        [
+          "merge",
+          "annihilate",
+          "disappear",
+          "remove",
+          "合并",
+          "消失",
+          "消除",
+          "消融",
+          "抵消"
+        ]
+      ]
+    ]
+  },
+  {
+    "agency": "player",
+    "guide": "farming",
+    "id": "crop_cycle",
+    "key": "production",
+    "links": [
+      [
+        "plant",
+        "subject",
+        55
+      ],
+      [
+        "subject",
+        "growth",
+        89
+      ],
+      [
+        "growth",
+        "collect",
+        55
+      ]
+    ],
+    "slots": [
+      [
+        "subject",
+        [
+          "seed",
+          "seeds",
+          "seedling",
+          "种子",
+          "幼苗",
+          "种苗"
+        ]
+      ],
+      [
+        "plant",
+        [
+          "plant",
+          "sow",
+          "种下",
+          "播种",
+          "种植",
+          "种田",
+          "耕地",
+          "建造模式"
+        ]
+      ],
+      [
+        "growth",
+        [
+          "grow",
+          "mature",
+          "ripen",
+          "发芽",
+          "成长",
+          "生长",
+          "成熟",
+          "长成",
+          "苗",
+          "结果"
+        ]
+      ],
+      [
+        "collect",
+        [
+          "harvest",
+          "pick",
+          "gather",
+          "ripe",
+          "收获",
+          "收割",
+          "采收",
+          "采摘",
+          "熟了"
+        ]
+      ]
+    ]
+  }
+]
