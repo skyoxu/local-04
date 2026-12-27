@@ -1,0 +1,31 @@
+[[entry]]
+id = 1
+type = "story"
+title = "Frozen pairs"
+description = "保持 100 份机制回放、来源留出与 Local 01 业务评测各自的独立分母。"
+verify = "重算固定 100 稿和跨来源测试，评测器核对输入及标注身份。其他维度独立计分，不把未知算命中或失败。"
+covers = ["E15-REQ-01", "E15-REQ-02", "E15-REQ-03"]
+okrs = ["OKR-1", "OKR-3"]
+invariants = ["INV-2", "INV-4", "INV-10", "INV-11", "INV-17", "INV-19", "INV-20"]
+after = ["9.3", "14.3"]
+hitl = false
+risk = "high"
+context = ["docs/adr/ADR-0053-mechanic-inference.md", "docs/adr/ADR-0056-mechanic-semantic.md", "docs/adr/ADR-0057-mechanic-hybrid.md", "docs/adr/ADR-0065-mechanic-evidence.md"]
+references = ["architecture — docs/adr/ADR-0053-mechanic-inference.md", "architecture — docs/adr/ADR-0056-mechanic-semantic.md", "architecture — docs/adr/ADR-0057-mechanic-hybrid.md", "architecture — docs/adr/ADR-0065-mechanic-evidence.md"]
+refine = true
+
+[[entry]]
+id = 2
+type = "story"
+title = "Blind strata"
+description = "以固定程序、许可来源和封存标签复核 1.6.3，不发布原稿。"
+verify = "首次计分前确定样本，评测记录保留来源修订、许可、正文摘要及预标身份。保留错误尝试和旧结果，不覆盖原回执。"
+covers = ["E15-REQ-04", "E15-REQ-05", "E15-REQ-06"]
+okrs = ["OKR-1", "OKR-3"]
+invariants = ["INV-2", "INV-4", "INV-10", "INV-11", "INV-17", "INV-19", "INV-20"]
+after = [1]
+hitl = false
+risk = "high"
+context = ["docs/adr/ADR-0064-mechanic-scope.md", "docs/adr/ADR-0065-mechanic-evidence.md", "assessments/mechanic-coverage/evidence-reader.json"]
+references = ["architecture — docs/adr/ADR-0064-mechanic-scope.md", "architecture — docs/adr/ADR-0065-mechanic-evidence.md", "architecture — assessments/mechanic-coverage/evidence-reader.json"]
+refine = true

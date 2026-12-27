@@ -62,3 +62,75 @@ description = "GitHub 版管理员以决定记录发布或退役条目、单次�
 covers = ["CAP-13"]
 okrs = ["OKR-1", "OKR-3"]
 after = [{ epic = 1, needs = "snapshot builder, minimal decision shape and validate scaffold from story 1.1" }, { epic = 2, needs = "minimal INV-15 scan from story 2.2 that story 7.3 completes" }]
+
+[[epic]]
+id = 8
+slug = "epic-gdd-postcheck"
+title = "E08 GDD 事后核对与隔离"
+description = "从已保存原段查明资料出处，独立重开创作或评测视图。"
+covers = ["CAP-15"]
+okrs = ["OKR-1", "OKR-3"]
+after = [{ epic = 1, needs = "1.3 原稿核对与视觉回查" }, { epic = 3, needs = "3.2 原稿核对与视觉回查" }]
+
+[[epic]]
+id = 9
+slug = "epic-capability-graph"
+title = "E09 分层能力图与离线分发"
+description = "从词条追到层级、适用范围与可比较的行为证据。"
+covers = ["CAP-16"]
+okrs = ["OKR-1", "OKR-3"]
+after = [{ epic = 8, needs = "8.2 分层、作用域与出处反查" }]
+
+[[epic]]
+id = 10
+slug = "epic-m00-languages"
+title = "E10 M00 双语言模板与配套"
+description = "在可信输入中选择 GDScript 或 C# 的工程模板和独立配套。"
+covers = ["CAP-17"]
+okrs = ["OKR-1", "OKR-4"]
+after = [{ epic = 2, needs = "2.2 按语言核验原件与 Windows 交付 / 2.3 按语言核验原件与 Windows 交付 / 2.4 按语言核验原件与 Windows 交付" }, { epic = 7, needs = "7.2 按语言核验原件与 Windows 交付" }]
+
+[[epic]]
+id = 11
+slug = "epic-module-integration"
+title = "E11 原子模块接入契约"
+description = "让宿主能按驱动、时钟和状态筛选模块，复制完整资源并验证接入。"
+covers = ["CAP-18"]
+okrs = ["OKR-1", "OKR-4"]
+after = [{ epic = 4, needs = "4.1 拒绝资源环并保留共享依赖 / 4.3 拒绝资源环并保留共享依赖 / 4.2 核对宿主接线、时钟与写入范围 / 4.3 核对宿主接线、时钟与写入范围" }]
+
+[[epic]]
+id = 12
+slug = "epic-guide-profiles"
+title = "E12 双语指南与八维机制资料"
+description = "按类型、章节和工程约束双向定位固定版本的候选资料。"
+covers = ["CAP-19"]
+okrs = ["OKR-1", "OKR-2"]
+after = [{ epic = 5, needs = "5.1 从中英文术语定位指南与依据 / 5.2 按固定引用反查八维资料及关联" }, { epic = 9, needs = "9.3 按固定引用反查八维资料及关联" }]
+
+[[epic]]
+id = 13
+slug = "epic-mechanic-composition"
+title = "E13 组合推导与兼容性"
+description = "用固定成员与约束解释可组合、存在冲突或尚不能确定的原因。"
+covers = ["CAP-20"]
+okrs = ["OKR-1", "OKR-3"]
+after = [{ epic = 12, needs = "12.2 核对组合成员及生命周期" }]
+
+[[epic]]
+id = 14
+slug = "epic-document-behavior"
+title = "E14 整稿行为证据检索"
+description = "从中英文 GDD 的局部证据解释候选、原文位置、排序和未决限制。"
+covers = ["CAP-21"]
+okrs = ["OKR-1", "OKR-3"]
+after = [{ epic = 13, needs = "13.2 合并确定性与词面证据" }]
+
+[[epic]]
+id = 15
+slug = "epic-assessment-integrity"
+title = "E15 评测隔离与可复现性"
+description = "按同稿、同条件和冻结口径解释算法收益、损失和不可判定项。"
+covers = ["CAP-22"]
+okrs = ["OKR-1", "OKR-3"]
+after = [{ epic = 9, needs = "9.3 同稿基线与跨来源分母" }, { epic = 14, needs = "14.3 同稿基线与跨来源分母" }]

@@ -1,0 +1,47 @@
+[[entry]]
+id = 1
+type = "story"
+title = "Hybrid rank"
+description = "按中英文行为线索补充候选，展开时保留诊断和真实来源。"
+verify = "中英文同一行为分别查询，读取器保留确定性依据及补充证据位置。重复词不冒充独立动作，否定和无关段落不补证。"
+covers = ["E14-REQ-01", "E14-REQ-02", "E14-REQ-03"]
+okrs = ["OKR-1", "OKR-3"]
+invariants = ["INV-1", "INV-2", "INV-4", "INV-10", "INV-13", "INV-19"]
+after = ["13.2"]
+hitl = false
+risk = "high"
+context = ["docs/adr/ADR-0056-mechanic-semantic.md", "docs/adr/ADR-0057-mechanic-hybrid.md", "docs/adr/ADR-0058-mechanic-review.md"]
+references = ["architecture — docs/adr/ADR-0056-mechanic-semantic.md", "architecture — docs/adr/ADR-0057-mechanic-hybrid.md", "architecture — docs/adr/ADR-0058-mechanic-review.md"]
+refine = true
+
+[[entry]]
+id = 2
+type = "story"
+title = "Passage chains"
+description = "从正文、表格和流程保留动作、对象、条件、结果及其坐标。"
+verify = "关键操作位于长文后段或同节相邻行，读取器保留可回查的全文证据位置。同句另有自然语言行为时可恢复，不能跨无关章节补证。"
+covers = ["E14-REQ-04", "E14-REQ-05", "E14-REQ-06", "E14-REQ-07"]
+okrs = ["OKR-1", "OKR-3"]
+invariants = ["INV-1", "INV-2", "INV-4", "INV-10", "INV-13", "INV-19"]
+after = [1]
+hitl = false
+risk = "high"
+context = ["docs/adr/ADR-0059-mechanic-document.md", "docs/adr/ADR-0060-mechanic-precision.md", "docs/adr/ADR-0061-mechanic-context.md", "docs/adr/ADR-0062-mechanic-chains.md"]
+references = ["architecture — docs/adr/ADR-0059-mechanic-document.md", "architecture — docs/adr/ADR-0060-mechanic-precision.md", "architecture — docs/adr/ADR-0061-mechanic-context.md", "architecture — docs/adr/ADR-0062-mechanic-chains.md"]
+refine = true
+
+[[entry]]
+id = 3
+type = "story"
+title = "Control scope"
+description = "按段落辨别玩家与系统的动作，撤销弱命中时同步复核受影响的引用。"
+verify = "玩家手动移动且系统只辅助攻击，复核器把手动操控保留为独立证据。Paper Star 保留projectile 首位、offline、partial 与 network_authority。缺口优先，不生成配对或生命周期计划。"
+covers = ["E14-REQ-08", "E14-REQ-09", "E14-REQ-10", "E14-REQ-11"]
+okrs = ["OKR-1", "OKR-3"]
+invariants = ["INV-1", "INV-2", "INV-4", "INV-10", "INV-13", "INV-19", "INV-20"]
+after = [2]
+hitl = false
+risk = "high"
+context = ["docs/adr/ADR-0063-mechanic-roles.md", "docs/adr/ADR-0064-mechanic-scope.md", "docs/adr/ADR-0065-mechanic-evidence.md"]
+references = ["architecture — docs/adr/ADR-0063-mechanic-roles.md", "architecture — docs/adr/ADR-0064-mechanic-scope.md", "architecture — docs/adr/ADR-0065-mechanic-evidence.md"]
+refine = true

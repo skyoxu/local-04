@@ -1,0 +1,31 @@
+[[entry]]
+id = 1
+type = "story"
+title = "Pinned templates"
+description = "从各自历史快照和已发布快照重开指引、原件及发行件。"
+verify = "打开发布快照 kbs-f328bb9082a962b0，目录仅将指引与两种模板列为已发布。不能把构建缓存、重名或替换的原件当有效模板。"
+covers = ["E10-REQ-01", "E10-REQ-02", "E10-REQ-03", "E10-REQ-04"]
+okrs = ["OKR-1", "OKR-4"]
+invariants = ["INV-1", "INV-2", "INV-7", "INV-10", "INV-12", "INV-15", "INV-20"]
+after = ["2.2", "2.3", "2.4", "7.2"]
+hitl = false
+risk = "high"
+context = ["docs/adr/ADR-0046-managed-windows-template.md", "docs/adr/ADR-0047-m00-publication-and-extensions.md", "docs/workflows/local-02-m00.json"]
+references = ["architecture — docs/adr/ADR-0046-managed-windows-template.md", "architecture — docs/adr/ADR-0047-m00-publication-and-extensions.md", "architecture — docs/workflows/local-02-m00.json"]
+refine = true
+
+[[entry]]
+id = 2
+type = "story"
+title = "Extensions"
+description = "不修改模板 ZIP 即可选择所需语言的计数器和检查脚本。"
+verify = "指定一种语言，配套校验器核对所选文件与模板身份。不借用另一语言资源，不改原件。"
+covers = ["E10-REQ-05", "E10-REQ-06", "E10-REQ-07"]
+okrs = ["OKR-1", "OKR-4"]
+invariants = ["INV-1", "INV-2", "INV-7", "INV-10", "INV-12", "INV-15", "INV-20"]
+after = [1]
+hitl = false
+risk = "high"
+context = ["docs/adr/ADR-0047-m00-publication-and-extensions.md", "docs/templates/m00/engineering-extensions-2/manifest.json"]
+references = ["architecture — docs/adr/ADR-0047-m00-publication-and-extensions.md", "architecture — docs/templates/m00/engineering-extensions-2/manifest.json"]
+refine = true

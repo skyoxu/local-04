@@ -1,0 +1,31 @@
+[[entry]]
+id = 1
+type = "story"
+title = "Resource closure"
+description = "在复制前验证模块内部资源图，区分真正的环与可共享的依赖。"
+verify = "脚本直接引用自身或经场景返回起点，维护端在生成模块投影前拒绝资源环。自环、场景回边和非根环均报资源环，未写入目录。"
+covers = ["E11-REQ-01", "E11-REQ-02", "E11-REQ-03", "E11-REQ-04"]
+okrs = ["OKR-1"]
+invariants = ["INV-1", "INV-2", "INV-7", "INV-12", "INV-15", "INV-18"]
+after = ["4.1", "4.3"]
+hitl = false
+risk = "high"
+context = ["docs/adr/ADR-0050-module-contract.md"]
+references = ["architecture — docs/adr/ADR-0050-module-contract.md"]
+refine = true
+
+[[entry]]
+id = 2
+type = "story"
+title = "Host control"
+description = "由宿主放置、挂载、连接、传时和释放，调用方按方法和字段判断是否适用。"
+verify = "筛选外部绝对时间或 score_changed 信号，查询器按同键任选和跨键相交返回模块契约。含写 host.score 的检索结果为空，重复写与错误信号签名被拒绝。"
+covers = ["E11-REQ-05", "E11-REQ-06", "E11-REQ-07"]
+okrs = ["OKR-1", "OKR-4"]
+invariants = ["INV-1", "INV-2", "INV-7", "INV-12", "INV-15", "INV-18"]
+after = [1, "4.2", "4.3"]
+hitl = false
+risk = "high"
+context = ["docs/adr/ADR-0050-module-contract.md", "kb/contracts/local-kb-module-contract.v1.schema.json"]
+references = ["architecture — docs/adr/ADR-0050-module-contract.md", "architecture — kb/contracts/local-kb-module-contract.v1.schema.json"]
+refine = true

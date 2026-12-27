@@ -34,22 +34,25 @@ python -B kb/tool/verify_m00_extensions.py --language GDScript
 python -B kb/tool/verify_m00_extensions.py --language "C#"
 ```
 
-在与本轮固定依据相符的 Local 02 开发环境中，仅查询模板。示例假设相邻目录是上述基线工作区。
+在与本轮固定依据相符的 Local 02 开发环境中，仅查询模板。示例在 Local 02 仓根运行。先按[固定来源与交接](local-04-reader-compatibility.md)准备独立检出，配套从当前 Local 04 仓根取。
 
 ```powershell
-$source = (Resolve-Path ../local04).Path
-$extras = Join-Path $source 'docs/templates/m00/engineering-extensions-2'
+if ($env:LOCAL_KB_ROOT) { throw 'Use a fresh process without LOCAL_KB_ROOT.' }
+$source = (Resolve-Path ../local04-compat).Path
+$publisher = (Resolve-Path ../local04).Path
+$extras = Join-Path $publisher 'docs/templates/m00/engineering-extensions-2'
 python -B -m local02 template $source --language GDScript --extensions $extras
 python -B -m local02 template $source --language "C#" --extensions $extras
 ```
 
-- **默认读取**。不传快照应读到上表三项 published，条目摘要与发布清单一致。指针缺失、摘要错误或回退到缺少发布决定的目录时，validate 和 export-readonly 必须失败。显式传入原快照可读回当时状态。
+- **② 模板来源**。② 的 `template` 响应保留历史来源，GDScript 对应 `kbs-07b076cddbbd05bd`，C# 对应 `kbs-5b1d01428c2e4b35`。两者的 `origin.lifecycle` 均为 `candidate`。另以 `origin.publication_evidence` 核实 `kbs-f328bb9082a962b0` 的发布决定，保留旧快照的原始状态。
+- **④ 默认读取**。不传快照应读到上表三项 published，条目摘要与发布清单一致。指针缺失、摘要错误或回退到缺少发布决定的目录时，validate 和 export-readonly 必须失败。显式传入原快照可读回当时状态。
 - **单语言恢复**。项目可选文件只有该语言说明。以 extension.source 和 manifest_sha256 定位同版资料，按 recovery.required 恢复并复核后重试。另一语言缺件不阻断。所选资料缺失返回 extension_missing，内容或清单摘要错误返回 extension_digest。不得跳过摘要校验。
 - **独立实验**。按 [GDScript](../templates/m00/engineering-extensions-2/usage-gdscript.md) 或 [C#](../templates/m00/engineering-extensions-2/usage-csharp.md) 说明在不同副本运行显示与替换实验。先验证原输入、等帧空跑及错误释放。再按挂载、退出、重挂、退出观察 K 键计数和回调均为 1、1、2、2。原计数及信号始终为零，末次解绑后恢复空格只加一。若未停用原输入，实验必须失败。原工程及发行包不接收这些检查脚本。
 
 ## 原交付的读取方式
 
-在 Local 04 仓根用 Python 3.11+ 运行。只读导出目标须为空缺的新目录。复用已有交付时先核对该目录下的快照和摘要。
+本节复现历史交付。必须在固定的 `3e97c760` 独立检出内执行，使用 Python 3.11+，不要在当前 main 导出同名旧快照。只读导出目标须为空缺的新目录。复用已有交付时先核对该目录下的快照和摘要。
 
 ```powershell
 python -B kb/tool/local_kb_admin.py validate
@@ -63,11 +66,13 @@ python -B kb/tool/local_kb_admin.py export-readonly --output artifacts/kb/m00-de
 在 Local 02 开发根运行，按实际位置替换示例中的相对路径。示例仅查询，不操作游戏。
 
 ```powershell
-$kb = (Resolve-Path '../local04/artifacts/kb/m00-delivery/kbs-f328bb9082a962b0/kb').Path
+$kb = (Resolve-Path '../local04-compat/artifacts/kb/m00-delivery/kbs-f328bb9082a962b0/kb').Path
 python -B -m local02 kb $kb
 python -B -m local02 kb $kb --ref local04.godot.windows-gdscript@0.1.1
 python -B -m local02 kb $kb --ref local04.godot.windows-csharp@0.1.0
 ```
+
+本轮对两种只读导出及恢复的验收结果见[独立导出与恢复](local-04-reader-compatibility.md#独立导出与恢复)。以下保留原交付历史。
 
 ## 原交付复验范围
 

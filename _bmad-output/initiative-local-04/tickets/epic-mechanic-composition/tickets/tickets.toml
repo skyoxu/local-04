@@ -1,0 +1,31 @@
+[[entry]]
+id = 1
+type = "story"
+title = "Compose plan"
+description = "按固定成员和接口选择组合，检查初始化、复位和拆卸责任。"
+verify = "重开 arena_run@0.1.0，组合入口给出必要成员、可选叶节点与固定依赖。不得用覆盖次序隐藏冲突，不分配项目采纳结论。"
+covers = ["E13-REQ-01", "E13-REQ-02", "E13-REQ-03"]
+okrs = ["OKR-1", "OKR-3"]
+invariants = ["INV-2", "INV-4", "INV-10", "INV-13", "INV-18", "INV-19"]
+after = ["12.2"]
+hitl = false
+risk = "high"
+context = ["docs/adr/ADR-0052-mechanics-depth.md", "kb/mechanics/depth.md"]
+references = ["architecture — docs/adr/ADR-0052-mechanics-depth.md", "architecture — kb/mechanics/depth.md"]
+refine = true
+
+[[entry]]
+id = 2
+type = "story"
+title = "Pairing policy"
+description = "推导时保留未知和未决条件，区分候选可见性与执行资格。"
+verify = "同一原段有多种可能的实现，推导器保留可追溯的主次候选和歧义。不得给出可执行的初始化、结算或销毁顺序。"
+covers = ["E13-REQ-04", "E13-REQ-05", "E13-REQ-06"]
+okrs = ["OKR-1", "OKR-3"]
+invariants = ["INV-2", "INV-4", "INV-10", "INV-13", "INV-18", "INV-19"]
+after = [1]
+hitl = false
+risk = "high"
+context = ["docs/adr/ADR-0053-mechanic-inference.md", "docs/adr/ADR-0054-mechanic-adaptation.md", "docs/adr/ADR-0055-mechanic-pairing.md"]
+references = ["architecture — docs/adr/ADR-0053-mechanic-inference.md", "architecture — docs/adr/ADR-0054-mechanic-adaptation.md", "architecture — docs/adr/ADR-0055-mechanic-pairing.md"]
+refine = true

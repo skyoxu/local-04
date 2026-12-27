@@ -1,15 +1,29 @@
 """Validate authoring inputs and build immutable catalog projections (ADR-0050)."""
+from graphlib import CycleError, TopologicalSorter
 from pathlib import PurePosixPath
 import re
 
-from .contracts import ROOT, parse, require, validate
+from .admin_boundary import STRINGS, source_code, source_suffix
+from .contracts import ROOT, digest, parse, require, validate
 from .paths import check_detail_paths, checked, directory, safe_relative
 
-RESOURCE = re.compile(r"""["']res://([^"']+)["']""")
 CALLBACK = re.compile(r"(?m)^\s*func\s+_(?:process|physics_process|input|unhandled_input|"
                       r"unhandled_key_input|shortcut_input)\s*\(|\bInput\s*\.")
 ASSIGN = re.compile(r"(?m)^\s*(\$?[\w.]+)\s*(?:[+*/-]?=(?!=))")
 SOURCE = (".gd", ".tscn", ".tres")
+# Preserve the notices supplied with the frozen 0.1.0 assets, even after a
+# rename. New artwork and scripts still require independent provenance review.
+DEMO_NOTICE = "fa7c29376d85c548b5ba7abfbb664faf55d407ddda7b4766c33022cfc9f385b0"
+KNOWN_LICENSES = {
+    # ui.score_display and ui.result_pulse scripts and scenes, respectively.
+    "ce7821d074154abaa7eeb65873f00becd417ab01fa840dedcfd18d64bf49c865": DEMO_NOTICE,
+    "a5231cc8114ef47f5922ecd9c0bfcfaa2a86346f1414bdcd7ee37c3f267c00ad": DEMO_NOTICE,
+    "f6226f77666c3e33082ded18d9cdb24c383b9e8b619b15445ffa5ec4cf8d7848": DEMO_NOTICE,
+    "fdd225d4fc11653119b98a2bd585587408d293b7850815463780b91a29feeee7": DEMO_NOTICE,
+    # Xolonium-Regular.ttf and its OFL notice.
+    "d6453340972bfa0d42a660765021a915703e4536adc37888fe8eba3981e0ad3d":
+        "0e18b49e25c5697ca3c7e216ed39d0684a0d3a58a10435f699965e872105ab43",
+}
 
 
 def validate_behavior(c):
@@ -40,8 +54,22 @@ def validate_behavior(c):
         require(not c["sampler"], "unexpected sampler")
 
 
+def verified_bytes(root, entry, name):
+    path = directory(entry) + "/" + name
+    data = checked(root, path).read_bytes()
+    require(digest(data) == entry["source_digests"][path], f"module source changed: {name}")
+    return data
+
+
 def document(root, entry, name):
-    return checked(root, directory(entry) + "/" + name).read_text(encoding="utf-8")
+    return source_code(name, verified_bytes(root, entry, name).decode("utf-8"))
+
+
+def resource_paths(text):
+    for match in STRINGS.finditer(text):
+        value = match["value"]
+        if value.startswith("res://"):
+            yield value.removeprefix("res://")
 
 
 def resources(root, entry, contract):
@@ -53,6 +81,12 @@ def resources(root, entry, contract):
     licenses = set(contract["license_paths"])
     require(licenses <= inventory and all(n.startswith("modules/") and n.endswith((".md", ".txt"))
                                          for n in licenses), "missing runtime license")
+    digests = entry["source_digests"]
+    license_digests = {digests[directory(entry) + "/" + name] for name in licenses}
+    for asset in set(digests.values()).intersection(KNOWN_LICENSES):
+        require(KNOWN_LICENSES[asset] in license_digests, "missing known resource license")
+    for name in licenses:
+        verified_bytes(root, entry, name)
     root_scene = details["scene_path"]
     pending = [root_scene]
     graph = {}
@@ -63,17 +97,25 @@ def resources(root, entry, contract):
         safe_relative(path)
         require(path.startswith("modules/") and path in inventory, f"missing module resource: {path}")
         refs = set()
-        if path.endswith(SOURCE):
+        suffix = source_suffix(path)
+        if suffix in SOURCE:
             text = document(root, entry, path)
-            refs.update(RESOURCE.findall(text))
-            if path.endswith(".gd"):
+            refs.update(resource_paths(text))
+            if suffix == ".gd":
                 require(not CALLBACK.search(text), f"host owns loop and global input: {path}")
-            if path.endswith((".tres", ".tscn")):
+            if suffix in (".tres", ".tscn"):
                 for line in text.splitlines():
                     if line.startswith("[ext_resource"):
-                        require(RESOURCE.search(line), "expected literal res:// resource")
+                        require(any(resource_paths(line)), "expected literal res:// resource")
+        else:
+            verified_bytes(root, entry, path)
         graph[path] = sorted(refs)
         pending.extend(refs)
+    # A shared resource can be visited twice without forming a cycle.
+    try:
+        TopologicalSorter(graph).prepare()
+    except CycleError as exc:
+        raise ValueError("module resource cycle") from exc
     require(contract["script_path"] in graph[root_scene], "root script not linked")
     package = {n for n in inventory if n.startswith("modules/")}
     require(package == set(graph) | licenses | {details["card_path"]}, "unbound runtime file")
@@ -88,7 +130,7 @@ def verify_sources(root, entry, c):
     script = document(root, entry, c["script_path"])
     check = document(root, entry, details["check_path"])
     host_scene = document(root, entry, details["host_path"])
-    scripts = [n for n in RESOURCE.findall(host_scene) if n.endswith(".gd")]
+    scripts = [n for n in resource_paths(host_scene) if n.lower().endswith(".gd")]
     require(scripts and all(n.startswith("example/") and n in {f["path"] for f in entry["files"]}
                             for n in scripts), "missing host script")
     host = "\n".join(document(root, entry, n) for n in scripts)
@@ -128,7 +170,8 @@ def project(root, row):
     if row["kind"] != "module" or row["fixture"] or row["archive_state"] != "present":
         return row
     base = directory(row) + "/"
-    entry = dict(row, files=[{"path": p.removeprefix(base)} for p in row["files"]])
+    entry = dict(row, source_digests=row["files"],
+                 files=[{"path": p.removeprefix(base)} for p in row["files"]])
     details = row["details"]
     c = details.get("module_contract")
     if c is None:
@@ -153,6 +196,18 @@ def project(root, row):
                 details=dict(details, module_contract=c, module_package=package))
 
 
+def reserve_paths(paths, files, directories):
+    """Check Windows file and parent-directory collisions in either copy order."""
+    for name in paths:
+        key = name.casefold()
+        require(key not in files and key not in directories, f"module copy conflict: {name}")
+        for parent in PurePosixPath(name).parents:
+            folder = parent.as_posix().casefold()
+            require(folder not in files, f"module copy conflict: {parent}")
+            directories.add(folder)
+        files.add(key)
+
+
 def close_packages(rows):
     """Project pinned dependencies once after cycle and missing-reference checks."""
     for row in rows.values():
@@ -161,7 +216,8 @@ def close_packages(rows):
         package = row["details"]["module_package"]
         pending = list(row["dependencies"])
         seen = set()
-        destinations = {name.casefold() for name in package["copy_paths"]}
+        files, directories = set(), set()
+        reserve_paths(package["copy_paths"], files, directories)
         while pending:
             ref = pending.pop()
             if ref in seen:
@@ -170,9 +226,7 @@ def close_packages(rows):
             dep = rows[ref]
             require(dep["kind"] == "module" and dep["archive_state"] == "present" and
                     not dep["fixture"], f"unavailable module package: {ref}")
-            for name in dep["details"]["module_package"]["copy_paths"]:
-                require(name.casefold() not in destinations, f"module copy conflict: {name}")
-                destinations.add(name.casefold())
+            reserve_paths(dep["details"]["module_package"]["copy_paths"], files, directories)
             pending.extend(dep["dependencies"])
         package["closure_refs"] = sorted(seen)
         row["facets"]["dependency"] = sorted(set(row["facets"]["dependency"]) | seen)

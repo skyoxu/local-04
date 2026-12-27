@@ -1,0 +1,47 @@
+[[entry]]
+id = 1
+type = "story"
+title = "Layer graph"
+description = "按 L0 到 L3 解释预设、能力、机制与规则之间的多对多关系。"
+verify = "同一容器内存在不同触发或拒绝条件，分层视图按行为证据区分独立定义和实例。断链、重复键与旧版本替代均不可通过。"
+covers = ["E09-REQ-01", "E09-REQ-02", "E09-REQ-03", "E09-REQ-04"]
+okrs = ["OKR-1", "OKR-3"]
+invariants = ["INV-1", "INV-2", "INV-4", "INV-10", "INV-11", "INV-17", "INV-19", "INV-20"]
+after = ["8.2"]
+hitl = false
+risk = "high"
+context = ["docs/adr/ADR-0040-capability-views.md", "docs/adr/ADR-0041-granularity-and-scope.md", "docs/adr/ADR-0042-material-review.md"]
+references = ["architecture — docs/adr/ADR-0040-capability-views.md", "architecture — docs/adr/ADR-0041-granularity-and-scope.md", "architecture — docs/adr/ADR-0042-material-review.md"]
+refine = true
+
+[[entry]]
+id = 2
+type = "story"
+title = "Query behavior"
+description = "按中英文动作和适用条件查证机制，保留弱相关与未知的区别。"
+verify = "仅给出作品名，查询入口把作品反查与机制命中分开。不以另一对象的周期补足持续效果。"
+covers = ["E09-REQ-05", "E09-REQ-06", "E09-REQ-07", "E09-REQ-08"]
+okrs = ["OKR-1", "OKR-3"]
+invariants = ["INV-1", "INV-2", "INV-4", "INV-10", "INV-11", "INV-17", "INV-19", "INV-20"]
+after = [1]
+hitl = false
+risk = "high"
+context = ["docs/adr/ADR-0043-query-evidence.md", "docs/adr/ADR-0044-bounded-evidence.md", "docs/adr/ADR-0045-definition-contrast.md"]
+references = ["architecture — docs/adr/ADR-0043-query-evidence.md", "architecture — docs/adr/ADR-0044-bounded-evidence.md", "architecture — docs/adr/ADR-0045-definition-contrast.md"]
+refine = true
+
+[[entry]]
+id = 3
+type = "story"
+title = "Offline bundles"
+description = "按版本与模式选择可信回执，重开 v2.5 和 v2.6 的固定资料。"
+verify = "请求固定版本与模式，分发校验器按可信清单逐层核验回执、包和读取器。不静默改选其他版本、模式或通用目录。"
+covers = ["E09-REQ-09", "E09-REQ-10", "E09-REQ-11"]
+okrs = ["OKR-1", "OKR-3"]
+invariants = ["INV-1", "INV-2", "INV-4", "INV-10", "INV-11", "INV-17", "INV-19", "INV-20"]
+after = [2]
+hitl = false
+risk = "high"
+context = ["docs/adr/ADR-0045-definition-contrast.md"]
+references = ["architecture — docs/adr/ADR-0045-definition-contrast.md"]
+refine = true

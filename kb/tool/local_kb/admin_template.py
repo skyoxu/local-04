@@ -1,11 +1,10 @@
 """Pinned originals and reproducible template distributions, ADR-0035/36/46."""
 from io import BytesIO
-from pathlib import PurePosixPath
 import stat
 import uuid
 from zipfile import BadZipFile, ZipFile, ZipInfo
 
-from .admin_boundary import check_source_text
+from .admin_boundary import check_source_text, source_suffix
 from .admin_snapshot import validate_root
 from .contracts import ROOT, canonical, digest, parse, require
 from .paths import checked, directory, reject_link, safe_relative
@@ -29,7 +28,7 @@ TEXT = SCRIPT | {".cs", ".csproj", ".sln", ".json", ".md", ".uid", ".import", ".
 def check_source(name, data):
     safe_relative(name)
     require(name.isascii() and name != MANIFEST, f"invalid source name: {name}")
-    suffix = PurePosixPath(name).suffix.lower()
+    suffix = source_suffix(name)
     if suffix in TEXT:
         require(b"\r\n" not in data, f"{name}: CRLF in source")
     if suffix in SCRIPT or suffix == ".gdextension":

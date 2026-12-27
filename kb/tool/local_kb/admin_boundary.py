@@ -58,7 +58,7 @@ def path_literal(name, prefix, value):
     leaf = PurePosixPath(name).name
     key = prefix.rsplit("\n", 1)[-1].strip()
     node = (re.search(r"\b(?:get_node|get_node_or_null|has_node|NodePath)\s*\(\s*$", prefix)
-            or (leaf.endswith(".tscn") and re.search(r"\b(?:parent|from|to|owner)\s*=\s*$", key)))
+            or (leaf.lower().endswith(".tscn") and re.search(r"\b(?:parent|from|to|owner)\s*=\s*$", key)))
     if node and "://" not in path and not re.match(r"^[A-Za-z]:", path):
         return
     if ".." in path.split("/"):
@@ -101,15 +101,26 @@ def path_literal(name, prefix, value):
         fail(name, "external path")
 
 
+def source_suffix(name):
+    """Match the same file types for loose files and packaged sources, including .gd."""
+    leaf = PurePosixPath(name).name.lower()
+    return leaf[leaf.rindex("."):] if "." in leaf else ""
+
+
+def source_code(name, text):
+    """Remove only unquoted comments, then join continued source lines."""
+    comment = r";[^\n]*" if name.lower().endswith((".tscn", ".tres")) else r"#[^\n]*"
+    token = re.compile(STRINGS.pattern + "|(?P<comment>" + comment + ")", re.S)
+    active = token.sub(lambda m: "" if m["comment"] else m[0], text)
+    return re.sub(r"\\\r?\n", "", active)
+
+
 def check_source_text(name, text):
     if name.lower().endswith(".gdextension") or re.search(r"\.gdextension\b", text, re.I):
         fail(name, "gdextension")
     if re.search(r"http://", text, re.I):
         fail(name, "http://")
-    code = re.sub(r"\\\r?\n", "", text)
-    # Preserve literal contents for paths, but remove comments before matching API calls.
-    token = re.compile(STRINGS.pattern + r"|(?P<comment>#[^\n]*)", re.S)
-    code = token.sub(lambda m: "" if m["comment"] else m[0], code)
+    code = source_code(name, text)
     masked = STRINGS.sub(lambda m: " " * len(m[0]), code)
     host = HOST.search(masked)
     if host:
@@ -170,7 +181,7 @@ def scan_tree(root):
                 if len(rel.parts) == 3 and rel.parts[0] == "fixtures" and rel.parts[2] == "negative":
                     continue
                 pending.append(path)
-            elif path.suffix.lower() in SOURCE | {".gdextension"} or path.name.lower() == "project.godot":
+            elif source_suffix(path) in SOURCE | {".gdextension"} or path.name.lower() == "project.godot":
                 require(path.is_file(), f"{rel}: expected regular file")
                 try:
                     check_source_text(rel.as_posix(), path.read_text(encoding="utf-8"))

@@ -1,0 +1,97 @@
+---
+type: "epic"
+title: "E09 分层能力图与离线分发"
+parent: "initiative-local-04"
+covers: ["CAP-16"]
+okrs: ["OKR-1", "OKR-3"]
+invariants: ["INV-1", "INV-2", "INV-4", "INV-10", "INV-11", "INV-17", "INV-19", "INV-20"]
+sources: ["_bmad-output/initiative-local-04/initiative-local-04.md", "_bmad-output/initiative-local-04/prd-local-04/prd-local-04.md", "local-04-knowledge-prd-v0.2.md", "docs/adr/ADR-0040-capability-views.md", "docs/adr/ADR-0041-granularity-and-scope.md", "docs/adr/ADR-0042-material-review.md", "docs/adr/ADR-0043-query-evidence.md", "docs/adr/ADR-0044-bounded-evidence.md", "docs/adr/ADR-0045-definition-contrast.md"]
+companions: ["_bmad-output/initiative-local-04/arch-spine-local-04/arch-spine-local-04.md"]
+after: []
+refined: true
+risk: "high"
+---
+
+# E09 分层能力图与离线分发
+
+## Description
+
+从词条追到层级、适用范围与可比较的行为证据。依据 [v0.2](../../../../local-04-knowledge-prd-v0.2.md) §2.1、2.2、6、8.1。
+
+## Outcome
+
+目录内六个样例独立保留。反例以外的七类统一字段暂缓，不按条数评价设计。
+
+## OKRs
+
+按 [PRD 的当期读法](../../prd-local-04/prd-local-04.md#okrs) 核对。原分档仅作首轮历史提议，不是本次发布门槛。
+
+| ID | Measure | Baseline | Passable | Good | Excellent | How Measured | Owning Stories |
+|---|---|---|---|---|---|---|---|
+| OKR-1 | ④侧验收覆盖：上游 §4 中归属④的验收部分（PRD Acceptance traceability）有自动化测试或记录证据的比例；分母不含“受 OQ-5 阻塞”或“延后”子项，这些子项单列 | 0 | 100% 的“④完整”行 | 100% 的“④完整”行 + 100% 的“④部分”行的④侧 | Good + 受阻与延后子项全部关闭，且①或②的一端以真实集成测试消费一致性夹具 | 每个 epic 关闭时汇总 `logs/` 证据 | S1, S2, S3 |
+| OKR-3 | 结果状态可区分：PRD 结果状态封闭枚举中每个状态有夹具测试的比例 | 0 | 100%，每种状态至少一条夹具 | 100%，且同一快照重复运行 100 次的规范化 JSON 输出（不含时间戳与绝对路径）逐字节一致 | Good + ①、②两端各有一条集成测试读取同一夹具 | 单元测试 + 确定性重复测试，每次 CI | S1, S2, S3 |
+
+## Invariants
+
+- **INV-1 — 查询只读:** `local-kb` 查询入口 shall 不写入目标游戏项目的任何文件。
+- **INV-2 — 精确版本:** IF 请求的 `id@version` 在所选快照中未登记，THEN `local-kb open` shall 返回 `id_missing` 或 `version_missing` 并附已查范围，不返回近似版本。
+- **INV-4 — 结果确定:** `local-kb` shall 对相同快照与相同输入返回相同候选及相同顺序，并在结果中回显所用快照 ID。
+- **INV-10 — 离线可用:** `local-kb` shall 只用本机快照与固定归档完成查询与重开。
+- **INV-11 — 出处固定:** 每个条目 shall 携带来源仓库或数据集、固定修订与许可/署名信息。
+- **INV-17 — 模式隔离:** IF 模式不符、回执或摘要不可信、评测包混入 A2Z 整源、派生数据或污染关联，或隔离不可证，THEN 读取器 shall 停止相应读取或评测，禁止换包或回退通用目录。
+- **INV-19 — 建议与决定:** 查询、评测与推导入口 shall 只返回参考及依据，不自动采纳、发布、改稿、指定主项或签认。
+- **INV-20 — 独立运行:** 已分发内容的读取、启动与固定重开 shall 独立于 `logs/`、评测集及开发缓存。
+
+## Requirements
+
+- **E09-REQ-01 — 定义拆分:** WHEN 同一容器内存在不同触发或拒绝条件，分层视图 shall 按行为证据区分独立定义和实例。
+- **E09-REQ-02 — 范围覆盖:** WHEN 局部作用域与全局默认值重叠，范围读取器 shall 保留明确选择的依据。
+- **E09-REQ-03 — 失效关系:** IF 目标定义或证据版本不匹配，THEN 核验器 shall 拒绝引用。
+- **E09-REQ-04 (OKR-1) — 复审范围:** WHEN 复核 v2.2 物料，复审台账 shall 保留 424 个原键的核对结论，逐模式核直接证据、有效继承和去重并集。
+- **E09-REQ-05 — 作品消歧:** WHEN 仅给出作品名，查询入口 shall 把作品反查与机制命中分开。
+- **E09-REQ-06 — 局部证据:** WHEN 相邻两行有相同对象和明确承接，行为读取器 shall 关联可追溯的动作、频率与效果。
+- **E09-REQ-07 — 终止关联:** IF 换主语、否定、例外、空行或范围改变，THEN 读取器 shall 停止跨行合并。
+- **E09-REQ-08 (OKR-1) — 区分反例:** IF 定义缺少可选反例，THEN 反例查询 shall 返回未知。
+- **E09-REQ-09 — 可信根:** WHEN 请求固定版本与模式，分发校验器 shall 按可信清单逐层核验回执、包和读取器。
+- **E09-REQ-10 — 拒绝替换:** IF 错模式、重封包或反例绑定失效，THEN 校验器 shall 拒绝该输入。
+- **E09-REQ-11 (OKR-3) — 交付证据:** WHEN 独立验包，复验记录 shall 区分版本、模式及快照。
+
+## Story Coverage Matrix
+
+| Story | Slice | Requirements Covered | Binding Invariants | OKRs Moved |
+|---|---|---|---|---|
+| **S1** | 分层、作用域与出处反查 | E09-REQ-01, E09-REQ-02, E09-REQ-03, E09-REQ-04 | INV-1, INV-2, INV-4, INV-10, INV-11, INV-17, INV-19, INV-20 | OKR-1, OKR-3 |
+| **S2** | 区分作品名、行为证据与反例 | E09-REQ-05, E09-REQ-06, E09-REQ-07, E09-REQ-08 | INV-1, INV-2, INV-4, INV-10, INV-11, INV-17, INV-19, INV-20 | OKR-1, OKR-3 |
+| **S3** | 离线重开双模式固定包 | E09-REQ-09, E09-REQ-10, E09-REQ-11 | INV-1, INV-2, INV-4, INV-10, INV-11, INV-17, INV-19, INV-20 | OKR-1, OKR-3 |
+
+## Done when
+
+- 分层、作用域与出处反查。反查定义、实例和原文位置，原键可找回。断链、重复键与旧版本替代均不可通过。
+- 区分作品名、行为证据与反例。显式查作品保留来源，标题不证明规则等价。不以另一对象的周期补足持续效果。
+- 离线重开双模式固定包。两个模式使用各自摘要，删除运行日志不影响分发读取。不静默改选其他版本、模式或通用目录。
+- 对照 OKR-1、OKR-3 保留上述回归条件和消费者边界。入口、输入版本、实测与待验分列，不以通过数量替代失败分支。
+
+## Boundaries
+
+- Non-goal: 目录内六个样例独立保留。反例以外的七类统一字段暂缓，不按条数评价设计。
+- Touch point: S1 复用 8.2 的固定输入。详见下方依赖说明。
+- Touch point: S2 复用 1 的固定输入。详见下方依赖说明。
+- Touch point: S3 复用 2 的固定输入。详见下方依赖说明。
+
+## References
+
+- parent — _bmad-output/initiative-local-04/initiative-local-04.md, Capabilities
+- prd — _bmad-output/initiative-local-04/prd-local-04/prd-local-04.md, Epic map
+- upstream — local-04-knowledge-prd-v0.2.md §2.1、2.2、6、8.1
+- architecture — _bmad-output/initiative-local-04/arch-spine-local-04/arch-spine-local-04.md
+- decision — docs/adr/ADR-0040-capability-views.md
+- decision — docs/adr/ADR-0041-granularity-and-scope.md
+- decision — docs/adr/ADR-0042-material-review.md
+- decision — docs/adr/ADR-0043-query-evidence.md
+- decision — docs/adr/ADR-0044-bounded-evidence.md
+- decision — docs/adr/ADR-0045-definition-contrast.md
+
+## Notes
+
+- Decision: 2026-12-27 由 v0.2 及已授权的增量对账补入。先核隔离来源再分层，行为证据依赖层级身份，封包复核绑定反例版本。既有实测保留原时间与口径，新票不追记为历史实施。
+- Decision: 2026-12-27 单列 20 份独立包的实开及同快照不同读取器。

@@ -110,13 +110,28 @@ class BoundaryTests(unittest.TestCase):
         check_source_text("a.gd", 'var path = "user://save.dat"\n'
                           'var settings := ConfigFile.new()\nsettings.load("user://config.cfg")\n'
                           'if has_node("HUD/Score"): pass')
-        check_source_text("a.tscn", '[node name="Score" type="Label" parent="HUD/Panel"]')
+        for scene in ("a.tscn", "a.TsCn"):
+            with self.subTest(scene=scene):
+                check_source_text(scene, '[node name="Score" type="Label" parent="HUD/Panel"]')
         for text in ['FileAccess.open(path, 1)', 'FileAccess.open("res://" + value, 1)',
                      'ResourceSaver.save(data, path)', 'ResourceLoader.load("user://config.cfg")',
                      'var scene_path: String = ProjectSettings.get_setting("application/run/main_scene")'
                      '\nfunc other(scene_path):\n    load(scene_path)']:
             with self.subTest(text=text), self.assertRaisesRegex(ValueError, "ADR-0035"):
                 check_source_text("qa/smoke.gd", text)
+
+    def test_dot_named_script_uses_shared_source_check(self):
+        from local_kb.admin_template import check_source
+        source = (NEGATIVE / "external.gd").read_bytes()
+        with TemporaryDirectory() as temp:
+            root = Path(temp)
+            target = root / "entries" / ".gd"
+            target.parent.mkdir()
+            target.write_bytes(source)
+            with self.subTest(scan=True), self.assertRaisesRegex(ValueError, "external path"):
+                scan_tree(root)
+            with self.subTest(pack=True), self.assertRaisesRegex(ValueError, "external path"):
+                check_source("modules/example/.gd", source)
 
     def test_require_both_guard_checks_on_same_destination(self):
         allowed = ('func connect_public():\n'

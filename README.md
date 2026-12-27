@@ -35,6 +35,8 @@ python kb/tool/local_kb_admin.py verify-module ui.result_pulse@0.1.0 --godot-bin
 
 [独立离线读取与复验](kb/gdd/README.md) · [五源清点和验收记录](_bmad-output/initiative-local-04/gdd-integration.md)。本轮沿用六个 Capability。隔离演练与独立盲测分别记录，现有样本只作回归。
 
+[BMAD 7.3 逐条对账](_bmad-output/initiative-local-04/reconciliation-73.md) · [Local 01 和 Local 02 固定来源](docs/workflows/local-04-reader-compatibility.md)
+
 ## Local 04 维护与复验
 
 以下命令从仓库根执行。只读分发副本不带维护入口。维护工具、条目、快照及契约归 `kb/`。模板工程本身的 `knowledge/` 目录仍沿用原有职责。

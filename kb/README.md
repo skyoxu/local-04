@@ -6,7 +6,7 @@
 
 ## 查询游戏类型
 
-主目录 2026.12.13 含 44 份候选指南。按词查名称和别名，按主类型筛选完整集合，默认只返回前十项。打开固定版本后看 `entry.details.design` 下的决策、推进、失败、辨析与分节要求。旧快照保留当时内容。双语仅用于查询。仓内另有[八维机制候选包](mechanics/README.md)，独立工具不随通用只读导出分发。
+主目录 2026.12.13 含 44 份候选指南。按词查名称和别名，按主类型筛选完整集合，未指定 `--limit` 时最多返回 20 项。`truncated=true` 表示还有匹配项，可增大 `--limit`。打开固定版本后看 `entry.details.design` 下的决策、推进、失败、辨析与分节要求。旧快照保留当时内容。双语仅用于查询。仓内另有[八维机制候选包](mechanics/README.md)，独立工具不随通用只读导出分发。
 
 ```powershell
 python tool/local_kb.py query --kind type-guide --text "肉鸽"
