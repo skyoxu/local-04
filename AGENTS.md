@@ -57,6 +57,10 @@ Context Reset 后先读取本文件，再按当前任务范围选择首要入口
 
 历史日志是证据而不是当前指令。被当前 ticket、ADR、冻结来源或显式 plan/decision 引用时再展开；source 缺失且影响边界判断时 fail closed，不用摘要猜测替代。
 
+## Local 七阶段交付与审核
+
+本项目与另两个 Local 项目共用全局 `review-delivery-workflow` 和 BMAD 7.3。收到七阶段交付、审核或复验请求时，先读 `~/.agents/skills/review-delivery-workflow/SKILL.md` 与其 `references/local-bmad-73.md`，各阶段审查前再完整读对应检查表。未列出技能时直接核对该路径。只要求审核时保持只读，历史交接副本仅用于追溯。明确要求实施时按表调用，七阶段内默认 `review=high`、`commit=none`，不自动提交或推送。
+
 ## BMad 7 工作流
 
 本仓使用 BMad Method 7.x（全局安装，`_bmad/config.toml`，输出目录 `_bmad-output/`）。6.x 的 `bmad-create-prd`、`bmad-create-architecture`、`bmad-create-epics-and-stories`、`bmad-sprint-planning`、`bmad-dev-story` 等已退役，不再使用。
@@ -65,7 +69,7 @@ Context Reset 后先读取本文件，再按当前任务范围选择首要入口
 - PRD: `bmad-agent-pm`（John）
 - spec / initiative、epic、story 切分与看板: `bmad-agent-po`（Sofia）
 - 架构与 ADR: `bmad-agent-architect`（Winston）
-- 实施: `bmad-build`（交互）/ `bmad-build-auto`（无人值守）；编排: `bmad-agent-dev`（Amelia）
+- 实施使用 `bmad-agent-dev`（Amelia）的 `BUILD`，无人值守用 `auto`，经授权的多 Story 编排用 `ORCHESTRATE`。
 - 审查: `bmad-review`（产物）、`bmad-code-review`（代码）
 
 ## 权威来源
