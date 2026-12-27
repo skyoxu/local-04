@@ -1,0 +1,110 @@
+[
+  {
+    "coverage": "Mechanism-stratified project design (en).",
+    "file": "design6100.md",
+    "license": "mit",
+    "project": "michelbr84/DriveTheCityII",
+    "revision": "e72b4b4db0eebb4e7d6d3c1fcc984d03c3c97640",
+    "sha256": "0aefdc435ce1c46ff9bf47176168817056734de6a029fc766361f56b6bf6677e",
+    "url": "https://github.com/michelbr84/DriveTheCityII/blob/e72b4b4db0eebb4e7d6d3c1fcc984d03c3c97640/docs/product/GAME_DESIGN.md"
+  },
+  {
+    "coverage": "Mechanism-stratified project design (en).",
+    "file": "design5003.md",
+    "license": "mit",
+    "project": "10kInteractive/roguelike_rpg",
+    "revision": "3a745aeecff3263d6aaa8c4fb57f0310d983e80c",
+    "sha256": "11e63c825ad108fb1c83c8e1d65872a17b51c4bd451b12a696104cb48326217b",
+    "url": "https://github.com/10kInteractive/roguelike_rpg/blob/3a745aeecff3263d6aaa8c4fb57f0310d983e80c/docs/game_design.md"
+  },
+  {
+    "coverage": "Mechanism-stratified project design (en).",
+    "file": "design738.md",
+    "license": "mit",
+    "project": "anisharma07/TypeDash",
+    "revision": "870510b87e0a3584b8291167d9716c65314ffea1",
+    "sha256": "2af46ddea2cd3a2639d57b4bf491c899369d0ebcb070ebd13d90794e8c9dc945",
+    "url": "https://github.com/anisharma07/TypeDash/blob/870510b87e0a3584b8291167d9716c65314ffea1/docs/plan/02-gameplay-spec.md"
+  },
+  {
+    "coverage": "Mechanism-stratified project design (en).",
+    "file": "design2277.md",
+    "license": "mit",
+    "project": "crazyman1830/study_tower_defense",
+    "revision": "bf90247884f7e1297b03e001567063e986165d99",
+    "sha256": "4bd0726090aae11a43c819af0ddadba4af0c1fb6fde4377cce1b640ac004c9f5",
+    "url": "https://github.com/crazyman1830/study_tower_defense/blob/bf90247884f7e1297b03e001567063e986165d99/README.md"
+  },
+  {
+    "coverage": "Mechanism-stratified project design (en).",
+    "file": "design994.md",
+    "license": "mit",
+    "project": "axxessdenied/SolProject",
+    "revision": "808e51b4e3028b0bade8041edc0326b03d58afa5",
+    "sha256": "79322f5d549bfcbc90cefedd713aec7a98b84af24069e42f9cf00742844c35e2",
+    "url": "https://github.com/axxessdenied/SolProject/blob/808e51b4e3028b0bade8041edc0326b03d58afa5/docs/gdd.md"
+  },
+  {
+    "coverage": "Mechanism-stratified project design (en).",
+    "file": "design6039.md",
+    "license": "mit",
+    "project": "jpeckham/RaidLoop",
+    "revision": "5c2e1d6376f92e642a02ab9a7b8ce8fe6b16be9f",
+    "sha256": "7f784e86ae1e7ec60a4b0359f3938163d129e7d5e9b0e11b8da289f9bec755af",
+    "url": "https://github.com/jpeckham/RaidLoop/blob/5c2e1d6376f92e642a02ab9a7b8ce8fe6b16be9f/README.md"
+  },
+  {
+    "coverage": "Mechanism-stratified project design (en).",
+    "file": "design5006.md",
+    "license": "mit",
+    "project": "jeiel85/last-light",
+    "revision": "fbf0a7637b9baad61d0d1eec2e8ff29ff438d38a",
+    "sha256": "89db2150794457525c3035c4387357c4f34cf8bfc3d89f415a8938d1c6a7916f",
+    "url": "https://github.com/jeiel85/last-light/blob/fbf0a7637b9baad61d0d1eec2e8ff29ff438d38a/GAME_DESIGN.md"
+  },
+  {
+    "coverage": "Mechanism-stratified project design (en).",
+    "file": "design1083.md",
+    "license": "mit",
+    "project": "4oko-Tdd/solanaidle",
+    "revision": "cc3a0b5c6755e29fe7776b72cb450ef7c82825c6",
+    "sha256": "94b9072e9b49c37c0a8bf4f84ad71fe4209ffddfdb406c9e6168eee9b434a0a6",
+    "url": "https://github.com/4oko-Tdd/solanaidle/blob/cc3a0b5c6755e29fe7776b72cb450ef7c82825c6/docs/GAME_DESIGN.md"
+  },
+  {
+    "coverage": "Mechanism-stratified project design (en).",
+    "file": "design2354.md",
+    "license": "mit",
+    "project": "BaoLam-hue/idle-god-finger",
+    "revision": "1b7202f04312bd22b54b766220792d1469554634",
+    "sha256": "d5f3d6c6277de44955ad5e7fb2104884d7e0e436cc8a2100ae509a9c05fa78ea",
+    "url": "https://github.com/BaoLam-hue/idle-god-finger/blob/1b7202f04312bd22b54b766220792d1469554634/idle_god_finger_GDD.md"
+  },
+  {
+    "coverage": "Mechanism-stratified project design (en).",
+    "file": "design833.md",
+    "license": "mit",
+    "project": "aywinu/GradeDefense",
+    "revision": "0320b330bb8a924baac38c3b2c2822d64f1df535",
+    "sha256": "f4d88cb035e43d28bd124a077f40a09cb77a8701088118a59452f30743cdc89b",
+    "url": "https://github.com/aywinu/GradeDefense/blob/0320b330bb8a924baac38c3b2c2822d64f1df535/.kiro/specs/deadline-defense/requirements.md"
+  },
+  {
+    "coverage": "Mechanism-stratified project design (zh).",
+    "file": "design2203.md",
+    "license": "mit",
+    "project": "Laurence1997/wortklinge",
+    "revision": "1330e36fcce42763802da63a6a5ad45d396cd9cc",
+    "sha256": "2e978db97f3ea24ad8d1303b6e138d3b826e353ce5a5edf99cce3a6fc6ac4552",
+    "url": "https://github.com/Laurence1997/wortklinge/blob/1330e36fcce42763802da63a6a5ad45d396cd9cc/README.md"
+  },
+  {
+    "coverage": "Mechanism-stratified project design (zh).",
+    "file": "design1138.md",
+    "license": "mit",
+    "project": "xiting910/FloatingKnights",
+    "revision": "14defd6d42301f949883726c32c872e74d0fa5b8",
+    "sha256": "3db68bf24f473254cdce32b288b479af8da27f478c14e554814b78a0881be12f",
+    "url": "https://github.com/xiting910/FloatingKnights/blob/14defd6d42301f949883726c32c872e74d0fa5b8/docs/design/FloatingKnight-%E6%A6%82%E8%A6%81%E8%AE%BE%E8%AE%A1%E8%AF%B4%E6%98%8E%E4%B9%A6-v0.3.md"
+  }
+]

@@ -1,0 +1,763 @@
+[
+  {
+    "agency": "player",
+    "guide": "roguelike",
+    "id": "level_choice",
+    "key": "run_build",
+    "links": [
+      [
+        "trigger",
+        "choice",
+        56
+      ],
+      [
+        "choice",
+        "reward",
+        45
+      ]
+    ],
+    "slots": [
+      [
+        "trigger",
+        [
+          "每次升级",
+          "升级时",
+          "升级后",
+          "level up",
+          "level-up",
+          "on leveling",
+          "upon leveling",
+          "leveling up"
+        ]
+      ],
+      [
+        "choice",
+        [
+          "选择",
+          "挑选",
+          "三选一",
+          "choose",
+          "pick",
+          "select",
+          "draft"
+        ]
+      ],
+      [
+        "reward",
+        [
+          "强化",
+          "升级项",
+          "能力",
+          "词条",
+          "天赋",
+          "upgrade",
+          "perk",
+          "modifier",
+          "ability",
+          "boon"
+        ]
+      ]
+    ]
+  },
+  {
+    "agency": "player",
+    "guide": "roguelike",
+    "id": "temporary_power",
+    "key": "run_build",
+    "links": [
+      [
+        "choice",
+        "gain",
+        32
+      ],
+      [
+        "gain",
+        "target",
+        58
+      ],
+      [
+        "gain",
+        "duration",
+        94
+      ]
+    ],
+    "slots": [
+      [
+        "choice",
+        [
+          "选择",
+          "解锁",
+          "挑选",
+          "拾取",
+          "unlock",
+          "choose",
+          "gain",
+          "pick",
+          "acquire"
+        ]
+      ],
+      [
+        "gain",
+        [
+          "强化",
+          "技能",
+          "升级",
+          "天赋",
+          "upgrades",
+          "upgrade",
+          "perk",
+          "power",
+          "ability"
+        ]
+      ],
+      [
+        "target",
+        [
+          "属性",
+          "武器",
+          "法术",
+          "角色",
+          "spell",
+          "weapon",
+          "stat",
+          "character",
+          "attack"
+        ]
+      ],
+      [
+        "duration",
+        [
+          "本局内",
+          "本次冒险",
+          "局内限定",
+          "不会保留",
+          "仅本局",
+          "not permanent",
+          "this run",
+          "current run",
+          "until death",
+          "for the run",
+          "temporary"
+        ]
+      ]
+    ]
+  },
+  {
+    "agency": "player",
+    "guide": "simulation",
+    "id": "mobile_harvest",
+    "key": "vehicle",
+    "links": [
+      [
+        "drive",
+        "vehicle",
+        20
+      ],
+      [
+        "collect",
+        "material",
+        23
+      ],
+      [
+        "vehicle",
+        "collect",
+        86
+      ]
+    ],
+    "slots": [
+      [
+        "drive",
+        [
+          "驾驶",
+          "操纵",
+          "操控",
+          "驾驶着",
+          "drive",
+          "pilot",
+          "steer",
+          "fly",
+          "maneuver"
+        ]
+      ],
+      [
+        "vehicle",
+        [
+          "载具",
+          "卡车",
+          "矿车",
+          "采矿车",
+          "装甲车",
+          "飞船",
+          "飞行器",
+          "vehicle",
+          "truck",
+          "ship",
+          "spaceship",
+          "rover",
+          "submarine",
+          "tractor"
+        ]
+      ],
+      [
+        "collect",
+        [
+          "采集",
+          "收集",
+          "开采",
+          "搜刮",
+          "夺取",
+          "挖出",
+          "collect",
+          "mine",
+          "gather",
+          "harvest",
+          "salvage",
+          "extract"
+        ]
+      ],
+      [
+        "material",
+        [
+          "物资",
+          "资源",
+          "武器",
+          "矿石",
+          "矿物",
+          "燃料",
+          "残骸",
+          "ore",
+          "mineral",
+          "asteroid",
+          "resource",
+          "scrap",
+          "fuel",
+          "cargo",
+          "crystal"
+        ]
+      ]
+    ]
+  },
+  {
+    "agency": "player",
+    "guide": "simulation",
+    "id": "collection_field",
+    "key": "vehicle",
+    "links": [
+      [
+        "vehicle",
+        "control",
+        20
+      ],
+      [
+        "subject",
+        "action",
+        22
+      ],
+      [
+        "action",
+        "material",
+        42
+      ],
+      [
+        "control",
+        "subject",
+        60
+      ]
+    ],
+    "slots": [
+      [
+        "vehicle",
+        [
+          "spaceship",
+          "rover",
+          "ship",
+          "vehicle",
+          "飞船",
+          "矿车",
+          "采矿船"
+        ]
+      ],
+      [
+        "control",
+        [
+          "movement",
+          "steering",
+          "maneuver",
+          "移动",
+          "驾驶",
+          "操纵"
+        ]
+      ],
+      [
+        "subject",
+        [
+          "player",
+          "玩家"
+        ]
+      ],
+      [
+        "action",
+        [
+          "collect",
+          "gather",
+          "拾取",
+          "收集",
+          "采集"
+        ]
+      ],
+      [
+        "material",
+        [
+          "asteroid",
+          "fuel",
+          "ore",
+          "scrap",
+          "minerals",
+          "小行星",
+          "矿石",
+          "燃料"
+        ]
+      ]
+    ]
+  },
+  {
+    "agency": "system",
+    "guide": "idle-incremental",
+    "id": "idle_extraction",
+    "key": "production",
+    "links": [
+      [
+        "idle",
+        "facility",
+        14
+      ],
+      [
+        "facility",
+        "output",
+        35
+      ]
+    ],
+    "slots": [
+      [
+        "idle",
+        [
+          "离线",
+          "挂机",
+          "自动",
+          "idle",
+          "offline",
+          "passive",
+          "automated"
+        ]
+      ],
+      [
+        "facility",
+        [
+          "挖矿",
+          "矿场",
+          "矿工",
+          "采矿",
+          "农场",
+          "工厂",
+          "矿机",
+          "miner",
+          "generator",
+          "factory",
+          "workshop",
+          "farm",
+          "mine",
+          "mining"
+        ]
+      ],
+      [
+        "output",
+        [
+          "生产",
+          "产出",
+          "收益",
+          "速率",
+          "每秒",
+          "每分钟",
+          "每小时",
+          "generate",
+          "earn",
+          "produce",
+          "yield",
+          "income",
+          "per second",
+          "per minute",
+          "every hour"
+        ]
+      ]
+    ]
+  },
+  {
+    "agency": "system",
+    "guide": "idle-incremental",
+    "id": "away_income",
+    "key": "production",
+    "links": [
+      [
+        "idle",
+        "action",
+        44
+      ],
+      [
+        "action",
+        "material",
+        24
+      ]
+    ],
+    "slots": [
+      [
+        "idle",
+        [
+          "离线期间",
+          "离线时",
+          "离线时间",
+          "挂机期间",
+          "while away",
+          "while offline",
+          "offline time",
+          "offline earnings"
+        ]
+      ],
+      [
+        "action",
+        [
+          "累计",
+          "累积",
+          "结算",
+          "产出",
+          "获得",
+          "领取",
+          "earn",
+          "collect",
+          "accumulate",
+          "produce",
+          "generate"
+        ]
+      ],
+      [
+        "material",
+        [
+          "金币",
+          "资源",
+          "经验",
+          "金钱",
+          "矿石",
+          "gold",
+          "coin",
+          "ore",
+          "money",
+          "resource",
+          "income"
+        ]
+      ]
+    ]
+  },
+  {
+    "agency": "player",
+    "guide": "survival",
+    "id": "bank_or_push",
+    "key": "risk_bank",
+    "links": [
+      [
+        "exit",
+        "bank",
+        33
+      ],
+      [
+        "bank",
+        "deeper",
+        75
+      ],
+      [
+        "deeper",
+        "risk",
+        42
+      ]
+    ],
+    "slots": [
+      [
+        "exit",
+        [
+          "返回",
+          "撤离",
+          "撤退",
+          "撤出",
+          "带回",
+          "extract",
+          "retreat",
+          "evacuate",
+          "head back",
+          "return to base"
+        ]
+      ],
+      [
+        "bank",
+        [
+          "上交",
+          "保留",
+          "带走",
+          "结算",
+          "带出",
+          "带回",
+          "keep",
+          "bank",
+          "secure",
+          "stash",
+          "deposit"
+        ]
+      ],
+      [
+        "deeper",
+        [
+          "继续深入",
+          "冒险深入",
+          "继续探索",
+          "继续搜",
+          "push deeper",
+          "press on",
+          "go deeper",
+          "continue exploring",
+          "stay longer"
+        ]
+      ],
+      [
+        "risk",
+        [
+          "风险",
+          "冒险",
+          "丢失",
+          "死亡",
+          "损失",
+          "risk",
+          "lose",
+          "losing",
+          "death"
+        ]
+      ]
+    ]
+  },
+  {
+    "agency": "player",
+    "guide": "survival",
+    "id": "lost_loot",
+    "key": "risk_bank",
+    "links": [
+      [
+        "goods",
+        "escape",
+        46
+      ],
+      [
+        "risk",
+        "loss",
+        38
+      ],
+      [
+        "escape",
+        "risk",
+        75
+      ]
+    ],
+    "slots": [
+      [
+        "goods",
+        [
+          "战利品",
+          "物资",
+          "装备",
+          "loot",
+          "gear",
+          "supplies"
+        ]
+      ],
+      [
+        "escape",
+        [
+          "撤离",
+          "撤出",
+          "extract",
+          "evacuate",
+          "escape"
+        ]
+      ],
+      [
+        "risk",
+        [
+          "阵亡",
+          "死亡",
+          "失败",
+          "die",
+          "death",
+          "fail",
+          "killed"
+        ]
+      ],
+      [
+        "loss",
+        [
+          "掉落",
+          "丢失",
+          "失去",
+          "损失",
+          "lose",
+          "lost",
+          "drop",
+          "forfeit"
+        ]
+      ]
+    ]
+  },
+  {
+    "agency": "player",
+    "guide": "skill-arcade",
+    "id": "key_accuracy",
+    "key": "typing",
+    "links": [
+      [
+        "symbol",
+        "precision",
+        62
+      ],
+      [
+        "precision",
+        "feedback",
+        58
+      ]
+    ],
+    "slots": [
+      [
+        "precision",
+        [
+          "正确输入",
+          "准确输入",
+          "正确键入",
+          "准确键入",
+          "正确敲击",
+          "correct",
+          "correctly",
+          "accurately"
+        ]
+      ],
+      [
+        "symbol",
+        [
+          "目标字符",
+          "字母",
+          "单词",
+          "打字",
+          "英文键盘",
+          "letter",
+          "word",
+          "character",
+          "keystroke"
+        ]
+      ],
+      [
+        "feedback",
+        [
+          "充能",
+          "能量",
+          "推进",
+          "连击",
+          "消除",
+          "得分",
+          "击败",
+          "destroy",
+          "shoot",
+          "defeat",
+          "attack",
+          "score",
+          "charge",
+          "eliminate"
+        ]
+      ]
+    ]
+  },
+  {
+    "agency": "player",
+    "guide": "tower-defense",
+    "id": "quiz_defense",
+    "key": "waves",
+    "links": [
+      [
+        "answer",
+        "budget",
+        46
+      ],
+      [
+        "budget",
+        "defend",
+        82
+      ],
+      [
+        "tower",
+        "defend",
+        96
+      ]
+    ],
+    "slots": [
+      [
+        "answer",
+        [
+          "回答问题",
+          "答题",
+          "答对",
+          "答卷",
+          "问答",
+          "answer questions",
+          "answer a question",
+          "correct answer",
+          "quiz",
+          "solve questions"
+        ]
+      ],
+      [
+        "budget",
+        [
+          "资源",
+          "金币",
+          "弹药",
+          "能量",
+          "战斗点数",
+          "gold",
+          "resource",
+          "ammo",
+          "mana",
+          "coin",
+          "energy"
+        ]
+      ],
+      [
+        "tower",
+        [
+          "塔防",
+          "防御塔",
+          "炮塔",
+          "防守塔",
+          "tower",
+          "turret"
+        ]
+      ],
+      [
+        "defend",
+        [
+          "抵御",
+          "抵挡",
+          "挡住",
+          "防御敌人",
+          "消灭敌人",
+          "守住",
+          "repel",
+          "defend",
+          "stop waves",
+          "fight off",
+          "hold off"
+        ]
+      ]
+    ]
+  }
+]

@@ -1,0 +1,68 @@
+{
+  "files": {
+    "adaptation.py": "c87e73a6108fff791e2baf03d1e79f4a2d7287d2a7a54e0cce0a112ac85a2740",
+    "blind_gdd.py": "6a6d65a850a8d4817dc06e02471a387378cd88d1435676c98c6042570424f270",
+    "chain_evidence.py": "6cfbc9e91ded8a814948498575af5acbedba9f80ffcc5450f77536eeb10e16f6",
+    "chain_reader.py": "2f15c7cf0bd038b5f3bb7c887aa271fc26331a651820a6149fc0cb4248eb5980",
+    "chains_replay.py": "e5ffd2c9ddd61f5108c904b86d537d50eeb6713f10da1d1058906c7ba4c8a1b7",
+    "concept_index.py": "f10636ca6ee630617f66dea14a5cb8f6d59afd20ad2438b7af2e783705568734",
+    "context_evidence.py": "c6d4d25f46168c50a4c7c71a5e70eda98ed4cab03ff639a20ac5b5d9d1e9dc2b",
+    "context_reader.py": "966e5a09c0803b1d4a8d3a9eca4a59a80e30777ddb3a298d06656a9ee518e18b",
+    "document.py": "56b52ef4583ee955143272f37d2249c2b38970309822508e6fd0e31c4f2d6d1c",
+    "document_passages.py": "d493de2aa97f64c4deed8d3ca104cd3e2f1899a7ee9e921c63d40e00b2d96de1",
+    "document_replay.py": "df2ca7719217e1860944b959e9dea733d1a3e8f7c1ee343693263993f4631cee",
+    "gameplay_reader.py": "6787ae4aa727551a98341644b31e8297a4610bd8fea4c599e50285d1d8f5ac41",
+    "hybrid.py": "54240d35eeb2448b05e151080e6f4daab7941373672849d067c463ec90a16123",
+    "mechanic_review.py": "6a8f61cf1abcd856cee135bb1278731a8fd56d9d43ff3429dea69f7270ee89e5",
+    "mechanic_scope.py": "d8f1cbb682c9372e90e319817e536c149482146302a9c521314d57dfad4db398",
+    "pairing.py": "01f3c98c4a6fbb783917bfb86d41ff7442772f52e793f76d54284432306dc1f4",
+    "passage_layout.py": "5a56fa88ab4cb6d4d7478fc294e4f51ee2e69650183b3b4188569fdb2a33b2f3",
+    "precision.py": "29c0b4718733b8716bce13da7fee0ac1084d99d1ff0cb7b8d22f43488eeb5ea6",
+    "precision_context.py": "7f1a27e21c08cb18ab7386b3237aeca959da0376ed046ac2de1070f6b7964354",
+    "role_evidence.py": "f7c60878a6b88acc98b8a15fa90439602a5300e3f2f60bbf7ec00b6ca22335b8",
+    "role_reader.py": "1fb01d5a18b5b658bdfd50b6fef52ef70e19e2116a1dfe4296282943ea811602",
+    "roles_replay.py": "6bf5c820c3e82e729ec80ceea32b77f1afe2f04488a93fcfeb723b786d49f267",
+    "scope_evidence.py": "ef4eda2faf4e4f93cc1247637a329348f54c0f71b8e131a9bfd0650b2bab28f5",
+    "scope_reader.py": "e3138dfcbe090656ef1925d211becbe3239244236b825dbc1a759165d86647b5",
+    "scope_relations.py": "ed8961092039e14d255323d4f8ec209849782225bda5deb0d634a5eaa45a8183",
+    "scope_replay.py": "4c7e37817241906639f46a696d24d47bcc5e05be1fb3546631df46949e04c3a0",
+    "scope_source.py": "6cc126ddc6fb5233deb847b9c80173b249a8a170241b66b31865de92f185bee7",
+    "screening.py": "4529776b85260898de9ff21bbe613b5a5e183631884bc52eabf7643a8a32e60d",
+    "semantic.py": "62ad5fdb6e3f18d85b674ee7202d71365292c7e5f537419131729634f9cbe280"
+  },
+  "history": "06231b1eb96ebab0376ade0e7d11f7cdfea35ffa3d4662726ebe03d261c4355a",
+  "labels": "37454cd425fc66c784d4cfd3051ab3c85799aa557be1a9860fff3461499b79c9",
+  "packet": "9ca096130b0d0a78ec23d4e61da65940d4828b9e1022097b5d6be33781713ad2",
+  "previous": "06152e94393e1ba30881ff5b8d493c2269fff8d679cc00883266f3c59d6064ad",
+  "projection": "4d884c43c281f9ffcd2e3a548765f26305a625d74cde9e71c172df9979aa9224",
+  "recent": "f0b965532c6c37d5ffc0bae616de6ffcca33d4d36de3a37bb98bbaaeaacb0f87",
+  "sources": "9a500c64d092756b19d467053e368f56c2ad04f04969fa1d44e0ce2d7f590667",
+  "strata": "867ac113ee92b8ca868487e47d36b0b3a798f904cb8f6af287e6c21fb32e50c9",
+  "strata_packet": "3e17a347b4c9135d4ee5de99017cd82b09fe9aed00be2b8a0fb9eb912da7f01d",
+  "targets": {
+    "production": [
+      1138,
+      2354
+    ],
+    "risk_bank": [
+      5003,
+      6039
+    ],
+    "run_build": [
+      1083,
+      5006
+    ],
+    "typing": [
+      738,
+      2203
+    ],
+    "vehicle": [
+      6100,
+      994
+    ],
+    "waves": [
+      833,
+      2277
+    ]
+  }
+}

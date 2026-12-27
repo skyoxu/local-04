@@ -1,0 +1,218 @@
+[
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design288.md",
+    "license": "mit",
+    "project": "dark-swordsman/fpsgame",
+    "revision": "597208c9636ee121314b25acac254d42c2367639",
+    "sha256": "105c7f6a6c34fc492a6b6c6601be6d2c10cc39de088d2e6477bbf7054d6bf536",
+    "url": "https://github.com/dark-swordsman/fpsgame/blob/597208c9636ee121314b25acac254d42c2367639/Documentation/main/Meta/2026-05-22-fps-game-design.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design332.md",
+    "license": "mit",
+    "project": "ArkansasIo/Universecivilization-1.5.2",
+    "revision": "8dbb6e488a97abd6362872af75424314d4d998fe",
+    "sha256": "115e9014a9f560e9de2c76843a6cef645f4857406cad7f6beb09f7145a1ad819",
+    "url": "https://github.com/ArkansasIo/Universecivilization-1.5.2/blob/8dbb6e488a97abd6362872af75424314d4d998fe/GDD.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design342.md",
+    "license": "mit",
+    "project": "Paulaverdugo/TC2005B_Team2",
+    "revision": "29dbee366146a65a15079c5fd5081ca6db35e3f1",
+    "sha256": "1216bb3fecd9df8e12ff3ace836db4c05b01f8911c43cfd1e791f703ad6d2f2b",
+    "url": "https://github.com/Paulaverdugo/TC2005B_Team2/blob/29dbee366146a65a15079c5fd5081ca6db35e3f1/Videojuego/GDD.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design349.md",
+    "license": "mit",
+    "project": "Digitalbrainstem/atlas-cortex",
+    "revision": "ada08aaedb3f73b17347407a6ae7537a71e67dab",
+    "sha256": "133e9a87058404ce2875e4c4fc958e1d60af4b6ce681e1e4be8993797d46c234",
+    "url": "https://github.com/Digitalbrainstem/atlas-cortex/blob/ada08aaedb3f73b17347407a6ae7537a71e67dab/docs/nexus-academy-gdd.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design388.md",
+    "license": "mit",
+    "project": "karmuno/dots",
+    "revision": "0a7eb6386863e5fdab18118c23040abbcada1d10",
+    "sha256": "144ed8a13ee07f6de884f86c4d3590d4322cadc39652096bd6ff106c4d170860",
+    "url": "https://github.com/karmuno/dots/blob/0a7eb6386863e5fdab18118c23040abbcada1d10/DOTS_GDD.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design1461.md",
+    "license": "mit",
+    "project": "juan-medina/chromonia",
+    "revision": "c0a07b91e4b9105666e06df7cb106ebddd00c0a1",
+    "sha256": "2692df51a83a1a04fe80211405458891d1d5af8c519e14c4913f33eeb614bf61",
+    "url": "https://github.com/juan-medina/chromonia/blob/c0a07b91e4b9105666e06df7cb106ebddd00c0a1/Docs/GDD.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design1480.md",
+    "license": "mit",
+    "project": "dript7026-create/dr-pTECH",
+    "revision": "2782021c07d283f77c333310f89238db34038a9d",
+    "sha256": "287b5d300fbe47895fbb3598d7991c8f473daa82f9517eff3375eea82c2b0363",
+    "url": "https://github.com/dript7026-create/dr-pTECH/blob/2782021c07d283f77c333310f89238db34038a9d/xenobloods/XENOBLOODS_GDD.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design1493.md",
+    "license": "mit",
+    "project": "braedonsaunders/voidstrike",
+    "revision": "5baebe4099636215242a025da9097eb5e742b231",
+    "sha256": "39fb50fa597f0f6ee5c1e609c113ed9a7a62f781f0710ae7b24e89b86ad7b87e",
+    "url": "https://github.com/braedonsaunders/voidstrike/blob/5baebe4099636215242a025da9097eb5e742b231/docs/design/GAME_DESIGN.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design1477.md",
+    "license": "mit",
+    "project": "Mr-Kumar-Abhishek/shambala",
+    "revision": "c397993da7ff5299f1191a6b07156d2e7d523964",
+    "sha256": "3beefb40ec5af73048d8dc4e7f9eb4f90b82df2f9b62400ebec191e93c8ae46a",
+    "url": "https://github.com/Mr-Kumar-Abhishek/shambala/blob/c397993da7ff5299f1191a6b07156d2e7d523964/docs/GDD.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design1306.md",
+    "license": "mit",
+    "project": "rfd62794/orblingConquest-master",
+    "revision": "e04a9f01c6b2000795b45c7de0c7c9ff2c4e7072",
+    "sha256": "3ef28a7e8ab4833b2d98a5ce2aa3c4c652f83d12aa9f788b67777c76a0cf60ef",
+    "url": "https://github.com/rfd62794/orblingConquest-master/blob/e04a9f01c6b2000795b45c7de0c7c9ff2c4e7072/docs/design/game_design_doc.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design254.md",
+    "license": "mit",
+    "project": "msu-denver/rokos-tasks",
+    "revision": "0530abfc5aad68fb0d883079840c032cd41e0f92",
+    "sha256": "467d235fbef89ba9df508965ea35020eb44332565e2c184feb29a8aa0689fdb8",
+    "url": "https://github.com/msu-denver/rokos-tasks/blob/0530abfc5aad68fb0d883079840c032cd41e0f92/docs/game-design.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design1554.md",
+    "license": "mit",
+    "project": "Vileyy/snappio-game",
+    "revision": "aa4e517b0c4b97932ddc6d5681acce452535b934",
+    "sha256": "47947db5814a83d23e949b6fc5f308e117a81e67cafb00e2312f7a54f445e0a6",
+    "url": "https://github.com/Vileyy/snappio-game/blob/aa4e517b0c4b97932ddc6d5681acce452535b934/GAME_DESIGN.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design141.md",
+    "license": "mit",
+    "project": "0999312/Project-Extraction",
+    "revision": "56a16b0a853bacbb7d683e4d7bea3e1810d3612e",
+    "sha256": "0143be7b89e11aaa3e511f8a1ce33cfdb1f9cd2eb337b24bd7f0ec378c30c9e7",
+    "url": "https://github.com/0999312/Project-Extraction/blob/56a16b0a853bacbb7d683e4d7bea3e1810d3612e/docs/GDD_Version2_ZH.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design132.md",
+    "license": "mit",
+    "project": "AlkaidSTART/NightHouse",
+    "revision": "bc6131e767931b6f11ae3b6b0682ebc2165a3a21",
+    "sha256": "09c0935a2e893a5752babf59be73bbacca979dc820069deb826b432cf074cea3",
+    "url": "https://github.com/AlkaidSTART/NightHouse/blob/bc6131e767931b6f11ae3b6b0682ebc2165a3a21/docs/%E5%8D%88%E5%A4%9C%E5%88%AB%E5%A2%85_%E6%B8%B8%E6%88%8F%E8%AE%BE%E8%AE%A1%E6%96%87%E6%A1%A3_v1.0.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design81.md",
+    "license": "mit",
+    "project": "Ivor-tan/gotdot_space_battle_ai",
+    "revision": "ecc883bb1361160ee809bcf1717869d9d940f46c",
+    "sha256": "1ff36efa5e5680a4d138d7e7987c80069d2868f2b776d9a9d4d8d20406157b1b",
+    "url": "https://github.com/Ivor-tan/gotdot_space_battle_ai/blob/ecc883bb1361160ee809bcf1717869d9d940f46c/.tan/GDD.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design487.md",
+    "license": "mit",
+    "project": "emptyinkpot/Lex-Universalis",
+    "revision": "1741cd04b54cdf2d7ea35d9dd2a9c23ca1a0ba18",
+    "sha256": "25484e0540889f097e94d9ce76acbcb98bc37224b7362ab51d66d5ea24b2f9ed",
+    "url": "https://github.com/emptyinkpot/Lex-Universalis/blob/1741cd04b54cdf2d7ea35d9dd2a9c23ca1a0ba18/docs/game-design/planning/Lex%20Universalis%20%E9%A1%B9%E7%9B%AE%E4%BC%81%E5%88%92%E4%B9%A6%EF%BC%88Godot%EF%BC%89_v1_2026_5_3.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design3053.md",
+    "license": "mit",
+    "project": "allexx505/MG_01",
+    "revision": "524d9b0a20990a29dfe3ab5441ad4f5d5a83c29c",
+    "sha256": "309c5da5a60dc9e1465ce119148ddd528b78afd3c3874f16508110d74d037b55",
+    "url": "https://github.com/allexx505/MG_01/blob/524d9b0a20990a29dfe3ab5441ad4f5d5a83c29c/GDD_%E5%9C%B0%E7%8B%B1%E6%B5%8E%E5%85%AC.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design90.md",
+    "license": "mit",
+    "project": "XuYouo/pdoom",
+    "revision": "b7ac1cee4a758b3204987c38ed5332db8001f3cd",
+    "sha256": "454de96bba7eb985fc19f07be6db8a9b5101bf144f7362d515f28b4a700d97c8",
+    "url": "https://github.com/XuYouo/pdoom/blob/b7ac1cee4a758b3204987c38ed5332db8001f3cd/GAME_DESIGN_GDD.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design4136.md",
+    "license": "mit",
+    "project": "ruanqizhen/coast",
+    "revision": "24ca928c6098e3cd21391030aef20e42ac977563",
+    "sha256": "7461a9b24ac5c830a6df57666d9955148cc930e96a581b139f49535282837297",
+    "url": "https://github.com/ruanqizhen/coast/blob/24ca928c6098e3cd21391030aef20e42ac977563/PRD.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design127.md",
+    "license": "mit",
+    "project": "windcrazy123/windcrazy123.github.io",
+    "revision": "3f0144a1e9e63ab7bd70609bd9242e3f93f831c5",
+    "sha256": "8f53453dceb674ddee9e27250cf35a99eeae8d1f65818f953ff344bd853719b8",
+    "url": "https://github.com/windcrazy123/windcrazy123.github.io/blob/3f0144a1e9e63ab7bd70609bd9242e3f93f831c5/_posts/%E7%AD%96%E5%88%92.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design58.md",
+    "license": "mit",
+    "project": "BlackBearCC/vitric",
+    "revision": "0bc50601c354f73b74e548ddec39bdf9ca79bc24",
+    "sha256": "a57f38d887033547c82cfb613a39c7f8b2313f6e35b4c09536972adb2d84c41a",
+    "url": "https://github.com/BlackBearCC/vitric/blob/0bc50601c354f73b74e548ddec39bdf9ca79bc24/games/frontier/GDD.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design4107.md",
+    "license": "mit",
+    "project": "cyber-tao/casktown",
+    "revision": "50a0200fc7b42f091ce41daf7b35198d1bd30217",
+    "sha256": "c1b38116b547fdfbb6e6884cf800e0d7af5d09479a58ff8dadc4aad7e7ccc065",
+    "url": "https://github.com/cyber-tao/casktown/blob/50a0200fc7b42f091ce41daf7b35198d1bd30217/doc/CaskTown_Web_JRPG_GDD_v2.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design514.md",
+    "license": "mit",
+    "project": "Phyll1s0/annihilation",
+    "revision": "9ec01fc843ed569d4350076b563f389db5094cb9",
+    "sha256": "da43734017554062355013b1bc8e535dddbeb41ba68be09ce49c3ed6786b4f66",
+    "url": "https://github.com/Phyll1s0/annihilation/blob/9ec01fc843ed569d4350076b563f389db5094cb9/docs/design.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design4209.md",
+    "license": "mit",
+    "project": "Cshiyuan/CatProtectPlanMingame",
+    "revision": "48efe0813bd68b34d47cd3abadbc8a885907f043",
+    "sha256": "fcf1e80a20b95a65fb54c78bf26c1474443e98f8ca0227843489b11c935a5744",
+    "url": "https://github.com/Cshiyuan/CatProtectPlanMingame/blob/48efe0813bd68b34d47cd3abadbc8a885907f043/docs/GameMechanicsDesign.md"
+  }
+]

@@ -54,6 +54,7 @@
 - ADR-0061 以同句行为证据识别技术语境 — `docs/adr/ADR-0061-mechanic-context.md`
 - ADR-0062 文档结构与跨句行为证据 — `docs/adr/ADR-0062-mechanic-chains.md`
 - ADR-0063 整稿检索中的控制权与动作对象 — `docs/adr/ADR-0063-mechanic-roles.md`
+- ADR-0064 整稿候选中的版本范围和单机证据 — `docs/adr/ADR-0064-mechanic-scope.md`
 
 ## 附录（Addenda）
 - ADR-0005 Addendum: Godot+C# 质量门禁补充 — `docs/adr/addenda/ADR-0005-godot-quality-gates-addendum.md`
