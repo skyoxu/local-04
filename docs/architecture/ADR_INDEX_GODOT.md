@@ -50,6 +50,7 @@
 - ADR-0057 离线概念向量与确定性规则混合检索 — `docs/adr/ADR-0057-mechanic-hybrid.md`
 - ADR-0058 机制候选分层复核 — `docs/adr/ADR-0058-mechanic-review.md`
 - ADR-0059 整稿分段检索与候选重排 — `docs/adr/ADR-0059-mechanic-document.md`
+- ADR-0060 整稿中的技术标识符与操作语境 — `docs/adr/ADR-0060-mechanic-precision.md`
 
 ## 附录（Addenda）
 - ADR-0005 Addendum: Godot+C# 质量门禁补充 — `docs/adr/addenda/ADR-0005-godot-quality-gates-addendum.md`

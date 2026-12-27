@@ -1,0 +1,24 @@
+{
+  "files": {
+    "adaptation.py": "c87e73a6108fff791e2baf03d1e79f4a2d7287d2a7a54e0cce0a112ac85a2740",
+    "concept_index.py": "f10636ca6ee630617f66dea14a5cb8f6d59afd20ad2438b7af2e783705568734",
+    "document.py": "56b52ef4583ee955143272f37d2249c2b38970309822508e6fd0e31c4f2d6d1c",
+    "document_passages.py": "d493de2aa97f64c4deed8d3ca104cd3e2f1899a7ee9e921c63d40e00b2d96de1",
+    "hybrid.py": "54240d35eeb2448b05e151080e6f4daab7941373672849d067c463ec90a16123",
+    "mechanic_review.py": "6a8f61cf1abcd856cee135bb1278731a8fd56d9d43ff3429dea69f7270ee89e5",
+    "mechanic_search.py": "e38c7c30b8bb25ff7c98ea00eca8bc1831d38ab88db9b9e667c82c6a9eae2e4b",
+    "pairing.py": "01f3c98c4a6fbb783917bfb86d41ff7442772f52e793f76d54284432306dc1f4",
+    "precision.py": "29c0b4718733b8716bce13da7fee0ac1084d99d1ff0cb7b8d22f43488eeb5ea6",
+    "precision_context.py": "7f1a27e21c08cb18ab7386b3237aeca959da0376ed046ac2de1070f6b7964354",
+    "precision_replay.py": "d0ba7d58080d79f432af043c9e799094b4a267826abe33f79834a121dac881be",
+    "precision_source.py": "78cff85edab270335d31f89f0e935a22f0a0a6fe12f9147b35cb8e71fc38a0b0",
+    "screening.py": "4529776b85260898de9ff21bbe613b5a5e183631884bc52eabf7643a8a32e60d",
+    "semantic.py": "62ad5fdb6e3f18d85b674ee7202d71365292c7e5f537419131729634f9cbe280"
+  },
+  "history": "58f860302544cf63ab1f4d7670eef71b4996ded7fd015e450a12842ecb437799",
+  "packet": "dadd428fd585cc3a460378d094c18cf80dabdf139b550966778780f759f3656f",
+  "previous": "b604f66c13cf3141dcc274e8c9b4908d99d5ff29f9e79512f43eca2cd79a4ab3",
+  "projection": "045fbecdadca5cbd1e4cb055d367a89afdcf249e94d2c3b2613d62292d7275ea",
+  "sources": "b5b59df537c23530357a34ba897c56424668c0a0d057d5604c336009f01f0632",
+  "twelve": "4319b88dba8f24b3a2b2f8b97066f8bb29b44e997afd3dbccce2fce1e75fff92"
+}

@@ -1,0 +1,110 @@
+[
+  {
+    "coverage": "Single project design document, full text. Preselected from metadata.",
+    "file": "design9.md",
+    "license": "mit",
+    "project": "fecolinhares/super-kart-3djs",
+    "revision": "d94f63da26b6a01ecbfc1e301e5d754ea64649c2",
+    "sha256": "5d7fd7ed2b66df4627432dc6a8be3f58315d91073b58ecc0408f772c6dd04ced",
+    "url": "https://github.com/fecolinhares/super-kart-3djs/blob/d94f63da26b6a01ecbfc1e301e5d754ea64649c2/docs/GDD.md"
+  },
+  {
+    "coverage": "Single project design document, full text. Preselected from metadata.",
+    "file": "design12.md",
+    "license": "mit",
+    "project": "hebaja/tank_it",
+    "revision": "a2fe2b6276f550dc7ad6f319d7db70998f7b26a1",
+    "sha256": "20b331156a926aaacdfd3c7a376bac25d59bc44c7e2701af223bb6ae6587b315",
+    "url": "https://github.com/hebaja/tank_it/blob/a2fe2b6276f550dc7ad6f319d7db70998f7b26a1/docs/GDD.md"
+  },
+  {
+    "coverage": "Single project design document, full text. Preselected from metadata.",
+    "file": "design16.md",
+    "license": "mit",
+    "project": "HoleInWater/MimicFacility",
+    "revision": "7fa8af214f53461fa1579ed97852ce65e38cda9d",
+    "sha256": "290977cbe710fcff0a63455dc9ec71e95550d3669d2b0d2dbf3a5c6cdc37097e",
+    "url": "https://github.com/HoleInWater/MimicFacility/blob/7fa8af214f53461fa1579ed97852ce65e38cda9d/GDD.md"
+  },
+  {
+    "coverage": "Single project design document, full text. Preselected from metadata.",
+    "file": "design36.md",
+    "license": "mit",
+    "project": "frankbaltgreen24/drive-fast",
+    "revision": "15187d60e5f7dd0b2f9e4fa00b9033cbd30e7e17",
+    "sha256": "da73b128f64addde23905cce8575eef58eeda4be98af77c89a026b60098b8f41",
+    "url": "https://github.com/frankbaltgreen24/drive-fast/blob/15187d60e5f7dd0b2f9e4fa00b9033cbd30e7e17/GDD.md"
+  },
+  {
+    "coverage": "Single project design document, full text. Preselected from metadata.",
+    "file": "design51.md",
+    "license": "mit",
+    "project": "suleimansultanov/NinthTrace",
+    "revision": "82ef33963cf6aa58aa25198a46adbd70dd45a0d2",
+    "sha256": "573517f46dbfa10b40319dd8b44892f008ebe8c4421d60c303ffd3a29aecd420",
+    "url": "https://github.com/suleimansultanov/NinthTrace/blob/82ef33963cf6aa58aa25198a46adbd70dd45a0d2/GDD.md"
+  },
+  {
+    "coverage": "Single project design document, full text. Preselected from metadata.",
+    "file": "design57.md",
+    "license": "mit",
+    "project": "xarlord/number-tap",
+    "revision": "4e9d7384bfc9966b0564f9d11f828ce6b1ff8f55",
+    "sha256": "dd7006014bc222bbd1d2ecfd184843b0bc6284ee48353d48c7dbd2b7523bccab",
+    "url": "https://github.com/xarlord/number-tap/blob/4e9d7384bfc9966b0564f9d11f828ce6b1ff8f55/docs/GDD.md"
+  },
+  {
+    "coverage": "Single project design document, full text. Preselected from metadata.",
+    "file": "design81.md",
+    "license": "mit",
+    "project": "Forgewalker-Studios/ProjectRecall",
+    "revision": "6570b621c601a13cf5a2f85721a093991b14961c",
+    "sha256": "0e436d78f4dcd47d6d5aec7654d73c9a9d5d3120649e79683536ff63ba3a084c",
+    "url": "https://github.com/Forgewalker-Studios/ProjectRecall/blob/6570b621c601a13cf5a2f85721a093991b14961c/Docs/GDD.md"
+  },
+  {
+    "coverage": "Single project design document, full text. Preselected from metadata.",
+    "file": "design107.md",
+    "license": "mit",
+    "project": "louisval1/OpenTower",
+    "revision": "1af6c57848a170a75cdf335c5417c3892e32c041",
+    "sha256": "bce6bb14ebd569f0e327128921e4069fa97e97f2ecf748c197fbb6ef22da5085",
+    "url": "https://github.com/louisval1/OpenTower/blob/1af6c57848a170a75cdf335c5417c3892e32c041/design/GDD.md"
+  },
+  {
+    "coverage": "Single project design document, full text. Preselected from metadata.",
+    "file": "design144.md",
+    "license": "apache-2.0",
+    "project": "yif387525-afk/PixelSideRL",
+    "revision": "90c554fa0ec4861535cb17bd0006080b599c931c",
+    "sha256": "92adb02b9874238f377df3f62fe168463ca3813a1b0a3cf39ab62945df26817d",
+    "url": "https://github.com/yif387525-afk/PixelSideRL/blob/90c554fa0ec4861535cb17bd0006080b599c931c/Docs/GDD.md"
+  },
+  {
+    "coverage": "Single project design document, full text. Preselected from metadata.",
+    "file": "design197.md",
+    "license": "mit",
+    "project": "liuxinNumberOne/DesktopRanch",
+    "revision": "1eb79329ecc225b5dfeec328e3f91b58e6c248c6",
+    "sha256": "bf9544e4d67aff7db350ddbb0c0370e0412c6161126e0c03dbc75d9f65dc97e8",
+    "url": "https://github.com/liuxinNumberOne/DesktopRanch/blob/1eb79329ecc225b5dfeec328e3f91b58e6c248c6/GDD.md"
+  },
+  {
+    "coverage": "Single project design document, full text. Preselected from metadata.",
+    "file": "design220.md",
+    "license": "mit",
+    "project": "Everett406/stock-idle-game",
+    "revision": "98119648cc0f6230e9349bfe96c5455b9d78f805",
+    "sha256": "f678a4c322ca27b508e831b1d5ef5b7137bc953586f66d6beb060bdbfcb9bed2",
+    "url": "https://github.com/Everett406/stock-idle-game/blob/98119648cc0f6230e9349bfe96c5455b9d78f805/docs/GDD.md"
+  },
+  {
+    "coverage": "Single project design document, full text. Preselected from metadata.",
+    "file": "design236.md",
+    "license": "mit",
+    "project": "guazyk550/mycelia-game",
+    "revision": "9d62fc24c0fa53310929e9579afaaef4125055c7",
+    "sha256": "58a3fd76d97175f176eed02a7f28b4445df0f875e7668ef4bae1b2f36eec649e",
+    "url": "https://github.com/guazyk550/mycelia-game/blob/9d62fc24c0fa53310929e9579afaaef4125055c7/docs/GDD.md"
+  }
+]
