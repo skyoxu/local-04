@@ -1,0 +1,110 @@
+[
+  {
+    "coverage": "Single project design document, full text. Preselected from metadata.",
+    "file": "design246.md",
+    "license": "mit",
+    "project": "BaseOrange/KNOCKNIGHT",
+    "revision": "15e066d2e6c50322b81c4bef6c6da10d2b3ae841",
+    "sha256": "3d76764fef358193bcf48ad95dd9e677b4224d02b200d212552b858a48086faa",
+    "url": "https://github.com/BaseOrange/KNOCKNIGHT/blob/15e066d2e6c50322b81c4bef6c6da10d2b3ae841/docs/GDD.md"
+  },
+  {
+    "coverage": "Single project design document, full text. Preselected from metadata.",
+    "file": "design262.md",
+    "license": "mit",
+    "project": "ideer0126/MIXXTOPIA",
+    "revision": "e606fe0c75d6bc42bfb1590f239928841835e1eb",
+    "sha256": "604654f60bdad5e0b1941a3f68fbd35f91770eaf7fdef3e618ceffe543bd8ee0",
+    "url": "https://github.com/ideer0126/MIXXTOPIA/blob/e606fe0c75d6bc42bfb1590f239928841835e1eb/docs/GAME_DESIGN.md"
+  },
+  {
+    "coverage": "Single project design document, full text. Preselected from metadata.",
+    "file": "design241.md",
+    "license": "mit",
+    "project": "Issac0205/wobang-son-academician",
+    "revision": "3632a3c6b87627ef1df2baed80b6e9c9f8f6237e",
+    "sha256": "75145388f257511ade6f44acd852137b50f2a469321b694becd67a8071500aa3",
+    "url": "https://github.com/Issac0205/wobang-son-academician/blob/3632a3c6b87627ef1df2baed80b6e9c9f8f6237e/docs/GDD.md"
+  },
+  {
+    "coverage": "Single project design document, full text. Preselected from metadata.",
+    "file": "design261.md",
+    "license": "mit",
+    "project": "RandomNameORG/meowmine",
+    "revision": "df3d74101cf78d9396d8cbd18e133d9d1401fe69",
+    "sha256": "f3ef4e9ff06245d89fc3cafa15024e464c70719a6c580acee31be246d25418f7",
+    "url": "https://github.com/RandomNameORG/meowmine/blob/df3d74101cf78d9396d8cbd18e133d9d1401fe69/docs/GAME_DESIGN.md"
+  },
+  {
+    "coverage": "Single project design document, full text. Preselected from metadata.",
+    "file": "design293.md",
+    "license": "mit",
+    "project": "AliGCoder/PropHuntRPG",
+    "revision": "0548fa6c03f6071751e77b9128c48d2d443e7515",
+    "sha256": "023f620b2e3229dc9b0a5aa05dadee39f04bc4d0f1043d77e079d728127c0e90",
+    "url": "https://github.com/AliGCoder/PropHuntRPG/blob/0548fa6c03f6071751e77b9128c48d2d443e7515/docs/GAME_DESIGN.md"
+  },
+  {
+    "coverage": "Single project design document, full text. Preselected from metadata.",
+    "file": "design252.md",
+    "license": "mit",
+    "project": "Tanner-Scadden/munch-manor",
+    "revision": "9977ca2e531218bae90526bef4072f86bf72e96e",
+    "sha256": "148adc149bee25599ae3a921010ea6a0d31c2595096eb94f10e75369a7a4ccb3",
+    "url": "https://github.com/Tanner-Scadden/munch-manor/blob/9977ca2e531218bae90526bef4072f86bf72e96e/docs/GAME_DESIGN.md"
+  },
+  {
+    "coverage": "Single project design document, full text. Preselected from metadata.",
+    "file": "design328.md",
+    "license": "mit",
+    "project": "OliverVea/Olve.SlimeRepublics",
+    "revision": "3a2ed9d5740d106b8c140460746925f66ea244f9",
+    "sha256": "234be5c88c448db266a9de71bf18ab72788022b4b3ecb056f0613e27d3edd5f8",
+    "url": "https://github.com/OliverVea/Olve.SlimeRepublics/blob/3a2ed9d5740d106b8c140460746925f66ea244f9/docs/game-design-document.md"
+  },
+  {
+    "coverage": "Single project design document, full text. Preselected from metadata.",
+    "file": "design307.md",
+    "license": "mit",
+    "project": "SidesQuest/polysnaps",
+    "revision": "54f0fe5b25eb5ac05667e37210ad61d679859a15",
+    "sha256": "4fc8045fd4b31e4070e064d6aae60106b9ccebb49f9694d6ab0965d06643def9",
+    "url": "https://github.com/SidesQuest/polysnaps/blob/54f0fe5b25eb5ac05667e37210ad61d679859a15/GAME_DESIGN.md"
+  },
+  {
+    "coverage": "Single project design document, full text. Preselected from metadata.",
+    "file": "design300.md",
+    "license": "mit",
+    "project": "CliveSchotter/little-keep",
+    "revision": "d2df6eaa00c68f294bad51d5e4e0cd704b3427a6",
+    "sha256": "6fa727edc8b3d14c86d9e9a387a3a3806dea02978c7515c5a47d802e7a85887f",
+    "url": "https://github.com/CliveSchotter/little-keep/blob/d2df6eaa00c68f294bad51d5e4e0cd704b3427a6/GAME_DESIGN.md"
+  },
+  {
+    "coverage": "Single project design document, full text. Preselected from metadata.",
+    "file": "design357.md",
+    "license": "mit",
+    "project": "chka-eri/breaking-the-chain",
+    "revision": "75afdf1c6928e426f18e460b57c642669a5c76c6",
+    "sha256": "73a32203714fb94f7454e21886836c9bd984c8ca9b098b56d032e98fe2114e78",
+    "url": "https://github.com/chka-eri/breaking-the-chain/blob/75afdf1c6928e426f18e460b57c642669a5c76c6/GAME-DESIGN-DOCUMENT.md"
+  },
+  {
+    "coverage": "Single project design document, full text. Preselected from metadata.",
+    "file": "design244.md",
+    "license": "mit",
+    "project": "CNSleepybear/Soul-Sanctuary-Depth-Fishing",
+    "revision": "b6653939f51b46bf24dfe561eeafe8b0601e8659",
+    "sha256": "77219619caab44927627a9d4e7575ec7090b20c144a534c3a5d875800df780e8",
+    "url": "https://github.com/CNSleepybear/Soul-Sanctuary-Depth-Fishing/blob/b6653939f51b46bf24dfe561eeafe8b0601e8659/docs/GDD.md"
+  },
+  {
+    "coverage": "Single project design document, full text. Preselected from metadata.",
+    "file": "design339.md",
+    "license": "mit",
+    "project": "svidal-nlive/GeoGala-Vector-Offensive",
+    "revision": "34f5088af19590e998892cd96b419a606497e8ba",
+    "sha256": "7e80e90eb8c76b6b6bf673a2d012232980ed1c8ac5f847d1beda6d0aac34c763",
+    "url": "https://github.com/svidal-nlive/GeoGala-Vector-Offensive/blob/34f5088af19590e998892cd96b419a606497e8ba/docs/01-Game-Design-Document.md"
+  }
+]

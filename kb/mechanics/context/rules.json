@@ -1,0 +1,308 @@
+[
+  {
+    "commands": [
+      "jump",
+      "jump_pressed",
+      "try_jump",
+      "leap",
+      "起跳",
+      "跳跃"
+    ],
+    "conditions": [
+      "is_on_floor",
+      "on_floor",
+      "grounded",
+      "is_grounded",
+      "on_ground",
+      "着地",
+      "已落地"
+    ],
+    "groups": [
+      [
+        "only",
+        "仅",
+        "只有"
+      ],
+      [
+        "acted on",
+        "accepted",
+        "allowed",
+        "enabled",
+        "executed",
+        "valid",
+        "triggered",
+        "生效",
+        "执行",
+        "允许"
+      ],
+      [
+        "when",
+        "if",
+        "while",
+        "条件",
+        "当",
+        "时"
+      ]
+    ],
+    "key": "platform_jump"
+  },
+  {
+    "commands": [
+      "jump",
+      "jump_pressed",
+      "try_jump",
+      "leap",
+      "起跳",
+      "跳跃"
+    ],
+    "conditions": [],
+    "groups": [
+      [
+        "press",
+        "execute",
+        "allow",
+        "enable",
+        "activate",
+        "accepted",
+        "trigger",
+        "works",
+        "生效",
+        "允许",
+        "执行",
+        "触发",
+        "按下"
+      ],
+      [
+        "grounded",
+        "on the floor",
+        "on the ground",
+        "standing on",
+        "from a platform",
+        "on a ledge",
+        "站在平台",
+        "着地",
+        "落地",
+        "踩在地面"
+      ]
+    ],
+    "key": "platform_jump"
+  },
+  {
+    "commands": [
+      "dispatch",
+      "orders",
+      "assign_unit",
+      "issue_order",
+      "move_order",
+      "派遣",
+      "指令"
+    ],
+    "conditions": [],
+    "groups": [
+      [
+        "assignment",
+        "assign",
+        "dispatch",
+        "order",
+        "direct",
+        "send",
+        "派遣",
+        "下达",
+        "分配",
+        "指派"
+      ],
+      [
+        "crew member",
+        "squad",
+        "soldier",
+        "troop",
+        "worker",
+        "unit",
+        "船员",
+        "队员",
+        "工人",
+        "单位",
+        "士兵"
+      ]
+    ],
+    "key": "orders"
+  },
+  {
+    "commands": [
+      "gather_food",
+      "collect_food",
+      "eat",
+      "forage",
+      "consume_food",
+      "drink",
+      "采集食物",
+      "进食",
+      "饮水"
+    ],
+    "conditions": [],
+    "groups": [
+      [
+        "hunger",
+        "thirst",
+        "satiety",
+        "starvation",
+        "饥饿",
+        "口渴",
+        "饱腹"
+      ],
+      [
+        "→ 0",
+        "-> 0",
+        "refill",
+        "restore",
+        "reset",
+        "decrease",
+        "reduce",
+        "lower",
+        "prevent",
+        "恢复",
+        "降低",
+        "减少",
+        "清零"
+      ]
+    ],
+    "key": "survival_cycle"
+  },
+  {
+    "commands": [],
+    "conditions": [],
+    "groups": [
+      [
+        "aim",
+        "target",
+        "lock on",
+        "瞄准",
+        "锁定"
+      ],
+      [
+        "dodger",
+        "evading player",
+        "dashing player",
+        "闪避者",
+        "躲避者",
+        "闪避的玩家"
+      ],
+      [
+        "wind-up",
+        "windup",
+        "projectile",
+        "throw",
+        "incoming shot",
+        "前摇",
+        "来弹",
+        "投掷",
+        "飞弹"
+      ]
+    ],
+    "key": "aim_evade"
+  },
+  {
+    "commands": [
+      "dodge",
+      "dash",
+      "evade",
+      "roll",
+      "闪避",
+      "翻滚"
+    ],
+    "conditions": [],
+    "groups": [
+      [
+        "avoid",
+        "evade",
+        "dodge",
+        "escape",
+        "闪避",
+        "避开",
+        "躲开"
+      ],
+      [
+        "shot",
+        "incoming fire",
+        "projectile",
+        "bullet",
+        "missile",
+        "laser",
+        "来弹",
+        "飞弹",
+        "弹幕",
+        "子弹",
+        "射击"
+      ]
+    ],
+    "key": "aim_evade"
+  },
+  {
+    "commands": [
+      "reload",
+      "refill_magazine",
+      "load_ammo",
+      "换弹"
+    ],
+    "conditions": [],
+    "groups": [
+      [
+        "refill",
+        "replenish",
+        "restore",
+        "replace",
+        "填满",
+        "补充",
+        "恢复",
+        "更换"
+      ],
+      [
+        "magazine",
+        "cartridge",
+        "ammo",
+        "ammunition",
+        "弹药",
+        "弹匣",
+        "弹夹"
+      ]
+    ],
+    "key": "ranged"
+  },
+  {
+    "commands": [
+      "attack",
+      "cast_spell",
+      "use_skill",
+      "end_turn",
+      "施法",
+      "攻击"
+    ],
+    "conditions": [],
+    "groups": [
+      [
+        "spend",
+        "consume",
+        "cost",
+        "deduct",
+        "消耗",
+        "扣除"
+      ],
+      [
+        "action point",
+        "回合点",
+        "行动点"
+      ],
+      [
+        "turn",
+        "round",
+        "enemy",
+        "opponent",
+        "每轮",
+        "每回合",
+        "敌人",
+        "对手"
+      ]
+    ],
+    "key": "turn_combat"
+  }
+]

@@ -51,6 +51,7 @@
 - ADR-0058 机制候选分层复核 — `docs/adr/ADR-0058-mechanic-review.md`
 - ADR-0059 整稿分段检索与候选重排 — `docs/adr/ADR-0059-mechanic-document.md`
 - ADR-0060 整稿中的技术标识符与操作语境 — `docs/adr/ADR-0060-mechanic-precision.md`
+- ADR-0061 以同句行为证据识别技术语境 — `docs/adr/ADR-0061-mechanic-context.md`
 
 ## 附录（Addenda）
 - ADR-0005 Addendum: Godot+C# 质量门禁补充 — `docs/adr/addenda/ADR-0005-godot-quality-gates-addendum.md`
