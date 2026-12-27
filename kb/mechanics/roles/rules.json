@@ -1,0 +1,1476 @@
+[
+  {
+    "agency": "system",
+    "guide": "auto-battler",
+    "id": "watch_party",
+    "key": "auto",
+    "links": [
+      [
+        "prepare",
+        "party",
+        28
+      ],
+      [
+        "mode",
+        "combat",
+        88
+      ]
+    ],
+    "slots": [
+      [
+        "prepare",
+        [
+          "玩家选择",
+          "选择",
+          "布置",
+          "布阵",
+          "安排",
+          "部署",
+          "挑选",
+          "select",
+          "choose",
+          "deploy",
+          "arrange",
+          "pick",
+          "form"
+        ]
+      ],
+      [
+        "party",
+        [
+          "英雄",
+          "队伍",
+          "阵容",
+          "角色",
+          "队员",
+          "战士",
+          "单位",
+          "hero",
+          "heroes",
+          "party",
+          "lineup",
+          "team",
+          "squad",
+          "unit",
+          "champion"
+        ]
+      ],
+      [
+        "mode",
+        [
+          "自动",
+          "自行",
+          "托管",
+          "automatically",
+          "autonomous",
+          "auto",
+          "on their own"
+        ]
+      ],
+      [
+        "combat",
+        [
+          "战斗",
+          "交战",
+          "对战",
+          "攻击",
+          "battle",
+          "combat",
+          "fight",
+          "attack",
+          "encounter"
+        ]
+      ]
+    ]
+  },
+  {
+    "agency": "system",
+    "guide": "auto-battler",
+    "id": "watch_strategy",
+    "key": "auto",
+    "links": [
+      [
+        "prepare",
+        "party",
+        24
+      ],
+      [
+        "observe",
+        "combat",
+        24
+      ]
+    ],
+    "slots": [
+      [
+        "prepare",
+        [
+          "定制",
+          "布置",
+          "配置",
+          "搭配",
+          "选择",
+          "布阵",
+          "configure",
+          "choose",
+          "equip",
+          "set up"
+        ]
+      ],
+      [
+        "party",
+        [
+          "ai格斗战士",
+          "ai战士",
+          "英雄",
+          "阵容",
+          "出战队伍",
+          "ai fighter",
+          "party",
+          "lineup",
+          "team"
+        ]
+      ],
+      [
+        "observe",
+        [
+          "观战",
+          "观察",
+          "观看",
+          "旁观",
+          "spectate",
+          "watch",
+          "observe"
+        ]
+      ],
+      [
+        "combat",
+        [
+          "战斗",
+          "交战",
+          "对战",
+          "战局",
+          "battle",
+          "combat",
+          "fight"
+        ]
+      ]
+    ]
+  },
+  {
+    "agency": "player",
+    "guide": "adventure",
+    "id": "walk_to_site",
+    "key": "topdown_move",
+    "links": [
+      [
+        "actor",
+        "move",
+        32
+      ],
+      [
+        "view",
+        "world",
+        36
+      ]
+    ],
+    "slots": [
+      [
+        "view",
+        [
+          "俯视",
+          "顶视",
+          "top-down",
+          "top down",
+          "overhead"
+        ]
+      ],
+      [
+        "world",
+        [
+          "场景",
+          "街区",
+          "地图",
+          "世界",
+          "城镇",
+          "world",
+          "map",
+          "town",
+          "district",
+          "grounds"
+        ]
+      ],
+      [
+        "move",
+        [
+          "行走",
+          "走动",
+          "走向",
+          "步行",
+          "漫步",
+          "walk",
+          "explore",
+          "roam"
+        ]
+      ],
+      [
+        "actor",
+        [
+          "玩家",
+          "主角",
+          "角色",
+          "you",
+          "player",
+          "character"
+        ]
+      ]
+    ]
+  },
+  {
+    "agency": "player",
+    "guide": "skill-arcade",
+    "id": "evade_hazard",
+    "key": "aim_evade",
+    "links": [
+      [
+        "dodge",
+        "object",
+        30
+      ],
+      [
+        "actor",
+        "dodge",
+        52
+      ]
+    ],
+    "slots": [
+      [
+        "actor",
+        [
+          "玩家",
+          "角色",
+          "主角",
+          "you",
+          "player",
+          "pilot"
+        ]
+      ],
+      [
+        "dodge",
+        [
+          "躲避",
+          "闪避",
+          "避开",
+          "翻滚躲开",
+          "dodge",
+          "evade",
+          "sidestep"
+        ]
+      ],
+      [
+        "object",
+        [
+          "激光",
+          "光束",
+          "弹幕",
+          "子弹",
+          "飞弹",
+          "laser",
+          "projectile",
+          "bullet",
+          "beam",
+          "missile"
+        ]
+      ],
+      [
+        "effect",
+        [
+          "伤害",
+          "得分",
+          "分数",
+          "命中",
+          "扣血",
+          "生存",
+          "survive",
+          "damage",
+          "score",
+          "hit",
+          "lose health"
+        ]
+      ]
+    ]
+  },
+  {
+    "agency": "system",
+    "guide": "auto-battler",
+    "id": "observe_round",
+    "key": "auto",
+    "links": [
+      [
+        "prepare",
+        "plan",
+        20
+      ],
+      [
+        "observe",
+        "combat",
+        22
+      ]
+    ],
+    "slots": [
+      [
+        "prepare",
+        [
+          "选择",
+          "调整",
+          "配置",
+          "设置",
+          "choose",
+          "adjust",
+          "set"
+        ]
+      ],
+      [
+        "plan",
+        [
+          "攻击策略",
+          "战斗策略",
+          "战术方案",
+          "作战策略",
+          "attack strategy",
+          "battle plan",
+          "combat strategy"
+        ]
+      ],
+      [
+        "observe",
+        [
+          "观战",
+          "观察",
+          "观看",
+          "旁观",
+          "watch",
+          "observe",
+          "spectate"
+        ]
+      ],
+      [
+        "combat",
+        [
+          "战斗过程",
+          "交战过程",
+          "战斗结果",
+          "对局过程",
+          "combat",
+          "fight",
+          "battle"
+        ]
+      ],
+      [
+        "adjust",
+        [
+          "调整配置",
+          "根据结果",
+          "赛后调整",
+          "adapt",
+          "reconfigure",
+          "revise"
+        ]
+      ]
+    ]
+  },
+  {
+    "agency": "player",
+    "guide": "card-game",
+    "id": "hand_effect",
+    "key": "card_battle",
+    "links": [
+      [
+        "hand",
+        "play",
+        45
+      ],
+      [
+        "play",
+        "object",
+        42
+      ],
+      [
+        "effect",
+        "object",
+        58
+      ]
+    ],
+    "slots": [
+      [
+        "hand",
+        [
+          "手牌",
+          "牌组",
+          "手中",
+          "hand",
+          "deck"
+        ]
+      ],
+      [
+        "play",
+        [
+          "出牌",
+          "打出",
+          "使用",
+          "打出一张",
+          "play",
+          "cast",
+          "use"
+        ]
+      ],
+      [
+        "object",
+        [
+          "牌",
+          "卡牌",
+          "卡片",
+          "card",
+          "spell",
+          "伤害",
+          "牌效"
+        ]
+      ],
+      [
+        "effect",
+        [
+          "结算",
+          "生效",
+          "触发",
+          "造成",
+          "deal",
+          "resolve",
+          "activate",
+          "trigger",
+          "gain",
+          "inflict"
+        ]
+      ]
+    ]
+  },
+  {
+    "agency": "player",
+    "guide": "card-game",
+    "id": "score_hand",
+    "key": "card_battle",
+    "links": [
+      [
+        "play",
+        "group",
+        60
+      ],
+      [
+        "resolve",
+        "group",
+        28
+      ]
+    ],
+    "slots": [
+      [
+        "play",
+        [
+          "出牌",
+          "打出",
+          "play",
+          "submit",
+          "discard"
+        ]
+      ],
+      [
+        "group",
+        [
+          "牌型",
+          "扑克牌型",
+          "poker hand",
+          "hand type",
+          "hand rank",
+          "card combination"
+        ]
+      ],
+      [
+        "resolve",
+        [
+          "评判",
+          "判定",
+          "检测",
+          "评估",
+          "计分",
+          "得分",
+          "得点",
+          "score",
+          "evaluate",
+          "recognize",
+          "detect",
+          "rank"
+        ]
+      ]
+    ]
+  },
+  {
+    "agency": "player",
+    "guide": "rts",
+    "id": "direct_units",
+    "key": "orders",
+    "links": [
+      [
+        "select",
+        "units",
+        32
+      ],
+      [
+        "units",
+        "command",
+        62
+      ],
+      [
+        "command",
+        "motion",
+        42
+      ]
+    ],
+    "slots": [
+      [
+        "select",
+        [
+          "选中",
+          "选择",
+          "框选",
+          "圈选",
+          "选择一组",
+          "select",
+          "drag-select",
+          "box select",
+          "highlight"
+        ]
+      ],
+      [
+        "units",
+        [
+          "部队",
+          "军队",
+          "队伍",
+          "单位",
+          "士兵",
+          "小队",
+          "unit",
+          "troop",
+          "soldier",
+          "squad",
+          "army",
+          "fleet"
+        ]
+      ],
+      [
+        "command",
+        [
+          "命令",
+          "下令",
+          "指挥",
+          "下达",
+          "派遣",
+          "指派",
+          "issue orders",
+          "issue a command",
+          "order",
+          "command",
+          "direct",
+          "instruct",
+          "dispatch"
+        ]
+      ],
+      [
+        "motion",
+        [
+          "移动",
+          "攻击",
+          "进攻",
+          "防守",
+          "驻守",
+          "集火",
+          "撤退",
+          "采集",
+          "move",
+          "attack",
+          "defend",
+          "retreat",
+          "gather",
+          "patrol",
+          "hold position"
+        ]
+      ]
+    ]
+  },
+  {
+    "agency": "shared",
+    "guide": "strategy",
+    "id": "turn_strategy",
+    "key": "turn_combat",
+    "links": [
+      [
+        "cycle",
+        "orders",
+        80
+      ],
+      [
+        "orders",
+        "army",
+        26
+      ],
+      [
+        "end",
+        "battle",
+        74
+      ]
+    ],
+    "slots": [
+      [
+        "cycle",
+        [
+          "回合制",
+          "回合开始",
+          "玩家回合",
+          "每回合",
+          "turn-based",
+          "each turn",
+          "player turn"
+        ]
+      ],
+      [
+        "orders",
+        [
+          "调度",
+          "下令",
+          "部署",
+          "指挥",
+          "派遣",
+          "mobilize",
+          "command",
+          "order",
+          "deploy",
+          "dispatch"
+        ]
+      ],
+      [
+        "army",
+        [
+          "军队",
+          "士兵",
+          "部队",
+          "战士",
+          "战舰",
+          "army",
+          "troop",
+          "unit",
+          "fleet",
+          "squad"
+        ]
+      ],
+      [
+        "end",
+        [
+          "自动结算",
+          "回合结束",
+          "结束回合",
+          "结算阶段",
+          "end the turn",
+          "end of turn",
+          "resolution phase",
+          "auto resolve"
+        ]
+      ],
+      [
+        "battle",
+        [
+          "战斗结算",
+          "战斗",
+          "交战",
+          "攻击",
+          "battle",
+          "combat",
+          "attack"
+        ]
+      ]
+    ]
+  },
+  {
+    "agency": "player",
+    "guide": "management",
+    "id": "cycle_cost",
+    "key": "allocation",
+    "links": [
+      [
+        "period",
+        "choose",
+        72
+      ],
+      [
+        "choose",
+        "action",
+        36
+      ],
+      [
+        "spend",
+        "budget",
+        34
+      ]
+    ],
+    "slots": [
+      [
+        "period",
+        [
+          "每天",
+          "每日",
+          "每晚",
+          "每周",
+          "每月",
+          "月初",
+          "每回合",
+          "每轮",
+          "每个回合",
+          "each turn",
+          "each week",
+          "each month",
+          "every day",
+          "every turn",
+          "per day",
+          "daily",
+          "weekly",
+          "each day"
+        ]
+      ],
+      [
+        "choose",
+        [
+          "选择",
+          "安排",
+          "执行",
+          "挑选",
+          "分配",
+          "choose",
+          "pick",
+          "allocate",
+          "schedule",
+          "select"
+        ]
+      ],
+      [
+        "action",
+        [
+          "任务",
+          "活动",
+          "动作",
+          "行动",
+          "日程",
+          "工作",
+          "activity",
+          "task",
+          "work",
+          "action",
+          "job",
+          "project"
+        ]
+      ],
+      [
+        "spend",
+        [
+          "花费",
+          "扣除",
+          "消耗",
+          "耗费",
+          "扣掉",
+          "spend",
+          "consume",
+          "cost",
+          "deduct",
+          "use up"
+        ]
+      ],
+      [
+        "budget",
+        [
+          "体力",
+          "精力",
+          "行动点",
+          "时间",
+          "金钱",
+          "预算",
+          "能量",
+          "stamina",
+          "energy",
+          "time",
+          "action point",
+          "money",
+          "budget"
+        ]
+      ]
+    ]
+  },
+  {
+    "agency": "player",
+    "guide": "life-sim",
+    "id": "resource_choice",
+    "key": "allocation",
+    "links": [
+      [
+        "action",
+        "task",
+        45
+      ],
+      [
+        "effect",
+        "resource",
+        34
+      ],
+      [
+        "effect",
+        "result",
+        90
+      ]
+    ],
+    "slots": [
+      [
+        "action",
+        [
+          "选择行动",
+          "选行动",
+          "分配时间",
+          "安排行动",
+          "choose an action",
+          "select an activity",
+          "schedule an activity"
+        ]
+      ],
+      [
+        "task",
+        [
+          "工作",
+          "学习",
+          "健身",
+          "休息",
+          "社交",
+          "冒险",
+          "约会",
+          "work",
+          "study",
+          "rest",
+          "socialize",
+          "exercise",
+          "explore"
+        ]
+      ],
+      [
+        "effect",
+        [
+          "资源变化",
+          "改变资源",
+          "消耗",
+          "扣除",
+          "spend",
+          "resource changes",
+          "resource change",
+          "resources change",
+          "consume"
+        ]
+      ],
+      [
+        "resource",
+        [
+          "时间",
+          "金钱",
+          "钱",
+          "精力",
+          "体力",
+          "time",
+          "money",
+          "stamina",
+          "energy"
+        ]
+      ],
+      [
+        "result",
+        [
+          "触发事件",
+          "结算",
+          "事件链",
+          "触发剧情",
+          "trigger an event",
+          "event chain",
+          "resolve events"
+        ]
+      ]
+    ]
+  },
+  {
+    "agency": "player",
+    "guide": "adventure",
+    "id": "waypoint_travel",
+    "key": "route",
+    "links": [
+      [
+        "plan",
+        "travel",
+        88
+      ],
+      [
+        "travel",
+        "destination",
+        41
+      ]
+    ],
+    "slots": [
+      [
+        "plan",
+        [
+          "选择路线",
+          "规划路线",
+          "选择航线",
+          "规划路径",
+          "探测",
+          "勘测",
+          "扫描",
+          "survey",
+          "scan",
+          "plot",
+          "plan a route",
+          "choose a route",
+          "chart"
+        ]
+      ],
+      [
+        "travel",
+        [
+          "前往",
+          "飞往",
+          "跃迁",
+          "抵达",
+          "航行",
+          "按路线移动",
+          "跳转到",
+          "jump",
+          "travel to",
+          "fly to",
+          "move to",
+          "follow",
+          "navigate",
+          "sail to",
+          "visit"
+        ]
+      ],
+      [
+        "destination",
+        [
+          "航点",
+          "星系",
+          "目的地",
+          "目标点",
+          "下一站",
+          "站点",
+          "destination",
+          "target",
+          "waypoint",
+          "star system",
+          "node",
+          "next stop",
+          "planet",
+          "sector"
+        ]
+      ]
+    ]
+  },
+  {
+    "agency": "player",
+    "guide": "simulation",
+    "id": "sample_layer",
+    "key": "excavation",
+    "links": [
+      [
+        "tool",
+        "layer",
+        66
+      ],
+      [
+        "layer",
+        "sample",
+        58
+      ]
+    ],
+    "slots": [
+      [
+        "tool",
+        [
+          "钻探",
+          "钻头",
+          "钻塔",
+          "钻孔",
+          "下钻",
+          "挖掘",
+          "掘进",
+          "开掘",
+          "drill",
+          "dig",
+          "excavate",
+          "borehole",
+          "bore"
+        ]
+      ],
+      [
+        "layer",
+        [
+          "地层",
+          "岩层",
+          "深度",
+          "地下",
+          "土层",
+          "沉积层",
+          "矿层",
+          "depth",
+          "rock layer",
+          "stratum",
+          "strata",
+          "underground",
+          "soil layer",
+          "bedrock"
+        ]
+      ],
+      [
+        "sample",
+        [
+          "样品",
+          "样本",
+          "采样",
+          "取样",
+          "采集",
+          "取芯",
+          "收集",
+          "sample",
+          "extract",
+          "core sample",
+          "collect",
+          "recover"
+        ]
+      ]
+    ]
+  },
+  {
+    "agency": "shared",
+    "guide": "party-rpg",
+    "id": "initiative_window",
+    "key": "turn_combat",
+    "links": [
+      [
+        "round",
+        "initiative",
+        45
+      ],
+      [
+        "initiative",
+        "action",
+        56
+      ]
+    ],
+    "slots": [
+      [
+        "round",
+        [
+          "回合开始",
+          "回合",
+          "轮初",
+          "每一轮",
+          "new round",
+          "turn order",
+          "each round",
+          "start of the turn"
+        ]
+      ],
+      [
+        "initiative",
+        [
+          "先攻",
+          "先后手",
+          "先后顺序",
+          "出手顺序",
+          "initiative",
+          "priority order"
+        ]
+      ],
+      [
+        "action",
+        [
+          "依次行动",
+          "依次出手",
+          "执行行动",
+          "依次开窗",
+          "轮流行动",
+          "act in order",
+          "take turns",
+          "action order",
+          "act in sequence"
+        ]
+      ]
+    ]
+  },
+  {
+    "agency": "player",
+    "guide": "base-building",
+    "id": "fixed_site",
+    "key": "production",
+    "links": [
+      [
+        "site",
+        "building",
+        76
+      ],
+      [
+        "upgrade",
+        "building",
+        32
+      ]
+    ],
+    "question": "confirm_fixed_site",
+    "review_only": true,
+    "slots": [
+      [
+        "site",
+        [
+          "固定位置",
+          "固定建筑",
+          "固定槽位",
+          "预设位置",
+          "原地",
+          "fixed slot",
+          "fixed position",
+          "fixed site",
+          "preplaced",
+          "pre-placed"
+        ]
+      ],
+      [
+        "resource",
+        [
+          "木材",
+          "石材",
+          "金币",
+          "材料",
+          "建材",
+          "资源",
+          "wood",
+          "stone",
+          "material",
+          "resource",
+          "gold"
+        ]
+      ],
+      [
+        "upgrade",
+        [
+          "升级",
+          "扩建",
+          "修复",
+          "强化",
+          "upgrade",
+          "expand",
+          "restore"
+        ]
+      ],
+      [
+        "building",
+        [
+          "基地",
+          "建筑",
+          "营地",
+          "城堡",
+          "工坊",
+          "base",
+          "building",
+          "camp",
+          "fort",
+          "workshop"
+        ]
+      ]
+    ]
+  },
+  {
+    "agency": "shared",
+    "guide": "party-rpg",
+    "id": "continuous_timeline",
+    "key": "turn_combat",
+    "links": [
+      [
+        "timeline",
+        "team",
+        70
+      ],
+      [
+        "timeline",
+        "window",
+        90
+      ]
+    ],
+    "question": "confirm_concurrent_clock",
+    "review_only": true,
+    "slots": [
+      [
+        "timeline",
+        [
+          "连续时间轴",
+          "连续时间线",
+          "实时轴",
+          "continuous timeline",
+          "continuous time",
+          "real-time timeline"
+        ]
+      ],
+      [
+        "team",
+        [
+          "小队",
+          "行动",
+          "招式",
+          "成员",
+          "出手",
+          "角色",
+          "行动者",
+          "squad",
+          "party",
+          "unit",
+          "hero",
+          "combatant"
+        ]
+      ],
+      [
+        "window",
+        [
+          "行动窗口",
+          "回合窗口",
+          "跨窗",
+          "开窗",
+          "时间窗",
+          "action window",
+          "turn window",
+          "overlapping turn"
+        ]
+      ]
+    ]
+  },
+  {
+    "agency": "player",
+    "guide": "puzzle",
+    "id": "program_recipe",
+    "key": "constraints",
+    "links": [
+      [
+        "write",
+        "code",
+        34
+      ],
+      [
+        "code",
+        "recipe",
+        95
+      ]
+    ],
+    "question": "confirm_program_recipe",
+    "review_only": true,
+    "slots": [
+      [
+        "write",
+        [
+          "编写",
+          "撰写",
+          "输入",
+          "执行",
+          "write",
+          "edit",
+          "program",
+          "run"
+        ]
+      ],
+      [
+        "code",
+        [
+          "代码",
+          "指令序列",
+          "脚本",
+          "程序",
+          "code",
+          "instructions",
+          "script",
+          "assembly"
+        ]
+      ],
+      [
+        "recipe",
+        [
+          "配方",
+          "药水",
+          "药剂",
+          "合成材料",
+          "potion",
+          "recipe",
+          "ingredient",
+          "brew"
+        ]
+      ]
+    ]
+  },
+  {
+    "agency": "shared",
+    "guide": "party-game",
+    "id": "dub_vote",
+    "key": "match",
+    "links": [
+      [
+        "record",
+        "show",
+        72
+      ],
+      [
+        "show",
+        "vote",
+        42
+      ]
+    ],
+    "question": "confirm_dub_vote",
+    "review_only": true,
+    "slots": [
+      [
+        "record",
+        [
+          "配音",
+          "录音",
+          "配台词",
+          "dubbing",
+          "dub",
+          "voice-over",
+          "voiceover"
+        ]
+      ],
+      [
+        "show",
+        [
+          "播放",
+          "揭晓",
+          "回放",
+          "公布",
+          "reveal",
+          "playback",
+          "replay",
+          "watch"
+        ]
+      ],
+      [
+        "vote",
+        [
+          "票选",
+          "投票",
+          "评选",
+          "vote",
+          "voting",
+          "ballot"
+        ]
+      ],
+      [
+        "round",
+        [
+          "每轮",
+          "每回合",
+          "回合结果",
+          "轮次",
+          "轮流",
+          "round",
+          "scene",
+          "result"
+        ]
+      ]
+    ]
+  },
+  {
+    "agency": "system",
+    "guide": "rpg",
+    "id": "instant_exploration",
+    "key": "branch_choice",
+    "links": [
+      [
+        "travel",
+        "energy",
+        82
+      ],
+      [
+        "spend",
+        "energy",
+        24
+      ],
+      [
+        "instant",
+        "result",
+        54
+      ]
+    ],
+    "question": "confirm_instant_exploration",
+    "review_only": true,
+    "slots": [
+      [
+        "travel",
+        [
+          "探险",
+          "探索",
+          "冒险",
+          "adventure",
+          "explore",
+          "expedition",
+          "exploration"
+        ]
+      ],
+      [
+        "spend",
+        [
+          "消耗",
+          "花费",
+          "扣除",
+          "spend",
+          "cost",
+          "consume"
+        ]
+      ],
+      [
+        "energy",
+        [
+          "精力",
+          "能量",
+          "体力",
+          "energy",
+          "stamina"
+        ]
+      ],
+      [
+        "instant",
+        [
+          "立即",
+          "瞬间",
+          "即时",
+          "立刻",
+          "instant",
+          "instantly",
+          "immediately"
+        ]
+      ],
+      [
+        "result",
+        [
+          "结果",
+          "遭遇",
+          "奖励",
+          "结算",
+          "outcome",
+          "result",
+          "reward",
+          "encounter"
+        ]
+      ]
+    ]
+  }
+]

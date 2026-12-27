@@ -1,0 +1,218 @@
+[
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design1286.md",
+    "license": "mit",
+    "project": "Vintersong/love2d-RGB",
+    "revision": "087d0624a44f1658b07e08eee8a2460f12873cae",
+    "sha256": "0a942ac5950bff9c8a9ed6a634385362176be820ba3f8c07d727d3e7b400dee1",
+    "url": "https://github.com/Vintersong/love2d-RGB/blob/087d0624a44f1658b07e08eee8a2460f12873cae/DESIGN_DOC.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design1227.md",
+    "license": "mit",
+    "project": "Josephblt/patch-notes",
+    "revision": "47c4385640fa6c9b3648c2f4abf521c71db9c62c",
+    "sha256": "176f7ff45f8c7c1d7c641503e67ba2bae6f440ed623d25b8207b025d12320262",
+    "url": "https://github.com/Josephblt/patch-notes/blob/47c4385640fa6c9b3648c2f4abf521c71db9c62c/GAME_DESIGN_DOCUMENT.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design1017.md",
+    "license": "mit",
+    "project": "TomWoodling/atrogame_copilot",
+    "revision": "bda0b55ba2ad0a3141a85a20563bff628641e5bf",
+    "sha256": "18412121dd6a3b69d50d29630e2440529e6c68d8cf4ae48a6ec46e079fac2beb",
+    "url": "https://github.com/TomWoodling/atrogame_copilot/blob/bda0b55ba2ad0a3141a85a20563bff628641e5bf/game-design-document.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design1212.md",
+    "license": "mit",
+    "project": "Abdulmalek-Agents/lumen-isles",
+    "revision": "47ce9bc5db97cffac3d6cd06f004d32922831a2d",
+    "sha256": "1e5d470731873cf22f5d206ae987920dda320c3270c8c28337284fe8c82f0f51",
+    "url": "https://github.com/Abdulmalek-Agents/lumen-isles/blob/47ce9bc5db97cffac3d6cd06f004d32922831a2d/docs/02_GAME_DESIGN_DOCUMENT.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design1225.md",
+    "license": "mit",
+    "project": "rodneygauna/astro-moments",
+    "revision": "f7f9d3cfaba3b17b37d9b7a1ead5706e3780b797",
+    "sha256": "39939f31f94308991fe0811c804c43a0fc5da16d290817417103301c204dc8af",
+    "url": "https://github.com/rodneygauna/astro-moments/blob/f7f9d3cfaba3b17b37d9b7a1ead5706e3780b797/docs/ASTRO_MOMENTS_GAME_DESIGN_DOCUMENT.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design1218.md",
+    "license": "mit",
+    "project": "nwesterhausen/elementalist",
+    "revision": "2162c73596b6aeaa10607d50b2daaf24518403cf",
+    "sha256": "435b6f8d45e2c59add9c52af88241845b12ec5422fc287c6d4c3b4f3eda88b4d",
+    "url": "https://github.com/nwesterhausen/elementalist/blob/2162c73596b6aeaa10607d50b2daaf24518403cf/design_notes/game_design_document.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design1280.md",
+    "license": "mit",
+    "project": "mattmaniak/tales_of_soplicowo",
+    "revision": "5d694d3cfcad7aa7003a3dbb219016de515f4a1d",
+    "sha256": "4ab76dcda7fb8e14060d5ac08353abf6cc92b69fe5de50aec64eca47d9e2a78b",
+    "url": "https://github.com/mattmaniak/tales_of_soplicowo/blob/5d694d3cfcad7aa7003a3dbb219016de515f4a1d/docs/game/game_design_document.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design1030.md",
+    "license": "mit",
+    "project": "geofast-games/geofast-landing-page",
+    "revision": "41b0c2bf6dc6b7e88ed640b390dd180dadaa4083",
+    "sha256": "4d4dae4b4b6a33baca89c7d05e1a036b9de1666984047b6f26668df89bdc04f4",
+    "url": "https://github.com/geofast-games/geofast-landing-page/blob/41b0c2bf6dc6b7e88ed640b390dd180dadaa4083/game-design-document.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design1160.md",
+    "license": "mit",
+    "project": "Gourav-Shetty/aetherfall",
+    "revision": "bd7d18580f1195d9b08bacd727eb60bd8d6f35a6",
+    "sha256": "5832eb996d2dc2be681b723df5fee193bfd1c41016fc3fa2db5e2349c5bbef7d",
+    "url": "https://github.com/Gourav-Shetty/aetherfall/blob/bd7d18580f1195d9b08bacd727eb60bd8d6f35a6/docs/GAMEPLAY.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design1219.md",
+    "license": "mit",
+    "project": "mimelator/wavelength-lore-prototype",
+    "revision": "99967ce6e9832c77c4f133c0fcfe382215ffbb0e",
+    "sha256": "69b3df59260731a74c64c123a4c361df640b2566dfb3a8a7811d4e726c4c113b",
+    "url": "https://github.com/mimelator/wavelength-lore-prototype/blob/99967ce6e9832c77c4f133c0fcfe382215ffbb0e/docs/WAVELENGTH_GEMS_GAME_DESIGN_DOCUMENT.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design1216.md",
+    "license": "mit",
+    "project": "Arpit-Mahala1/CARDHAVEN",
+    "revision": "c13fdffce8290cb1abadc6629ae766c44aeafc9b",
+    "sha256": "6ca5715a0317730f3a22317f3910641855d808556bb0d1bc19f6fe681e59701a",
+    "url": "https://github.com/Arpit-Mahala1/CARDHAVEN/blob/c13fdffce8290cb1abadc6629ae766c44aeafc9b/GAME_DESIGN_DOCUMENT.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design1181.md",
+    "license": "mit",
+    "project": "kolodkin/heroes-of-talisman",
+    "revision": "24f347b05f6dac32d6411bcfa5e198ef5a0359a6",
+    "sha256": "8f6eb0ea038bbe6009c05018d3b18e08f60bfbac02b20d33aadf42b13b11c0cb",
+    "url": "https://github.com/kolodkin/heroes-of-talisman/blob/24f347b05f6dac32d6411bcfa5e198ef5a0359a6/docs/gameplay.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design176.md",
+    "license": "mit",
+    "project": "coftens/ccitonline",
+    "revision": "fabc2b2c29855285d05f91a270996258b9715f16",
+    "sha256": "18b3a996dfc2f06a96aad9894dbd10dcd3b9d223eef0068f88e35fd0a270e679",
+    "url": "https://github.com/coftens/ccitonline/blob/fabc2b2c29855285d05f91a270996258b9715f16/docs/%E7%AD%96%E5%88%92%E6%A1%88.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design303.md",
+    "license": "mit",
+    "project": "yusheng9511/texas_holdem",
+    "revision": "980608e4c6d1352eddda175e50a5918b011ca634",
+    "sha256": "4600884450558b7b86e05618794c647d2d63a3b98fe7aecfaf7a03e291c51bd8",
+    "url": "https://github.com/yusheng9511/texas_holdem/blob/980608e4c6d1352eddda175e50a5918b011ca634/docs/texas-holdem-webgame-design.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design81.md",
+    "license": "mit",
+    "project": "absolve/Project-Sidewinder",
+    "revision": "40067c8b70dac2863ef21b5371a916868b707b29",
+    "sha256": "4ec47efefaf18bd296d50558ec77aba7c9c2883a9a0d359f6fd4cd026acaf944",
+    "url": "https://github.com/absolve/Project-Sidewinder/blob/40067c8b70dac2863ef21b5371a916868b707b29/doc/GAME_DESIGN.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design254.md",
+    "license": "mit",
+    "project": "YiChangChen/merge-night-market",
+    "revision": "34705a0cb6f41b5b45a625fcce3df5bea995398b",
+    "sha256": "500f6fa27531b198065b298f4ef6bc60677a4b996cfa428ba34641443dcc18e1",
+    "url": "https://github.com/YiChangChen/merge-night-market/blob/34705a0cb6f41b5b45a625fcce3df5bea995398b/_bmad-output/planning-artifacts/gdds/gdd-merge-night-market-2026-11-08/gdd.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design275.md",
+    "license": "mit",
+    "project": "felix-lius/Link-Devour",
+    "revision": "c6b3e164d9b87d8b57b21a94c091ca8c21b969c7",
+    "sha256": "5e6e7e64ea1f16ea32b062252017f89d3cfe6f190b942dca4e006e8023fb4826",
+    "url": "https://github.com/felix-lius/Link-Devour/blob/c6b3e164d9b87d8b57b21a94c091ca8c21b969c7/design/gdd/link-merge-gdd.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design61.md",
+    "license": "mit",
+    "project": "HitokageCMD/cube_update",
+    "revision": "d80415239c75af08c130a8653f3ede101e66c8cb",
+    "sha256": "662f4f6b8208a771c2f00aac6dd7dc177ff77fa8844bde70742fc4b64247a7df",
+    "url": "https://github.com/HitokageCMD/cube_update/blob/d80415239c75af08c130a8653f3ede101e66c8cb/docs/GAME_DESIGN.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design309.md",
+    "license": "mit",
+    "project": "busyguy-miskin/tanko",
+    "revision": "ae7b6d75f0aa608a47619b6c6ce77273e42f7e9e",
+    "sha256": "8f8835443ee0e2ff95c8eaa3249d351379e2d60e28beb2fd489c1473f41e5f55",
+    "url": "https://github.com/busyguy-miskin/tanko/blob/ae7b6d75f0aa608a47619b6c6ce77273e42f7e9e/docs/game-design.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design400.md",
+    "license": "mit",
+    "project": "znlgis/mathmindforge",
+    "revision": "7a1187f1c877856ab4912871651ae50be4364259",
+    "sha256": "959f02511a9388d4cfb5c468833f838d7790205827bed2e4b1a6714ee3f1237e",
+    "url": "https://github.com/znlgis/mathmindforge/blob/7a1187f1c877856ab4912871651ae50be4364259/docs/01-%E4%BA%A7%E5%93%81%E4%B8%8E%E7%8E%A9%E6%B3%95%E8%AE%BE%E8%AE%A1.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design373.md",
+    "license": "mit",
+    "project": "bscbai/token-wars",
+    "revision": "1a0058594802cc8e840cefa9d29ff90848f45b67",
+    "sha256": "9742a17380c422642ca20ffe1c34f58a1d73879471bdcf1b364576597ae57946",
+    "url": "https://github.com/bscbai/token-wars/blob/1a0058594802cc8e840cefa9d29ff90848f45b67/token-wars/docs/game-design.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design366.md",
+    "license": "mit",
+    "project": "green-heart-group/dark-forest-game",
+    "revision": "be8d840b58399ff9c1df21e4a3d8dece2ca4497a",
+    "sha256": "c6d75c16a9355f8c753f8e61f2029f8f3bd836874c7be8d818726f2c31b8167f",
+    "url": "https://github.com/green-heart-group/dark-forest-game/blob/be8d840b58399ff9c1df21e4a3d8dece2ca4497a/docs/design/game-design.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design315.md",
+    "license": "mit",
+    "project": "EVEngine/rpg-classic",
+    "revision": "a97440438ac1df56d748e0f79513d87f56bf7248",
+    "sha256": "d4366d523b2223a5a3d69feaff7ab789c8a3ad366b55c400b131082763361398",
+    "url": "https://github.com/EVEngine/rpg-classic/blob/a97440438ac1df56d748e0f79513d87f56bf7248/docs/06-game-design.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design360.md",
+    "license": "mit",
+    "project": "zerob13/baby-type-game",
+    "revision": "17400e450c62db3772135220ee2e83db64c49d3a",
+    "sha256": "db7be8a8a3354766cbb5541bcc2edd05e4d5d8bc4761041902a84524bfb2fdd2",
+    "url": "https://github.com/zerob13/baby-type-game/blob/17400e450c62db3772135220ee2e83db64c49d3a/docs/game-design.md"
+  }
+]
