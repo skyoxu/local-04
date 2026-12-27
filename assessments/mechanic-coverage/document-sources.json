@@ -1,0 +1,110 @@
+[
+  {
+    "coverage": "Full design document, pinned before annotation",
+    "file": "case27.md",
+    "license": "mit",
+    "project": "GenesisX8/project_alpha",
+    "revision": "9fc5ea6f5cfb107a71e924b32fbb0b6bcd08cb40",
+    "sha256": "7a49c47df8bc398d309bb6d6980cdd285d1ea6b71429f34333e96e75debca4f0",
+    "url": "https://github.com/GenesisX8/project_alpha/blob/9fc5ea6f5cfb107a71e924b32fbb0b6bcd08cb40/docs/design/gdd.md"
+  },
+  {
+    "coverage": "Full design document, pinned before annotation",
+    "file": "case33.md",
+    "license": "mit",
+    "project": "amzer24/white-signal",
+    "revision": "1251855789d8e5a091a79518f1f5ed34ea38039f",
+    "sha256": "4321ae2c4c0ca7efc1fc6a90abab407fa25a6bb4d2969d0b6d6ecc81e9e77a51",
+    "url": "https://github.com/amzer24/white-signal/blob/1251855789d8e5a091a79518f1f5ed34ea38039f/docs/GDD.md"
+  },
+  {
+    "coverage": "Full design document, pinned before annotation",
+    "file": "case4.md",
+    "license": "mit",
+    "project": "wjt0321/Vampire-Hunter-Roguelite",
+    "revision": "1243f0294f541b0d0db1884273b6b04a062d0a7d",
+    "sha256": "d4bfa66e7b2bae8f5c98a2c7202e4e292e0f1a9b003bb5aaa4ccd3225ddd7326",
+    "url": "https://github.com/wjt0321/Vampire-Hunter-Roguelite/blob/1243f0294f541b0d0db1884273b6b04a062d0a7d/docs/GDD.md"
+  },
+  {
+    "coverage": "Full design document, pinned before annotation",
+    "file": "case45.md",
+    "license": "mit",
+    "project": "erikm6872/animal-survival-bonanza",
+    "revision": "410db685c733492d3e3c47a5280e5d3b0013b8dc",
+    "sha256": "091bad46496fec553b10329e970501bce11c873c1e628889667f1ae41e8bb98f",
+    "url": "https://github.com/erikm6872/animal-survival-bonanza/blob/410db685c733492d3e3c47a5280e5d3b0013b8dc/docs/GDD.md"
+  },
+  {
+    "coverage": "Full design document, pinned before annotation",
+    "file": "case53.md",
+    "license": "mit",
+    "project": "9lordisgod/guan-dan-poker",
+    "revision": "48dff73fdcec7d90bfdb8cb410c7aa2b7f59fb79",
+    "sha256": "29b5e9271b7ca5a8d2262de1dfa0dfb195f243929f4f0c52e52742db656b7aa3",
+    "url": "https://github.com/9lordisgod/guan-dan-poker/blob/48dff73fdcec7d90bfdb8cb410c7aa2b7f59fb79/docs/GDD.md"
+  },
+  {
+    "coverage": "Full design document, pinned before annotation",
+    "file": "case72.md",
+    "license": "apache-2.0",
+    "project": "esat-vdrivakos/arrows-of-olympus",
+    "revision": "61925ecc8fa818b6b939fbc1da2c611e44b92da6",
+    "sha256": "7d5ca6e708648fdadaf530b75e04ae1ac125e04996d4c275e6ecf285f938cf21",
+    "url": "https://github.com/esat-vdrivakos/arrows-of-olympus/blob/61925ecc8fa818b6b939fbc1da2c611e44b92da6/GDD.md"
+  },
+  {
+    "coverage": "Full design document, pinned before annotation",
+    "file": "case92.md",
+    "license": "cc0-1.0",
+    "project": "tellous/BubblePopper",
+    "revision": "9374c94f77f363fe8ac71597b17c95a6b072f13e",
+    "sha256": "c36731db0e3dcc59818b4fb873d7f44e7208cc490e3febd9bcc1bf20512060e2",
+    "url": "https://github.com/tellous/BubblePopper/blob/9374c94f77f363fe8ac71597b17c95a6b072f13e/GDD.md"
+  },
+  {
+    "coverage": "Full design document, pinned before annotation",
+    "file": "case116.md",
+    "license": "mit",
+    "project": "AIVoidLabs/StationZero",
+    "revision": "124d1a40f9970d19693c2d28369523b961688d10",
+    "sha256": "bb8d1f15af6ed609bc7ca0534aa4ea6d788f2321133af8f879423a17b227b82f",
+    "url": "https://github.com/AIVoidLabs/StationZero/blob/124d1a40f9970d19693c2d28369523b961688d10/docs/GDD.md"
+  },
+  {
+    "coverage": "Full design document, pinned before annotation",
+    "file": "case172.md",
+    "license": "mit",
+    "project": "Ember96/Heirs-of-the-Abyss",
+    "revision": "b178051ce796c6fe363614c714e2ff3ccf1dde49",
+    "sha256": "2950d8bd955972785123e007dc25c49fdc56f36542795778ba5bbff1085e0519",
+    "url": "https://github.com/Ember96/Heirs-of-the-Abyss/blob/b178051ce796c6fe363614c714e2ff3ccf1dde49/docs/01-gdd.md"
+  },
+  {
+    "coverage": "Full design document, pinned before annotation",
+    "file": "case285.md",
+    "license": "mit",
+    "project": "engoyP/scrap-breaker",
+    "revision": "01b91477e522a41810bb0540795ea4705b2622cc",
+    "sha256": "b4f7189fbd4c8ce36c78cf1a47e9d630e26c2ace8580b5479937f2f8ecf22490",
+    "url": "https://github.com/engoyP/scrap-breaker/blob/01b91477e522a41810bb0540795ea4705b2622cc/GDD.md"
+  },
+  {
+    "coverage": "Full design document, pinned before annotation",
+    "file": "case295.md",
+    "license": "mit",
+    "project": "1026869549/qiao-ai-game1",
+    "revision": "092bdbbe7d027657e6280242675da14a30ab1bb7",
+    "sha256": "1955ada4d08b18fbdec912dcf89528b12dadcca22333677f545ae91840e09f00",
+    "url": "https://github.com/1026869549/qiao-ai-game1/blob/092bdbbe7d027657e6280242675da14a30ab1bb7/docs/GDD.md"
+  },
+  {
+    "coverage": "Full design document, pinned before annotation",
+    "file": "case298.md",
+    "license": "mit",
+    "project": "realhappycrafter/rougelike_game",
+    "revision": "8440c2178f6311910c31ef6598d16973272e724d",
+    "sha256": "70e2edebc2f74e76a40062cdb16f9fbcc45a07c4a5991d16c53bbf7aade94f16",
+    "url": "https://github.com/realhappycrafter/rougelike_game/blob/8440c2178f6311910c31ef6598d16973272e724d/GDD.md"
+  }
+]

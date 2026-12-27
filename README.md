@@ -1,6 +1,6 @@
 # Local 04 · 模板内嵌知识库
 
-[独立来源整稿预评测](assessments/mechanic-coverage/blind.md) · [1.4.1 复核评测](assessments/mechanic-coverage/review.md) · [整稿机制推导与组合校验](kb/mechanics/hybrid.md) · [1.4.0 三组对照](assessments/mechanic-coverage/hybrid.md) · [1.3.0 诊断与隔离评测](assessments/mechanic-coverage/semantic.md) · [1.2.0 组合与跨来源评测](assessments/mechanic-coverage/pairing.md) · [1.1.0 百稿复验](assessments/mechanic-coverage/adaptation.md) · [1.0.0 百稿基线](assessments/mechanic-coverage/README.md) · [逐稿明细](assessments/mechanic-coverage/cases.md)
+[整稿检索 1.5.0](kb/mechanics/document.md) · [新来源对照](assessments/mechanic-coverage/document.md) · [独立来源整稿预评测](assessments/mechanic-coverage/blind.md) · [1.4.1 复核评测](assessments/mechanic-coverage/review.md) · [1.4.x 混合检索](kb/mechanics/hybrid.md) · [1.4.0 三组对照](assessments/mechanic-coverage/hybrid.md) · [1.3.0 诊断与隔离评测](assessments/mechanic-coverage/semantic.md) · [1.2.0 组合与跨来源评测](assessments/mechanic-coverage/pairing.md) · [1.1.0 百稿复验](assessments/mechanic-coverage/adaptation.md) · [1.0.0 百稿基线](assessments/mechanic-coverage/README.md) · [逐稿明细](assessments/mechanic-coverage/cases.md)
 
 [Local 02 M00 双语言交付及兼容读取](docs/workflows/local-02-m00.md) · [M00–M15 分模块联调对账表](docs/workflows/local-02-module-tracking.md)
 
