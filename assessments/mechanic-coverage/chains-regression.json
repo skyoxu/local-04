@@ -1,0 +1,75 @@
+[
+  {
+    "baseline": [
+      "beat_window"
+    ],
+    "excluded": [
+      "beat_window"
+    ],
+    "id": "75145388f257511ade6f44acd852137b50f2a469321b694becd67a8071500aa3",
+    "project": "Issac0205/wobang-son-academician",
+    "target": [
+      "allocation"
+    ]
+  },
+  {
+    "baseline": [
+      "beat_window"
+    ],
+    "excluded": [
+      "beat_window",
+      "platform_jump"
+    ],
+    "id": "77219619caab44927627a9d4e7575ec7090b20c144a534c3a5d875800df780e8",
+    "project": "CNSleepybear/Soul-Sanctuary-Depth-Fishing",
+    "target": [
+      "timing"
+    ]
+  },
+  {
+    "baseline": [
+      "run_build",
+      "recall",
+      "waves"
+    ],
+    "excluded": [
+      "recall",
+      "waves"
+    ],
+    "id": "3d76764fef358193bcf48ad95dd9e677b4224d02b200d212552b858a48086faa",
+    "project": "BaseOrange/KNOCKNIGHT",
+    "target": [
+      "deduction",
+      "branch_choice"
+    ]
+  },
+  {
+    "baseline": [
+      "constraints"
+    ],
+    "excluded": [
+      "constraints"
+    ],
+    "id": "f3ef4e9ff06245d89fc3cafa15024e464c70719a6c580acee31be246d25418f7",
+    "project": "RandomNameORG/meowmine",
+    "target": [
+      "production",
+      "market"
+    ]
+  },
+  {
+    "baseline": [
+      "waves",
+      "beat_window"
+    ],
+    "excluded": [
+      "beat_window"
+    ],
+    "id": "6fa727edc8b3d14c86d9e9a387a3a3806dea02978c7515c5a47d802e7a85887f",
+    "project": "CliveSchotter/little-keep",
+    "target": [
+      "grid_explore",
+      "grid_place"
+    ]
+  }
+]

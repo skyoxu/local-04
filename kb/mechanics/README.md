@@ -1,6 +1,6 @@
 # 八维机制候选包 4.0.0
 
-[整稿推导入口 1.5.2](context.md) 复用本包及历次扩充后的 77 套机制、46 份指南和 13 个变体。下列统计只针对原包。
+[整稿推导入口 1.6.0 与 1.5.3](chains.md) 复用本包及历次扩充后的 77 套机制、46 份指南和 13 个变体。下列统计只针对原包。
 
 [44 份指南、39 套骨架、16 套组合](depth.md) · [清单](v4/manifest.json) · [八维结构](../contracts/local-kb-mechanic-profile.v4.schema.json) · [ADR-0052](../../docs/adr/ADR-0052-mechanics-depth.md)
 

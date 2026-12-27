@@ -1,0 +1,814 @@
+[
+  {
+    "guide": "puzzle",
+    "id": "identity",
+    "key": "deduction",
+    "slots": [
+      [
+        "subject",
+        [
+          "伪人",
+          "内鬼",
+          "嫌疑人",
+          "嫌犯",
+          "访客",
+          "冒充者",
+          "身份",
+          "suspect",
+          "impostor",
+          "imposter",
+          "intruder",
+          "visitor",
+          "identity"
+        ]
+      ],
+      [
+        "observation",
+        [
+          "观察",
+          "特征",
+          "回答",
+          "口供",
+          "证据",
+          "线索",
+          "查验",
+          "observation",
+          "inspect",
+          "testimony",
+          "answer",
+          "clue",
+          "evidence",
+          "statement"
+        ]
+      ],
+      [
+        "comparison",
+        [
+          "矛盾",
+          "冲突",
+          "对照",
+          "核对",
+          "比对",
+          "排除",
+          "不一致",
+          "验证",
+          "contradiction",
+          "conflict",
+          "compare",
+          "inconsistent",
+          "mismatch",
+          "discrepancy"
+        ]
+      ],
+      [
+        "judgment",
+        [
+          "可疑度",
+          "嫌疑值",
+          "判定",
+          "判断",
+          "识别",
+          "放行",
+          "拒绝",
+          "指认",
+          "推断",
+          "suspicion",
+          "admit",
+          "deny",
+          "identify",
+          "deduce",
+          "accuse",
+          "verdict"
+        ]
+      ]
+    ]
+  },
+  {
+    "guide": "adventure",
+    "id": "decision",
+    "key": "branch_choice",
+    "slots": [
+      [
+        "choice",
+        [
+          "选择",
+          "抉择",
+          "决定是否",
+          "二选一",
+          "choose",
+          "choice",
+          "decide whether"
+        ]
+      ],
+      [
+        "condition",
+        [
+          "条件",
+          "若",
+          "如果",
+          "否则",
+          "取决于",
+          "unless",
+          "depending on",
+          "otherwise",
+          "if"
+        ]
+      ],
+      [
+        "effect",
+        [
+          "结局",
+          "后续剧情",
+          "触发事件",
+          "剧情分支",
+          "开启路线",
+          "声望变化",
+          "好感度",
+          "ending",
+          "story branch",
+          "reputation",
+          "relationship",
+          "story path"
+        ]
+      ]
+    ]
+  },
+  {
+    "guide": "management",
+    "id": "allocation",
+    "key": "allocation",
+    "slots": [
+      [
+        "cycle",
+        [
+          "月初",
+          "每月",
+          "月末",
+          "每回合",
+          "每轮",
+          "每周",
+          "新的一天",
+          "新回合",
+          "每个阶段",
+          "each month",
+          "each round",
+          "per round",
+          "every turn",
+          "each turn",
+          "per turn",
+          "each week",
+          "start of the turn",
+          "start of each day",
+          "monthly"
+        ]
+      ],
+      [
+        "budget",
+        [
+          "精力",
+          "行动点",
+          "体力",
+          "时间点",
+          "预算",
+          "劳动力",
+          "可用工时",
+          "energy",
+          "stamina",
+          "budget",
+          "action points",
+          "labor points",
+          "time units"
+        ]
+      ],
+      [
+        "cost",
+        [
+          "消耗",
+          "花费",
+          "扣除",
+          "分配",
+          "支出",
+          "耗尽",
+          "消耗掉",
+          "spend",
+          "pay",
+          "cost",
+          "consume",
+          "allocate",
+          "exhaust"
+        ]
+      ],
+      [
+        "option",
+        [
+          "行动",
+          "项目",
+          "工位",
+          "任务",
+          "方案",
+          "活动",
+          "训练",
+          "action",
+          "project",
+          "activity",
+          "task",
+          "option",
+          "assignment"
+        ]
+      ],
+      [
+        "settle",
+        [
+          "重置",
+          "恢复",
+          "补满",
+          "结算",
+          "用完",
+          "耗尽为止",
+          "剩余",
+          "刷新",
+          "reset",
+          "refresh",
+          "restore",
+          "replenish",
+          "refill",
+          "remaining",
+          "resolve",
+          "settle",
+          "run out"
+        ]
+      ]
+    ]
+  },
+  {
+    "guide": "skill-arcade",
+    "id": "reaction",
+    "key": "timing",
+    "slots": [
+      [
+        "trigger",
+        [
+          "咬钩",
+          "上钩",
+          "鱼漂",
+          "提示出现",
+          "闪光",
+          "预警",
+          "发出信号",
+          "提示亮起",
+          "bite",
+          "bobber",
+          "prompt",
+          "flash",
+          "warning",
+          "cue appears",
+          "signal appears"
+        ]
+      ],
+      [
+        "window",
+        [
+          "判定窗",
+          "时机窗口",
+          "限时",
+          "秒内",
+          "有效期",
+          "时间窗",
+          "timing window",
+          "seconds",
+          "milliseconds",
+          "within"
+        ]
+      ],
+      [
+        "input",
+        [
+          "按下",
+          "点击",
+          "点按",
+          "松开",
+          "提竿",
+          "拉杆",
+          "出钩",
+          "tap",
+          "click",
+          "press",
+          "release",
+          "set the hook"
+        ]
+      ],
+      [
+        "result",
+        [
+          "脱钩",
+          "逃脱",
+          "逃走",
+          "失败",
+          "错过",
+          "成功",
+          "命中",
+          "miss",
+          "escape",
+          "lose",
+          "fail",
+          "success",
+          "catch",
+          "late",
+          "too early"
+        ]
+      ]
+    ]
+  },
+  {
+    "guide": "idle-incremental",
+    "id": "passive",
+    "key": "production",
+    "slots": [
+      [
+        "period",
+        [
+          "每秒",
+          "每分钟",
+          "每小时",
+          "每轮",
+          "每个周期",
+          "每个生产周期",
+          "每个结算周期",
+          "定时",
+          "离线期间",
+          "每隔",
+          "per second",
+          "every second",
+          "each second",
+          "per minute",
+          "per hour",
+          "every cycle",
+          "per cycle",
+          "while offline",
+          "each tick",
+          "per tick"
+        ]
+      ],
+      [
+        "output",
+        [
+          "收益",
+          "收入",
+          "产出",
+          "收获",
+          "赚取",
+          "产生",
+          "生产",
+          "分红",
+          "yield",
+          "income",
+          "profit",
+          "earn",
+          "produce",
+          "generate",
+          "pay out",
+          "production"
+        ]
+      ],
+      [
+        "account",
+        [
+          "进账",
+          "到账",
+          "入账",
+          "入库",
+          "累积",
+          "累计",
+          "积累",
+          "获得",
+          "自动增加",
+          "产量",
+          "余额",
+          "金币",
+          "现金",
+          "资金",
+          "资源",
+          "库存",
+          "货币",
+          "积分",
+          "credit",
+          "stockpile",
+          "inventory",
+          "balance",
+          "coin",
+          "gold",
+          "funds",
+          "resource",
+          "cash",
+          "currency",
+          "accumulate",
+          "money"
+        ]
+      ]
+    ]
+  },
+  {
+    "guide": "idle-incremental",
+    "id": "upgrade",
+    "key": "production",
+    "slots": [
+      [
+        "producer",
+        [
+          "机器",
+          "设备",
+          "产线",
+          "生产线",
+          "发电机",
+          "工厂",
+          "工人",
+          "建筑",
+          "农场",
+          "显卡",
+          "矿机",
+          "machine",
+          "equipment",
+          "factory",
+          "producer",
+          "generator",
+          "worker",
+          "building"
+        ]
+      ],
+      [
+        "buy",
+        [
+          "升级",
+          "投资",
+          "扩建",
+          "购入",
+          "购买",
+          "upgrade",
+          "invest",
+          "expand",
+          "purchase",
+          "buy"
+        ]
+      ],
+      [
+        "rate",
+        [
+          "生产速率",
+          "产速",
+          "每秒产出",
+          "每秒收入",
+          "单位时间",
+          "产量",
+          "产能",
+          "收益率",
+          "每分钟产出",
+          "output rate",
+          "income rate",
+          "production rate",
+          "output per second",
+          "yield per",
+          "produce more"
+        ]
+      ],
+      [
+        "change",
+        [
+          "提高",
+          "增加",
+          "翻倍",
+          "扩大",
+          "提升",
+          "加速",
+          "increase",
+          "boost",
+          "double",
+          "accelerate",
+          "improve"
+        ]
+      ]
+    ]
+  },
+  {
+    "guide": "management",
+    "id": "exchange",
+    "key": "market",
+    "slots": [
+      [
+        "action",
+        [
+          "买入",
+          "卖出",
+          "转卖",
+          "出售",
+          "抛售",
+          "卖卡",
+          "回购",
+          "买卖",
+          "卖掉",
+          "卖给",
+          "trade",
+          "sell",
+          "resell",
+          "buy and sell"
+        ]
+      ],
+      [
+        "goods",
+        [
+          "商品",
+          "资源",
+          "设备",
+          "二手",
+          "库存",
+          "货物",
+          "资产",
+          "材料",
+          "卡牌",
+          "显卡",
+          "stock",
+          "goods",
+          "item",
+          "inventory",
+          "equipment",
+          "commodity",
+          "cargo",
+          "share"
+        ]
+      ],
+      [
+        "price",
+        [
+          "报价",
+          "定价",
+          "价格",
+          "市价",
+          "市场价",
+          "二手价",
+          "差价",
+          "售价",
+          "price",
+          "quote",
+          "market value",
+          "exchange rate"
+        ]
+      ],
+      [
+        "effect",
+        [
+          "回收",
+          "价值",
+          "联动",
+          "挂钩",
+          "利润",
+          "波动",
+          "变化",
+          "浮动",
+          "动态",
+          "换取",
+          "profit",
+          "gain",
+          "fluctuate",
+          "vary",
+          "change",
+          "earn",
+          "dynamic",
+          "margin"
+        ]
+      ]
+    ]
+  },
+  {
+    "guide": "adventure",
+    "id": "adjacent",
+    "key": "grid_explore",
+    "slots": [
+      [
+        "surface",
+        [
+          "地图",
+          "迷宫",
+          "地牢",
+          "棋盘",
+          "格子",
+          "网格",
+          "map",
+          "dungeon",
+          "maze",
+          "board",
+          "grid"
+        ]
+      ],
+      [
+        "action",
+        [
+          "移动",
+          "前往",
+          "探索",
+          "翻开",
+          "走到",
+          "踏入",
+          "move",
+          "step",
+          "walk",
+          "explore",
+          "traverse"
+        ]
+      ],
+      [
+        "neighbor",
+        [
+          "相邻",
+          "邻格",
+          "周围一格",
+          "上下左右",
+          "邻接",
+          "四邻",
+          "adjacent",
+          "neighbouring",
+          "neighboring",
+          "next tile"
+        ]
+      ],
+      [
+        "effect",
+        [
+          "揭示",
+          "揭开",
+          "迷雾",
+          "发现",
+          "翻开",
+          "视野",
+          "探索",
+          "reveal",
+          "uncover",
+          "fog",
+          "discover",
+          "visibility"
+        ]
+      ]
+    ]
+  },
+  {
+    "guide": "base-building",
+    "id": "site",
+    "key": "grid_place",
+    "slots": [
+      [
+        "building",
+        [
+          "炮塔",
+          "防御塔",
+          "建筑",
+          "工坊",
+          "设施",
+          "农田",
+          "tower",
+          "turret",
+          "structure",
+          "building",
+          "workshop",
+          "farm"
+        ]
+      ],
+      [
+        "target",
+        [
+          "空格",
+          "地块",
+          "可建区域",
+          "格子",
+          "空位",
+          "坐标",
+          "empty tile",
+          "empty cell",
+          "free slot",
+          "vacant plot",
+          "unoccupied space",
+          "grid square",
+          "buildable tile"
+        ]
+      ],
+      [
+        "input",
+        [
+          "选择",
+          "摆放",
+          "放置",
+          "拖到",
+          "建造",
+          "choose",
+          "select",
+          "place",
+          "drag",
+          "build"
+        ]
+      ],
+      [
+        "effect",
+        [
+          "占用",
+          "扣除",
+          "扣费",
+          "消耗",
+          "花费",
+          "不能重复",
+          "不可重叠",
+          "cost",
+          "occupy",
+          "spend",
+          "deduct",
+          "reserve",
+          "consume",
+          "pay"
+        ]
+      ]
+    ]
+  },
+  {
+    "guide": "base-building",
+    "id": "settlement",
+    "key": "grid_place",
+    "review_only": true,
+    "slots": [
+      [
+        "gather",
+        [
+          "采集",
+          "收集",
+          "砍伐",
+          "收获",
+          "gather",
+          "collect",
+          "chop",
+          "harvest"
+        ]
+      ],
+      [
+        "material",
+        [
+          "木材",
+          "木头",
+          "石料",
+          "资源",
+          "矿石",
+          "金币",
+          "wood",
+          "ore",
+          "timber",
+          "stone",
+          "resource",
+          "coin"
+        ]
+      ],
+      [
+        "deposit",
+        [
+          "带回",
+          "交付",
+          "入库",
+          "存入",
+          "仓库",
+          "运回",
+          "搬回",
+          "deposit",
+          "deliver",
+          "storehouse",
+          "warehouse",
+          "drop off",
+          "carry back"
+        ]
+      ],
+      [
+        "growth",
+        [
+          "升级",
+          "扩建",
+          "建造",
+          "建设",
+          "upgrade",
+          "expand",
+          "construct",
+          "build"
+        ]
+      ],
+      [
+        "building",
+        [
+          "建筑",
+          "营地",
+          "工坊",
+          "城堡",
+          "基地",
+          "塔楼",
+          "building",
+          "keep",
+          "base",
+          "tower",
+          "camp",
+          "workshop",
+          "castle"
+        ]
+      ]
+    ]
+  }
+]

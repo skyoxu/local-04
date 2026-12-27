@@ -1,0 +1,8 @@
+{
+  "base": "22228f90c3bdd94d96891599554a9e1d6d91f67b827775f0d0c7f2c74def2b90",
+  "files": {
+    "rules.json": "77e6bf1f43f626a0f8cad02103f1ef80426def60f2d3a7a73ac88b62830c20a4"
+  },
+  "h2_eligible": false,
+  "version": "1.6.0"
+}

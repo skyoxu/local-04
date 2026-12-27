@@ -1,28 +1,34 @@
-"""Stable entry point for current and pinned whole-document retrieval. ADR-0061."""
+"""Stable entry point for current and pinned whole-document retrieval. ADR-0062."""
 import argparse
 from pathlib import Path
 import sys
 
 import mechanic_search as legacy
 from local_kb.contracts import canonical, require
-from local_kb.context_reader import Reader
+from local_kb.context_reader import Reader as ContextReader
+from local_kb.gameplay_reader import Reader as LayoutReader
+from local_kb.chain_reader import Reader as ChainReader
+from local_kb.chain_source import chains
+from local_kb.gameplay_source import parsing
 from local_kb.context_source import context
 
 
-CURRENT = "1.5.2"
-EDITIONS = legacy.EDITIONS + [CURRENT]
+CURRENT = "1.6.0"
+READERS = {"1.5.2":(context,ContextReader), "1.5.3":(parsing,LayoutReader), CURRENT:(chains,ChainReader)}
+EDITIONS = legacy.EDITIONS + list(READERS)
 
 
 def execute(args):
-    if args.edition != CURRENT:
+    if args.edition not in READERS:
         return legacy.execute(args)
-    data = context()
+    load,reader = READERS[args.edition]
+    data = load()
     if args.command in ("infer","review"):
         with args.path.open("rb") as stream:
             raw = stream.read(2_000_001)
         require(len(raw) <= 2_000_000, "invalid GDD size")
         expand = args.command == "infer" or args.expand
-        out = Reader(data).read(raw.decode("utf-8-sig"),expand)
+        out = reader(data).read(raw.decode("utf-8-sig"),expand)
     else:
         request = argparse.Namespace(**dict(vars(args),edition="1.4.0"))
         out = legacy.execute(request)

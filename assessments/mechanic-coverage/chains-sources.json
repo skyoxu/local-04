@@ -1,0 +1,218 @@
+[
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design1043.md",
+    "license": "mit",
+    "project": "pgsweet/Code-And-Cauldron",
+    "revision": "ab6de2510bc62db95c2585be79ff993a64e93c1d",
+    "sha256": "0627434350afdc855663646c4e5639e3875771bd45bd627182c375cae1bf7f07",
+    "url": "https://github.com/pgsweet/Code-And-Cauldron/blob/ab6de2510bc62db95c2585be79ff993a64e93c1d/docs/egdd.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design947.md",
+    "license": "mit",
+    "project": "o92design/MilitaryCoordination",
+    "revision": "2a6284f3c2d1d57c75f00482a777bf892133322c",
+    "sha256": "1d85459c7c9d45829a7ed5fbadfb79d48f0002adc006aa1af9335fd5f4aa5ff3",
+    "url": "https://github.com/o92design/MilitaryCoordination/blob/2a6284f3c2d1d57c75f00482a777bf892133322c/docs/GAME_DESIGN.MD"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design919.md",
+    "license": "mit",
+    "project": "vincenzo-afk/MOMS-AT-TEMPLE",
+    "revision": "a70c086f38739f2e731947fd1dcb53a578476455",
+    "sha256": "2531cb756928e6fb8208e26aa849204205f6a978af4e525ac09146588da14cdb",
+    "url": "https://github.com/vincenzo-afk/MOMS-AT-TEMPLE/blob/a70c086f38739f2e731947fd1dcb53a578476455/GAME_DESIGN.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design937.md",
+    "license": "mit",
+    "project": "Rrollan/imperivm",
+    "revision": "aca6a5c6bcbc283fe4433946ac3eaeeefd0e3e6b",
+    "sha256": "5860645e8f13645471b7c818a7369acd8c3e3051cfb04365e4e735f7a0254f9b",
+    "url": "https://github.com/Rrollan/imperivm/blob/aca6a5c6bcbc283fe4433946ac3eaeeefd0e3e6b/GAME_DESIGN.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design1223.md",
+    "license": "mit",
+    "project": "ercasta/blink-idle-rpg",
+    "revision": "2ec158436c207e873fd62844e00ba195949bb7e7",
+    "sha256": "62cb9009bad5d0f54a016ceeebe42ee885cd160c35c4e599a3c034f48884a7c1",
+    "url": "https://github.com/ercasta/blink-idle-rpg/blob/2ec158436c207e873fd62844e00ba195949bb7e7/doc/game-design.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design910.md",
+    "license": "mit",
+    "project": "olliezdai13/dubbltake",
+    "revision": "55730e37e7ce9c07bd718777b65423f5f3c07135",
+    "sha256": "845ac7e4f2d5110288e38517a32830f66004afcaf7021cbfc4cedbec362c0cd8",
+    "url": "https://github.com/olliezdai13/dubbltake/blob/55730e37e7ce9c07bd718777b65423f5f3c07135/docs/GAME_DESIGN.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design936.md",
+    "license": "mit",
+    "project": "rafalciecwierz/ashen-contracts",
+    "revision": "33c49b41a24463586b0051b2fb66926cdfd78bf0",
+    "sha256": "916ebb4d5bbae8ef6ffe686ae206aff51ba95be9533f7671421d8460e9d27b59",
+    "url": "https://github.com/rafalciecwierz/ashen-contracts/blob/33c49b41a24463586b0051b2fb66926cdfd78bf0/docs/GAME_DESIGN.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design884.md",
+    "license": "mit",
+    "project": "off-grid-ai/game-of-crowns",
+    "revision": "6dede11b5d24a7fedfa1c690e953e2ec519b0fe6",
+    "sha256": "96480ffa33b2be926ba4fe1754ecdfc948b96a65dcb44aa6cc256a3cfcc85a52",
+    "url": "https://github.com/off-grid-ai/game-of-crowns/blob/6dede11b5d24a7fedfa1c690e953e2ec519b0fe6/GAME_DESIGN.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design1209.md",
+    "license": "mit",
+    "project": "psyinf/seeker",
+    "revision": "9c3109a668685e16091db3cc7ac973841c5ceb7d",
+    "sha256": "96990630aad15d675cb5e9ab6a68a8e71e90da7ca3a83d868310a9e5e86c787d",
+    "url": "https://github.com/psyinf/seeker/blob/9c3109a668685e16091db3cc7ac973841c5ceb7d/docs/game-design.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design1039.md",
+    "license": "mit",
+    "project": "alacrity-ai/shipwright-survivors",
+    "revision": "f91d3527eeb79b46c6e38f01a0f4a26e71d55c18",
+    "sha256": "a72dd0753cd4f04dbba8f230f42b156e33111606558640e30361fcd30c711dc6",
+    "url": "https://github.com/alacrity-ai/shipwright-survivors/blob/f91d3527eeb79b46c6e38f01a0f4a26e71d55c18/GDD.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design1198.md",
+    "license": "mit",
+    "project": "Sam-Rowe/GorillasBrowserClone",
+    "revision": "33431a554f3be785d463d41dda1500768f0fa6d5",
+    "sha256": "de82e5d8644a8c517dcf8c5275bc2489587059577957089c083124509b5314b7",
+    "url": "https://github.com/Sam-Rowe/GorillasBrowserClone/blob/33431a554f3be785d463d41dda1500768f0fa6d5/docs/game-design.md"
+  },
+  {
+    "coverage": "Full project design document (en).",
+    "file": "design1014.md",
+    "license": "mit",
+    "project": "Bogay/cube-harvest",
+    "revision": "e4cf695124cae2fca26bd7ad0c2545d463c84e55",
+    "sha256": "f2250d372391f91d9743060ad8e6e2ae78bff39e72cc9818291ccca69c221249",
+    "url": "https://github.com/Bogay/cube-harvest/blob/e4cf695124cae2fca26bd7ad0c2545d463c84e55/docs/GDD.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design815.md",
+    "license": "mit",
+    "project": "JupiterTheWarlock/GGJ2026ByIO",
+    "revision": "56b34927ff1b49935fa933f002087ea2f5e30244",
+    "sha256": "05479a3b109f4e754d4e7e5d220ec93421ce7cf5e43bae4db83db23522ac8b93",
+    "url": "https://github.com/JupiterTheWarlock/GGJ2026ByIO/blob/56b34927ff1b49935fa933f002087ea2f5e30244/GAME_DESIGN.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design427.md",
+    "license": "mit",
+    "project": "1ceshadow/Joker-Card",
+    "revision": "35d1dfa5490fca38b528bd2039da75ab0e773a48",
+    "sha256": "0cb842953a6d92a16a05412a03add9f1f0df8c725b6f10f086d7db823095954c",
+    "url": "https://github.com/1ceshadow/Joker-Card/blob/35d1dfa5490fca38b528bd2039da75ab0e773a48/%E6%96%87%E6%A1%A3/GDD.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design574.md",
+    "license": "mit",
+    "project": "Synapse75/shadows-of-the-andes",
+    "revision": "e79e817a76cbcd94aefc77b8e9d0163853738f92",
+    "sha256": "1e160f4471a29817cc89bdba7b84d4dce13cc0623402ffbca780af4140b1acfb",
+    "url": "https://github.com/Synapse75/shadows-of-the-andes/blob/e79e817a76cbcd94aefc77b8e9d0163853738f92/GDD.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design751.md",
+    "license": "mit",
+    "project": "cccyyywqq/dushi-jianxiu-lu",
+    "revision": "2f798e7af1b0862c3348dbe6ddcdad6e7faac6ee",
+    "sha256": "221f9d03cad25afd49879e309198964d88be6c53a50b3993da23e274acc67987",
+    "url": "https://github.com/cccyyywqq/dushi-jianxiu-lu/blob/2f798e7af1b0862c3348dbe6ddcdad6e7faac6ee/%E6%B8%B8%E6%88%8F%E7%AD%96%E5%88%92%E6%A1%88.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design434.md",
+    "license": "mit",
+    "project": "Boulea7/laser-party-xr",
+    "revision": "2e73e50346ea31e04ad9928c4e684dda0b6c2de8",
+    "sha256": "2e26addc0878974d1e032dba6bbcca945fbf11af8465cab018f092454622a057",
+    "url": "https://github.com/Boulea7/laser-party-xr/blob/2e73e50346ea31e04ad9928c4e684dda0b6c2de8/docs/GDD.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design814.md",
+    "license": "mit",
+    "project": "lzitong01-wq/danzhu-game",
+    "revision": "49feb0e7d69d0254d8091dea74c57146cc039dc4",
+    "sha256": "42dc97ba824cba333fed3e1a069fdb5ab89ae63ca177628c3ff3cb3facaaacd6",
+    "url": "https://github.com/lzitong01-wq/danzhu-game/blob/49feb0e7d69d0254d8091dea74c57146cc039dc4/docs/DESIGN.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design423.md",
+    "license": "mit",
+    "project": "Kaedeeeeeeeeee/sendai_glab",
+    "revision": "6f6358b8c3c972572912a032568dcbe15751ec1b",
+    "sha256": "9183638e3732d0748f9c6f2cd864270dae9213fa1520dce0da2a63f1a9fecda8",
+    "url": "https://github.com/Kaedeeeeeeeeee/sendai_glab/blob/6f6358b8c3c972572912a032568dcbe15751ec1b/GDD.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design699.md",
+    "license": "mit",
+    "project": "pzy2000/LoveEmulator",
+    "revision": "1bdfa058ffe23d2728116ce9ba8e0e8d8b44f60d",
+    "sha256": "a206732d0a26a94c0ac46d5ef6f1bd810270d2ea3ace6ef55a457befa1b82854",
+    "url": "https://github.com/pzy2000/LoveEmulator/blob/1bdfa058ffe23d2728116ce9ba8e0e8d8b44f60d/design.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design623.md",
+    "license": "mit",
+    "project": "AgentLNT/Project-Hero",
+    "revision": "4d4539a575d4b12ffe3ee6baf9a1264e3984fa12",
+    "sha256": "b639728f3e2e2bdee12b5092e188723788f61a2a6843901e67a17599f5c2e8d5",
+    "url": "https://github.com/AgentLNT/Project-Hero/blob/4d4539a575d4b12ffe3ee6baf9a1264e3984fa12/%E8%AE%BE%E8%AE%A1%E6%96%87%E6%A1%A3/%E6%B8%B8%E6%88%8F%E8%AE%BE%E8%AE%A1%E6%96%87%E6%A1%A3.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design601.md",
+    "license": "mit",
+    "project": "AnonNetizen/wasd",
+    "revision": "9776a46e900f89edd88e25b0d95bd74d3c8cde36",
+    "sha256": "bb9f58dd3a43943acd083b5147e166d450b39f532b78e04da5826f9bb1bd8c89",
+    "url": "https://github.com/AnonNetizen/wasd/blob/9776a46e900f89edd88e25b0d95bd74d3c8cde36/docs/%E6%B8%B8%E6%88%8F%E8%AE%BE%E8%AE%A1%E6%96%87%E6%A1%A3.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design448.md",
+    "license": "mit",
+    "project": "XXiaer/xiuxian-pawnshop",
+    "revision": "977e9b3b762603568efd4476b94126e73f9de139",
+    "sha256": "c5ec2187dc84cb8bd8463bd32299de6da0b699e438468701ba28a865ecb9af9f",
+    "url": "https://github.com/XXiaer/xiuxian-pawnshop/blob/977e9b3b762603568efd4476b94126e73f9de139/docs/GDD.md"
+  },
+  {
+    "coverage": "Full project design document (zh).",
+    "file": "design562.md",
+    "license": "mit",
+    "project": "jsworks2k25/alongjourney",
+    "revision": "08ee2caa9f07c69908cc527af341100c9a3fe5c3",
+    "sha256": "dd7240aceb1356f96939871069235538a7be2867029fb0665241ff73c405acb3",
+    "url": "https://github.com/jsworks2k25/alongjourney/blob/08ee2caa9f07c69908cc527af341100c9a3fe5c3/docs/GDD.md"
+  }
+]
