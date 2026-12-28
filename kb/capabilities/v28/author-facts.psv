@@ -1,0 +1,28 @@
+window|play.beat_bistro|162-169|Only eligible unresolved notes can be consumed.
+window|play.beat_bistro|173-178|Expire strictly beyond the late boundary.
+window|play.beat_bistro|114-121|Process inputs before expiration.
+window|definition.o:sync_window|138-141|Timing is a prerequisite for synchronization.
+refocus|play.beat_bistro|249-253|Freeze the phase and wait for physical key release.
+refocus|play.half_beat_bell|75-75|A resume press does not judge a note.
+refocus|play.half_beat_bell|235-238|Resume through a fresh lead-in.
+documents|play.cold_case_archive|217-221|A missing axis differs from a contradiction.
+question|play.cold_case_archive|292-305|Confirmed evidence gates a limited, scoped question.
+displacement|play.gateline_2d|127-133|Separate free, wall and unit outcomes.
+displacement|play.gateline_2d|557-557|A stored tile is distinct from the current footprint.
+displacement|play.gateline_2d|563-563|Refresh the preview on committed action.
+reset_scope|play.backwalker_camp|296-298|On failure reset the volatile zone and retain stable progress.
+reset_scope|play.seamline|495-497|Lose run rewards but retain permanent records.
+conditional|play.last_announcement|923-926|The same choice can yield a different ending based on earlier state.
+conditional|play.last_announcement|912-913|Present both options.
+conditional|definition.o:branching_dialogue|32-32|A branch may consult earlier state.
+history|play.harukaze_student_council_casebook|869-869|Only discoveries and viewed history carry over.
+history|play.u003_acting_human_again|317-321|Global flags and per-save state are distinct.
+history|play.cold_case_archive|463-465|Reopening can invalidate closure, without proving a dependency cascade.
+buffer|play.anomaly_factory|293-299|Send the oldest item only to a free destination.
+buffer|play.anomaly_factory|186-186|Blocked output prevents completion.
+buffer|play.anomaly_factory|313-316|Movement is propagated in discrete steps.
+buffer|task.atom_production_queue|24-25|A queue has a bounded capacity.
+buffer|task.atom_production_queue|30-31|The head has precedence.
+merge|play.anomaly_factory|357-359|Alternate when both inputs are waiting.
+merge|play.anomaly_factory|313-316|Limit item movement per cycle.
+merge|task.combo_corridor_deadlock|10-11|Contrast only. A symmetric conflict can leave both occupants waiting.

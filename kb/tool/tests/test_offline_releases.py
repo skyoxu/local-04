@@ -13,7 +13,7 @@ class OfflineReleaseTests(unittest.TestCase):
     def test_manifest_is_complete_and_pinned(self):
         manifest = json.loads((RELEASES / "manifest.json").read_bytes())
         versions = ["gdd-v1", "v2.0/sample", "v2.0/catalog", "v2.0/full"]
-        versions.extend(f"v2.{n}" for n in range(1, 7))
+        versions.extend(f"v2.{n}" for n in range(1, 9))
         self.assertEqual(set(manifest), {v + "/" + m for v in versions for m in ("author", "evaluation")})
         for filename in ("bundle.zip", "receipt.json"):
             self.assertEqual(set(manifest), {p.parent.relative_to(RELEASES).as_posix()

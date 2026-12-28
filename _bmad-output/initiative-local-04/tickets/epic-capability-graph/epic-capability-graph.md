@@ -63,6 +63,9 @@ risk: "high"
 | **S1** | 分层、作用域与出处反查 | E09-REQ-01, E09-REQ-02, E09-REQ-03, E09-REQ-04 | INV-1, INV-2, INV-4, INV-10, INV-11, INV-17, INV-19, INV-20 | OKR-1, OKR-3 |
 | **S2** | 区分作品名、行为证据与反例 | E09-REQ-05, E09-REQ-06, E09-REQ-07, E09-REQ-08 | INV-1, INV-2, INV-4, INV-10, INV-11, INV-17, INV-19, INV-20 | OKR-1, OKR-3 |
 | **S3** | 离线重开双模式固定包 | E09-REQ-09, E09-REQ-10, E09-REQ-11 | INV-1, INV-2, INV-4, INV-10, INV-11, INV-17, INV-19, INV-20 | OKR-1, OKR-3 |
+| **S4** | 按固定原件构建 OGM 关系 | E09-REQ-01, E09-REQ-03, E09-REQ-09 | INV-1, INV-2, INV-4, INV-10, INV-11, INV-17, INV-19, INV-20 | OKR-1、OKR-3 |
+| **S5** | 从许可正文提取组合规则 | E09-REQ-01, E09-REQ-02, E09-REQ-03, E09-REQ-08 | INV-1, INV-2, INV-4, INV-10, INV-11, INV-17, INV-19, INV-20 | OKR-1、OKR-3 |
+| **S6** | 接入双模式查询和反例回归 | E09-REQ-05, E09-REQ-06, E09-REQ-07, E09-REQ-08, E09-REQ-09, E09-REQ-10, E09-REQ-11 | INV-1, INV-2, INV-4, INV-10, INV-11, INV-17, INV-19, INV-20 | OKR-1、OKR-3 |
 
 ## Done when
 
@@ -95,3 +98,5 @@ risk: "high"
 
 - Decision: 2026-12-27 由 v0.2 及已授权的增量对账补入。先核隔离来源再分层，行为证据依赖层级身份，封包复核绑定反例版本。既有实测保留原时间与口径，新票不追记为历史实施。
 - Decision: 2026-12-27 单列 20 份独立包的实开及同快照不同读取器。
+
+- Decision: 2026-12-28 按用户确认的三批次延续 CAP-16 原有要求。S4 逐项恢复关系，S5 从许可资料提取，S6 验证原文与反例。保留原票及旧回执，不作生产切换。

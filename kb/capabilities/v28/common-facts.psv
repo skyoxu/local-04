@@ -1,0 +1,3 @@
+resale|definition.o:shop|69-72|Resale ratio uses base price.
+resale|definition.o:shop|86-86|Upgraded item pricing needs an explicit decision.
+resale|definition.o:shop|92-92|Non-atomic sale and credit risk duplication.

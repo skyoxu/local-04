@@ -45,3 +45,51 @@ risk = "high"
 context = ["docs/adr/ADR-0045-definition-contrast.md"]
 references = ["architecture — docs/adr/ADR-0045-definition-contrast.md"]
 refine = true
+
+[[entry]]
+id = 4
+type = "story"
+title = "Relation provenance"
+description = "按固定原件构建 OGM 关系"
+verify = "01 采样窗口与 09 条件选择的关系端点均可开。534 条保留原方向和类型，532 条可在包内定位，外部目标只入维护台账。互相依赖不触发自动采纳。缺端点、异常类型、错误原件或自环应拒绝，软冲突不可变为硬性禁配。"
+covers = ["E09-REQ-01","E09-REQ-03","E09-REQ-09"]
+okrs = ["OKR-1","OKR-3"]
+invariants = ["INV-1","INV-2","INV-4","INV-10","INV-11","INV-17","INV-19","INV-20"]
+after = [3]
+hitl = false
+risk = "high"
+context = ["docs/adr/ADR-0040-capability-views.md", "docs/adr/ADR-0041-granularity-and-scope.md", "docs/adr/ADR-0045-definition-contrast.md"]
+references = ["architecture — docs/adr/ADR-0040-capability-views.md", "architecture — docs/adr/ADR-0041-granularity-and-scope.md", "architecture — docs/adr/ADR-0045-definition-contrast.md", "baseline — kb/capabilities/v27/README.md"]
+refine = true
+
+[[entry]]
+id = 5
+type = "story"
+title = "Composite evidence"
+description = "从许可正文提取组合规则"
+verify = "固定 01 窗口、回焦，04 裁决、问询，05 卖出，06 推拉，08 循环，09 选择、回退，10 缓存、汇流。每个定义能重开原文和边界。回退只允许依据充分的局部结论。原文不支持的项目策略不能作为通用结论。四源模式不得见 A2Z 规则或衍生检索词。"
+covers = ["E09-REQ-01","E09-REQ-02","E09-REQ-03","E09-REQ-08"]
+okrs = ["OKR-1","OKR-3"]
+invariants = ["INV-1","INV-2","INV-4","INV-10","INV-11","INV-17","INV-19","INV-20"]
+after = [4]
+hitl = false
+risk = "high"
+context = ["docs/adr/ADR-0040-capability-views.md", "docs/adr/ADR-0042-material-review.md", "docs/adr/ADR-0045-definition-contrast.md"]
+references = ["architecture — docs/adr/ADR-0040-capability-views.md", "architecture — docs/adr/ADR-0042-material-review.md", "architecture — docs/adr/ADR-0045-definition-contrast.md", "baseline — kb/capabilities/v27/README.md"]
+refine = true
+
+[[entry]]
+id = 6
+type = "story"
+title = "Composite retrieval"
+description = "接入双模式查询和反例回归"
+verify = "走现有离线请求，原句及改写在 D 档定位有证据的相关机制，保留信号、行号、近邻差异与反例。原 16 个目标、误召回、历史回放、11 组正反验证分列，评分与签认分开。缺动作、否定、跨主体、错来源、错版本及相反结算均不得推导完整组合。旧包可重开。"
+covers = ["E09-REQ-05","E09-REQ-06","E09-REQ-07","E09-REQ-08","E09-REQ-09","E09-REQ-10","E09-REQ-11"]
+okrs = ["OKR-1","OKR-3"]
+invariants = ["INV-1","INV-2","INV-4","INV-10","INV-11","INV-17","INV-19","INV-20"]
+after = [5]
+hitl = false
+risk = "high"
+context = ["docs/adr/ADR-0043-query-evidence.md", "docs/adr/ADR-0044-bounded-evidence.md", "docs/adr/ADR-0045-definition-contrast.md"]
+references = ["architecture — docs/adr/ADR-0043-query-evidence.md", "architecture — docs/adr/ADR-0044-bounded-evidence.md", "architecture — docs/adr/ADR-0045-definition-contrast.md", "baseline — kb/capabilities/v27/README.md"]
+refine = true

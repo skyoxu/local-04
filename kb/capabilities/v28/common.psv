@@ -1,0 +1,1 @@
+resale|Sale credit against base price|按基价折算卖价|economy.trade|A completed sale can return a fraction of base value. Price upgrades explicitly and credit once on acceptance.|No universal fraction, rounding rule or exclusion of upgrades.|different|撤销待建订单退还原款|Cancel a pending order for a full refund|都产生返款|Both return funds|撤单没有已持有物的再次定价|Cancellation does not reprice an owned item

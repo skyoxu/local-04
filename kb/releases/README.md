@@ -12,10 +12,12 @@
 | Capability v2.4 | [创作](v2.4/author/) | [评测](v2.4/evaluation/) | 标准机制扩充前的对照，使用 reader24.py |
 | Capability v2.5 | [创作](v2.5/author/) | [评测](v2.5/evaluation/) | 扩充定义后的无新增反例对照，使用 reader25.py |
 | Capability v2.6 | [创作](v2.6/author/) | [评测](v2.6/evaluation/) | 工作台候选，使用 reader25.py，反例另用 contrast.py |
+| Capability v2.7 | [创作](v2.7/author/) | [评测](v2.7/evaluation/) | [中文检索候选](../capabilities/v27/README.md)，读取器仍为 reader25.py，需显式选择新快照和回执 |
+| Capability v2.8 | [创作](v2.8/author/) | [评测](v2.8/evaluation/) | [关系及组合检索](../capabilities/v28/README.md)。候选版本，保留 reader25.py 和 v2 协议，按回执显式选用 |
 
 ## 校验
 
-在仓库根目录使用 Python 3.11 或更高版本。第一条验证全部 20 个包，后三条展示只验证单个版本或模式的方法。校验会从[受信任的清单](manifest.json)核对回执、归档、快照、模式和视图，随后在临时目录执行查询、原件重开和隔离检查。
+在仓库根目录使用 Python 3.11 或更高版本。第一条验证全部 24 个包，后三条展示只验证单个版本或模式的方法。校验会从[受信任的清单](manifest.json)核对回执、归档、快照、模式和视图，随后在临时目录执行查询、原件重开和隔离检查。
 
 ```powershell
 python -B kb/releases/verify.py all both
@@ -32,6 +34,8 @@ python -B kb/releases/verify.py v2.5 both
 - [GDD v1 协议](../gdd/README.md)、[v2.4 检索](../capabilities/v24/README.md)、[v2.5 定义](../capabilities/v25/README.md)、[v2.6 读取示例](../capabilities/v26/README.md) 保留了各自的历史实验说明。旧实验记录中的 logs 路径仅用于追溯当时的证据。运行时使用本页目录。
 
 ## 维护与清理
+
+- v2.7 可直接从已发布的 v2.6 双包离线复建和对照，见[候选复测说明](../capabilities/v27/README.md)。旧版本复建链保持原有终点。
 
 - 正式包和回执只读。v2.0 在版本与模式之间多一级批次。历史版本按固定版本重开，不进入默认工作台。v2.6 验证脚本直接就地读取，不再提供向旧目录安装的选项。
 - 从仓库根执行 `python -B kb/capabilities/rebuild.py`，可从已发布的 v2.0 完整包及[整源排除策略](v2.0/policy.json)依次复建并对照 v2.1 至 v2.6。追加 `--through v2.4` 可在指定版本停下。各版会先生成随后验证所需的覆盖清单和回放结果，逐个比对当版发布 ZIP 和回执的字节摘要。直接运行某版维护命令前先完成前序步骤。

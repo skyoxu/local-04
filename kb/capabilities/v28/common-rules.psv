@@ -1,0 +1,1 @@
+resale|出售/卖(掉/出/回)?/变卖/\b(?:sell/resale/sellback)\b|返还/折算/返款/退回/\b(?:return/refund/credit)s?\b|基础(?:建造)?价/原价/建造价/购入价/基价/\b(?:base/original) (?:price/cost/value)\b|该次出售/该物品(?=按/依/售出/返还/将按/的售价)/该售价

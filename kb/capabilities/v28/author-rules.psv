@@ -1,0 +1,12 @@
+window|时间差/时差/偏差/毫秒/\btiming\b|窗口/区间/含两端/越过/\bwindow\b|尚未采/未命中/漏采/漏判/未判定/\b(?:miss/pending)\b|记录(?:增加/一次/为/成功/一条)/(?<!未)(?:命中/计分)(?!窗口/区间/范围/时差/判定/记录)/判定为/\b(?:hit/score)\b(?! window)|该目标/该次输入
+refocus|失焦/失去焦点/\b(?:focus loss/loses? focus)\b|冻结/暂停/\b(?:pause/freeze)s?\b|松键/键释放/松开按键/重新倒数/\b(?:release/lead-in)\b|回焦/恢复时/重新聚焦
+documents:pairs|缺(?:少/失)?(?:辅助单/凭单/件/资料/文件/证明/证件/字段)/(?:证件/凭据/材料/字段)缺失/\bmissing (?:document/field)s?\b|退回/补交/补件/\b(?:return/resubmit)\b|不匹配/矛盾/不符/冲突/\b(?:conflict/mismatch)s?\b|拒绝/驳回/拒收/\breject\b|该证件/该材料
+question|已标(?:记)?矛盾/核实线索/证据确认/确认(?:证据/线索)/\bconfirmed evidence\b|问询/发问/提问/询问/盘问/\bquestion(?:ing)?\b|最多问/限问/仅一次/消耗/扣\s*(?:时间/\d+\s*秒)/\b(?:cost/slot/limit)s?\b|该次问询/此次提问
+displacement|被推/击退/推入/推开/推拉/\b(?:knockback/push)\b|撞(?:到)?(?:外?墙/机器/障碍/单位)/碰撞/受阻/\b(?:wall/collision)\b|留(?:在)?原格/停下/伤害/各失/\b(?:stop/damage)\b|该单位/该目标
+reset_scope|位置/场景/世界/关卡/地图/\b(?:world/level/scene)\b|重置/恢复到/还原/复位/\breset[s]?\b|保留.{0,10}(?:日志/标记/图鉴/发现/收集)/\b(?:keep/retain)s? (?:the )?(?:journal/log/codex)\b|该场景/该轮
+conditional|始终可选/选项可选/仍可选择/都能选/都可选/\bavailable choice\b|顺序/过去的选择/此前状态/先前选择/\b(?:prior state/choice order)\b|决定/取决/影响/依据/\b(?:determines?/depends?)\b|结局/许可/结果/分支/\b(?:outcome/ending)\b|该选项/该选择
+conditional|仅先.{1,8}(?:条件/证据/线索)/只有先.{1,8}(?:条件/证据/线索)|且(?:转述/选择/选中)|签发/获得/达成/触发|该选项/该选择
+history|保留已读/保留看过/继承已读/\bkeep read history\b|回到/重开/回退/重新开始/\b(?:rollback/restart)\b|清除/重置/撤销/\b(?:clear/reset)\b|下游/许可/剧情进度/后续选择/分支/\b(?:progress/branch/flags)\b|回到/该节点
+history|旧结局/以往结局/历史记录|回览/回看/重看|许可/资格/权限|不用于本轮/不继承/失效|回到/该节点
+buffer|出口/传送线/下游/输出口/\b(?:output/downstream)\b|占用/满载/阻塞/堵塞/已满/\b(?:full/blocked)\b|不启动/停产/停止生产/暂停生产/等待接收/\b(?:stall/halt/stop)s?\b|先入先出/先进先出/依次等候/\bfifo\b|独立.{0,3}缓存/该出口/该缓存/该物料
+merge|输送/物件/物料/传送带/货物/\b(?:conveyor/items)\b|同一目标/汇入一个出口/同一格/汇流/\b(?:single outlet/same cell)\b|两个来源/可接来源/两路/多个来源/双路/\b(?:two inputs/two lanes)\b|争格落选/优先/只通过一件/轮流/交替/\b(?:priority/alternate/one per step)\b|同一目标/该出口/该物料

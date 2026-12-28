@@ -13,7 +13,8 @@ ROOT = Path(__file__).resolve().parent
 READERS = {
     "v2.0/sample": "reader.py", "v2.0/catalog": "reader.py", "v2.0/full": "reader.py",
     "v2.1": "reader21.py", "v2.2": "reader22.py", "v2.3": "reader23.py",
-    "v2.4": "reader24.py", "v2.5": "reader25.py", "v2.6": "reader25.py",
+    "v2.4": "reader24.py", "v2.5": "reader25.py", "v2.6": "reader25.py", "v2.7": "reader25.py",
+    "v2.8": "reader25.py",
 }
 VERSIONS = ("gdd-v1", *READERS)
 MODES = ("author", "evaluation")
