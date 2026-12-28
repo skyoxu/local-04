@@ -118,5 +118,15 @@
     "receipt_sha256": "c954372beedbbc2816ce77173db1eda73bff1eb018aabaecfe4d12265efb0e00",
     "snapshot_id": "kbc-ca6677f11fca80ad4f8f96e7",
     "zip_sha256": "da76700bb0b94e493cd88461e7bb6c6a2a8e70fe29abcea4d9ef14b89d310441"
+  },
+  "v2.9/author": {
+    "receipt_sha256": "a4c05b69355ee381fc7a54e15d7aaa14c16c780da12b7707da798473a69d53bc",
+    "snapshot_id": "kbc-e512daccd83ae0bc32954157",
+    "zip_sha256": "095d44b2d75f2fe47ce7fc23d8e447e1393ae79894467547540c38d3a060973d"
+  },
+  "v2.9/evaluation": {
+    "receipt_sha256": "4fe4391a69b5cf908b369720b6679606bc62645360029456b7080e28452536a2",
+    "snapshot_id": "kbc-2d084fb43ecfbf83df75b494",
+    "zip_sha256": "413eb70094fc3769b3d2b640596d6916f428d882874a2cebf8e2532130719fdd"
   }
 }

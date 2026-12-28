@@ -93,3 +93,19 @@ risk = "high"
 context = ["docs/adr/ADR-0043-query-evidence.md", "docs/adr/ADR-0044-bounded-evidence.md", "docs/adr/ADR-0045-definition-contrast.md"]
 references = ["architecture — docs/adr/ADR-0043-query-evidence.md", "architecture — docs/adr/ADR-0044-bounded-evidence.md", "architecture — docs/adr/ADR-0045-definition-contrast.md", "baseline — kb/capabilities/v27/README.md"]
 refine = true
+
+[[entry]]
+id = 7
+type = "story"
+title = "Contextual retrieval"
+description = "固定原行的跨仓补查和分强度组合检索"
+verify = "补查只使用同稿同修订的事实来源行。真实九稿对照三路。短语不升级事实，行为优先，拒绝错包和跨域拼接。"
+covers = ["E09-REQ-05","E09-REQ-06","E09-REQ-07","E09-REQ-08","E09-REQ-09","E09-REQ-10","E09-REQ-11"]
+okrs = ["OKR-1","OKR-3"]
+invariants = ["INV-1","INV-2","INV-4","INV-10","INV-11","INV-17","INV-19","INV-20"]
+after = [6]
+hitl = false
+risk = "high"
+context = ["docs/adr/ADR-0043-query-evidence.md", "docs/adr/ADR-0044-bounded-evidence.md", "docs/adr/ADR-0045-definition-contrast.md"]
+references = ["architecture — docs/adr/ADR-0043-query-evidence.md", "architecture — docs/adr/ADR-0044-bounded-evidence.md", "architecture — docs/adr/ADR-0045-definition-contrast.md", "baseline — kb/capabilities/v28/README.md"]
+refine = true

@@ -1,0 +1,10 @@
+window|判定窗/节拍窗/输入窗/命中窗/timing window/hit window/judgment window|提前/过早/偏早/early/premature|重试/补采/补按/再按/重按/retry/retryable/second attempt
+refocus|失焦/失去焦点/离开窗口/focus loss/lost focus|冻结/暂停/挂起/pause/suspend|松键/松开/倒数/release/countdown
+documents|证件/文书/文件/凭单/document/documents/paperwork|缺件/缺失/缺少/补交/补件/missing/incomplete/absent|矛盾/不符/不匹配/冲突/discrepancy/discrepancies/mismatch/conflict|!(?:缺件/缺失/缺少).{0,3}(?:拒绝/驳回)/(?:不匹配/矛盾/不符/冲突).{0,3}(?:退回/补交/补件)/reject.{0,10}missing/missing.{0,15}reject
+question|问询/询问/盘问/提问/interrogation/questioning/questions|限次/有限/限额/次数/耗时/额度/limited/limit/budget/quota|标记/矛盾/佐证/线索/证据/交叉询问/cross examination/evidence/contradiction/clue
+displacement|推拉/击退/推开/强制位移/推挤/push/pull/knockback/displacement|重算/重绘/更新/刷新/重新计算/recalculate/recompute/update/refresh|预告/意图/预测/预警/telegraph/telegraphed/intent/preview
+reset_scope|循环/重开/重置/reset/loop/restart|记录/图鉴/日志/发现/journal/codex/log/discoveries|保留/继承/持久/keep/retain/persistent|!(?:清空/重置/清除/丢弃)(?:所有/全部/已读)?(?:日志/图鉴/记录)/(?:日志/图鉴/记录)(?:被/已/将被)?(?:清空/重置/清除/丢弃)/(?:journal/codex/log) (?:is )?(?:cleared/reset/erased)/(?:reset/erase/clear) (?:the )?(?:journal/codex/log)
+conditional|选项/对话/分支/choice/choices/dialogue/option|顺序/次序/先后/过去的选择/前置状态/order/sequence/prior state/previous choice|条件/结果/结局/先决/决定/影响/prerequisite/outcome/ending/condition
+history|回退/回溯/重开/重置/rollback/rewind/restart|已读/历史/回顾/read history/viewed scenes|清除/撤销/下游/当前进度/clear/revoke/downstream/progress|!(?:清除/删除/撤销/重置/清空)(?:全部/所有)?(?:已读/历史)/保留(?:下游/后续选择)/(?:已读/历史)(?:记录)?(?:被/已/将被)?(?:清除/删除/重置/清空)/(?:已读/历史)(?:记录)?(?:被/已/将被)撤销/(?:已读/历史)(?:记录)?撤销.{0,4}保留/(?:下游/后续选择)(?:进度)?(?:被/已)?保留/(?:read history/viewed scenes) (?:is )?(?:cleared/deleted/erased)/(?:clear/delete/erase) (?:the )?(?:read history/viewed scenes)
+buffer|缓存/队列/排队/buffer/queue|先进先出/先入先出/依次/fifo/first in first out|堵塞/受阻/阻塞/停产/背压/backpressure/blocked/stall/blocking
+merge|传送带/输送/汇流/物料/conveyor/belt/conveyors|争格/争用/冲突/竞争/多路/conflict/contention/competition|仲裁/轮换/轮流/放行/优先/合流/arbitration/priority/alternation/merge

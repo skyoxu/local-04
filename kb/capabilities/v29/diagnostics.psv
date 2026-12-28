@@ -1,0 +1,11 @@
+window|输入判定窗口 提前扣分 松键后可补采 不重复惩罚|timing window early penalty allow retry
+refocus|失焦暂停 恢复倒数 松键后继续|focus loss pause resume release keys
+documents|核对证件 缺件补交 矛盾拒绝 例外放行|document inspection discrepancy missing evidence
+question|标记矛盾 限次问询 耗时|limited interrogation cross examination
+resale|准备期卖塔 返还建造价 不返还升级费|tower sale refund base cost excluding upgrades
+displacement|强制位移 推拉后重算预告 锁定方向|push pull recalculate telegraphed attacks
+reset_scope|时间循环 重置世界 保留日志|time loop reset world keep journal
+conditional|剧情选项始终可选 选择顺序决定结果|branching dialogue choice order prerequisite
+history|剧情分支回退 撤销后续选择 保留已读|rollback dialogue clear downstream flags keep read history
+buffer|有限缓存 先进先出 下游阻塞 上游停止生产|bounded FIFO queue downstream backpressure
+merge|输送带争格 下游先走 同步仲裁|conveyor conflict downstream first merge priority

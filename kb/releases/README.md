@@ -14,10 +14,11 @@
 | Capability v2.6 | [创作](v2.6/author/) | [评测](v2.6/evaluation/) | 工作台候选，使用 reader25.py，反例另用 contrast.py |
 | Capability v2.7 | [创作](v2.7/author/) | [评测](v2.7/evaluation/) | [中文检索候选](../capabilities/v27/README.md)，读取器仍为 reader25.py，需显式选择新快照和回执 |
 | Capability v2.8 | [创作](v2.8/author/) | [评测](v2.8/evaluation/) | [关系及组合检索](../capabilities/v28/README.md)。候选版本，保留 reader25.py 和 v2 协议，按回执显式选用 |
+| Capability v2.9 | [创作](v2.9/author/) | [评测](v2.9/evaluation/) | [检索上下文](../capabilities/v29/README.md)。候选版本，保留 reader25.py 和 v2 协议，按回执显式选用 |
 
 ## 校验
 
-在仓库根目录使用 Python 3.11 或更高版本。第一条验证全部 24 个包，后三条展示只验证单个版本或模式的方法。校验会从[受信任的清单](manifest.json)核对回执、归档、快照、模式和视图，随后在临时目录执行查询、原件重开和隔离检查。
+在仓库根目录使用 Python 3.11 或更高版本。第一条验证全部 26 个包，后三条展示只验证单个版本或模式的方法。校验会从[受信任的清单](manifest.json)核对回执、归档、快照、模式和视图，随后在临时目录执行查询、原件重开和隔离检查。
 
 ```powershell
 python -B kb/releases/verify.py all both
