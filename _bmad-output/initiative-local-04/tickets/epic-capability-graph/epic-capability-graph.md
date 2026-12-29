@@ -70,6 +70,7 @@ risk: "high"
 | **S8** | 归属、强度与构造对照 | E09-REQ-05, E09-REQ-06, E09-REQ-07, E09-REQ-08, E09-REQ-09, E09-REQ-10, E09-REQ-11 | INV-1, INV-2, INV-4, INV-10, INV-11, INV-17, INV-19, INV-20 | OKR-1、OKR-3 |
 | **S9** | 自然原文检索、消歧与独立对照 | E09-REQ-05, E09-REQ-06, E09-REQ-07, E09-REQ-08, E09-REQ-09, E09-REQ-10, E09-REQ-11 | INV-1, INV-2, INV-4, INV-10, INV-11, INV-17, INV-19, INV-20 | OKR-1、OKR-3 |
 | **S10** | 图谱约束、事件语义与独立检验 | E09-REQ-05, E09-REQ-06, E09-REQ-07, E09-REQ-08, E09-REQ-09, E09-REQ-10, E09-REQ-11 | INV-1, INV-2, INV-4, INV-10, INV-11, INV-17, INV-19, INV-20 | OKR-1、OKR-3 |
+| **S11** | 文档结构、局部语义与本地向量对照 | E09-REQ-05, E09-REQ-06, E09-REQ-07, E09-REQ-08, E09-REQ-09, E09-REQ-10, E09-REQ-11 | INV-1, INV-2, INV-4, INV-10, INV-11, INV-17, INV-19, INV-20 | OKR-1、OKR-3 |
 
 ## Done when
 
@@ -112,3 +113,5 @@ risk: "high"
 - Decision: 2026-12-29 以 v2.10 为只读基线，9.9 连续处理候选、消歧与留出评测。沿用 CAP-16 与既有契约，无需改动 9.1–9.8、公开接口和上游伴随文档。
 
 - Decision: 2026-12-29 新增 9.10，根据 v2.11 复核结果补齐图谱约束下的通用事件检索、分项指标与新留出。保留 9.9 与上游口径。
+
+- Decision: 2026-12-29 新增 9.11，承接 9.10 的通用结构与局部语义检索，独立评估本机向量辅助，不改产品契约或历史票。
