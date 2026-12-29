@@ -125,3 +125,35 @@ risk = "high"
 context = ["docs/adr/ADR-0043-query-evidence.md", "docs/adr/ADR-0044-bounded-evidence.md", "docs/adr/ADR-0045-definition-contrast.md"]
 references = ["architecture — docs/adr/ADR-0043-query-evidence.md", "architecture — docs/adr/ADR-0044-bounded-evidence.md", "architecture — docs/adr/ADR-0045-definition-contrast.md", "baseline — kb/capabilities/v29/README.md"]
 refine = true
+
+[[entry]]
+id = 9
+type = "story"
+title = "Natural mechanism recall"
+description = "从 v2.10 按原文语义召回现有机制，处理歧义并独立对照。"
+verify = "旧 24 稿、四类误报、历史回归与新 24 稿，分列过程证据和两种发布包。"
+covers = ["E09-REQ-05","E09-REQ-06","E09-REQ-07","E09-REQ-08","E09-REQ-09","E09-REQ-10","E09-REQ-11"]
+okrs = ["OKR-1","OKR-3"]
+invariants = ["INV-1","INV-2","INV-4","INV-10","INV-11","INV-17","INV-19","INV-20"]
+after = [8]
+hitl = false
+risk = "high"
+context = ["docs/adr/ADR-0043-query-evidence.md", "docs/adr/ADR-0044-bounded-evidence.md", "docs/adr/ADR-0045-definition-contrast.md"]
+references = ["architecture — docs/adr/ADR-0043-query-evidence.md", "architecture — docs/adr/ADR-0044-bounded-evidence.md", "architecture — docs/adr/ADR-0045-definition-contrast.md", "baseline — kb/capabilities/v210/README.md"]
+refine = true
+
+[[entry]]
+id = 10
+type = "story"
+title = "Graph event retrieval"
+description = "沿用 v2.11 视图，以定义和支持关系约束通用事件检索。"
+verify = "事件正反例、分项指标、已见两组、新留出和双包验收。"
+covers = ["E09-REQ-05","E09-REQ-06","E09-REQ-07","E09-REQ-08","E09-REQ-09","E09-REQ-10","E09-REQ-11"]
+okrs = ["OKR-1","OKR-3"]
+invariants = ["INV-1","INV-2","INV-4","INV-10","INV-11","INV-17","INV-19","INV-20"]
+after = [9]
+hitl = false
+risk = "high"
+context = ["docs/adr/ADR-0043-query-evidence.md", "docs/adr/ADR-0044-bounded-evidence.md", "docs/adr/ADR-0045-definition-contrast.md"]
+references = ["architecture — docs/adr/ADR-0043-query-evidence.md", "architecture — docs/adr/ADR-0044-bounded-evidence.md", "architecture — docs/adr/ADR-0045-definition-contrast.md", "baseline — kb/capabilities/v211/README.md"]
+refine = true

@@ -19,7 +19,7 @@ class OfflineReleaseTests(unittest.TestCase):
         registration = runpy.run_path(str(entry))
         self.assertEqual(set(manifest), {f"{v}/{m}" for v in registration["VERSIONS"]
                                          for m in registration["MODES"]})
-        for version in ("v2.9", "v2.10"):
+        for version in ("v2.9", "v2.10", "v2.11", "v2.12"):
             result = subprocess.check_output([sys.executable, "-B", str(entry), version, "both"],
                                              timeout=240, text=True)
             observed = [line for line in result.splitlines() if line.startswith("Verified ")]
@@ -29,7 +29,7 @@ class OfflineReleaseTests(unittest.TestCase):
     def test_manifest_is_complete_and_pinned(self):
         manifest = json.loads((RELEASES / "manifest.json").read_bytes())
         versions = ["gdd-v1", "v2.0/sample", "v2.0/catalog", "v2.0/full"]
-        versions.extend(f"v2.{n}" for n in range(1, 11))
+        versions.extend(f"v2.{n}" for n in range(1, 13))
         self.assertEqual(set(manifest), {v + "/" + m for v in versions for m in ("author", "evaluation")})
         for filename in ("bundle.zip", "receipt.json"):
             self.assertEqual(set(manifest), {p.parent.relative_to(RELEASES).as_posix()

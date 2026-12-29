@@ -1,0 +1,411 @@
+{
+  "protocol": "44584c02fdedd20d2bdf05a8f03260074ec2fb9b6b3e258f6bc6bb93db74d2fd",
+  "rows": [
+    {
+      "i": 0,
+      "lang": "zh",
+      "line": 130,
+      "context": [
+        130,
+        130
+      ],
+      "control": 21,
+      "term": "条件解锁",
+      "target": "progress.gate",
+      "support": 1.0,
+      "path": "artifacts/kb/scope162/discovery/864/draft.md",
+      "sha256": "0059018a07fb2858ad7609385747649ec8cc0e64f5f0adc4b1354f8d3c42f492",
+      "bytes": 58683
+    },
+    {
+      "i": 2,
+      "lang": "zh",
+      "line": 51,
+      "context": [
+        51,
+        51
+      ],
+      "control": 32,
+      "term": "辅助模式",
+      "target": "access.assist",
+      "support": 1.0,
+      "path": "artifacts/kb/roles161/discovery/304/draft.md",
+      "sha256": "0426baddc4ac3834e4432bd4c28012f4038dc992ab55480c42a2cab51ef4545c",
+      "bytes": 27614
+    },
+    {
+      "i": 14,
+      "lang": "zh",
+      "line": 83,
+      "context": [
+        83,
+        83
+      ],
+      "control": 32,
+      "term": "手牌管理",
+      "target": "card.hand",
+      "support": 1.0,
+      "path": "artifacts/kb/scope162/discovery/910/draft.md",
+      "sha256": "1370adc460e3de818bdf91f19feb05d4d639b23e9021c45b500823fb721ece75",
+      "bytes": 66602
+    },
+    {
+      "i": 26,
+      "lang": "zh",
+      "line": 92,
+      "context": [
+        92,
+        92
+      ],
+      "control": 208,
+      "term": "短暂无敌",
+      "target": "combat.immune",
+      "support": 1.0,
+      "path": "artifacts/kb/precision163/discovery/1036/draft.md",
+      "sha256": "41b03d340e37b0d85e19de687592c8ec807e08bc33f6d807cc6539379b431f9a",
+      "bytes": 20465
+    },
+    {
+      "i": 27,
+      "lang": "zh",
+      "line": 27,
+      "context": [
+        25,
+        30
+      ],
+      "control": 3,
+      "term": "非对称职责",
+      "target": "session.roles",
+      "support": 1.0,
+      "path": "artifacts/kb/roles161/discovery/294/draft.md",
+      "sha256": "424324b761abd8f3688f48efd0f5d06426513cf62892672e6819669188c8d153",
+      "bytes": 17651
+    },
+    {
+      "i": 28,
+      "lang": "zh",
+      "line": 71,
+      "context": [
+        71,
+        71
+      ],
+      "control": 495,
+      "term": "消耗资源",
+      "target": "resource.spend",
+      "support": 1.0,
+      "path": "artifacts/kb/scope162/discovery/3/draft.md",
+      "sha256": "481ea3262e34ab2bce025bc1caeea48b2d305eb309e4feefe960703b9da7278a",
+      "bytes": 19155
+    },
+    {
+      "i": 30,
+      "lang": "zh",
+      "line": 851,
+      "context": [
+        851,
+        851
+      ],
+      "control": 80,
+      "term": "条件解锁",
+      "target": "progress.gate",
+      "support": 1.0,
+      "path": "artifacts/kb/scope162/discovery/67/draft.md",
+      "sha256": "4e7f66d30dea8bc5be500ed13809d88642ce7ca9446a834bdc3736149b761229",
+      "bytes": 73757
+    },
+    {
+      "i": 32,
+      "lang": "zh",
+      "line": 74,
+      "context": [
+        74,
+        74
+      ],
+      "control": 5,
+      "term": "短暂无敌",
+      "target": "combat.immune",
+      "support": 1.0,
+      "path": "artifacts/kb/chains160/discovery/422/draft.md",
+      "sha256": "65a068123f63f5f5340c78542800b71481b131158f41ae0a0ff81355f7e17530",
+      "bytes": 11017
+    },
+    {
+      "i": 34,
+      "lang": "zh",
+      "line": 18,
+      "context": [
+        18,
+        18
+      ],
+      "control": 23,
+      "term": "符号与位置分项计数",
+      "target": "definition.c:symbol_feedback",
+      "support": 0.5,
+      "path": "artifacts/kb/roles161/discovery/369/draft.md",
+      "sha256": "8621b706d1b4e6caf34534ee729c714a9613a531aafa9288411876e9e8959f9a",
+      "bytes": 13833
+    },
+    {
+      "i": 35,
+      "lang": "zh",
+      "line": 246,
+      "context": [
+        246,
+        246
+      ],
+      "control": 3,
+      "term": "领地控制",
+      "target": "strategy.territory",
+      "support": 1.0,
+      "path": "artifacts/kb/scope162/discovery/505/draft.md",
+      "sha256": "8f3903026acf2803c6689d302c0e6c0e53da620adf288702e425efab2fbbecb8",
+      "bytes": 24830
+    },
+    {
+      "i": 36,
+      "lang": "zh",
+      "line": 87,
+      "context": [
+        87,
+        87
+      ],
+      "control": 65,
+      "term": "剧情分支",
+      "target": "story.branch",
+      "support": 1.0,
+      "path": "artifacts/kb/precision163/discovery/4023/draft.md",
+      "sha256": "94067d8ebff0eb3fe3c7b6fb1f61f9fcdfd874ccb6e2f7e633e5afa311d7dfe6",
+      "bytes": 135354
+    },
+    {
+      "i": 38,
+      "lang": "zh",
+      "line": 69,
+      "context": [
+        63,
+        71
+      ],
+      "control": 203,
+      "term": "等级提升",
+      "target": "progress.level",
+      "support": 1.0,
+      "path": "artifacts/kb/roles161/discovery/372/draft.md",
+      "sha256": "b7bb5304a68650ce6dd98a55e17ce6f23c08c9bb2696d95a6f2d758c054ab210",
+      "bytes": 10962
+    },
+    {
+      "i": 1,
+      "lang": "en",
+      "line": 78,
+      "context": [
+        75,
+        80
+      ],
+      "control": 6,
+      "term": "剧情分支",
+      "target": "story.branch",
+      "support": 1.0,
+      "path": "artifacts/kb/scope162/discovery/5230/draft.md",
+      "sha256": "016b24bada94c285740fbd9c16afc999c80a1ff3e22bf08023a3493ef21f4c47",
+      "bytes": 10558
+    },
+    {
+      "i": 4,
+      "lang": "en",
+      "line": 22,
+      "context": [
+        21,
+        25
+      ],
+      "control": 11,
+      "term": "整盘同向移动合并同值块",
+      "target": "definition.c:board_merge",
+      "support": 0.5,
+      "path": "artifacts/kb/chains160/discovery/1028/draft.md",
+      "sha256": "059de19862a769a31d04474a6df22ad2dc56b3f5fd3ae0fdcde5feb53a4dcc44",
+      "bytes": 26510
+    },
+    {
+      "i": 5,
+      "lang": "en",
+      "line": 73,
+      "context": [
+        73,
+        73
+      ],
+      "control": 3,
+      "term": "领地控制",
+      "target": "strategy.territory",
+      "support": 1.0,
+      "path": "artifacts/kb/precision163/discovery/2080/draft.md",
+      "sha256": "08fc0fcdd86f7263b45090322002476d3628ff9638efe394170652daff141a29",
+      "bytes": 18324
+    },
+    {
+      "i": 6,
+      "lang": "en",
+      "line": 137,
+      "context": [
+        137,
+        137
+      ],
+      "control": 334,
+      "term": "持续格挡",
+      "target": "combat.block",
+      "support": 1.0,
+      "path": "artifacts/kb/roles161/discovery/1080/draft.md",
+      "sha256": "0911958e11925447fcfc8a0e0db767da3d140a5f21b0a8a56ab6163b19ef2ace",
+      "bytes": 46111
+    },
+    {
+      "i": 7,
+      "lang": "en",
+      "line": 589,
+      "context": [
+        589,
+        589
+      ],
+      "control": 536,
+      "term": "暴击",
+      "target": "combat.critical",
+      "support": 1.0,
+      "path": "artifacts/kb/precision163/discovery/7140/draft.md",
+      "sha256": "0a43d736ac108b47e685c8b7fadf7dd3dd91ac07c6f22e1b6c41026d22e44379",
+      "bytes": 41259
+    },
+    {
+      "i": 8,
+      "lang": "en",
+      "line": 18,
+      "context": [
+        18,
+        18
+      ],
+      "control": 223,
+      "term": "范围攻击",
+      "target": "attack.area",
+      "support": 1.0,
+      "path": "artifacts/kb/scope162/discovery/1523/draft.md",
+      "sha256": "0bc91cb17f2613e68325cb67e8731e62b87e47e44fd2c775b0b4245838e10bfe",
+      "bytes": 7242
+    },
+    {
+      "i": 10,
+      "lang": "en",
+      "line": 358,
+      "context": [
+        354,
+        359
+      ],
+      "control": 58,
+      "term": "冷却时间",
+      "target": "time.cooldown",
+      "support": 1.0,
+      "path": "artifacts/kb/scope162/discovery/1502/draft.md",
+      "sha256": "0c9a0ec1eb3ddf82134c68b8ed33ac1a06454ffc8dbbc386d7c741d80a02e8ae",
+      "bytes": 9870
+    },
+    {
+      "i": 12,
+      "lang": "en",
+      "line": 414,
+      "context": [
+        414,
+        417
+      ],
+      "control": 350,
+      "term": "消耗资源",
+      "target": "resource.spend",
+      "support": 1.0,
+      "path": "artifacts/kb/scope162/discovery/2174/draft.md",
+      "sha256": "0edceaf3feb0839f8db7a9500d26d539cb60eee96ec8beebf18780b6fe80c28c",
+      "bytes": 53652
+    },
+    {
+      "i": 13,
+      "lang": "en",
+      "line": 39,
+      "context": [
+        39,
+        39
+      ],
+      "control": 54,
+      "term": "条件解锁",
+      "target": "progress.gate",
+      "support": 1.0,
+      "path": "artifacts/kb/scope162/discovery/707/draft.md",
+      "sha256": "12bd1a2b27ec3c899d3f44d1a68546a9b121fc9c1f1cfe39b0d63722ff9f0643",
+      "bytes": 46391
+    },
+    {
+      "i": 15,
+      "lang": "en",
+      "line": 69,
+      "context": [
+        69,
+        69
+      ],
+      "control": 4,
+      "term": "配方制作",
+      "target": "economy.craft",
+      "support": 1.0,
+      "path": "artifacts/kb/scope162/discovery/2108/draft.md",
+      "sha256": "13dfcaf630736d0c81b049d112e2604e111b2364fa9c3debfe9dc22a1f55d6f0",
+      "bytes": 10945
+    },
+    {
+      "i": 16,
+      "lang": "en",
+      "line": 20,
+      "context": [
+        18,
+        23
+      ],
+      "control": 10,
+      "term": "非对称职责",
+      "target": "session.roles",
+      "support": 1.0,
+      "path": "artifacts/kb/precision163/discovery/2086/draft.md",
+      "sha256": "16df70a847e99b399c9a94df377329cb87f7112ea5c3b3e844dc6617d3a13031",
+      "bytes": 10379
+    },
+    {
+      "i": 18,
+      "lang": "en",
+      "line": 403,
+      "context": [
+        403,
+        403
+      ],
+      "control": 1,
+      "term": "交易",
+      "target": "economy.trade",
+      "support": 1.0,
+      "path": "artifacts/kb/scope162/discovery/6110/draft.md",
+      "sha256": "1a8cb792f0de00d46b6eb0bf483e18ce6435361a1b349f007d5593bfa356ba04",
+      "bytes": 82828
+    }
+  ],
+  "adverse": [
+    [
+      14,
+      105,
+      "definition.o:damage_over_time"
+    ],
+    [
+      14,
+      534,
+      "definition.o:dash"
+    ],
+    [
+      18,
+      868,
+      "definition.o:screen_shake"
+    ],
+    [
+      32,
+      72,
+      "definition.o:hiding"
+    ]
+  ]
+}

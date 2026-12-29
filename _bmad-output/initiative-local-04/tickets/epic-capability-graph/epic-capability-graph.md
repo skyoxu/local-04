@@ -68,6 +68,8 @@ risk: "high"
 | **S6** | 接入双模式查询和反例回归 | E09-REQ-05, E09-REQ-06, E09-REQ-07, E09-REQ-08, E09-REQ-09, E09-REQ-10, E09-REQ-11 | INV-1, INV-2, INV-4, INV-10, INV-11, INV-17, INV-19, INV-20 | OKR-1、OKR-3 |
 | **S7** | 上下文补查、短语与排序 | E09-REQ-05, E09-REQ-06, E09-REQ-07, E09-REQ-08, E09-REQ-09, E09-REQ-10, E09-REQ-11 | INV-1, INV-2, INV-4, INV-10, INV-11, INV-17, INV-19, INV-20 | OKR-1、OKR-3 |
 | **S8** | 归属、强度与构造对照 | E09-REQ-05, E09-REQ-06, E09-REQ-07, E09-REQ-08, E09-REQ-09, E09-REQ-10, E09-REQ-11 | INV-1, INV-2, INV-4, INV-10, INV-11, INV-17, INV-19, INV-20 | OKR-1、OKR-3 |
+| **S9** | 自然原文检索、消歧与独立对照 | E09-REQ-05, E09-REQ-06, E09-REQ-07, E09-REQ-08, E09-REQ-09, E09-REQ-10, E09-REQ-11 | INV-1, INV-2, INV-4, INV-10, INV-11, INV-17, INV-19, INV-20 | OKR-1、OKR-3 |
+| **S10** | 图谱约束、事件语义与独立检验 | E09-REQ-05, E09-REQ-06, E09-REQ-07, E09-REQ-08, E09-REQ-09, E09-REQ-10, E09-REQ-11 | INV-1, INV-2, INV-4, INV-10, INV-11, INV-17, INV-19, INV-20 | OKR-1、OKR-3 |
 
 ## Done when
 
@@ -106,3 +108,7 @@ risk: "high"
 - Decision: 2026-12-28 新增 9.7，承接实测的碎片上下文损失。既有 E09 与 ADR-0043 至 0045 已覆盖语义边界。未改 9.1–9.6 的口径与状态。
 
 - Decision: 2026-12-29 追加 9.8，承接正式默认 v2.9 的九稿复验。保留原有定义、权限和消费契约。构造对照只解释差别，不提高来源分。
+
+- Decision: 2026-12-29 以 v2.10 为只读基线，9.9 连续处理候选、消歧与留出评测。沿用 CAP-16 与既有契约，无需改动 9.1–9.8、公开接口和上游伴随文档。
+
+- Decision: 2026-12-29 新增 9.10，根据 v2.11 复核结果补齐图谱约束下的通用事件检索、分项指标与新留出。保留 9.9 与上游口径。
