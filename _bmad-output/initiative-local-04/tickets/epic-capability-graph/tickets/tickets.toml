@@ -285,3 +285,19 @@ hitl = false
 risk = "high"
 references = ["architecture — docs/adr/ADR-0040-capability-views.md", "architecture — docs/adr/ADR-0045-definition-contrast.md", "baseline — kb/capabilities/v220/REVIEW.md"]
 refine = true
+
+[[entry]]
+id = 19
+type = "story"
+title = "Rule retrieval"
+description = "整稿行为分块、独立依据聚合与歧义重排。"
+verify = "同语种整稿、原行对照、困难反例、四组消融与实测资源。"
+covers = ["E09-REQ-01", "E09-REQ-03", "E09-REQ-06", "E09-REQ-07", "E09-REQ-09", "E09-REQ-10", "E09-REQ-11"]
+okrs = ["OKR-1", "OKR-3"]
+invariants = ["INV-1", "INV-2", "INV-4", "INV-10", "INV-11", "INV-17", "INV-19", "INV-20"]
+context = ["docs/adr/ADR-0040-capability-views.md", "docs/adr/ADR-0043-query-evidence.md", "docs/adr/ADR-0044-bounded-evidence.md", "docs/adr/ADR-0045-definition-contrast.md", "docs/adr/ADR-0065-mechanic-evidence.md"]
+after = [18]
+hitl = false
+risk = "high"
+references = ["architecture — docs/adr/ADR-0040-capability-views.md", "architecture — docs/adr/ADR-0045-definition-contrast.md", "baseline — kb/capabilities/v221/REVIEW.md"]
+refine = true
