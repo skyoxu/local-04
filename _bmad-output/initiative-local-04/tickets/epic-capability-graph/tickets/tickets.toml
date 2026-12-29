@@ -189,3 +189,35 @@ risk = "high"
 context = ["docs/adr/ADR-0040-capability-views.md","docs/adr/ADR-0045-definition-contrast.md"]
 references = ["architecture — docs/adr/ADR-0040-capability-views.md","architecture — docs/adr/ADR-0045-definition-contrast.md","baseline — kb/capabilities/v213/LANGUAGE.md"]
 refine = true
+
+[[entry]]
+id = 13
+type = "story"
+title = "Bilingual retrieval comparison"
+description = "基于同一版本和语料，比较混合召回与本机重排序的质量和资源成本。"
+verify = "双语隔离、初选与排名、负控、固定重放和 CPU、内存、全量回归。"
+covers = ["E09-REQ-01","E09-REQ-03","E09-REQ-09","E09-REQ-10","E09-REQ-11"]
+okrs = ["OKR-1","OKR-3"]
+invariants = ["INV-1","INV-2","INV-4","INV-10","INV-11","INV-17","INV-19","INV-20"]
+after = [12]
+hitl = false
+risk = "high"
+context = ["docs/adr/ADR-0040-capability-views.md","docs/adr/ADR-0045-definition-contrast.md"]
+references = ["architecture — docs/adr/ADR-0040-capability-views.md","architecture — docs/adr/ADR-0045-definition-contrast.md","baseline — kb/capabilities/v214/REVIEW.md"]
+refine = true
+
+[[entry]]
+id = 14
+type = "story"
+title = "Protected fusion"
+description = "在同一候选预算下保护语义首位并保留双路名额，通过同语种原稿复核泛化。"
+verify = "两级名额、稳定排序、固定回放、独立原稿、负控与完整回归。"
+covers = ["E09-REQ-01","E09-REQ-03","E09-REQ-09","E09-REQ-10","E09-REQ-11"]
+okrs = ["OKR-1","OKR-3"]
+invariants = ["INV-1","INV-2","INV-4","INV-10","INV-11","INV-17","INV-19","INV-20"]
+after = [13]
+hitl = false
+risk = "high"
+context = ["docs/adr/ADR-0040-capability-views.md","docs/adr/ADR-0045-definition-contrast.md"]
+references = ["architecture — docs/adr/ADR-0040-capability-views.md","architecture — docs/adr/ADR-0045-definition-contrast.md","baseline — kb/capabilities/v214/REVIEW.md"]
+refine = true

@@ -51,6 +51,10 @@ def inputs(evidence):
     return inputs_by_language, protocol, baseline
 
 
+def check_hidden(shape, mask_shape):
+    check(shape == (*mask_shape, 384))
+
+
 def prepare(model, evidence):
     config = read(evidence / "model.json", MODEL)
     for path, (size, h) in config["files"].items():
@@ -68,6 +72,9 @@ def prepare(model, evidence):
     engine = rt.InferenceSession(str(model / "model.onnx"), sess_options=options,
                                  providers=["CPUExecutionProvider"])
 
+    for path, (_, h) in config["files"].items():
+        check(digest(model / Path(path).name) == h)
+
     def encode(texts, role):
         batch = tokenizer.encode_batch([role + ": " + text for text in texts])
         check(not any(x.overflowing for x in batch))
@@ -75,7 +82,7 @@ def prepare(model, evidence):
         mask = np.array([t.attention_mask for t in batch], np.int64)
         tensors = {"input_ids": ids, "attention_mask": mask, "token_type_ids": np.zeros_like(ids)}
         y = engine.run(None, {k.name: tensors[k.name] for k in engine.get_inputs()})[0]
-        check(y.ndim == 3 and y.shape[-1] == 384)
+        check_hidden(y.shape, mask.shape)
         v = (y * mask[:, :, None]).sum(1) / mask.sum(1, keepdims=True)
         check(np.isfinite(v).all() and (np.linalg.norm(v, axis=1) > 0).all())
         return (v / np.linalg.norm(v, axis=1, keepdims=True)).astype("float32")
@@ -113,7 +120,8 @@ def corpus(view, lang, fields):
             check(not re.search("[A-Za-z]", text))
         ids.append(node["id"])
         texts.append(text)
-    check(len(ids) == (87 if fields == "baseline" and lang == "zh" else 515))
+    expected = 491 if fields == "summary" and view.get("mode") == "evaluation" else 515
+    check(len(ids) == (87 if fields == "baseline" and lang == "zh" else expected))
     return ids, texts
 
 
