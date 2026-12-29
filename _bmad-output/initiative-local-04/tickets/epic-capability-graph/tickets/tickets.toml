@@ -221,3 +221,35 @@ risk = "high"
 context = ["docs/adr/ADR-0040-capability-views.md","docs/adr/ADR-0045-definition-contrast.md"]
 references = ["architecture — docs/adr/ADR-0040-capability-views.md","architecture — docs/adr/ADR-0045-definition-contrast.md","baseline — kb/capabilities/v214/REVIEW.md"]
 refine = true
+
+[[entry]]
+id = 15
+type = "story"
+title = "Gameplay query context"
+description = "识别玩法语句，拆分动作、条件和效果，融合局部上下文。"
+verify = "固定三批与新盲测分列，双语两模式、负控、全量回归与七阶段审核。"
+covers = ["E09-REQ-01","E09-REQ-03","E09-REQ-06","E09-REQ-07","E09-REQ-09","E09-REQ-10","E09-REQ-11"]
+okrs = ["OKR-1","OKR-3"]
+invariants = ["INV-1","INV-2","INV-4","INV-10","INV-11","INV-17","INV-19","INV-20"]
+after = [14]
+hitl = false
+risk = "high"
+context = ["docs/adr/ADR-0040-capability-views.md","docs/adr/ADR-0043-query-evidence.md","docs/adr/ADR-0044-bounded-evidence.md","docs/adr/ADR-0045-definition-contrast.md"]
+references = ["architecture — docs/adr/ADR-0040-capability-views.md","architecture — docs/adr/ADR-0045-definition-contrast.md","baseline — kb/capabilities/v217/REVIEW.md"]
+refine = true
+
+[[entry]]
+id = 16
+type = "story"
+title = "Context budget"
+description = "按需调用局部证据，限池重排并复验同语种原稿。"
+verify = "旧稿回放、新稿盲测、资源开销、双模式、全量回归与独立复核。"
+covers = ["E09-REQ-01", "E09-REQ-03", "E09-REQ-06", "E09-REQ-07", "E09-REQ-09", "E09-REQ-10", "E09-REQ-11"]
+okrs = ["OKR-1", "OKR-3"]
+invariants = ["INV-1", "INV-2", "INV-4", "INV-10", "INV-11", "INV-17", "INV-19", "INV-20"]
+context = ["docs/adr/ADR-0040-capability-views.md", "docs/adr/ADR-0043-query-evidence.md", "docs/adr/ADR-0044-bounded-evidence.md", "docs/adr/ADR-0045-definition-contrast.md"]
+after = [15]
+hitl = false
+risk = "high"
+references = ["architecture — docs/adr/ADR-0040-capability-views.md", "architecture — docs/adr/ADR-0045-definition-contrast.md", "baseline — kb/capabilities/v218/REVIEW.md"]
+refine = true
