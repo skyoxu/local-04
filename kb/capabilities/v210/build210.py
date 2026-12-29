@@ -16,8 +16,11 @@ def content(name):
 
 
 INPUTS = ("build210.py", "events210.py", "author.psv")
-BUILD_ID = fingerprint({n: digest(content(n)) for n in INPUTS})[:12]
-OUT = RELEASES.parents[1] / "artifacts" / "kb" / ("capability-v2.10-" + BUILD_ID)
+
+
+def output_directory():
+    build_id = fingerprint({n: digest(content(n)) for n in INPUTS})[:12]
+    return RELEASES.parents[1] / "artifacts" / "kb" / ("capability-v2.10-" + build_id)
 
 
 def verified(folder, pin):
@@ -118,6 +121,7 @@ def build(folder, mode):
 
 
 if __name__ == "__main__":
+    OUT = output_directory()
     OUT.parent.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(dir=OUT.parent) as work:
         folder = Path(work) / "release"

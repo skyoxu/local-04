@@ -6,6 +6,8 @@
 
 Local 01 请先看[联调交接与验收矩阵](HANDOFF.md)。
 
+[v2.14 中文定义与读取示例](v214/README.md)提供统一 ID 的双语条目，详见[同语种对照结果](v214/REVIEW.md)。
+
 后续 GDD 检索评测按[同语种规程](v213/LANGUAGE.md)执行。中文稿只检索中文字段，英文稿只检索英文字段。缺少本语种条目时单独计数，禁止跨语种补位。
 
 Local 01 首次提取并保存原稿后，按需读取一份固定视图。保留原创内容和未决问题，不能自动改稿或代签。H1 可以零引用，H2 仍由工程侧处理。[ADR-0040](../../docs/adr/ADR-0040-capability-views.md) 新增独立协议，原 [local-kb v1](../README.md)、[local-gdd v1](../gdd/README.md)、旧六项和发布规则均不变。

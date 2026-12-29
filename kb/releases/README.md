@@ -19,10 +19,11 @@
 | Capability v2.11 | [创作](v2.11/author/) | [评测](v2.11/evaluation/) | [自然语言机制召回](../capabilities/v211/README.md)。离线候选，显式选用 |
 | Capability v2.12 | [创作](v2.12/author/) | [评测](v2.12/evaluation/) | [图谱事件检索](../capabilities/v212/README.md)。离线候选，显式选用 |
 | Capability v2.13 | [创作](v2.13/author/) | [评测](v2.13/evaluation/) | [文档结构与局部语义](../capabilities/v213/README.md)。离线候选，显式选用 |
+| Capability v2.14 | [创作](v2.14/author/) | [评测](v2.14/evaluation/) | [中文定义与关系](../capabilities/v214/README.md)。离线候选，显式选用 |
 
 ## 校验
 
-在仓库根目录使用 Python 3.11 或更高版本。第一条验证全部 34 个包，后三条展示只验证单个版本或模式的方法。校验会从[受信任的清单](manifest.json)核对回执、归档、快照、模式和视图，随后在临时目录执行查询、原件重开和隔离检查。
+在仓库根目录使用 Python 3.11 或更高版本。第一条验证全部 36 个包，后三条展示只验证单个版本或模式的方法。校验会从[受信任的清单](manifest.json)核对回执、归档、快照、模式和视图，随后在临时目录执行查询、原件重开和隔离检查。
 
 ```powershell
 python -B kb/releases/verify.py all both

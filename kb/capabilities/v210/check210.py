@@ -2,7 +2,7 @@
 import sys
 from pathlib import Path
 
-from build210 import HERE, OUT, canonical, check, digest, parent, parse, trusted, verified
+from build210 import HERE, output_directory, canonical, check, digest, parent, parse, trusted, verified
 from check29 import (Examples, behavior, cases, labels, paraphrases, phrases, query, rejects,
                      run, scenarios, short_suite, target)
 from check28 import assess, project
@@ -109,6 +109,6 @@ def verify(home, mode):
 
 if __name__ == "__main__":
     exercise()
-    folder = Path(sys.argv[1]) if len(sys.argv) > 1 else OUT
+    folder = Path(sys.argv[1]) if len(sys.argv) > 1 else output_directory()
     report = {m: verify(folder, m) for m in ("evaluation", "author")}
     print(canonical(report).decode("utf8"))

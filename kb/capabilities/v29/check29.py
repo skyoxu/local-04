@@ -2,7 +2,7 @@
 from pathlib import Path
 import sys
 
-from build29 import HERE, OUT, canonical, check, digest, parent, parse, trusted
+from build29 import HERE, output_directory, canonical, check, digest, parent, parse, trusted
 sys.path.insert(0, str(HERE.parent / "v28"))
 from check28 import behavior, cases, Examples, labels, paraphrases, query, rejects, run, scenarios, verified
 
@@ -145,6 +145,6 @@ def regression(home, mode):
 
 
 if __name__ == "__main__":
-    folder = Path(sys.argv[1]) if len(sys.argv) > 1 else OUT
+    folder = Path(sys.argv[1]) if len(sys.argv) > 1 else output_directory()
     report = {m: regression(folder, m) for m in ("evaluation", "author")}
     print(canonical(report).decode("utf8"))

@@ -18,8 +18,11 @@ def content(filename):
 
 
 INPUTS = ("build29.py", "phrases29.py", "common.psv", "author.psv")
-BUILD_ID = fingerprint({n: digest(content(n)) for n in INPUTS})[:12]
-OUT = KB.parent / "artifacts" / "kb" / ("capability-v2.9-" + BUILD_ID)
+
+
+def output_directory():
+    build_id = fingerprint({n: digest(content(n)) for n in INPUTS})[:12]
+    return KB.parent / "artifacts" / "kb" / ("capability-v2.9-" + build_id)
 
 
 def parent(mode):
@@ -120,6 +123,7 @@ def publish(folder, output):
 
 
 if __name__ == "__main__":
+    OUT = output_directory()
     OUT.parent.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(dir=OUT.parent) as work:
         folder = Path(work) / "release"

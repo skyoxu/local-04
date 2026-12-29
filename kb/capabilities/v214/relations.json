@@ -1,0 +1,24 @@
+{
+  "patterns": {
+    "prerequisites": "「{0}」将「{1}」列为前置机制。",
+    "synergies": "「{0}」可与「{1}」配合使用。",
+    "conflicts": "「{0}」与「{1}」存在冲突，组合前需核对适用条件。",
+    "related": "「{0}」与「{1}」有关联，可对照触发条件和结果。",
+    "uses_definition": "「{0}」引用「{1}」的具体行为。"
+  },
+  "notes": {
+    "Direction and control restrictions may differ.": "方向和操控限制可能不同。",
+    "Charge time need not imply the same release behavior.": "同样的蓄力时间未必对应同样的释放方式。",
+    "Loss of a unit differs from ending an entire run.": "失去单个单位与终止整局的影响范围不同。",
+    "Check what persists after a run ends.": "需核对一局结束后保留的内容。",
+    "Release cutoff is one way of controlling jump height.": "松键截断上升只是控制跳跃高度的一种做法。",
+    "A choice widget does not prove consequences.": "选项界面本身不能证明选择的后果。",
+    "Research prerequisites and unlock scope vary.": "研究前提与解锁范围可能不同。",
+    "Storage of health does not specify a depletion rule.": "存储生命值并未规定耗尽时如何处理。",
+    "Compare which benefits persist across sessions.": "需要区分哪些收益可以跨次保留。",
+    "A counterattack may require a separate command.": "反击可能还需要单独输入指令。",
+    "The broader shield entry also permits redirection and guarding without spending capacity.": "护盾还可能转移伤害或在不消耗容量时格挡。",
+    "Resale ratio uses base price.": "转售金额按基础价格折算。"
+  },
+  "advisory": "资料建议（「{0}」与「{1}」）{2}"
+}
