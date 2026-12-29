@@ -49,6 +49,16 @@
     "snapshot_id": "kbc-c21690ea009e12787363f436",
     "zip_sha256": "518c07f1f529ccc8e47cab37812681f52ebca26589727a2c551eaea972df7005"
   },
+  "v2.10/author": {
+    "receipt_sha256": "9d6f850cc5b3546b571183a46e867a0b6f70637635bade5cb73ff08488b40c87",
+    "snapshot_id": "kbc-641c66550ecc35355fd8c9db",
+    "zip_sha256": "d0455c810b0d2dc024f9ac0391e40eb9755d1adb5bb32170911f498c8e87786e"
+  },
+  "v2.10/evaluation": {
+    "receipt_sha256": "2b78173cd0c33b3446c4ec6dd1cb9c112e98861765bacd4c2f0a4c2cc11750f3",
+    "snapshot_id": "kbc-bb9baf70cec7c383a262d436",
+    "zip_sha256": "1224a59b5917555679af203f0a4dbc4444f0cdf903610c23fed36ae64719811f"
+  },
   "v2.2/author": {
     "receipt_sha256": "eedd7d93cdaf78830cfe2e6149eab501d77af840f0fec04d17b234d23c57cc37",
     "snapshot_id": "kbc-13ba94a7ffdcd4ee67157265",

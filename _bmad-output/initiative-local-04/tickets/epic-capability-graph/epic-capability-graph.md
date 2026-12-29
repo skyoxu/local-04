@@ -67,6 +67,7 @@ risk: "high"
 | **S5** | 从许可正文提取组合规则 | E09-REQ-01, E09-REQ-02, E09-REQ-03, E09-REQ-08 | INV-1, INV-2, INV-4, INV-10, INV-11, INV-17, INV-19, INV-20 | OKR-1、OKR-3 |
 | **S6** | 接入双模式查询和反例回归 | E09-REQ-05, E09-REQ-06, E09-REQ-07, E09-REQ-08, E09-REQ-09, E09-REQ-10, E09-REQ-11 | INV-1, INV-2, INV-4, INV-10, INV-11, INV-17, INV-19, INV-20 | OKR-1、OKR-3 |
 | **S7** | 上下文补查、短语与排序 | E09-REQ-05, E09-REQ-06, E09-REQ-07, E09-REQ-08, E09-REQ-09, E09-REQ-10, E09-REQ-11 | INV-1, INV-2, INV-4, INV-10, INV-11, INV-17, INV-19, INV-20 | OKR-1、OKR-3 |
+| **S8** | 归属、强度与构造对照 | E09-REQ-05, E09-REQ-06, E09-REQ-07, E09-REQ-08, E09-REQ-09, E09-REQ-10, E09-REQ-11 | INV-1, INV-2, INV-4, INV-10, INV-11, INV-17, INV-19, INV-20 | OKR-1、OKR-3 |
 
 ## Done when
 
@@ -103,3 +104,5 @@ risk: "high"
 - Decision: 2026-12-28 按用户确认的三批次延续 CAP-16 原有要求。S4 逐项恢复关系，S5 从许可资料提取，S6 验证原文与反例。保留原票及旧回执，不作生产切换。
 
 - Decision: 2026-12-28 新增 9.7，承接实测的碎片上下文损失。既有 E09 与 ADR-0043 至 0045 已覆盖语义边界。未改 9.1–9.6 的口径与状态。
+
+- Decision: 2026-12-29 追加 9.8，承接正式默认 v2.9 的九稿复验。保留原有定义、权限和消费契约。构造对照只解释差别，不提高来源分。

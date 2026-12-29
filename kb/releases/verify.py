@@ -16,6 +16,7 @@ READERS = {
     "v2.4": "reader24.py", "v2.5": "reader25.py", "v2.6": "reader25.py", "v2.7": "reader25.py",
     "v2.8": "reader25.py",
     "v2.9": "reader25.py",
+    "v2.10": "reader25.py",
 }
 VERSIONS = ("gdd-v1", *READERS)
 MODES = ("author", "evaluation")
