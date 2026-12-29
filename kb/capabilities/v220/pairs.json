@@ -1,0 +1,252 @@
+{
+ "pairs": [
+  [
+   "effect",
+   "time.freeze",
+   "玩家使用时钟后，敌人的动作和炮弹在半空完全停止。",
+   "Using the clock stops enemies and their projectiles completely in midair.",
+   "time.scale",
+   "玩家使用时钟后，敌人的动作和炮弹继续以一半速度前进。",
+   "Using the clock makes enemies and their projectiles continue at half speed."
+  ],
+  [
+   "effect",
+   "combat.block",
+   "玩家举盾挡下箭矢，免受这次伤害。",
+   "The player raises a shield to block an arrow and takes no damage.",
+   "combat.reflect",
+   "玩家举盾使箭矢沿来路飞回射手。",
+   "The player raises a shield to send the arrow back at the archer."
+  ],
+  [
+   "condition",
+   "combat.parry",
+   "只有在剑锋接触前一瞬架剑，玩家才能弹开攻击并立即反击。",
+   "Only a precisely timed guard just before contact lets the player parry the sword strike and counterattack.",
+   "combat.block",
+   "玩家持续保持防御姿态，正面的剑击伤害都会降低。",
+   "While the player holds guard, every incoming sword strike from the front deals less damage."
+  ],
+  [
+   "condition",
+   "time.cooldown",
+   "释放法术后，玩家需要等待八秒才能再次施法。",
+   "After casting a spell, the player must wait eight seconds to cast again.",
+   "time.deadline",
+   "玩家必须在八秒内完成施法，超时则挑战失败。",
+   "The player must finish casting within eight seconds or the challenge fails."
+  ],
+  [
+   "actor",
+   "session.revive",
+   "队友倒地时，玩家按住交互键将队友救起。",
+   "When an ally falls, the player holds the interaction button to revive the ally.",
+   "retry.stock",
+   "玩家倒地时扣除一次剩余生命，在本关重新尝试。",
+   "When the player falls, the game consumes a spare life and restarts the level."
+  ],
+  [
+   "condition",
+   "ai.vision",
+   "守卫看到穿过视野的玩家才拉响警报，石墙能挡住视线。",
+   "A guard raises the alarm when the player crosses its field of vision. Walls block the sight line.",
+   "ai.hear",
+   "守卫隔着石墙听到玩家的脚步声也会拉响警报。",
+   "A guard raises the alarm on hearing the player’s footsteps through a wall."
+  ],
+  [
+   "scope",
+   "card.hand",
+   "玩家在本回合抽两张手牌，回合结束时弃掉未使用的牌。",
+   "The player draws two cards into their hand this turn and discards unplayed cards at turn end.",
+   "card.deck",
+   "两场战斗之间，玩家永久移除牌组中的两张牌来改变之后的抽牌。",
+   "Between encounters the player permanently removes two cards from the deck to change future draws."
+  ],
+  [
+   "scope",
+   "inventory.limit",
+   "仓库开启时显示背包格数，玩家最多携带十件装备。",
+   "Opening storage shows ten backpack slots. The player can carry at most ten pieces of equipment.",
+   "gear.equip",
+   "仓库开启时玩家可以把长剑装入角色的武器栏。",
+   "With storage open the player can equip a sword in the character’s weapon slot."
+  ],
+  [
+   "effect",
+   "gear.reload",
+   "枪械停止射击后，玩家把备用子弹装进弹匣。",
+   "When the gun stops firing, the player reloads the magazine with spare rounds.",
+   "gear.repair",
+   "枪械停止射击后，玩家花费零件修复损坏的枪管。",
+   "When the gun stops firing, the player spends parts to repair the broken barrel."
+  ],
+  [
+   "condition",
+   "world.plate",
+   "石门只在玩家站上压力板时开启，离开踏板就关闭。",
+   "The stone gate opens only while the player stands on a pressure plate and closes when they leave it.",
+   "world.relock",
+   "玩家启动石门后，石门在三秒倒计时结束时自动关闭。",
+   "After the player activates the stone gate it closes automatically when a three-second timer expires."
+  ],
+  [
+   "scope",
+   "progress.xp",
+   "角色击败敌人时获得经验，经验值计入成长进度。",
+   "The character earns experience from defeating enemies and accumulates it toward progression.",
+   "score.chain",
+   "角色连续击败敌人时提高连击得分，连击中断则倍率归零。",
+   "The character earns a score multiplier for consecutive kills. Breaking the combo resets the multiplier."
+  ],
+  [
+   "actor",
+   "actor.switch",
+   "玩家按键后控制权从角色转交给队伍中另一名角色。",
+   "A button press switches player control from the character to another party member.",
+   "actor.transform",
+   "玩家按键后当前角色变成一只狼，能力随形态改变。",
+   "A button press transforms the current character into a wolf with different abilities."
+  ],
+  [
+   "effect",
+   "motion.dash",
+   "玩家按键后沿当前方向快速冲刺一小段，途经机关会被触发。",
+   "The player presses a key to dash forward a short distance, triggering floor traps along the path.",
+   "motion.blink",
+   "玩家按键后瞬移到标记处，直接越过中途的机关。",
+   "The player presses a key to teleport to a marker and bypass the traps along the path."
+  ],
+  [
+   "actor",
+   "ai.patrol",
+   "守卫沿着固定的巡逻路线反复往返。",
+   "The guard follows a repeating patrol route through a series of waypoints.",
+   "motion.direct",
+   "玩家用方向键直接控制角色沿路左右移动。",
+   "The player directly controls the character along the route by moving left or right with the arrow keys."
+  ],
+  [
+   "condition",
+   "attack.hold",
+   "玩家长按攻击键蓄力，松开时释放更强的攻击。",
+   "The player holds the attack button to charge a stronger attack and releases it to strike.",
+   "combat.critical",
+   "玩家每次攻击命中时都有一定概率造成双倍伤害。",
+   "Each attack that hits has a chance to deal double damage as a critical hit."
+  ],
+  [
+   "scope",
+   "resource.refill",
+   "玩家喝下药水恢复五点生命，补充当前生命值。",
+   "The player drinks a potion to restore five points of current health.",
+   "progress.upgrade",
+   "玩家在商店购买强化，永久提高五点最大生命值。",
+   "The player buys an upgrade at the shop to raise maximum health by five permanently."
+  ]
+ ],
+ "definitions": {
+  "time.freeze": [
+   "definition.o:time_freeze"
+  ],
+  "time.scale": [
+   "definition.o:slow_motion"
+  ],
+  "combat.block": [
+   "definition.o:block",
+   "definition.o:shield"
+  ],
+  "combat.reflect": [
+   "definition.o:projectile_reflection"
+  ],
+  "combat.parry": [
+   "definition.o:parry",
+   "definition.g:parry-counter-attack"
+  ],
+  "time.cooldown": [
+   "definition.o:cooldown_time"
+  ],
+  "time.deadline": [
+   "definition.o:timed_challenge",
+   "definition.g:time-limited-objectives"
+  ],
+  "session.revive": [
+   "definition.o:revive_teammate"
+  ],
+  "retry.stock": [
+   "definition.g:life-based-retry-system"
+  ],
+  "ai.vision": [
+   "definition.o:line_of_sight_detection"
+  ],
+  "ai.hear": [
+   "definition.o:noise_meter"
+  ],
+  "card.hand": [
+   "definition.g:card-draw-hand-management"
+  ],
+  "card.deck": [
+   "definition.g:deck-composition-roguelike"
+  ],
+  "inventory.limit": [
+   "definition.o:inventory_limit"
+  ],
+  "gear.equip": [
+   "definition.g:equipment-loadout",
+   "definition.g:loadout-customization"
+  ],
+  "gear.reload": [
+   "definition.o:reload"
+  ],
+  "gear.repair": [
+   "definition.o:repair_cost"
+  ],
+  "world.plate": [
+   "definition.o:pressure_plate"
+  ],
+  "world.relock": [
+   "definition.o:timed_door"
+  ],
+  "progress.xp": [
+   "definition.o:experience_points",
+   "definition.g:rpg-stat-progression"
+  ],
+  "score.chain": [
+   "definition.g:score-chain-multiplier"
+  ],
+  "actor.switch": [
+   "definition.g:character-swap-abilities",
+   "definition.g:character-switch-combos"
+  ],
+  "actor.transform": [
+   "definition.g:power-up-transformation-states"
+  ],
+  "motion.dash": [
+   "definition.o:dash"
+  ],
+  "motion.blink": [
+   "definition.o:teleport_blink",
+   "definition.g:warp-escape-ability"
+  ],
+  "ai.patrol": [
+   "definition.o:patrol",
+   "definition.o:monster_patrol"
+  ],
+  "motion.direct": [
+   "definition.g:input-aligned-movement"
+  ],
+  "attack.hold": [
+   "definition.o:charged_attack",
+   "definition.g:time-charged-attack"
+  ],
+  "combat.critical": [
+   "definition.o:critical_hit"
+  ],
+  "resource.refill": [
+   "definition.o:health"
+  ],
+  "progress.upgrade": [
+   "definition.g:health-capacity-upgrade"
+  ]
+ }
+}

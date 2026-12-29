@@ -253,3 +253,35 @@ hitl = false
 risk = "high"
 references = ["architecture — docs/adr/ADR-0040-capability-views.md", "architecture — docs/adr/ADR-0045-definition-contrast.md", "baseline — kb/capabilities/v218/REVIEW.md"]
 refine = true
+
+[[entry]]
+id = 17
+type = "story"
+title = "Document diagnostics"
+description = "困难反例、候选截断和整稿命中的分离诊断。"
+verify = "同语种四组回放、完整原稿定位、正式入口、全量回归与七阶段审核。"
+covers = ["E09-REQ-01", "E09-REQ-03", "E09-REQ-06", "E09-REQ-07", "E09-REQ-09", "E09-REQ-10", "E09-REQ-11"]
+okrs = ["OKR-1", "OKR-3"]
+invariants = ["INV-1", "INV-2", "INV-4", "INV-10", "INV-11", "INV-17", "INV-19", "INV-20"]
+context = ["docs/adr/ADR-0040-capability-views.md", "docs/adr/ADR-0043-query-evidence.md", "docs/adr/ADR-0044-bounded-evidence.md", "docs/adr/ADR-0045-definition-contrast.md", "docs/adr/ADR-0065-mechanic-evidence.md"]
+after = [16]
+hitl = false
+risk = "high"
+references = ["architecture — docs/adr/ADR-0040-capability-views.md", "architecture — docs/adr/ADR-0045-definition-contrast.md", "baseline — kb/capabilities/v219/REVIEW.md"]
+refine = true
+
+[[entry]]
+id = 18
+type = "story"
+title = "Manuscript ranking"
+description = "同预算章节选段、整稿证据保留与双通道候选池对照。"
+verify = "同语种固定整稿、原句、困难对照与两模式真实入口回归。"
+covers = ["E09-REQ-01", "E09-REQ-03", "E09-REQ-06", "E09-REQ-07", "E09-REQ-09", "E09-REQ-10", "E09-REQ-11"]
+okrs = ["OKR-1", "OKR-3"]
+invariants = ["INV-1", "INV-2", "INV-4", "INV-10", "INV-11", "INV-17", "INV-19", "INV-20"]
+context = ["docs/adr/ADR-0040-capability-views.md", "docs/adr/ADR-0043-query-evidence.md", "docs/adr/ADR-0044-bounded-evidence.md", "docs/adr/ADR-0045-definition-contrast.md", "docs/adr/ADR-0065-mechanic-evidence.md"]
+after = [17]
+hitl = false
+risk = "high"
+references = ["architecture — docs/adr/ADR-0040-capability-views.md", "architecture — docs/adr/ADR-0045-definition-contrast.md", "baseline — kb/capabilities/v220/REVIEW.md"]
+refine = true
