@@ -1,0 +1,743 @@
+{
+  "source": {
+    "model": "gpt-6.2-sol",
+    "effort": "high",
+    "inputs": "c619d91b94a933469d7f951bf8a51cc3dee0d0c972007249c4141137d308e04c",
+    "batch": "952e685ef9fafaafa27ad9cd0ade2d45931ab14d30b7632731168943c4b4b4c9",
+    "baseline": "ef3a38a156d06c84aa0dbd80464240e12470943844b5fe046424881faca2b78a",
+    "archive": "711f4b28eefe4cebd899fa54cb913f32f957a9cecfae88a5302988973e932b98",
+    "answers": "86a8d00ab6903d5aaa30b222a32d567f2ec2349d5fbcd3e07c0a19e45fcf5227",
+    "responses": {
+      "solzhread": {
+        "round": 1,
+        "binding": "zh-extract",
+        "thread": "c9cd456430f6d803b087010e5d384d47595945570bfc565c89bb309158278035",
+        "turn": "57d0bfa429ca95ff024690cafb16d1197a402ba5508f7338a71f714eff99aaf4",
+        "sha256": "40406b3cf25b971771eb378d8ad96125619a00d55e4fbe1934f909ea77e5362f"
+      },
+      "solzhaudit": {
+        "round": 1,
+        "binding": "zh-audit",
+        "thread": "3461bf8d434f4ff7bcabdc8606b01e2ee92f1646bb5a5fbc07681208730fd58a",
+        "turn": "cce941bf40893cb5911e2a3f9fa9beb95e939e57346a6fb68b445cb4e84c3bb7",
+        "sha256": "ee5407bb0832e561278876756453f676fc524f5fca031bec2374599e097fef35"
+      },
+      "solenread": {
+        "round": 1,
+        "binding": "en-extract",
+        "thread": "c87bdfa182c92db6c79b6ea53b783dbae2d3696f99caccf9a8bac8e3eeac4dd4",
+        "turn": "51f7bb7dbc96e34576774bd3d636ed268bf3e7e1ebf5238e3fa110a7939b0399",
+        "sha256": "be82a07e4ccc9fd86cfd1154b4e6dfb0b54ba7b09456648fa167394be5e64e5c"
+      },
+      "solenaudit": {
+        "round": 1,
+        "binding": "en-audit",
+        "thread": "eb65fcfcd7cebeaedb05ba28989f9f0d4069bcbfa7c87caa649ebafcdd7ce8a5",
+        "turn": "42bf1c0695f42b037a660211023148082d948a1c6bc43bf26d505abf38dd16ff",
+        "sha256": "d18f5d367ece942868c1f254d2bea83a1358cd7c028c9c9595ee2f69c6c0b26d"
+      },
+      "solfieldread": {
+        "round": 1,
+        "binding": "fields-extract",
+        "thread": "97652ed2f84ae3fd5c3cc3bacd116c13756001b37327b21004c53ce888159457",
+        "turn": "22347d3a34d0d793f40453362e3391190efde9baf67584441d22ae641b7bf4f0",
+        "sha256": "4b829d806f3617d8bbc6ed9fa9bac7e541db4955a78d2e94b42a44bf309f8908"
+      },
+      "solfieldaudit": {
+        "round": 1,
+        "binding": "fields-audit",
+        "thread": "96ebd9e00d9a1091330f31e7daa7b426aeb55da56d9f34a9b7b027e70f4a2fe0",
+        "turn": "d9b31f5e6619623e4e18e2b4a8646f306b61a1a5f023926ae5c21f5b1ae90547",
+        "sha256": "391a23c4fbad4517728ab182e54a10bee65aa2f480eeff9425a574241fa05ceb"
+      },
+      "solr2zh": {
+        "round": 2,
+        "binding": "zh-selected",
+        "thread": "de883c23db7879f55eea7ac212a0147099e1e936ae3130d9b97934edbfe313c5",
+        "turn": "e0fd6e86c629a63944c1e7837f362c0a63ad05f9724275f942a3346574fc8f31",
+        "sha256": "82bf9851a3cc45beb0ec812343362663a4b034654a9303ecfeb0532a8d91de4b"
+      },
+      "solr2en": {
+        "round": 2,
+        "binding": "en-selected",
+        "thread": "9ed2d7cdb30b02a7e07eb2374df131f1d649ebcd3a5a39df6b81c5929745f9d5",
+        "turn": "de68f6e62a5909724a93355cb1a4964114c941c6d8932da2b594155401ba083c",
+        "sha256": "ea77872e96d8bc247a2a71f5ccbafde9f4a355408b7f2ab7a165efb66222aabb"
+      },
+      "solfieldsbound": {
+        "round": 3,
+        "binding": "fields-extract",
+        "thread": "b410eb163cab22551d8fa62722986b74dd2813c7773309a78936cb24a6605788",
+        "turn": "a89d6d493d2b9c32e43ae717072655b9cb45e67959d3d8ae480f2a04dd05cbbc",
+        "sha256": "320a5236db1fabede897847fbd631a3895d0b285a1a99e68bc4849dc95038406"
+      },
+      "solfieldsauditbound": {
+        "round": 3,
+        "binding": "fields-audit",
+        "thread": "60c539d23b12838dda3bf12b955eb07fba4473d11310380ffa803af5c3b5f875",
+        "turn": "59dda356b97da2f10e952faf8d7c38f95cf2cbda87b125b703fbc1e6ac9fcb7d",
+        "sha256": "12ca8825816298e6a1c97c877fceb7d71cf96a2bfa1269230a300f5ebffeb3c0"
+      }
+    }
+  },
+  "languages": {
+    "zh": {
+      "probes": {
+        "extract": {
+          "blocks": 25,
+          "role_exact": 20,
+          "abstentions": 0,
+          "true_positive": 8,
+          "true_negative": 13,
+          "false_positive": 2,
+          "excluded_unclear": 2
+        },
+        "audit": {
+          "blocks": 25,
+          "role_exact": 20,
+          "abstentions": 0,
+          "true_positive": 8,
+          "true_negative": 13,
+          "false_positive": 2,
+          "excluded_unclear": 2
+        }
+      },
+      "counts": {
+        "blocks": 1440,
+        "selected_lines": 1401,
+        "generated_missing": 11,
+        "generated_affected": 9,
+        "reconciled_missing": 11,
+        "reconciled_affected": 9,
+        "union_missing": 11,
+        "union_affected": 9,
+        "sampled_targets": 8,
+        "sampled_misses": 3,
+        "recognized": 17
+      },
+      "selection": "1f50a08803cdf30401c31cfa8612fb59a95579a03ff269020a4052feaad09965",
+      "metrics": {
+        "line/prior": {
+          "n": 60,
+          "direct": 35,
+          "partial": 18,
+          "lines": 1401,
+          "calls": 2230,
+          "selected": 19,
+          "aggregation_loss": 5,
+          "aggregation_gain": 0,
+          "other_only": 3,
+          "partial_grounded": [
+            1,
+            1,
+            1
+          ],
+          "rank": [
+            8,
+            11,
+            21
+          ],
+          "grounded": [
+            5,
+            8,
+            11
+          ],
+          "anchor_rank": [
+            11,
+            13,
+            18
+          ]
+        },
+        "generated/prior": {
+          "n": 60,
+          "direct": 35,
+          "partial": 18,
+          "lines": 1401,
+          "calls": 2230,
+          "selected": 18,
+          "aggregation_loss": 5,
+          "aggregation_gain": 0,
+          "other_only": 4,
+          "partial_grounded": [
+            1,
+            1,
+            1
+          ],
+          "rank": [
+            7,
+            11,
+            20
+          ],
+          "grounded": [
+            3,
+            7,
+            10
+          ],
+          "anchor_rank": [
+            10,
+            12,
+            17
+          ]
+        },
+        "reconciled/prior": {
+          "n": 60,
+          "direct": 35,
+          "partial": 18,
+          "lines": 1401,
+          "calls": 2230,
+          "selected": 18,
+          "aggregation_loss": 5,
+          "aggregation_gain": 0,
+          "other_only": 4,
+          "partial_grounded": [
+            1,
+            1,
+            1
+          ],
+          "rank": [
+            7,
+            11,
+            20
+          ],
+          "grounded": [
+            3,
+            7,
+            10
+          ],
+          "anchor_rank": [
+            10,
+            12,
+            17
+          ]
+        },
+        "promoted/prior": {
+          "n": 60,
+          "direct": 35,
+          "partial": 18,
+          "lines": 1401,
+          "calls": 2230,
+          "selected": 19,
+          "aggregation_loss": 5,
+          "aggregation_gain": 0,
+          "other_only": 4,
+          "partial_grounded": [
+            1,
+            1,
+            1
+          ],
+          "rank": [
+            7,
+            12,
+            21
+          ],
+          "grounded": [
+            4,
+            8,
+            11
+          ],
+          "anchor_rank": [
+            11,
+            13,
+            18
+          ]
+        }
+      },
+      "delta": {
+        "line/prior": {
+          "rank": {
+            "gained": [],
+            "lost": []
+          },
+          "grounded": {
+            "gained": [],
+            "lost": []
+          },
+          "anchor_rank": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "generated/prior": {
+          "rank": {
+            "gained": [],
+            "lost": []
+          },
+          "grounded": {
+            "gained": [],
+            "lost": [
+              [
+                "native",
+                602,
+                "ai.search",
+                2,
+                0
+              ]
+            ]
+          },
+          "anchor_rank": {
+            "gained": [],
+            "lost": [
+              [
+                "native",
+                602,
+                "ai.search",
+                2,
+                0
+              ]
+            ]
+          }
+        },
+        "reconciled/prior": {
+          "rank": {
+            "gained": [],
+            "lost": []
+          },
+          "grounded": {
+            "gained": [],
+            "lost": [
+              [
+                "native",
+                602,
+                "ai.search",
+                2,
+                0
+              ]
+            ]
+          },
+          "anchor_rank": {
+            "gained": [],
+            "lost": [
+              [
+                "native",
+                602,
+                "ai.search",
+                2,
+                0
+              ]
+            ]
+          }
+        },
+        "promoted/prior": {
+          "rank": {
+            "gained": [
+              [
+                "fresh",
+                139,
+                "world.schedule",
+                12,
+                10
+              ],
+              [
+                "fresh",
+                226,
+                "world.relock",
+                14,
+                10
+              ]
+            ],
+            "lost": [
+              [
+                "blind",
+                611,
+                "ai.utility",
+                3,
+                25
+              ]
+            ]
+          },
+          "grounded": {
+            "gained": [
+              [
+                "fresh",
+                226,
+                "world.relock",
+                14,
+                10
+              ]
+            ],
+            "lost": [
+              [
+                "blind",
+                611,
+                "ai.utility",
+                3,
+                25
+              ]
+            ]
+          },
+          "anchor_rank": {
+            "gained": [],
+            "lost": []
+          }
+        }
+      }
+    },
+    "en": {
+      "probes": {
+        "extract": {
+          "blocks": 25,
+          "role_exact": 14,
+          "abstentions": 0,
+          "true_negative": 10,
+          "true_positive": 7,
+          "excluded_unclear": 4,
+          "false_positive": 4
+        },
+        "audit": {
+          "blocks": 25,
+          "role_exact": 14,
+          "abstentions": 1,
+          "true_negative": 10,
+          "true_positive": 7,
+          "excluded_unclear": 4,
+          "false_positive": 4
+        }
+      },
+      "counts": {
+        "blocks": 1440,
+        "selected_lines": 1370,
+        "generated_missing": 16,
+        "generated_affected": 15,
+        "reconciled_missing": 13,
+        "reconciled_affected": 13,
+        "union_missing": 16,
+        "union_affected": 15,
+        "sampled_targets": 6,
+        "sampled_misses": 2,
+        "recognized": 16
+      },
+      "selection": "9597a9753858102a2f80048c87b0b4df30215bb13f1d9ebd2b9267ed5c78557c",
+      "metrics": {
+        "line/prior": {
+          "n": 60,
+          "direct": 37,
+          "partial": 15,
+          "lines": 1370,
+          "calls": 2563,
+          "selected": 16,
+          "aggregation_loss": 5,
+          "aggregation_gain": 0,
+          "other_only": 10,
+          "partial_grounded": [
+            0,
+            1,
+            1
+          ],
+          "rank": [
+            9,
+            16,
+            23
+          ],
+          "grounded": [
+            3,
+            6,
+            9
+          ],
+          "anchor_rank": [
+            9,
+            11,
+            14
+          ]
+        },
+        "generated/prior": {
+          "n": 60,
+          "direct": 37,
+          "partial": 15,
+          "lines": 1370,
+          "calls": 2563,
+          "selected": 16,
+          "aggregation_loss": 4,
+          "aggregation_gain": 0,
+          "other_only": 9,
+          "partial_grounded": [
+            0,
+            1,
+            1
+          ],
+          "rank": [
+            10,
+            16,
+            23
+          ],
+          "grounded": [
+            4,
+            7,
+            11
+          ],
+          "anchor_rank": [
+            9,
+            11,
+            14
+          ]
+        },
+        "reconciled/prior": {
+          "n": 60,
+          "direct": 37,
+          "partial": 15,
+          "lines": 1370,
+          "calls": 2563,
+          "selected": 16,
+          "aggregation_loss": 4,
+          "aggregation_gain": 0,
+          "other_only": 9,
+          "partial_grounded": [
+            0,
+            1,
+            1
+          ],
+          "rank": [
+            10,
+            16,
+            23
+          ],
+          "grounded": [
+            4,
+            7,
+            11
+          ],
+          "anchor_rank": [
+            9,
+            11,
+            14
+          ]
+        },
+        "promoted/prior": {
+          "n": 60,
+          "direct": 37,
+          "partial": 15,
+          "lines": 1370,
+          "calls": 2563,
+          "selected": 16,
+          "aggregation_loss": 5,
+          "aggregation_gain": 0,
+          "other_only": 10,
+          "partial_grounded": [
+            0,
+            1,
+            1
+          ],
+          "rank": [
+            8,
+            16,
+            23
+          ],
+          "grounded": [
+            3,
+            6,
+            9
+          ],
+          "anchor_rank": [
+            9,
+            11,
+            14
+          ]
+        }
+      },
+      "delta": {
+        "line/prior": {
+          "rank": {
+            "gained": [],
+            "lost": []
+          },
+          "grounded": {
+            "gained": [],
+            "lost": []
+          },
+          "anchor_rank": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "generated/prior": {
+          "rank": {
+            "gained": [
+              [
+                "native",
+                209,
+                "loot.collect",
+                27,
+                7
+              ]
+            ],
+            "lost": [
+              [
+                "blind",
+                42,
+                "motion.grapple",
+                4,
+                0
+              ]
+            ]
+          },
+          "grounded": {
+            "gained": [
+              [
+                "new",
+                180,
+                "puzzle.infer",
+                0,
+                1
+              ]
+            ],
+            "lost": []
+          },
+          "anchor_rank": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "reconciled/prior": {
+          "rank": {
+            "gained": [
+              [
+                "native",
+                209,
+                "loot.collect",
+                27,
+                7
+              ]
+            ],
+            "lost": [
+              [
+                "blind",
+                42,
+                "motion.grapple",
+                4,
+                0
+              ]
+            ]
+          },
+          "grounded": {
+            "gained": [
+              [
+                "new",
+                180,
+                "puzzle.infer",
+                0,
+                1
+              ]
+            ],
+            "lost": []
+          },
+          "anchor_rank": {
+            "gained": [],
+            "lost": []
+          }
+        },
+        "promoted/prior": {
+          "rank": {
+            "gained": [
+              [
+                "fresh",
+                788,
+                "resource.refill",
+                11,
+                10
+              ]
+            ],
+            "lost": [
+              [
+                "blind",
+                222,
+                "resource.spend",
+                2,
+                24
+              ]
+            ]
+          },
+          "grounded": {
+            "gained": [],
+            "lost": []
+          },
+          "anchor_rank": {
+            "gained": [],
+            "lost": []
+          }
+        }
+      }
+    }
+  },
+  "fields": {
+    "solfieldread": {
+      "zh": {
+        "omitted": 3,
+        "wrong": 3,
+        "overlap": 1,
+        "required": 16,
+        "hit": 10,
+        "exact": 5,
+        "absent": 3,
+        "covers": 5
+      },
+      "en": {
+        "exact": 7,
+        "covers": 2,
+        "absent": 6,
+        "required": 12,
+        "hit": 9,
+        "extra": 1,
+        "wrong": 2,
+        "overlap": 2
+      }
+    },
+    "solfieldaudit": {
+      "zh": {
+        "omitted": 2,
+        "wrong": 2,
+        "overlap": 1,
+        "required": 16,
+        "hit": 12,
+        "exact": 6,
+        "covers": 6,
+        "absent": 3
+      },
+      "en": {
+        "exact": 7,
+        "covers": 2,
+        "wrong": 3,
+        "absent": 7,
+        "required": 12,
+        "hit": 9,
+        "extra": 1
+      }
+    },
+    "solfieldsbound": {
+      "zh": {
+        "omitted": 3,
+        "wrong": 2,
+        "overlap": 2,
+        "required": 16,
+        "hit": 10,
+        "absent": 3,
+        "exact": 5,
+        "covers": 5
+      },
+      "en": {
+        "exact": 9,
+        "covers": 2,
+        "absent": 8,
+        "required": 12,
+        "hit": 11,
+        "wrong": 1
+      }
+    },
+    "solfieldsauditbound": {
+      "zh": {
+        "covers": 6,
+        "exact": 7,
+        "absent": 4,
+        "required": 16,
+        "hit": 13,
+        "wrong": 3
+      },
+      "en": {
+        "exact": 10,
+        "covers": 1,
+        "absent": 8,
+        "required": 12,
+        "hit": 11,
+        "wrong": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,204 @@
+[
+  {
+    "topic": "network assent",
+    "positive": [
+      16,
+      18
+    ],
+    "contrast": [
+      17
+    ],
+    "rationale": "two actions require votes, turn alert does not",
+    "probe": {
+      "11": "R",
+      "24": "X",
+      "44": "X",
+      "72": "X",
+      "102": "X"
+    },
+    "sha256": "19b91b146a24e154671b9727cf8d464ad6dbd9d070df8dbb2face38114c4c76e",
+    "lang": "zh"
+  },
+  {
+    "topic": "trading preview",
+    "positive": [
+      21,
+      73
+    ],
+    "contrast": [
+      85
+    ],
+    "rationale": "money and stock previews, travel budget is not the preview",
+    "probe": {
+      "7": "X",
+      "31": "R",
+      "63": "N",
+      "91": "E",
+      "117": "C"
+    },
+    "sha256": "352e0b835c3cda283189f656c8e3505fafa6f2bb12301c719f86cf00cfa71a8b",
+    "lang": "zh"
+  },
+  {
+    "topic": "round deadline",
+    "positive": [
+      69,
+      70
+    ],
+    "contrast": [
+      76
+    ],
+    "rationale": "turn cap and its expiry, exploration threshold is separate",
+    "probe": {
+      "6": "X",
+      "50": "C",
+      "103": "X",
+      "190": "X",
+      "273": "E"
+    },
+    "sha256": "441e7472ba56c1f0f6071964724404acc98abdf0096ffbd117e821468a5a2462",
+    "lang": "zh"
+  },
+  {
+    "topic": "combat damage math",
+    "positive": [
+      110,
+      111,
+      112
+    ],
+    "contrast": [
+      117
+    ],
+    "rationale": "damage formulas and boss modifier, display only",
+    "probe": {
+      "14": "X",
+      "41": "X",
+      "69": "X",
+      "129": "E",
+      "194": "U"
+    },
+    "sha256": "74bf68ab58c36b47f0d87d7395d0d02c587971ee364866fdf12935eb839e9048",
+    "lang": "zh"
+  },
+  {
+    "topic": "hunter retaliation",
+    "positive": [
+      116,
+      141
+    ],
+    "contrast": [
+      140
+    ],
+    "rationale": "hunter death trigger and poison exclusion, last words differ",
+    "probe": {
+      "12": "X",
+      "46": "X",
+      "102": "X",
+      "183": "X",
+      "250": "U"
+    },
+    "sha256": "c1f53d158e7569e60c8d14eb4adcad82808e5b080c05030907b39c77902927f8",
+    "lang": "zh"
+  },
+  {
+    "topic": "beat-triggered strong attack",
+    "positive": [
+      38,
+      80
+    ],
+    "contrast": [
+      53
+    ],
+    "rationale": "combo reward and fourth beat, spawn timing differs",
+    "probe": {
+      "7": "X",
+      "25": "C",
+      "53": "E",
+      "93": "E",
+      "124": "X"
+    },
+    "sha256": "7fdb135402905f0901f4a628df6111a7a22fc3425d65ee0eff55d401e25e9a62",
+    "lang": "en"
+  },
+  {
+    "topic": "experience levels",
+    "positive": [
+      155,
+      156,
+      157
+    ],
+    "contrast": [
+      254
+    ],
+    "rationale": "XP source thresholds rewards, separate skill currency",
+    "probe": {
+      "8": "X",
+      "52": "E",
+      "100": "U",
+      "175": "U",
+      "281": "X"
+    },
+    "sha256": "9316d232b053bf3195818fc824f4ea91b1ebdc775bd091a286492bc1f51a972b",
+    "lang": "en"
+  },
+  {
+    "topic": "wrong answer effects",
+    "positive": [
+      155,
+      169
+    ],
+    "contrast": [
+      154
+    ],
+    "rationale": "counterattack and momentum penalty, correct answer differs",
+    "probe": {
+      "15": "X",
+      "53": "U",
+      "80": "X",
+      "135": "C",
+      "207": "E"
+    },
+    "sha256": "b096c3901d59d1a83273db7bac8779370b62adfb6047c2f9db20e7adc5cddaed",
+    "lang": "en"
+  },
+  {
+    "topic": "relationship state",
+    "positive": [
+      124,
+      125
+    ],
+    "contrast": [
+      110
+    ],
+    "rationale": "scale and changes, attribute restrictions differ",
+    "probe": {
+      "10": "X",
+      "49": "C",
+      "82": "X",
+      "157": "X",
+      "239": "X"
+    },
+    "sha256": "e4e7e5abf9bc220a019d033306a06c5116c8ade1be5e98c614058ec38a0b36de",
+    "lang": "en"
+  },
+  {
+    "topic": "progress through objects",
+    "positive": [
+      36,
+      65
+    ],
+    "contrast": [
+      62
+    ],
+    "rationale": "tentative area access and key items, traversal verbs are insufficient",
+    "probe": {
+      "3": "X",
+      "23": "U",
+      "34": "X",
+      "54": "X",
+      "79": "X"
+    },
+    "sha256": "a112f2ccc057a574bf47f4eba4d11ba7fe47f5b304079b5baff969ef9008202c",
+    "lang": "en"
+  }
+]

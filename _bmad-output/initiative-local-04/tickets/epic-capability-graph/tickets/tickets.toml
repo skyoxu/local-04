@@ -301,3 +301,19 @@ hitl = false
 risk = "high"
 references = ["architecture — docs/adr/ADR-0040-capability-views.md", "architecture — docs/adr/ADR-0045-definition-contrast.md", "baseline — kb/capabilities/v221/REVIEW.md"]
 refine = true
+
+[[entry]]
+id = 20
+type = "story"
+title = "Semantic trial"
+description = "保留逐块语义提取，核对独立审计和跨任务证据关系。"
+verify = "同语种固定候选回放、跨链去重、跨轮替换与负控。历史本机实验与三轮 Sol 原始答复单列，禁止启动本地模型。"
+covers = ["E09-REQ-01", "E09-REQ-03", "E09-REQ-06", "E09-REQ-07", "E09-REQ-09", "E09-REQ-10", "E09-REQ-11"]
+okrs = ["OKR-1", "OKR-3"]
+invariants = ["INV-1", "INV-2", "INV-4", "INV-10", "INV-11", "INV-17", "INV-19", "INV-20"]
+context = ["docs/adr/ADR-0040-capability-views.md", "docs/adr/ADR-0043-query-evidence.md", "docs/adr/ADR-0044-bounded-evidence.md", "docs/adr/ADR-0045-definition-contrast.md", "docs/adr/ADR-0065-mechanic-evidence.md"]
+after = [19]
+hitl = false
+risk = "high"
+references = ["architecture — docs/adr/ADR-0040-capability-views.md", "architecture — docs/adr/ADR-0045-definition-contrast.md", "baseline — kb/capabilities/v221/REVIEW.md"]
+refine = true
