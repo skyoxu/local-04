@@ -1,0 +1,92 @@
+{
+  "upstream": "KRAFTON/A2Z-GameSpec-Bench",
+  "revision": "74343b5fa8522b4167a355bedbe8c004cb7450e2",
+  "model": {
+    "id": "gpt-6.3-astra",
+    "reasoning_effort": "xhigh"
+  },
+  "mode": "evaluation",
+  "catalogs": {
+    "v2.10": {
+      "filter_sha256": "18b50135c53f24fc7a6229247e6c595d782838a9222ff04fe28dca37a1efce0e",
+      "mode": "evaluation",
+      "receipt_sha256": "2b78173cd0c33b3446c4ec6dd1cb9c112e98861765bacd4c2f0a4c2cc11750f3",
+      "snapshot_id": "kbc-bb9baf70cec7c383a262d436",
+      "zip_sha256": "1224a59b5917555679af203f0a4dbc4444f0cdf903610c23fed36ae64719811f"
+    },
+    "v2.14": {
+      "filter_sha256": "18b50135c53f24fc7a6229247e6c595d782838a9222ff04fe28dca37a1efce0e",
+      "mode": "evaluation",
+      "receipt_sha256": "6658fc169d83e64fefde6fee70dd774f3e090bf32d9520f3c4c71682f435160d",
+      "snapshot_id": "kbc-8455848da2951bf67dfdb435",
+      "zip_sha256": "ea374a656bc1b500b660f75bdfe64e8e0c102ae01a4677b28a0cdc71367e2873"
+    }
+  },
+  "arms": {
+    "B1": [
+      "en",
+      "v2.10"
+    ],
+    "B2": [
+      "zh",
+      "v2.10"
+    ],
+    "C1": [
+      "en",
+      "v2.14"
+    ],
+    "C2": [
+      "zh",
+      "v2.14"
+    ]
+  },
+  "consumer_head": "622bb12d5251e7935850402626aed76c96b7ad96",
+  "retrieval": {
+    "level": "L2",
+    "limit": 10,
+    "max_segments": 32,
+    "profile": "D"
+  },
+  "request_count": 200,
+  "interrupted_requests": 9,
+  "prior_seals": [
+    22,
+    78,
+    148
+  ],
+  "local_artifact_sha256": {
+    "protocol": "ccaf266ff3cdfd5ddd423865d73dc3dfe0e2881d243832c728679c8930eb1a34",
+    "original_inventory": "9543ee065494a70556c659ad95907d984ba52cd92497815a874e1cc45468efba",
+    "translations": "7a8a73ffaedb3c222c4e490bed5d1f4aa868ec691693d3fc9ef8d3c1fbc26ce3",
+    "reference": "213dafe86e04acca27daf886b7a915207ca6983a311b7a93d926e7080b1e9f9c",
+    "facets": "7bb10ce9547d94e29fe21e4b9daa64decf5e356770947abdad2842cc28c13226",
+    "scoring_plan": "671bc76c24b07e8b0468f4d75e5d29936d5914850d978cd7dc8ac65a9966d608",
+    "catalog_identity": "4b14c86e3c6f11a64a5e3347794a26af9ad2b4b9686a0ea95ae751039db0890d",
+    "assignments": "01ec1696065722abdeda8b3cfd6086a99f55d193d79ae3beb32f1daf2a966f73",
+    "authorship": "a3a7f470312c2fb7ecc7800612de332d852cc6f16207e48ed53942f26e8a00d9",
+    "responses": "017d081e6283261c62bb51efcb9ea0e8e78b1f4d49f89d856d95a54706531fb2",
+    "projection": "03f70d779408faa43db784ddb34afe9dcc6fb54c47a9b4d486dedd6798071584",
+    "grading": "45cf067e275bf06aa8ab40ed684a901d67359ecc838177ef679d8f655fbe122d",
+    "evaluation_210": "82b8fed8656616d7539996acb9f873cdf7338236f14564e2e81b1bdbacd818e4",
+    "evaluation_214": "dd8c52d1cb39ae4c4b8f2def594cf262e20874478dad24abdde65c6a2e73157f",
+    "scored_matrix": "c042b06bde35f2f5474e75aa46042c5e5cb9fae30508eab1b9d1425f542cea76",
+    "complete_statistics": "c252a54ba1d94f157fdc8d79691a9f5f67deb5df85771f0cd554383cff8e8a95",
+    "session_change": "e52a17fcb547033b1a8cf3c7c5d35a66e9d893e42c33d65dbd6ddedce7d8f206",
+    "workspace_resume": "c0ff9161540d33e8d9dfa14898c42e534559bdc65ae31cb27a32d3b9d5c446dd",
+    "device_resume": "da63a33e88095bd82857f000dc62b1657f3ae3addb84965e634a1f8db5f16b49",
+    "native_first_failure": "2bbf78491b6b34f96a3c1b2410b117d9f3079f622bc3dc4510c67b3fecf56360",
+    "citation_detail": "454c9ff3597fa3a0cdf6ada7253989fbd637193ae4fbea0c639cd27aafa750a6",
+    "diagnostic_counts": "939228cc09c8b09c4f206c2ab93822957c3c9a63d8f7d0a309044eb8183c7ca5",
+    "stale_draft_1": "01dc87c0a76e15dcedbba199c9fe6ee2d96f624b1ec9129b3b049cc1f20b9375",
+    "stale_draft_2": "32d6643bad8fd35b583ce79ee03884fc361c91b47810ff4560dbe63ef5356caf",
+    "scoring_implementation": "aad43d7e66a204a1780cc733586b87973a7c94949a3f152f1a570ddda7ebb429",
+    "aggregation_implementation": "d4309ee8642b7f01582d7c1e19bd70e41865b353a5fbbe4d37b455eddaa138ea",
+    "grading_plan": "6b9df4884c9155b26cd7c69328c7137fb67328bf0ba0c353bc8dfb707bbe114f",
+    "paired_archive": "90b5a7a1b269ad3ebc378883478008c06f69922bedbc439db82f5e375e0cc3f9",
+    "export": "47299e815acff24ed08e2316e9db8af1013c8551533316664ec2904747a22cc7"
+  },
+  "public_sha256": {
+    "paired.csv": "95688cdd0170423ea6b664527a601c592c262943a2edf0ba081e892620f63c00",
+    "summary.json": "643b9936dd82a92803cbf8b573039a2bd75d1a2405f571c1912a98d297165f72"
+  }
+}
