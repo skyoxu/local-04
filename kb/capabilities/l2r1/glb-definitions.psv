@@ -1,0 +1,51 @@
+definition.m:active_hit|task.atom_active_frames|Active hit window|攻击生效窗口|An attack can connect only during its active interval.|攻击仅在生效时间段内能够命中。
+definition.m:death_ack|task.atom_death_trigger|Death event acknowledgment|死亡事件确认|Signal the transition to death once when vitality is exhausted.|生命耗尽时只发出一次进入死亡状态的信号。
+definition.m:die_face|task.atom_dice_read|Physical die reading|物理骰面读取|Read the result from the orientation of a die once it settles.|骰子静止后根据朝向读取结果。
+definition.m:avoidance|task.atom_group_avoidance|Local collision avoidance|局部避碰|Adjust movement to avoid neighboring agents while pursuing a goal.|前往目标时调整移动以避免与邻近单位碰撞。
+definition.m:jump|task.atom_jump_landing|Ground jump|地面起跳|Launch from a supporting surface to cross a gap or reach a different height.|从支撑面跃起以跨越缺口或改变高度。
+definition.m:goal_save|task.atom_keeper_arc|Goal interception|守门拦截|Position a defender to block an incoming shot before it crosses the goal.|在射门越过球门线之前移动到拦截位置。
+definition.m:occlusion|task.atom_light_occlusion|Light occlusion|光照遮挡|Occluders interrupt light reaching surfaces behind them.|遮挡物阻断射向其后表面的光线。
+definition.m:pathing|task.atom_move_navigation|Obstacle-aware routing|绕障寻路|Find a traversable route around barriers to a destination.|寻找绕过障碍并抵达目的地的可行路线。
+definition.m:surface_slide|task.atom_move_slide_3d|Contact sliding|沿碰撞面滑动|Preserve movement along a contacted surface while blocking penetration.|阻止物体穿入接触面，同时保留沿该面的移动。
+definition.m:root_motion|task.atom_root_motion_3d|Root motion|根运动|Drive character displacement using movement extracted from animation.|提取动画中的移动量来驱动角色位移。
+definition.m:threat_lock|task.atom_target_selection|Threat-based target selection|按威胁选敌|Choose an opponent according to the current threat values of candidates.|根据各候选当前的威胁值选择对手。
+definition.m:staffing|task.combo_crew_slots|Station assignment|岗位分配|Assign available personnel to operational stations or work slots.|将可用人员分配到工作站或岗位。
+definition.m:terrain_update|task.combo_dualgrid_terrain|Terrain boundary update|动态地形边界|Recalculate boundaries between filled and empty cells as terrain changes.|地形变化时重新计算实体格与空格间的边界。
+definition.m:melee_timing|task.combo_duelist|Melee spacing and timing|近战距离择机|Time a close attack according to the opponent's movement into or out of reach.|根据敌人进出攻击范围的运动选择近战出手时机。
+definition.m:escort|task.combo_escort_tow|Escort navigation|护送导航|Choose a route that allows a dependent follower to reach the destination.|选择能让跟随者也到达目的地的路线。
+definition.m:formation|task.combo_formation_commit|Formation deployment|阵型部署|Commit units to positions before combat resolves.|在战斗结算开始前确定单位站位。
+definition.m:haul|task.combo_harvest_gate|Resource hauling|资源采运|Gather a load at a source and deliver it to a receiving site.|在资源点采集一批资源并送到接收地点。
+definition.m:jump_route|task.combo_jump_reach_graph|Jump reachability|跳跃可达性|Choose jumps by testing which landing surfaces can be reached.|检查可抵达的落脚点并选择跳跃路线。
+definition.m:spin|task.combo_magnus_roll_3d|Spin deflection|旋转偏转|A spinning ball curves relative to the airflow during flight.|飞行中的球因自旋相对气流发生偏转。
+definition.m:snake|task.combo_snake_forage|Snake foraging|蛇身避障觅食|Navigate a growing body toward food while keeping a legal route.|引导不断变长的身体寻觅食物并保持可行路径。
+definition.m:supply|task.combo_supply_lines|Supply connectivity|补给连通性|Reachability from supply sources determines which positions receive resources.|根据与补给源的连通性决定哪些地点能获得资源。
+definition.m:sweep|task.combo_sweep_collision|Swept collision|连续碰撞检测|Check the path of a moving body for contacts between successive positions.|检查移动物体在前后两个位置之间经过的路径是否发生接触。
+definition.m:surround|task.combo_wolfpack|Encirclement|合围|Coordinate multiple attackers to occupy positions around a target.|协调多个攻击者占据目标周围的位置。
+definition.m:combat_ai|task.repo_abyssal_enemy_engine|Combat action selection|战斗行动选择|Decide which combat action an agent should take in the current battle state.|根据当前战况决定单位要执行的战斗动作。
+definition.m:grid_hop|task.repo_dothop_move_engine|Grid hop|网格跳步|Resolve a discrete directional hop from one board position to another.|在棋盘位置之间结算一次离散的定向跳步。
+definition.m:weapon_ready|task.repo_ftl_weapon_charge|Weapon readiness charge|武器充能待发|A weapon must build up sufficient charge before it can fire.|武器必须积累足够的充能才能开火。
+definition.m:status|task.repo_openrpg_status_engine|Status effect resolution|状态效果结算|Apply the effects of active statuses to combatants when play advances.|随游戏进程将生效中的状态作用于战斗者。
+definition.m:engagement|task.repo_rts_engagement_chain|Target engagement|接敌|Acquire an opponent and engage it when attack conditions allow.|选定对手并在满足攻击条件时与之交战。
+definition.m:action_stack|task.repo_slayrobot_action_stack|Action stack|行动栈|Resolve pending actions from the top of a stack.|从栈顶结算待执行的动作。
+definition.m:ammo|task.repo_td_income|Ammunition production|弹药生产|Convert production capacity into ammunition available for attacks.|通过生产获得可用于攻击的弹药。
+definition.m:piece_cycle|task.repo_turbofat_piece_phase|Falling piece lifecycle|落块交替|After the active falling piece settles, transfer control to the next piece.|当前下落拼块落定后将控制权交给下一块。
+definition.m:guard_shift|task.repo_watch_rotation|Guard rotation|轮换值守|Reassign guards so posts remain covered during a response.|重新安排守卫，使响应事件时仍能覆盖岗位。
+definition.m:overwatch|task.repo_wwii_battle_doctrine|Overwatch|移动警戒射击|A waiting defender can fire in reaction to enemy movement across covered positions.|待命防守者可对敌人穿越警戒位置的移动作出射击反应。
+definition.m:auto_target|task.repo_youtd2_attack_cycle|Automatic target acquisition|自动索敌|Select an eligible target in range without player designation.|无需玩家指定，自动选取射程内符合条件的目标。
+definition.m:shot_flight|task.repo_youtd2_projectile_engine|Projectile travel|投射物飞行|Advance a launched projectile until collision or arrival resolves its flight.|推进已发射的弹体直到碰撞或抵达并结算。
+definition.m:morale|passage.t:repo_wwii_battle_doctrine.L43-L64|Morale attrition|士气损耗|Combat pressure drains morale after resistance is applied.|抵抗生效后，战斗压力使士气降低。
+definition.m:suppression|passage.t:repo_wwii_battle_doctrine.L43-L64|Suppressive fire|火力压制|Weapon hits can apply suppression in addition to health damage.|武器命中时除生命损失外还可施加压制。
+definition.m:counter|passage.t:repo_wwii_battle_doctrine.L43-L64|Retaliatory attack|受击反击|A defender retaliates against the original attacker as a separate attack.|防守者对原攻击者发起一次单独的报复攻击。
+definition.m:hot|passage.t:repo_openrpg_status_engine.L24-L51|Healing over time|持续治疗|An active effect restores health on successive ticks.|生效中的效果连续多次恢复生命。
+definition.m:weaken|passage.t:repo_openrpg_status_engine.L24-L51|Attack debuff|攻击力削弱|An active modifier reduces the target's attack statistic.|修改效果生效期间降低目标的攻击属性。
+definition.m:energy_card|passage.t:repo_slayrobot_deck_ledger.L61-L76|Energy cost for cards|出牌耗能|Playing a card consumes a replenishable action resource.|打出卡牌消耗可恢复的行动资源。
+definition.m:daily_labor|task.repo_valley_day_engine|Daily labor settlement|每日劳动力结算|Resolve assigned work against the household labor available for a day.|用家庭当日可用的劳动力结算已分配的工作。
+definition.m:strengthen|task.repo_openrpg_status_engine|Attack buff|攻击力提升|Increase the target's attack statistic for the lifetime of an effect.|在状态生效期间提高目标的攻击属性。
+definition.m:windup_cancel|task.combo_duelist|Attack windup interruption|攻击前摇打断|An incoming hit during windup cancels the pending strike.|前摇期间受击使待发动的攻击失效。
+definition.m:ricochet|task.repo_youtd2_attack_cycle|Projectile chaining|弹体连锁弹射|A projectile continues from one target to another on impact.|弹体命中目标后转向下一个目标。
+definition.m:door_seal|task.repo_damage_control|Compartment sealing|舱门封闭|Seal selected doors to isolate compartments during an incident.|发生事故时封闭选定舱门以隔离舱室。
+definition.m:shared_budget|task.repo_td_income|Competing expenditures|共用预算支出|Pay for different operations from one budget so each payment reduces what remains for the others.|多种操作从同一预算支付，每次支付都会减少其他操作可用的余额。
+definition.m:drop_input|task.repo_turbofat_piece_phase|Selectable drop mode|落块降落模式选择|Choose between a soft drop and a hard drop for the current piece.|为当前方块选择软降或硬降。
+definition.m:strike_range|task.combo_boss|Strike range check|攻击距离校验|A strike requires the target to be within a defined reach.|攻击成立的必要条件是目标位于规定的攻击距离内。
+definition.m:slow|task.repo_youtd2_buff_aura_engine|Movement slow|移动减速|Reduce a target's travel speed while the slowing effect applies.|在减速效果生效时降低目标的移动速度。
+definition.m:lethal|task.combo_snake_forage|Instant defeat on contact|接触即死|Contact with a lethal object defeats an actor without gradual attrition.|接触致命物体会直接使角色落败，无需逐步消耗生命。

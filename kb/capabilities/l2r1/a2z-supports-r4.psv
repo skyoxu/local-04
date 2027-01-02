@@ -1,0 +1,16 @@
+definition.m:dial|input.sequence|L39-L42|activate the next cell|Validate the ordered turns and stops of a dial.|按顺序验证拨盘旋转和停位操作。
+definition.m:halt|time.freeze|L48-L52|global timeline advances|Freeze marker displacement while the external timeline runs.|只冻结标记位移，外部时间继续推进。
+definition.m:stack_drop|puzzle.piece|L52-L56|retain overlap rectangle|Release a block and settle the overlapping portion on the stack.|释放落块，在堆叠处保留重叠部分。
+definition.m:auto_fire|attack.auto|L34-L34|Emitter auto-fires|The emitter initiates attacks without an input for every shot.|发射器自动发起攻击，无须逐次按键。|Automatic attack|自动攻击|Trigger attacks automatically when the attack conditions hold. Target selection, range, ammunition and rate are separate rules.|满足攻击条件时自动发起攻击，无须逐次输入。目标选择、距离、弹药和频率分别处理。
+map.a2z/chroma_bastion/role_shift|actor.transform|L43-L62|Only Painter paints|One Colorist switches active forms and actions without changing the controlled character.|同一名着色师切换形态和可用动作，控制对象不变。
+map.a2z/cloud_cast/hook_set|time.deadline|L214-L239|shrinking ring|A visible countdown limits the response to a bite. Reeling is separate.|咬钩后以可见倒计时限制提竿时间，收线另行处理。
+map.a2z/fogfall_delivery/route_commit|strategy.grid|L29-L31|orthogonal path|The ship follows committed orthogonal steps between cells.|船只按已提交的路线在网格间正交移动。
+map.a2z/linkbound/party_setup|strategy.assign|L79-L83|first combat-capable party slot|Use the party deployment slots. This does not assign skills.|只关联队伍出战位置的分配，不包含技能配置。
+map.a2z/night_shift_rx/type_target|input.sequence|L97-L107|correct target char|Validate each typed character against the current symptom word in order.|按症状词的字符顺序逐键核验输入。
+map.a2z/reef_bistro/station_swing|motion.body|L13-L25|only moves left/right|The chef moves horizontally along the counter. No pivot or pendulum is required.|厨师沿柜台左右移动，不需要支点或钟摆物理。
+map.a2z/rooftop_rumble/timed_release|combat.parry|L53-L59|ticks before impact|Release within the defense window against an incoming attack.|在来袭攻击的防御窗口内松键招架。
+map.a2z/three_letter_delivery/type_target|input.sequence|L52-L55|press J/K/L in order|Match the three symbols by ordered key presses.|按顺序输入三个符号对应的按键。
+map.a2z/four_of_the_depths/intent|threat.cue|L234-L237|exact predicted damage|Only the offensive intent display warns of a planned attack, target and damage.|只关联攻击意图中的目标和预计伤害预警，不包含非攻击意图。
+map.a2z/dh001_echo_gate_guild/party_setup|strategy.assign|L67-L67|select 3 creatures|Assign three creatures to the expedition team. Equipment selection is separate.|为远征队配置三只生物，装备选择另行处理。
+map.a2z/afterglow/lethal|terrain.hazard|L216-L216|void tile or crush hazard|Only void and crushing hazards constrain traversal here.|仅关联虚空与挤压造成的环境通行危险。
+map.a2z/cloud_cast/coins|resource.spend|L604-L606|deduct cost|Only a successful purchase debits coins. Insufficient funds leave the balance intact.|仅购买成功时扣除金币，余额不足时不扣款。

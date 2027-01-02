@@ -1,0 +1,431 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Local 04 R5 response",
+  "oneOf": [
+    {
+      "type": "object",
+      "required": [
+        "schema",
+        "status",
+        "identity",
+        "items"
+      ],
+      "properties": {
+        "schema": {
+          "const": "local04.l2-query.result.v1"
+        },
+        "status": {
+          "const": "ok"
+        },
+        "identity": {
+          "$ref": "#/$defs/identity"
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "oneOf": [
+              {
+                "type": "object",
+                "required": [
+                  "id",
+                  "command",
+                  "status",
+                  "matches",
+                  "total",
+                  "next_offset"
+                ],
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 256,
+                    "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
+                  },
+                  "command": {
+                    "const": "query"
+                  },
+                  "status": {
+                    "enum": [
+                      "hit",
+                      "multiple",
+                      "zero_hit"
+                    ]
+                  },
+                  "matches": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/match"
+                    }
+                  },
+                  "total": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "next_offset": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ]
+                  }
+                },
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "required": [
+                  "id",
+                  "command",
+                  "status",
+                  "ref",
+                  "total",
+                  "next_offset",
+                  "relations"
+                ],
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 256,
+                    "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
+                  },
+                  "command": {
+                    "const": "relations"
+                  },
+                  "status": {
+                    "enum": [
+                      "ok"
+                    ]
+                  },
+                  "ref": {
+                    "type": "string"
+                  },
+                  "relations": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/$defs/edge"
+                    }
+                  },
+                  "total": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "next_offset": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ]
+                  }
+                },
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "required": [
+                  "id",
+                  "command",
+                  "status",
+                  "node"
+                ],
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 256,
+                    "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
+                  },
+                  "command": {
+                    "const": "open"
+                  },
+                  "status": {
+                    "enum": [
+                      "ok"
+                    ]
+                  },
+                  "node": {
+                    "$ref": "#/$defs/node"
+                  }
+                },
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "required": [
+                  "id",
+                  "command",
+                  "status",
+                  "ref"
+                ],
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 256,
+                    "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
+                  },
+                  "command": {
+                    "enum": [
+                      "open",
+                      "relations"
+                    ]
+                  },
+                  "status": {
+                    "const": "ref_missing"
+                  },
+                  "ref": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": false
+              }
+            ]
+          },
+          "maxItems": 32
+        }
+      },
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "required": [
+        "schema",
+        "status"
+      ],
+      "properties": {
+        "schema": {
+          "const": "local04.l2-query.result.v1"
+        },
+        "status": {
+          "enum": [
+            "invalid_request",
+            "reader_mismatch",
+            "snapshot_missing",
+            "snapshot_corrupt"
+          ]
+        }
+      },
+      "additionalProperties": false
+    }
+  ],
+  "$defs": {
+    "identity": {
+      "type": "object",
+      "required": [
+        "version",
+        "mode",
+        "revision",
+        "reader_id",
+        "graph_sha256",
+        "filter_sha256",
+        "snapshot_id",
+        "receipt_sha256",
+        "zip_sha256",
+        "rules_sha256",
+        "protocol"
+      ],
+      "properties": {
+        "mode": {
+          "enum": [
+            "author",
+            "evaluation"
+          ]
+        },
+        "reader_id": {
+          "type": "string",
+          "pattern": "^r5q-[0-9a-f]{64}$"
+        },
+        "protocol": {
+          "const": "local04.l2-query.request.v1"
+        }
+      },
+      "additionalProperties": true
+    },
+    "node": {
+      "type": "object",
+      "required": [
+        "ref",
+        "level",
+        "title",
+        "summary",
+        "zh",
+        "parents",
+        "sha256",
+        "provenance",
+        "capabilities",
+        "candidate_only"
+      ],
+      "properties": {
+        "ref": {
+          "type": "string"
+        },
+        "level": {
+          "enum": [
+            "L1",
+            "L2"
+          ]
+        },
+        "candidate_only": {
+          "const": true
+        },
+        "title": {
+          "type": "string"
+        },
+        "summary": {
+          "type": "string"
+        },
+        "zh": {
+          "type": "object",
+          "required": [
+            "title"
+          ],
+          "properties": {
+            "title": {
+              "type": "string"
+            },
+            "summary": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": true
+        },
+        "provenance": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "capabilities": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "comparison": {
+          "$ref": "#/$defs/proof"
+        }
+      },
+      "additionalProperties": true
+    },
+    "proof": {
+      "type": "object",
+      "required": [
+        "relation",
+        "basis",
+        "strength",
+        "candidate_only"
+      ],
+      "properties": {
+        "relation": {
+          "enum": [
+            "related",
+            "insufficient",
+            "different_effect",
+            "equivalent"
+          ]
+        },
+        "candidate_only": {
+          "const": true
+        },
+        "negated": {
+          "type": "boolean"
+        },
+        "question": {
+          "type": "boolean"
+        },
+        "input_span": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 1024
+          }
+        },
+        "fragments": {
+          "type": "array",
+          "minItems": 2,
+          "items": {
+            "$ref": "#/$defs/proof"
+          }
+        }
+      },
+      "additionalProperties": true
+    },
+    "edge": {
+      "type": "object",
+      "required": [
+        "from",
+        "to",
+        "kind",
+        "pointer",
+        "source",
+        "direction",
+        "candidate_only",
+        "neighbor"
+      ],
+      "properties": {
+        "direction": {
+          "enum": [
+            "in",
+            "out"
+          ]
+        },
+        "neighbor": {
+          "$ref": "#/$defs/node"
+        },
+        "candidate_only": {
+          "const": true
+        }
+      },
+      "additionalProperties": true
+    },
+    "match": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/node"
+        },
+        {
+          "type": "object",
+          "required": [
+            "paths",
+            "maps",
+            "comparison",
+            "available_maps",
+            "selected_maps",
+            "matched_maps",
+            "next_map_offset"
+          ],
+          "properties": {
+            "paths": {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "definition",
+                  "map"
+                ]
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            },
+            "maps": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/node"
+              }
+            },
+            "comparison": {
+              "$ref": "#/$defs/proof"
+            },
+            "next_map_offset": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            }
+          },
+          "additionalProperties": true
+        }
+      ]
+    }
+  }
+}

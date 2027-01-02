@@ -1,0 +1,3 @@
+input.expiry@0.1.0|db9f604d82ab8625fa898df0db0c03422c6e56b519c0eb7aaa7c50c82bc94f78|zh|分类超时判定|时限内没有收到输入时记录为漏答，与选择错误方向分开统计。
+input.sort_side@0.1.0|162f7f39557fc9a6eb48bf26ff11fb97c8963fefb4cf08cd20d41b2658927861|en|Classify by left or right input|One valid directional input assigns the current object to the corresponding side. Record the result and the time remaining separately.
+input.timed_sort@0.1.0|59b768e883a019e3aaeb7e6249a52912443d02a29ef905d671730c4e7ea0878b|zh|限时双向归类|在可见时限内进行二选一归类，对答错和超时漏答分别处理。

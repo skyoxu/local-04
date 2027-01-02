@@ -1,0 +1,7 @@
+definition.m:melee_timing|attack.melee|L22-L26|one hit per swing|Time a close strike as the opponent comes within reach.|在对手进入攻击距离时择机近战出手。
+definition.m:overwatch|attack.ranged|L55-L63|overwatch shot|Fire at a moving enemy across covered positions. The reaction trigger remains local.|向经过警戒区域的移动敌人射击，触发条件由场景决定。
+definition.m:suppression|combat.status|L47-L48|inflicts at least 3 suppression|Apply suppression as an additional combat effect on a qualifying hit.|符合条件的命中额外施加压制状态。
+definition.m:strike_range|combat.range|L28-L30|within `attack_range`|Check reach independently of recovery time.|攻击距离与冷却时间分别判断。|Attack range check|攻击距离判定|Check whether the target is within the reach of an attack. The distance metric and limit are local. Passing this check alone does not establish a hit.|判断目标是否处于攻击距离内。距离算法和上限由场景决定，距离合格不能单独判定命中。
+map.glb/combo_escort_tow/escort|motion.route|L18-L23|straight line back to the straggler|Route the leader around walls so the follower has a clear path. The follower does not plan routes.|为领队规划绕墙路线，保证跟随者通路畅通。跟随者自身不规划路线。
+map.glb/combo_throw_tech/throw_break|time.cooldown|L40-L45|restart the lockout|Only the repeat-input lockout is a cooldown. The escape window is separate.|仅关联重复输入的锁定期，拆投有效窗口另行判断。
+map.glb/repo_ftl_weapon_charge/weapon_ready|action.ready|L9-L12|once it is charged|Weapon readiness gates firing. No alternating turns are implied.|武器充能就绪后才允许开火，不推断交替回合。

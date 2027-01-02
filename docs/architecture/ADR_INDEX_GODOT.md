@@ -56,6 +56,12 @@
 - ADR-0063 整稿检索中的控制权与动作对象 — `docs/adr/ADR-0063-mechanic-roles.md`
 - ADR-0064 整稿候选中的版本范围和单机证据 — `docs/adr/ADR-0064-mechanic-scope.md`
 - ADR-0065 整稿候选的弱证据排除与控制关系 — `docs/adr/ADR-0065-mechanic-evidence.md`
+- ADR-0066 双语 L2 目录修订与历史引用 — `docs/adr/ADR-0066-l2-revision.md`
+- ADR-0067 双语 L2 的场景证据和整批发布 — `docs/adr/ADR-0067-l2-scoped-publication.md`
+- ADR-0068 双语 L1 候选与关联证据 — `docs/adr/ADR-0068-bilingual-l1-support.md`
+- ADR-0069 双语 L1 和 L3 正文读取 — `docs/adr/ADR-0069-bilingual-node-text.md`
+- ADR-0070 固定 R5 双语检索规则与目录身份 — `docs/adr/ADR-0070-r5-retrieval.md`
+- ADR-0071 按原文片段保留 R5 双语检索证据 — `docs/adr/ADR-0071-r5-fragment-evidence.md`
 
 ## 附录（Addenda）
 - ADR-0005 Addendum: Godot+C# 质量门禁补充 — `docs/adr/addenda/ADR-0005-godot-quality-gates-addendum.md`

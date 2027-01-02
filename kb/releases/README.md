@@ -1,5 +1,16 @@
 # Local 04 离线发布包
 
+[R5 检索清单](l2-query-v1.json)按版本和模式固定 18 个只读入口。调用见[中文说明](../capabilities/l2r1/QUERY.md)或 [English](../capabilities/l2r1/QUERY.en.md)。清单绑定既有 R5 图与独立的检索规则。
+
+修复逗号分句后，18 个 `reader_id` 已同步更新。新查询请显式选用当前清单。历史重放时，在保留原 R5 数据和基线包的隔离副本中按仓库相对路径展开对应归档，使用归档内的清单核对旧身份。
+
+| 归档所处阶段 | 程序、双语说明和清单 | 压缩包 SHA-256 |
+|---|---|---|
+| 逗号分句修复前 | [1e0ed949783d0371.zip](l2-query-history/1e0ed949783d0371.zip) | `ba668ab833b555347f42f60bd163850cd7677f91ba0a46a09a870c3e8c924a83` |
+| 片段证据修复前 | [6a9d2d18cac666f6.zip](l2-query-history/6a9d2d18cac666f6.zip) | `ba12146da2213b44f406576772b7b5d04105db36fde183e36e77aa921e3c5bbf` |
+
+[L1、L2 与 L3 双语修订 R5](../capabilities/l2r1/README.md)使用[创作目录](l2-r5/author/)和[隔离目录](l2-r5/evaluation/)中的独立修订清单。以下 ZIP 和回执仍用于原版本重开。
+
 数据随仓库版本保存。检索和复测从 Local 04 根目录下的 `kb/releases/<版本>/<模式>/` 直接读取 `bundle.zip` 和 `receipt.json`。清理日志不影响已发布的数据。克隆后无需还原构建缓存或下载源库。
 
 | 版本 | author 创作包 | evaluation 隔离包 | 用途 |

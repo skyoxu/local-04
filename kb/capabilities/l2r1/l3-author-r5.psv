@@ -1,0 +1,153 @@
+claim.abyssal_chain.cascade@0.2.0|78b8165633936c7daa43b72588be045890a02433b22cc265aef81e557a3b5c06|zh|连锁反应|反应启动后会沿可反应节点连锁传播。
+claim.abyssal_chain.continue@0.2.0|3537b9a5fad80fcccb2c4a015881dbdd7a9c1ae2ee3d3a3096eaa192d24f8af6|zh|继续下潜|第 15 层获胜后选择继续下潜（Descend Deeper），进入第 16 层。
+claim.abyssal_chain.surface@0.2.0|8ad1e58ff2e47c5861ea6307afc802a35d4659d563eafd8e6451743b92fad80a|zh|返回水面|第 15 层获胜后选择上浮（Surface），进入干船坞（Drydock）。
+claim.afterglow.dash@0.2.0|d8278ee8a64ff7626aa668fe0d3ac1d095181fe320c649df55be51968bb5c2f7|zh|冲刺无敌窗口|冲刺无敌窗口内，敌人的命中不会造成伤害。
+claim.afterglow.trail@0.2.0|e3c726b42aca2712543a71cfd4c9790c58ef99db2a69cdc500bbf44b104fc7dc|zh|移动光迹|进入未照亮的空间时，移动留下的轨迹会显露地形。
+claim.afterglow.void@0.2.0|e0dbca2eb122ca5407a59da7888fc77c6567e366f77272f882a703856f5b7af6|zh|坠落与挤压致死|坠入无底深渊或遭到挤压会立即死亡，不考虑剩余的完整度（Integrity）。
+claim.afterglow_network.capacity@0.2.0|1cc7b8c110cd9f856f3f4c4917e1175f98babb84f70e3c31e85b6949ce378bc9|zh|基地设施容量|每座基地可从四种设施中容纳两种不同的设施。
+claim.alias_alchemy_shop.offline@0.2.0|c2d70a9d58efd0fffdb6e956da160e29bbfe8cdac57579527d9bbaf2b0e3fccd|zh|离线积累|离开当前标签页或关闭浏览器后开始离线积累。
+claim.anomaly_factory.transport@0.2.0|5c7bc58e6ade8659e387e8e8edadd0cc9252b9082a3a2dee665c3fb0d6271aaf|zh|运输线布设|选中建造工具后，在网格上按住鼠标左键拖动，可铺设或重新连接运输线。
+claim.ashen_citadel.order@0.2.0|dd98b2dc50d5485beab0656a909c7b8e4ebd26a3b18aaba09c71a3139c452eb4|zh|命令标记|提交命令后，在目标位置显示对应阵营颜色的标记。
+claim.backwalker_camp.steps@0.2.0|5bf51fcf7dc8e7439cfef89d3a57c6bbd7b20e5de8a8556787d0aa312b75aaaf|zh|脚步声重合|即将被抓住时，两组脚步声在同一拍重合。
+claim.beat_bistro.wrong@0.2.0|8bc6686dcda2c77a6db373b54e20fface8be3ae4546feed4ed8719fb1668885e|zh|误按保留卡牌|误按（Wrong Press）不会移除卡牌。
+claim.beat_reroute.slot@0.2.0|6c0d3c3f89848e496c6e45b7b63d99ef2533e71f9fc0358fb0a8a1212c658c1b|zh|路线槽绑定|每个路线槽对应一个音频片段和一条世界指令。
+claim.beatstorm.hit@0.2.0|10144a3dab0ddb09238286ea374a0da4dea3f14a291b2b5c41ddd64a22ef172f|zh|子弹首次命中|Lumi 的每颗 V-SHOT 子弹在击中第一个敌人时消失。
+claim.bin_bit.accuracy@0.2.0|28d7cb3d2d01972fa365901616eabb12761727da401f2083e4e3b0ba4a33a9d5|zh|准确率计算|cleared 为零时，准确率取零。否则用 correct 除以 cleared。
+claim.bin_bit.advance@0.2.0|7813385897bf30bba3c13e2d39425a3e8efadee06422cc494ecea5d080ebb561|zh|切换图标|反馈结束后推进序列索引，显示下一个图标。
+claim.bin_bit.deadline@0.2.0|8d8973d71978a22897f265b100f28f47d80385b94f68738b762378c1a46b4cd1|zh|单项输入时限|在当前图标的单项计时达到 1.50 秒前，按下与图标匹配的方向键。
+claim.bin_bit.display@0.2.0|f6287f83a9a3ab15e0c84669284fa522739f48157888ce1ef7b6364c3f8f0b6b|zh|准确率显示|尚无已处理项时，准确率显示为短横线。否则显示百分比，按四舍五入保留一位小数。
+claim.bin_bit.end@0.2.0|dc9a7f7aae14e54d8b0e99844b3ff73eb6dcd2153024f45d4a85e165dbfc3177|zh|分类结束|本局计时到达 0.00 秒时，停止分类循环。
+claim.bin_bit.feedback@0.2.0|7a6c68eae27e4d3c113a98fb035ad95d04439102626f0954bc9ebd36581462f8|zh|分类反馈|分类完成后显示 0.12 秒的反馈。
+claim.bin_bit.paused@0.2.0|b126e7d39d9666740cddc1cc443cd7652ffb1c49403a0f56cfa1e86f60bed9ad|zh|计时暂停阶段|标题（Title）、倒计时（Countdown）和结果（Results）阶段均不推进本局计时。
+claim.bin_bit.priority@0.2.0|0e5d67d5aaef5ad15dc4fa5acb8d05f012d9c5c16e8bc3725957dd329d1a96e8|zh|本局到期优先级|同一次更新中，本局到期优先于输入、单项超时和结算完成。
+claim.bin_bit.reset@0.2.0|12ca6ff91122a87853c951bbd186a6f6b91b43edd94cd1f859f47d46a0813fda|zh|开局清零|出现 GO 时，将 correct、wrong、timeout 和 cleared 全部重置为零。
+claim.bin_bit.retry@0.2.0|a4660809b446f99d2fc67858522f6bb2ae157a36f4b325c6ce56c0cbd936f7b2|zh|重新开始|显示本局统计时，任一方向操作都会按相同规则开始新的一局。
+claim.bin_bit.running@0.2.0|723f69528c0109f366bacdc41eb449e1b482fb6b08bbd7ada9bde41a64639884|zh|计时运行阶段|本局计时在操作（Active）和结算（Resolve）阶段推进。
+claim.bin_bit.timeout@0.2.0|b03eb60363d897c03204278e485d35a7cf3ed5c45f46f0312b2eab1367ee2515|zh|单项超时|在单项时限前未收到方向输入时，将该图标判为超时（Timeout）。
+claim.bin_bit.total@0.2.0|15e3bc135491b3b10d86312b0e3a0fbcce9bf998c8ff6e7fb27ee939fd0ba20b|zh|已处理总数|已处理总数 cleared 等于正确数 correct、错误数 wrong 和超时数 timeout 之和。
+claim.blackout_dispatch.zeros@0.2.0|189e0beb07c12f462a470396127719d426dbd5d9454aeea47d2aa501261c73c0|zh|异常状态下多项归零|若状态数据损坏导致多个量表归零，E1 记录所有归零的量表。
+claim.blink_count.finish@0.2.0|d22fdcb054bca7698d234308ee785d6c3dfbfc7d3ea73375c48aaf8dfc4ead78|zh|末轮反馈结束|最后一轮的反馈结束后显示结果。
+claim.bloom_or_weed.timer@0.2.0|367c9d2e24ba5fa6516f9f17d8ed09374e3baf1b22b4aed2359de7992e444e73|zh|连续计时|45 秒计时器在所有阶段连续运行。
+claim.borrowed_faces_2d.withdraw@0.2.0|9bf0e9cb3f3468ff8802a7457c34c4c2b9d028c188d6bedee2f65e85d7554917|zh|任务撤离|选择结束任务的行动后，返回安全屋。
+claim.centerline.grade@0.2.0|59579210152071cfbbee7f63c7d1d2c01cdc174eeab46c12289b915beebaefa6|zh|按键评级|根据按键时标记与精确中心线的距离，评为 Perfect、Good 或 Miss。
+claim.chalk_escape.cancel@0.2.0|6e5c2c783ae043f3d7db40b51ccf003bc2784d326815bfea0ab9661c648fad63|zh|取消描线|捕获指针期间，指针离开窗口会取消描线并重置线条。
+claim.chameleon_slide.response@0.2.0|5db4bb9a79bcf84feb32e16582a951f2c9107adea19a754c0ad793354d00cb00|zh|滑动后响应|滑动结束后，世界先推进一步，再结算侦测结果。
+claim.chameleon_slide.slide@0.2.0|84ae93bc49fcd67361a94f272047b03e5e0cd85b6ace61a5f55e3bdb6f59ef93|zh|滑动终止条件|按下移动键开始滑动，持续到满足 RT-STOP 条件。
+claim.chord_snap.tie@0.2.0|5e51f6ba838a963b44405f26af333ea59ffcb976b5bfdbbc344b2096cde241ea|zh|同时按键|两个按键事件的时间戳相同时，测得的时间差为 0 毫秒。
+claim.chroma_bastion.queued@0.2.0|955adbfc407f49510a9bc423f285466c3243d86b44a17f659c95b911c67a91dd|zh|切换期间缓存输入|从画师（Painter）淡出切换到枪手（Gunner）期间，输入先排队，暂不执行。
+claim.chromashade.clear@0.2.0|f5590ede73d31900e3f410f15c663cad31d3d9c428e2743d4171b501d7e00577|zh|最终循环通关|在最后一个循环中，落在色彩碎片（Color Shard）所在位置或相邻位置即可触发通关（Stage Clear）。
+claim.cloud_cast.recast@0.2.0|7322b207cd821cfbb24ae6d0bac26ed224c0bf4801a1546004a4def821fac36e|zh|再次抛竿|可立即关闭第五步的结算画面，再次抛竿。
+claim.clue_lock.feedback@0.2.0|0c8b53d4c212ae3e184968e3e21e65f2b415b24c55e0dd3ca4449f6b484ad57a|zh|提交反馈|提交后只报告位置与符号均匹配的数量，以及仅符号匹配的数量。
+claim.cold_case_archive.cost@0.2.0|77bd1b987642871d552543faa66442969ff0674a7015bb0fed1cb1dcecd1ce11|zh|查阅档案消耗|查阅馆藏档案消耗一个行动槽。
+claim.cold_case_archive.submit@0.2.0|75894cbaf13782f6b99f5ab163ce1e5091f1674a1d41eddba60dcc065933b728|zh|假设提交条件|白线有 3 至 6 条且红线为 0 条时，可以提交假设。
+claim.color_flood.thinking@0.2.0|eb7def642e7d8bcdcbfed3ecf24543b3fd18c6dd0719517727f425b6e7cab27d|zh|选色思考时间|选择颜色时不限制思考时间。
+claim.combo.buffer.1@0.1.0|2111c6207ee8b2e808b1b7ce5c7c409a5c64a340a0f0c39fbe70e707946c91af|zh|按入队顺序发送|仅在目的地空闲时，发送队列中最早进入的物品。
+claim.combo.buffer.2@0.1.0|67e7b7e7b1d7ddeb0c9f9a3d2c9e7544677f63e32eb12e530c5752a3f2a032e1|zh|输出阻塞|输出受阻时无法完成操作。
+claim.combo.buffer.3@0.1.0|91b99869bba603c7fefa656fce3760d625529ce79e5e9c5ec9fb776b58ba981c|zh|分步传递移动|移动按离散步骤逐步传递。
+claim.combo.buffer.4@0.1.0|1a0742faa7e44bb682cf1ac7a1bcf6bd78572702f3e0601b5c0652710afb4760|zh|队列容量|队列有容量上限。
+claim.combo.buffer.5@0.1.0|0518a0812f5e8be245efc360ff693a50f525bb5e26c0230afb06329789ce712e|zh|队首优先|队首元素享有优先权。
+claim.combo.conditional.1@0.1.0|2948a987cd1f6008258740841d203253d32dfa57ae28af5185b301d54fb6d9d0|zh|先前状态影响结局|先前状态不同，相同的选择也可能产生不同结局。
+claim.combo.conditional.2@0.1.0|857f72595615ecf4bbe72e37cbd4b3251347e9d1373fc9f770820e4e2675388a|zh|展示选项|同时呈现两个选项。
+claim.combo.conditional.3@0.1.0|6c200ecc9f788e708de0b3453af1ae48bd6e524ee6434ac2caf594d353057432|zh|分支读取历史|分支判定可以读取先前的状态。
+claim.combo.displacement.1@0.1.0|bdf4e25bc21371b7012c3561e419fa5b67dc06d71d3e7eb7c2a4d5b19df14207|zh|位移结果分类|分别处理目标格空闲、遇墙和遇到单位三种结果。
+claim.combo.displacement.2@0.1.0|8a930463d2b7a3f73def119bc10c8ff0a262f3c9dc549d39be610a704a3dde93|zh|记录格与占用范围|已记录的格子与当前实际占用的范围应分开处理。
+claim.combo.displacement.3@0.1.0|afce763ab87f4d69e90cb8584191843eef4dc61c284ef94e1d1e8ef357c59d9c|zh|刷新行动预览|每次提交行动后刷新预览。
+claim.combo.documents.1@0.1.0|8d9f798a4b0d29999cb01d60a8860eeae4c3cd7d03a684520be8debc3f9e8390|zh|维度缺失与矛盾|某一维度的信息缺失和信息互相矛盾是两种情况。
+claim.combo.history.1@0.1.0|31b950bccf646f953772c5d7001177ece57473c6f7c89e6b819a855371e98219|zh|跨局保留范围|仅保留发现记录与已查看的历史内容。
+claim.combo.history.2@0.1.0|ed4f63267dfe4031530ebd9adab034e5280568bd5de9b09b8bb464c1a2440f7b|zh|全局与存档状态|全局标记与各存档独有的状态分开处理。
+claim.combo.history.3@0.1.0|c254249a4d04b09ed47efff64cdb1bdb466021a76158b6e4d5c9861a2c7bde55|zh|重新开启案件|重新开启案件可能使原结案失效，但不能据此认定存在依赖关系的连锁变化。
+claim.combo.merge.1@0.1.0|e45c1f79bf0c63533be4c2f0877f5b5253eb66d00ff480480440f71cf782d5ae|zh|双路轮流处理|两路输入都在等待时，轮流处理。
+claim.combo.merge.2@0.1.0|2f509c2044bb394cee2b063b91b82f4a1cb4646c7030108ca2704e1daa7fc31c|zh|周期移动上限|限制每个周期内物品的移动量。
+claim.combo.merge.3@0.1.0|6acacc34b7075e651a37a2bb3b9e343a99f8d670dee7c4550666428147d532b6|zh|对称冲突示例|仅作对照。对称冲突可能使两个占位者都处于等待状态。
+claim.combo.question.1@0.1.0|ef3a033469df012b415750bc5c969954fdbba17f91dbd5da91f076f1b75989f6|zh|证据解锁提问|已确认的证据解锁提问机会，问题的数量和适用范围均有限制。
+claim.combo.refocus.1@0.1.0|52d2c8f105895759a46553cd4c58cf0d99a31fddecc8291a7dc583fa56e6e916|zh|等待实体按键松开|冻结当前阶段，等待实体按键松开。
+claim.combo.refocus.2@0.1.0|26ab578ad35dd6ea933617a3e311ddc59aff6d0a7f194415bd807d51db1c465e|zh|恢复按键免判定|用于恢复游戏的按键不会触发音符判定。
+claim.combo.refocus.3@0.1.0|bd220c0dc3ef93fe10f4c6fc1618ec40339b26e0c16c6a6ef7710150860ff31a|zh|重新进入准备阶段|恢复时先开始一段新的准备阶段。
+claim.combo.reset_scope.1@0.1.0|f053989168b7e080b621cbe77357c3ef29831c4d5923f9da06a21ef470b12f74|zh|失败后分区重置|失败时重置临时区域，保留稳定进度。
+claim.combo.reset_scope.2@0.1.0|2d8826d0964c13903c12715e6abd1c9e14d66a3a8444dfbcfa35584b86d77fdb|zh|失败后奖励处理|失去本局奖励，保留永久记录。
+claim.combo.window.1@0.1.0|37d02d8812700c7b0922e5b0df465961bae9efb8df91172d5ed2f5849df26f76|zh|音符消耗资格|只能消耗符合条件且尚未结算的音符。
+claim.combo.window.2@0.1.0|54a057b78ec54357a7c364f99597450d70384acd3892419661606165db436058|zh|延迟边界|只有严格超过最晚判定边界才算过期。
+claim.combo.window.3@0.1.0|64703c42817cdfe6cb57c2c39314859e364424623636244ce1c5d11562cc1614|zh|输入先于过期|先处理输入，再处理过期。
+claim.combo.window.4@0.1.0|47152136bab4c3ee879a4951f9cf06044943ace1ab1cb5be3ecc4b6da2d2cc2a|zh|同步前提|实现同步须先满足时序要求。
+claim.crate_corner.skip@0.2.0|7f930957067629b495be4dcebe1a6f1075ac0c54ddbf11425a1188291c90684a|zh|跳过已解谜题|本局内不重复进行已经通过的谜题。
+claim.cursor_pursuit.pause@0.2.0|bef639e1645b1143d99629f30438daa3ac4096e9325d174016729d1d5bf0e375|zh|自动暂停追踪|只有自动触发 RT-PAUSE 条件才能暂停追踪。
+claim.dh001_echo_gate_guild.aim@0.2.0|7fe2f72da3317f406eeb845f268d715b2f985155716fc6239d267ab22dc350a3|zh|场地瞄准|在场地控制步骤中，使用鼠标瞄准。
+claim.echo_three.cue@0.2.0|b96fe87fe36c0bab645f0d51f97da56deeb5ea3e9292113d06b7418249fbd133|zh|单面板提示|任一时刻只有一个面板收到提示。
+claim.equal_slice.finish@0.2.0|fabd8a1330407fa9ca2f16ec5421979c8e88b1f2cf554b72909b329862257692|zh|整体结果|三个图形全部处理完后，立即显示总体结果。
+claim.fable_knot.strip@0.2.0|a1568201f7d2fea77cd2684960362cb281643e18a73a86473919741cd9faf368|zh|关系条方向|每条已激活的关系条在两个角色之间建立有方向的关系。
+claim.fogfall_delivery.sail@0.2.0|45459fcdb35cfabd551a75b6135edc1b4c75e08e408f7dac5027a35e6162f776|zh|自动航行回合数|自动航行每前进一个节点，回合计数增加一次。
+claim.four_of_the_depths.mitigation@0.2.0|5c141461118653e97220da674f01ae3579f63135ec9f770746ee47bea38733c5|zh|单次攻击减伤限制|一次攻击最多应用一种由可移除状态提供的减伤效果。
+claim.gateline_2d.exit@0.2.0|7afc1f472cbfd1d393d6f94a4503fb1086233de1b2044076690f303965a6ecf2|zh|末层出口|最后一层的出口通往首领战。
+claim.golem_workshop.run@0.2.0|0df36476162b77336e4c713fac5830f3bdf1592273d3869114670f5f4247f8ef|zh|单局战斗数|每局包含五场战斗。
+claim.grand_atelier_2d.undo@0.2.0|d30f881a07181116f0c09df6b566a9381688d98866b9d79b2a23d8c3f1a6c91e|zh|切割后撤销限制|执行 R-CUT4 后，撤销操作不再影响已经切开的碎片。
+claim.greedy_die.bank@0.2.0|d56698d6140cdfef76bc8925420c3d717d063355b8bd38674b654d5f00d80180|zh|存入条件|当 T 大于零时，可执行存入（Bank）操作。
+claim.half_beat_bell.interval@0.2.0|6a0ac5892a45fb1db8934b4b868bf65d99cb923414d9d21ae0b71440e3894db3|zh|判定区间|每个判定区间从一个参考音持续到下一个参考音。
+claim.harukaze_student_council_casebook.swap@0.2.0|db04f734585b220ec216447ca9a03d93bde69f358f6985822f42099688188ce7|zh|调整未开始的安排|出现新信息时，玩家可以调换或取消尚未开始的时间块。
+claim.hell_casino.support@0.2.0|26894a5c6f8ad1743264d8fddc1f82994a582d27c3ba56ffb7840a8581523dec|zh|设置支援方向|放置荷官后，拖动左侧或右侧的支援箭头来指定方向。
+claim.hidden_spot.display@0.2.0|b433f451143c7a71b3c14c05750a180b79de942005473949c3042cf235900316|zh|结果页显示|本局结束后，结果页只显示成功次数 successCount。
+claim.key_under_cups.choice@0.2.0|6ca4f47e585d3261941372c375adb35cf5a15ff8d51d5be2d5abf777bbd54f46|zh|提前锁定选择|提前选择会锁定选项，但不会使本轮提前结束。
+claim.last_announcement.skip@0.2.0|414d93bace53cb29bc3e0ae662e03edb5bf481a6fe80b88270c08fac07d878ba|zh|跳过追逐|主谜题结束后若没有追逐环节，跳过 CL-5。
+claim.last_catch.set@0.2.0|e46b1e4aefd442c545d57eaa241fbe48264b7b64d1536bf0f807cf893b6cedfe|zh|单局对抗终止|重复进行攻防交换，直到一队的六名场上运动员全部出局，或计时到达 05:00。
+claim.last_match.limit@0.2.0|6e83337a1b017c10697c6966423761e03c1e3c631ab5eb6381af9e5a5258225f|zh|剩余火柴限制|只剩一根火柴时，禁用取两根火柴的操作。
+claim.last_match.order@0.2.0|b95a7d970b33a004e539dffd280796a9e411494d91f83635d8e1dd23c58647d5|zh|每轮先手|三轮均由玩家先行动。
+claim.last_match.start@0.2.0|3d2d14d1f5a4b0daafb4567814149171ccabd2c2e9ea07c39b534cb724ef2e2b|zh|每轮初始数量|每轮开始时有九根火柴。
+claim.lighthouse_mirrors.back@0.2.0|f85dacf27f31b98ae44ba3c0c35b1f3fb58c493652e88a936b1b3067b9c624cf|zh|镜面背面吸收|光束击中镜子背面时被吸收。
+claim.lighthouse_mirrors.front@0.2.0|3033299baebed5fe6cb71851cab08ea950eb578936a14e0bb9ee2c768ae65e90|zh|正面反射|光束击中镜子的反射面时发生反射。
+claim.linkbound.cursor@0.2.0|bd66b44550efd54c506dfe5ee61b33b5c14f9f725665d7e3119837a970f8e2c3|zh|菜单光标记忆|战斗结束前，每个菜单都保留上一轮的光标位置。
+claim.magma_arc.arrow@0.2.0|5c5c31fe075bc7d81bb9c6501567deafae7107e8b39b32942a21899176874d07|zh|在途箭矢上限|同一时间最多只能有一支玩家射出的箭在飞行。
+claim.magnet_dock.toggle@0.2.0|2dd5692191e2ef337b1c4425b5fd6a9e65131227abff54c1adfde88507313825|zh|极性切换|每次重新按下空格键，极性在吸引（Attract）与排斥（Repel）之间切换。
+claim.mini_nonogram.repeat@0.2.0|9a9f536617fc9c778282e3d82dbd42152449627d8c99c3c85c36ec16f5fa9b84|zh|重复推理|可以重复进行推理流程，不强制要求在目标时间内完成。
+claim.mobile_balance.empty@0.2.0|61c9f41f2570c7d905c3350bbe165a9092905b4478d0da8f06f2b542ee83cc44|zh|候选挂点判定|评估候选位置时，将被拖动砝码原来的挂钩视为空位。
+claim.neon_spray.clear@0.2.0|a96c4a8cd0ae603606597540abf27693dab51351eb12077a2f257453d3f1d533|zh|全部区域点亮|点亮所有区域后，触发 Neon Bloom 的通关演出。
+claim.night_shift_rx.drain@0.2.0|8df393ad43eb5277404c81d6b9d04657ec779bf4a331ab72b3df870ae7188a9a|zh|其他患者持续失去生命值|处理当前患者期间，其他患者的生命值仍在持续下降。
+claim.no_response_test.focus@0.2.0|b103a4ce9c4d10c8418442456d32a842a71ab59c9c6e9a53ed6974f38e968e88|zh|恢复焦点后重置|从 FOCUS_HOLD 返回时，从 ARM_WAIT 重新开始，有效进度归零。
+claim.odd_even_flash.order@0.2.0|ec56f41f346595ca4297496efd018c2dc244058955d7924aff0ca3830882ce25|zh|到期与输入同帧|在没有焦点变化通知的情况下，若到期与输入发生在同一帧，先处理 RT-TIME.T2。
+claim.odd_patch.finish@0.2.0|316f1ddb7d13e4e490a5627dfc87899db11e07225209cfb78eed35493381e1e4|zh|第十五轮结束|第 15 轮结束后，本局进入结果页（Results）。
+claim.one_fold_letter.start@0.2.0|d6ffb728fdbfe246adba6f293fabe3f0eb55b6f79d7ecf8e2d6d3bc6820c450a|zh|决策计时起点|谜题开始时启动 DBT-05 决策计时器。
+claim.one_segment_equation.advance@0.2.0|cd18fa2430d92d193a3b0a89bed4154f968bcce2db7a1781426c832713cec608|zh|正确等式推进|移动所选线段后，若得到正确的个位数等式，则推进流程。
+claim.ooga_ooga_tower.resolve@0.2.0|f4d9aafb9b3b78344ad7f54c1624e1d604231e789f49cb1b8d0d4fe35f9ce4d7|zh|进入结算|进入 RESOLVE 时，在后续任何时间步开始前先执行一次 RT-RESOLVE 判定。
+claim.orbit.duration@0.2.0|4c88dbec773c4ef63d23eb1b78af56b1b32a3e54236242ca49b60787e27f6029|zh|跳环时长|一次跳环耗时 0.12 秒。
+claim.orbit.invulnerable@0.2.0|f048720c86bd19c4d93096e3765e92d1ebfcc4ed52eb7e9b6db841c2a265706a|zh|跳环无敌|跳环补间动画期间，圆点处于无敌状态。
+claim.ozone_dash.retry@0.2.0|6b75b592289cef7556704e5f029b0dbb982689ea4eede37949cd0ceb38e21188|zh|原路线重试|从结果页（Result）重试时，将同一条轨道重置到第 0 个时间步。
+claim.pancake_prefix.session@0.2.0|3725a7061dcc5d34481227ced24ea9d87b1c07d9d22c345554b0d112ef90331b|zh|参考输入节奏|参考输入节奏不限制本局时长。
+claim.peg_garden.select@0.2.0|f380bd2e29d06d7f8c2d24f666fcaca6abb1050af498507363b4b70619b6b2fa|zh|选择起始钉|点击一枚钉子，将起始钉选择提交给 RT-SEL 判定，该选择可能被拒绝。
+claim.pixel_pennant.upgrade@0.2.0|a92f5842505de22369813c8dbe24d6d9256b1ef6358fa01d3ebcb9217cadb78e|zh|系列赛后升级|每四场组成的系列赛结束后，为一名符合条件的运动员选一项评级提升一级。
+claim.pocket_curling.esc@0.2.0|647dc6af01609b945002c21c6434fe61bb218b508956a7e8d8ed4b94d78e2867|zh|忽略退出键|在 MOVING 阶段和终态停留期间忽略 Esc。
+claim.rainbow_hoof.tame@0.2.0|a3165ff0ee7b02ca486fdc14df88057f139195d63eead04b87c3e4afebd682d2|zh|驯服触发值|量表达到 100 时触发 RT-TAME。
+claim.rainwright.respawn@0.2.0|2b9f337f5c2f72bcaa31691490de7384a1f8e57cacfbc501cd8b7724c3855a5a|zh|路灯重生|死亡后，玩家返回最近一次到达的检查点路灯。
+claim.reaction_test.early@0.2.0|d7d70a97a3f7bd2489c75ed13c92fa54367180deb01475d1e178876deaa3f86d|zh|提前按键失败|ARMING 期间发生任何按键操作都会使本次尝试失败。
+claim.reef_bistro.combo@0.2.0|107d2ea6568fc1d67157ea0727c1631a3e5b05babb32bd308e67bd29a1b24bbe|zh|连击档位爆发|连击数达到 5、10 和 20 时触发对应档位的爆发效果。
+claim.rhythm_of_response.finish@0.2.0|9e768f15fbee2315cc86b714d7555c224dd43d06315086f5a24f88a35163a884|zh|倒计时结束处理|计时归零时，先完成当前乐句的回应，再进行最终结算。
+claim.rooftop_rumble.defense@0.2.0|88e18d9f8131baf7fbde993fd4b95351f1660ef3f0cf1cba4b76150674a0d501|zh|防御成功后推进|判定为防御成功（Defense）后，推进到预先编排的下一个脉冲。
+claim.rooftop_rumble.failure@0.2.0|704c159468db19ec27798d547959740e2f63ac6ae4e3385838ac6f64290fe439|zh|无效或缺失回应|回应无效或没有回应时，流程以失败（Failure）结束。
+claim.safe_dial.pace@0.2.0|f6100956c6d89d0256b604dfb741b5b2e4598e396454b569f8c663e72a61bc8e|zh|检查点参考配速|所有检查点的时间预算总和只表示目标配速，不构成时限。
+claim.same_or_shift.finish@0.2.0|71e530633205432aa7f64b59fd80242f251206838bd1b044e62fb595c0ea6dca|zh|第二十次试验结束|第 20 次试验的反馈完成后，结束本局并打开结果页（Results）。
+claim.seamline.buff@0.2.0|da786ec9f1e2e7a9c0486a7d1c9b9adf93b58395078b36bd22fdf49b9628d1ca|zh|应对预警获得强化|用 Haewon 的招架或 Sion 的相位闪避应对敌方攻击预警，可获得后续强化效果。
+claim.shadow_pair.gauge@0.2.0|0de9a11bc9e94489efc57a4454b725d68f77eaae12e2d6329cf3651b2e33fbba|zh|保持匹配进度|保持匹配度达标时，持续时间量表从左向右填充。
+claim.siege_deck_2d.refill@0.2.0|231f692fb9e6f5cc676c3d86efe460c8470e177439a4888c2ed137ed518924de|zh|回合补牌|从第二回合起，在该流程开始前将手牌补至五张。
+claim.snowfall_draw.depth@0.2.0|36dda146ad08fa8a33ca6878d584be6c20f31196dad447e338f0105fdb20e3f2|zh|深度计分|以到达的最深位置作为得分。
+claim.ssitgim.boss@0.2.0|09a0600aa0edd1b996bc7d1cae9893a96f69544f6f76005f92b1a6745c693f35|zh|首领目标完成|将首领的活力值降至零，完成 Drowned Mother Soul 目标。
+claim.stamp_register.place@0.2.0|d5101b5ba49e6f78847248042f7964f8a62bf633fe9a3f8fa3ff182c723bc20d|zh|确认放置坐标|松开鼠标左键或操作时间到期时，由 RT-PLACE 选定一个已确认的坐标。
+claim.still_cursor.finish@0.2.0|ecb8727d332011594a482228ba49b81e1e640d2490fc2b9c369d408a26c2926b|zh|末轮结束|最后一轮结束后进入结果页。
+claim.strata_keepers.lift@0.2.0|99f7b0bcead4d42711e9acb408887b644c8ca7b4cb5a150e292b72b25a1fdf60|zh|区域状态固化|将文物提起并放进运输箱后，区域状态永久生效。
+claim.the_librarians_hook.retract@0.2.0|a373bac8a22033f6f90c63bd80b86011de0366a0d9767e6b5c032461455db3a6|zh|无锚点回收|长度达到上限且没有有效锚点时，以 2400 像素每秒的速度收回。
+claim.three_letter_delivery.tick@0.2.0|c7534fce932e4d86f699b9cda41b01615ee34b432ef417415eb564ca511b44c0|zh|输入步计数|每个 INPUT 固定时间步在处理事件后，将 inputTicks 增加 1。
+claim.three_switches.moves@0.2.0|98a4203f31e2c9b9130817b8f149cebbc5552ab0eb18236b882ca05c5d8c07f0|zh|暂记已用步数|激活有效时，在同一帧内将已用步数暂时增加 DBT-07。O1 至 O3 提交变化，O4 回滚。
+claim.three_switches.remaining@0.2.0|fd728cc0e9517af79594e3c6946c71057e97e48b87dd29d53d4b7f64a2e83f99|zh|剩余步数计算|剩余步数取 DBT-06 与 DBT-05 减去 moves_used 所得差值中的较大值，即 max(DBT-06, DBT-05 - moves_used)。
+claim.three_switches.switch@0.2.0|8470445312e949d9ec005ac2cdf1b87a2955132bc0f81aa8ac78c7559f2a76f1|zh|灯光掩码切换|激活有效时，将灯光掩码与选定的 DBT-04 掩码按位异或，暂存结果。O1 至 O3 提交变化，O4 回滚。
+claim.tile_merge.direction@0.2.0|3dfb6500f37b4c3a8ba5ffd0bd01693f50ac0ca21b0fdbfbc7d30bcb86eb3359|zh|统一移动方向|PLAY_IDLE 阶段收到方向输入时，所有方块使用相同的 SM-RT 向量。
+claim.tiny_moving_van.finish@0.2.0|fe3236cfbce2c35ae4aed7c87e02a2c7d208203029788e189f10635a7353356f|zh|第三次装载结束|第三次摆放中，第三件物品落定且没有空格时，结束本局。
+claim.todays_best_spot.clock@0.2.0|e32f70a955a915b03508abc1e751bd98200f553273ae144a2ab074a7b28ae207|zh|太阳时钟停表|在结果页，太阳时钟（Sun Clock）停止运行。
+claim.toybox_rider.anchor@0.2.0|ccc2bcb171cedde6f9dc1ebcaa1d969ec457cb3fbe0d71b69cf2c205291df4b8|zh|骑行镜头锚点|正常稳定骑行期间，将自行车的屏幕坐标原点限制在 DBT-01 指定的镜头锚点。
+claim.traces_left.lock@0.2.0|e08aed7e57368958d24f8f27ed0f510f57215617ed1fb97a86c2b4ab926a96b2|zh|传感器位置锁定|执行 Run 后，传感器位置锁定，直到选择 Retry 开始相同的新一局。
+claim.turning_keep.rotation@0.2.0|6d99711cc1821f50ecaaa56ae7b5a0728cde1a53f4167d3b9b1b9a6d3a518314|zh|房间旋转|房间转轴或主转轴使房间旋转 90 度。
+claim.u001_toyfit.mismatch@0.2.0|b929a44d89b23aef697ff9a2d4f068d8637ae8f2c201b02b73cda01beb481a26|zh|颜色不符的锚点|若因颜色不匹配而拒绝放置，将该锚点加入 RT-DROP 的 R1 红色集合。
+claim.u003_acting_human_again.retry@0.2.0|f0eccb4c82a7902905b91e75b964766efe883aa5a49b1fa54b14ec002d89c28b|zh|当前场景重试|失败时重新开始当前场景。
+claim.untangled_cords.session@0.2.0|8641b8f9de54ac22d40710c7a6f5c6faf231e2158f5af7816cf229f849afac15|zh|整局时限|对整局设置时限，不对各个子步骤单独计时。
+claim.warm_ascent.grip@0.2.0|93cc93701251eab201d70998d161f5fe03f1afbcc8113bd527659954562b3b09|zh|上升后握力耗尽|RISE 后若已提交的 Grip 值为零，则在下一时间步解除上升就绪状态。
+claim.wham_bam_logistics.late@0.2.0|73598ef6533a7de2e10c4900541afc9c81a3ef58726b4483a8a9fb74cfdc94f9|zh|逾期行程|超过期限后，ASN-R2 仍允许有效的逾期行程，但会降低报酬。
+claim.wheel_steps.invalid@0.2.0|9bb820b7f19da37465d897d59f90147111dcf4acf342ae491642a1ae4c2abebc|zh|无效滚轮增量|deltaY 为非有限值或零时，滚轮刻度数为零。
+claim.whisper_compass.resume@0.2.0|88eebece628d0677aa0424cff1f1b83007c71fa47b6343e5e4c0acf42fefd71d|zh|暂停后续播|暂停后只续播被中断采样点之后尚未播放的部分。
+claim.whispers_of_the_wild.approach@0.2.0|33d830ad246e2523e0dfc6592760b80f1426396743e503128d7edd331107a8e6|zh|潜行接近|接近逃跑半径的边缘时，持续按住潜行键（Sneak）。
+claim.wind_winter_camp.dusk@0.2.0|b3e7ac87e4d5274f84352c80326b8e2721c5ed4c6e236528cd87b6caecdc3f8a|zh|黄昏开始时间|游戏日时钟到达 19:00 时进入黄昏。
+claim.xl001_edens_debt.pause@0.2.0|68683d2d8a724de2361ad3975497ea2b4dbe04b42c0e49be835ce05a51480e7c|zh|检查瓶颈时暂停|检查各层的瓶颈时，时间暂停，检查时长不受限制。

@@ -1,6 +1,8 @@
 # Local 04 离线读取指南
 
-[离线发布包与校验命令](releases/README.md) 包括 GDD v1 和 Capability v2.4、v2.5、v2.6，各自提供创作与隔离评测两种模式。
+[R5 机制检索](capabilities/l2r1/QUERY.md) · [English](capabilities/l2r1/QUERY.en.md) · [版本清单](releases/l2-query-v1.json)。在 Local 04 根目录使用 `query.py` 查询 v2.6 至 v2.14 的双语定义、场景实例及依赖关系。
+
+[离线发布包与校验命令](releases/README.md) 包括 GDD v1 和 Capability v2.0 至 v2.14，各自提供创作与隔离评测两种模式。
 
 在解压后的 `kb` 目录运行下列命令。Windows 使用 Python 3.11+，无需安装额外包。也可用 `tool\local-kb.cmd` 替代 `python tool/local_kb.py`。程序默认读取自身所属的知识库。指定 `--kb-root` 可覆盖环境变量 `LOCAL_KB_ROOT` 和默认位置。
 

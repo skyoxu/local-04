@@ -1,0 +1,173 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Local 04 R5 pinned query batch",
+  "description": "UTF-8, up to 1 MiB. Item IDs must be unique. Sum of (limit or 5) times (map_limit or 3) for queries must not exceed 2500.",
+  "type": "object",
+  "required": [
+    "schema",
+    "reader_id",
+    "items"
+  ],
+  "properties": {
+    "schema": {
+      "const": "local04.l2-query.request.v1"
+    },
+    "reader_id": {
+      "type": "string",
+      "pattern": "^r5q-[0-9a-f]{64}$"
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "required": [
+              "id",
+              "command",
+              "text"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 256,
+                "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
+              },
+              "command": {
+                "const": "query"
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 1024,
+                "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
+              },
+              "scope": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 256,
+                "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
+              },
+              "channel": {
+                "enum": [
+                  "auto",
+                  "definition",
+                  "map"
+                ]
+              },
+              "examples": {
+                "type": "boolean"
+              },
+              "limit": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 50
+              },
+              "map_limit": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 50
+              },
+              "offset": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 1000000
+              },
+              "map_offset": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 1000000
+              }
+            },
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "required": [
+              "id",
+              "command",
+              "ref"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 256,
+                "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
+              },
+              "command": {
+                "const": "open"
+              },
+              "ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 256,
+                "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
+              },
+              "examples": {
+                "type": "boolean"
+              }
+            },
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "required": [
+              "id",
+              "command",
+              "ref"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 256,
+                "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
+              },
+              "command": {
+                "const": "relations"
+              },
+              "ref": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 256,
+                "pattern": "^\\S(?:[\\s\\S]*\\S)?$"
+              },
+              "kind": {
+                "enum": [
+                  "depends_on",
+                  "prerequisites",
+                  "synergies",
+                  "conflicts",
+                  "related"
+                ]
+              },
+              "direction": {
+                "enum": [
+                  "in",
+                  "out",
+                  "both"
+                ]
+              },
+              "limit": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 50
+              },
+              "offset": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 1000000
+              }
+            },
+            "additionalProperties": false
+          }
+        ]
+      },
+      "minItems": 1,
+      "maxItems": 32
+    }
+  },
+  "additionalProperties": false
+}

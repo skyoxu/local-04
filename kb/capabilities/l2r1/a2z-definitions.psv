@@ -1,0 +1,65 @@
+definition.m:victory_route|play.abyssal_chain.victory|Post-victory route choice|胜利后去向选择|After a clear, choose between continuing beyond the endpoint and leaving the run.|通关后选择继续挑战更深层或结束本局。
+definition.m:auto_fire|play.afterglow|Automatic attack cycle|自动攻击|A weapon engages without an explicit attack input for every strike.|武器自动攻击，无需玩家逐次触发。
+definition.m:route_edit|play.beat_reroute|Route modification|路线改写|Change a traversal route by editing its upcoming segments.|编辑前方路段以改变行进路线。
+definition.m:accuracy|play.bin_bit.stats|Attempt accuracy|命中准确率统计|Compute the proportion of correct outcomes over resolved attempts.|以正确次数除以已完成的判定次数，得到准确率。
+definition.m:classify|play.bin_bit|Category response|分类作答|Classify a stimulus by selecting the response assigned to its category.|根据刺激所属类别选择对应的回答。
+definition.m:allocation|play.blackout_dispatch|Budget allocation|预算分配|Allocate a limited stock among competing destinations before resolution.|在结算前将有限资源分配给相互竞争的目标。
+definition.m:flash_count|play.blink_count|Transient event counting|瞬时事件计数|Count a sequence of brief occurrences and report the total.|数出短暂出现的事件次数并报告总数。
+definition.m:go_nogo|play.bloom_or_weed|Go or no-go response|选择性抑制反应|Respond to designated cues while withholding the same response for distractors.|仅对指定信号响应，遇到干扰信号时抑制相同操作。
+definition.m:moving_stop|play.centerline|Moving marker stop|移动标记定点|Commit a moving indicator at a chosen instant to judge positional error.|在选定时刻锁定移动指示器的位置并判定偏差。
+definition.m:trace|play.chalk_escape|Boundary-constrained tracing|边界内描线|Guide a continuous input path to its goal without crossing forbidden boundaries.|连续引导输入轨迹抵达终点，途中不能越过禁止边界。
+definition.m:chord|play.chord_snap|Chord input|组合键同时输入|Recognize a specified set of simultaneous key presses as one response.|把指定按键的同时按下识别为一次回答。
+definition.m:role_shift|play.chroma_bastion|Alternating controlled roles|切换操控角色|Switch direct control between roles with different available actions.|在具有不同可用动作的角色之间切换直接控制权。
+definition.m:shadow_platform|play.chromashade|Projected shadow platforms|投影平台|Manipulate lighting to change the position or dimensions of traversable shadows.|通过操纵光照改变可通行影子的位置或大小。
+definition.m:hook_set|play.cloud_cast|Bite response|咬钩提竿|Secure a fish by reacting during its bite opportunity.|鱼咬钩后在机会窗口内作出反应以钩住鱼。
+definition.m:flood|play.color_flood|Color flood expansion|同色区域扩张|Choose a color to absorb adjoining cells of that color into a connected region.|选择颜色，把相邻同色格吸收到连通区域。
+definition.m:track_pointer|play.cursor_pursuit|Continuous pointer tracking|持续跟踪移动目标|Keep a pointer inside a moving target as it travels.|移动指针并使它持续留在移动目标内。
+definition.m:cut_area|play.equal_slice|Area partition|图形等面积分割|Cut a shape and evaluate the relative areas of the resulting pieces.|切开图形后判定各部分的相对面积。
+definition.m:preview|play.fable_knot|Move preview|落子前预览|Show the predicted result of a proposed move before committing it.|在确认移动前展示预计结果。
+definition.m:route_commit|play.fogfall_delivery|Route commitment|路线提交|Submit a planned path for execution through its selected waypoints.|提交规划路径，沿选定节点执行移动。
+definition.m:expedition_order|play.four_of_the_depths|Ordered expedition access|顺序远征解锁|Only the next unfinished expedition is available for selection.|仅开放下一场尚未完成的远征供玩家选择。
+definition.m:nesting|play.grand_atelier_2d|Freeform piece nesting|异形排料|Fit pieces inside a bounded surface by arranging their outlines.|排列拼片轮廓，使其容纳在限定平面内。
+definition.m:bank_score|play.greedy_die|Bank or risk|分数落袋或冒险|Choose between securing an accrued score and risking it for further gains.|在保住已有分数和冒险争取更多分数之间取舍。
+definition.m:midpoint|play.half_beat_bell|Interval midpoint prediction|间隔中点预判|Respond at the inferred midpoint between two timing references.|预判两个时间参照之间的中点并操作。
+definition.m:location_memory|play.hidden_spot|Location recall|位置记忆|Remember a briefly shown location and select it once it is hidden.|记住短暂显示的位置，隐藏后选中该处。
+definition.m:hidden_track|play.key_under_cups|Hidden object tracking|隐藏目标追踪|Track a concealed target as its container changes position.|容器换位时跟踪被隐藏的目标。
+definition.m:ball_pass|play.last_catch|Ball passing|传球|Direct the held ball to a teammate to transfer possession.|把球传给队友以转交控球权。
+definition.m:subtraction|play.last_match|Subtraction game|轮流取物|Alternate removing legal quantities from a shared pile.|双方轮流从同一堆物体中取走允许的数量。
+definition.m:party_setup|play.linkbound|Party configuration|队伍配置|Select or arrange a party and its abilities before an encounter.|在遭遇开始前选择或安排队员及能力。
+definition.m:steer_shot|play.magma_arc|In-flight trajectory control|弹道中途控制|Alter an already launched projectile's trajectory through further player input.|发射后通过额外操作改变投射物轨迹。
+definition.m:nonogram|play.mini_nonogram|Run-length deduction|数织推理|Infer occupied grid cells from ordered row and column run lengths.|根据行列有序的连续格数推断占用位置。
+definition.m:prime_zone|play.neon_spray|Surface priming|区域预涂引爆|Prepare an area by coating it before triggering its effect.|先在区域涂覆材料，再触发相应效果。
+definition.m:type_target|play.night_shift_rx|Prompt transcription|提示文本录入|Reproduce displayed text to perform the corresponding action.|按原样输入提示文本以执行对应动作。
+definition.m:abstain|play.no_response_test|Sustained input inhibition|全程禁止按键|Withhold an action throughout a specified observation period.|在给定的观察期内始终不触发某项操作。
+definition.m:odd_one|play.odd_patch|Odd-one-out selection|异项辨认|Identify the item that differs from the rest of a set.|从一组对象中识别与其余对象不同的项。
+definition.m:fold|play.one_fold_letter|Fold prediction|折叠对称预判|Predict which fold axis maps one point onto another.|预测使两点重合的折叠轴。
+definition.m:stack_drop|play.ooga_ooga_tower|Stack placement|落块堆叠|Release a traversing piece to place it on the existing stack.|适时释放横向移动的拼块，将其叠放到已有结构上。
+definition.m:orbit_lane|play.orbit|Orbit switching|轨道环切换|Move between orbital paths to avoid incoming obstacles.|在不同环形轨道间移动以避开来袭障碍。
+definition.m:halt|play.ozone_dash|Selective movement stop|局部停步|Temporarily halt an automatically moving actor while external hazards continue.|暂停自动前进的角色，同时外部障碍仍在变化。
+definition.m:peg_jump|play.peg_garden|Peg jump|跳子越位|Jump a piece over a neighboring piece into a legal destination.|棋子越过相邻棋子跳到合法位置。
+definition.m:substitute|play.pixel_pennant|Roster substitution|场上替补|Replace active team members with reserve players during play.|在比赛中用替补换下场上队员。
+definition.m:sling|play.pocket_curling|Drag and release launch|拖拽发射|Set a launch vector with a drag gesture and release to propel an object.|拖动设定发射向量，松开后推出物体。
+definition.m:station_swing|play.reef_bistro|Swing between stations|摆动移位|Use a swinging movement to transfer between fixed destinations.|利用摆动在固定位置之间移动。
+definition.m:timed_release|play.rooftop_rumble|Timed release|松键时机判定|Judge the release edge of an input against a target moment.|按照松键时刻与目标时刻的差距作出判定。
+definition.m:dial|play.safe_dial|Combination dial|密码拨盘|Rotate and stop a dial according to an ordered sequence of directions and values.|按指定的方向和数值序列旋转并停住拨盘。
+definition.m:same_change|play.same_or_shift|Successive comparison|相邻刺激比较|Judge whether a new stimulus matches the preceding one.|判断新出现的刺激与前一次是否相同。
+definition.m:overlap|play.shadow_pair|Shape overlap|图形重叠匹配|Manipulate shapes to increase their shared area.|移动图形以增加共有面积。
+definition.m:program|play.siege_deck_2d|Programmed action slots|行动预编排|Commit a sequence of actions to ordered slots for subsequent execution.|把动作依次放入槽位，确认后按顺序执行。
+definition.m:drawn_shape|play.snowfall_draw|Drawn geometry|绘制实体|Draw a shape that becomes a functional object in the play space.|绘制一个形状，使其成为场景中有实际作用的物体。
+definition.m:weapon_restore|play.ssitgim|Weapon-based resource recovery|武器回能|Use a designated weapon to restore a spendable resource.|使用指定武器恢复可消耗的资源。
+definition.m:align|play.stamp_register|Placement accuracy|放置精度判定|Measure deviation between placed and reference positions or outlines.|测量放置位置或轮廓相对于参照的偏差。
+definition.m:excavate|play.strata_keepers|Layer excavation|逐层发掘|Remove surface layers to expose buried content.|逐层移去表面材料以显露埋藏物。
+definition.m:move_budget|play.three_switches.budget|Move budget|步数限制|Track committed moves against a fixed allowance.|按固定额度记录已提交的移动步数。
+definition.m:conditional_clock|play.todays_best_spot|State-gated clock|按状态计时|Advance a gameplay clock only while designated states are active.|只在指定状态下推进游戏时钟。
+definition.m:detent|play.wheel_steps|Discrete wheel input|滚轮刻度输入|Match a requested count of discrete wheel steps.|按要求输入指定数量的离散滚轮刻度。
+definition.m:audio_direction|play.whisper_compass|Directional sound recognition|声源方向辨认|Identify the direction indicated by an audio cue.|根据声音线索辨别方向。
+definition.m:photo|play.whispers_of_the_wild|Photography scoring|摄影评分|Score a captured image using its subject or framing.|根据画面主体或构图为照片评分。
+definition.m:tactical_pause|play.xl001_edens_debt|Tactical pause|战术暂停|Suspend simulation while choosing commands, then resume to observe their effects.|暂停模拟以选择指令，恢复后观察结果。
+definition.m:undo_move|passage.a:chameleon_slide.L598-L618|Action undo|撤销操作|Restore the state preceding a committed change using an action history.|使用操作历史恢复一次已提交更改之前的状态。
+definition.m:hint_tier|passage.a:fable_knot.L270-L284|Progressive hints|分级提示|Reveal increasingly specific assistance on successive requests.|每次请求时提供更明确一层的提示。
+definition.m:streak_feedback|passage.a:bloom_or_weed.L273-L290|Cosmetic streak feedback|连续成功表现反馈|Show consecutive success without modifying the score or reward rate.|展示连续成功的表现，不改变分数或奖励倍率。
+definition.m:pierce|passage.a:chroma_bastion.L142-L161|Projectile piercing|弹体贯穿|A projectile can pass through a hit target to affect another.|投射物击中目标后仍可穿过并影响下一个目标。
+definition.m:intent|passage.a:four_of_the_depths.L234-L237|Enemy intent preview|敌方意图预览|Expose an opponent's planned action and target before execution.|在执行前显示对手计划采取的行动及目标。
+definition.m:line_build|play.anomaly_factory|Transport line construction|运输线铺设|Place or reconnect transport lines along a grid.|在网格上铺设或重新连接运输线路。
+definition.m:grid_move|play.gateline_2d|Tactical repositioning|战术移位|Move the active unit to a valid position before resolving its action.|当前行动单位先移至合法位置，再结算其行动。
+definition.m:horse_mount|play.wind_winter_camp|Mount for riding|骑乘上马|Mount an animal to travel under riding controls.|骑上动物后通过骑乘操作移动。

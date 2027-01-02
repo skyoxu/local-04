@@ -6,7 +6,9 @@
 
 [39 套机制骨架、44 份类型指南与 16 套组合对照](kb/mechanics/README.md) · 仅供本地查询，H2 保持关闭。
 
-[离线发布包与校验命令](kb/releases/README.md) 包括 GDD v1 和 Capability v2.0 至 v2.6，各自提供创作与隔离评测两种模式。
+[R5 机制检索](kb/capabilities/l2r1/QUERY.md) · [English](kb/capabilities/l2r1/QUERY.en.md) · [版本清单](kb/releases/l2-query-v1.json)。在 Local 04 根目录使用 `query.py` 查询 v2.6 至 v2.14 的双语定义、场景实例及依赖关系。
+
+[离线发布包与校验命令](kb/releases/README.md) 包括 GDD v1 和 Capability v2.0 至 v2.14，各自提供创作与隔离评测两种模式。
 
 在 Windows 上用 Python 3.11 或更高版本打开 [离线知识库](kb/README.md)。检索、重开和查看来源只需 Python 标准库。运行样例另需 Godot。模板和条目的采用由目标项目决定。
 

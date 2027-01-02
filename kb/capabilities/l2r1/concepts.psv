@@ -1,0 +1,115 @@
+action|jump|jump,jumps,jumping,jumped,leap,leaping,leaps,hop,hops,hop off|跳跃,起跳,跳起,跳,弹跳
+condition|air|in midair,in mid air,airborne,midair,mid air,in the air,while aloft,after leaving the ground,aerial,air jump,air dash,in flight|天上,空中,离地,离开地面,半空,腾空,未落地,尚未落地
+condition|again|again,another,second jump,extra jump,double jump,additional jump,one more,twice,second time|再跳,额外,再次,第二次,再发动,再来,二段,二连跳,空中补跳,二次跳,跳第二次,再起跳,两次,另一次,再进行
+object|wall|wall,walls,vertical surface|墙壁,墙面,墙,墙体
+object|ground|ground,floor,landing,land,lands,grounded|地面,地板,落地,着地
+condition|contact|touch,touching,touches,contact,collide,collision,collides,bump|接触,碰到,触碰,撞到,相撞,碰撞,触墙,碰墙
+condition|held|hold,held,holding,keep pressing,press and hold,how long|长按,按住,持续按住
+action|release|release,releasing,released,let go|松手,松开,释放,放开,抬起
+object|height|height,apex,how high,higher|高度,最高点,跳得更高,跳得越高,跳多高,更高,跳高
+object|platform|platform,platforms,ledge,ledges|平台,台阶,边缘
+object|gravity|gravity,gravitational|重力,引力
+action|move|movement,moving,move,moves,walk,walking|移动,行走,移动中,走动
+action|dash|dash,dashes,dashing,lunge,burst movement|冲刺,突进,突刺,疾冲
+action|dodge|dodge,dodging,evade,evading|闪避,躲避,闪躲
+action|roll|roll,rolling,dodge roll|翻滚,滚动
+effect|invincible|invincible,invulnerable,invulnerability,invincibility,i frames,iframes,damage immunity|无敌,免疫伤害,免伤帧,不受伤害
+action|sprint|sprint,sprinting,run faster|疾跑,奔跑,加速跑
+action|climb|climb,climbing,ascend|攀爬,爬墙,攀登
+action|swim|swim,swimming|游泳,游动
+action|push|push,pushing,shove|推动,推开,推箱
+action|pull|pull,pulling,drag,dragging|拉动,拖动,牵引
+condition|automatic|automatic,automatically,auto,without an explicit attack input,without pressing,without input,without manual input,without clicking,on its own,by itself|自动,自行开火,自行射击,自己开火,自己射击,自行攻击,无需玩家逐次,无需手动
+action|attack|attack,attacks,attacking,strike,strikes,hit an enemy,engages,fire,fires,shoot,shoots,shooting|攻击,出手,开火,打击,发动攻击,普攻,射击,进攻
+action|shot|shot,shots,fire,fires,firing,fired,shoot,shoots,shooting|射击,开火,发射,射出,炮击
+object|weapon|weapon,weapons,gun,guns|武器,枪械,枪支
+object|target|target,targets,targeted,targeting,locking on,lock on,aim at|目标,对象,锁定,锁敌,索敌,瞄准敌
+condition|range|range,range check,reach,within reach,close enough,attack distance,radius|范围,距离,射程,攻击半径,够得着
+object|enemy|enemy,enemies,foe,foes,hostile,opponent,opponents|敌人,敌方,对手,怪物,敌军
+object|ally|ally,allied,allies,teammate,teammates,friendly units|友方,队友,友军
+object|turret|turret,turrets,tower,towers|炮塔,防御塔,箭塔,炮台
+object|cooldown|cooldown,cooldowns,cooling down,cool down,recharge interval,recovery,recovering,recovers,lockout|冷却,恢复时间,冷却时间,恢复使用,补充计时,暂时不可用
+condition|shared|shared,share,shares,common,pooled,global,all turrets|共享,公共,共用,全局,所有炮塔
+condition|individual|only the firing,only the shooter,individual,independently,per turret,own cooldown|单独,各自,独立,仅开火,只有开火,单体
+effect|damage|damage,damages,damaging,hurt,hurts,lose hp,loses hp,health loss|伤害,造成伤害,受伤,掉血,扣血,失血,损伤
+effect|heal|heal,heals,healing,restore health,regain health,restore hp,regenerate health|治疗,回血,恢复生命,恢复血量,回复生命
+object|health|health,health points,hp,hit points,life bar|生命值,生命,血量,血条,掉血,扣血
+condition|periodic|periodic,periodically,over time,per second,each second,each tick,each turn,every second,every turn,at regular intervals|每秒,每隔,持续,周期,每回合,逐秒,定期
+object|poison|poison,poisoned,toxic,venom|中毒,毒素,毒性
+object|shield|shield,shielding,barrier,shields|护盾,屏障,护甲
+effect|absorb|absorb,absorbs,absorbing,soak,soaks|吸收,抵消,抵挡,抵扣
+action|block|block,blocks,blocking,guard,guarding|格挡,防御,阻挡
+action|parry|parry,parries,parrying,deflect,deflects|招架,弹反,偏转
+effect|stun|stun,stuns,stunned,stagger,hitstun|眩晕,晕眩,硬直
+effect|knockback|knockback,knock back,push back,knocked back|击退,击飞
+object|critical|critical hit,critical,crit|暴击,致命一击
+object|ammo|ammo,ammunition,bullets,rounds,magazine|弹药,子弹
+action|reload|reload,reloading,magazine|换弹,装填,装弹,弹匣,上弹
+object|projectile|projectile,projectiles,bullet,missile|弹体,投射物,抛射物
+action|aim|aim,aims,aiming,reticle|瞄准,准星
+object|inventory|inventory,backpack,bag,carry capacity|背包,物品栏,满包,携带容量
+condition|full|full,capacity,limit,excess,no space,out of space,filled up,too much|已满,包满,满包,容量,上限,空间不足,没有空位,携带量
+object|item|item,items,loot,pickup,pickups|物品,道具,掉落物,战利品
+action|pickup|pickup,pick up,picked up,collect,collecting,collects|拾取,捡起,捡到,捡取,收集
+effect|reject|reject,rejects,refuse,refuses,deny,denied|拒收,拒绝,不入包,不拾取,禁止入包
+effect|destroy|destroy,destroys,destroyed,delete,discard permanently|销毁,删除,消失
+object|card|card,cards,playing a card,playing cards|卡牌,出牌,打牌,一张牌,手牌,抽牌,弃牌
+action|playcard|play a card,play cards,playing a card,playing cards,card play,card costs|打出,出牌,打牌,使用卡牌
+object|energy|energy,mana,action points,action resource,charge,power bank,stamina|能量,充能,耗能,行动点,行动资源,法力,魔力,体力,储量
+object|stamina|stamina,endurance,exertion|耐力,体力
+effect|spend|cost,costs,costing,pay,consume,consumes,consuming,spend,spends,uses up,drains,debit,debits,deduct,reduces|消耗,耗费,耗能,扣减,扣除,花费,支付,扣掉
+effect|restore|restore,restores,regenerate,regenerates,replenish,replenishable,refill,recharge|恢复,回复,再生,补充,补满
+action|draw|draw,draws,drawing|抽牌,抽取,摸牌,抽一张
+action|discard|discard,discards,discarding|丢弃,弃牌,弃掉
+object|deck|deck,decks,draw pile|牌库,抽牌堆,牌组,卡组
+object|hand|hand,in hand|手牌
+action|shuffle|shuffle,reshuffle,shuffled|洗牌,洗入,洗回
+action|craft|craft,crafting,combine,combine ingredients|合成,制作,制造
+effect|unlock|unlock,unlocks,unlocked,grant access|解锁,开放,开启
+object|boss|boss,bosses|首领,头目,关底,魔王
+object|key|key,keys|钥匙,钥匙串
+object|dream|dream,dreams,nightmare,nightmares|梦境,噩梦,梦中
+object|world|world,worlds|世界,区域
+object|level|level,levels,stage,stages|关卡,等级
+action|defeat|defeat,defeats,defeated,kill,killing,kills,slay|击杀,击败,战胜,消灭
+effect|death|death,die,dies,dead,killed|死亡,阵亡,身亡,丧命
+action|spawn|respawn,respawns,spawn,spawns,spawning|生成,刷新,重生,复活
+object|experience|experience,xp,experience points|经验值,经验
+action|upgrade|upgrade,upgrades,upgrading,level up,leveling up|升级,强化,提升等级
+object|score|score,scoring,points|得分,分数,积分
+action|buy|purchase,buy,buying,bought|购买,买入
+object|money|gold,currency,money,coins|金币,货币,金钱,硬币
+object|grid|grid,cell,cells,tile,tiles|网格,棋盘,格子,地块,方格
+object|turn|turn,turns,turn based|回合,轮次
+condition|time|timer,time limit,deadline,timeout,countdown|时间限制,倒计时,超时,限时,计时器
+effect|reset|reset,resets,resetting,refreshed|重置,刷新次数,恢复次数
+object|checkpoint|checkpoint,checkpoints,save point|检查点,存档点,复活点
+action|save|save,saves,saving|保存,存档
+action|pause|pause,pausing,paused|暂停,停止计时
+condition|random|random,randomized,randomly|随机,随机化
+action|choose|choose,choice,choices,select,pick one|选择,挑选,选取
+object|dialogue|dialogue,conversation,dialog,conversations|对话,交谈
+object|quest|quest,quests,mission,missions|任务,委托
+object|questgate|prerequisite,prerequisites,requirement,requirements|前置条件,必要条件,前提条件
+action|stealth|stealth,sneak,sneaking,hide,hiding|潜行,隐身,躲藏
+object|vision|sight,vision,line of sight,field of view|视野,视线,可见范围
+object|sound|sound,audio,noise|声音,声源,音效,噪声
+action|detect|detect,detected,detection,spot,notice|发现,检测,察觉,侦测
+object|door|door,doors,gate,gates|门扉,闸门,大门,门锁
+object|combo|combo,combos,chain attack|连击,连招,连段
+effect|slow|slow,slows,slowed,slowing|减速,变慢,降低移速
+action|teleport|teleport,teleports,teleportation,blink|瞬移,闪现,传送
+object|distance|distance,nearby,proximity|距离,附近,邻近
+condition|low|low,reduced,lower|低重力,低血量,降低,低于
+condition|within|in range,within range,within reach,within a defined reach,in attack range,close enough|距离内,射程内,范围内,够得着
+action|acquire|lock on,select a target,acquire,acquires,automatic targeting,auto targeting,lock onto,auto aim,automatically targets|自动选择,自动选取,选取目标,锁定,锁敌,索敌,自动瞄准
+effect|area|area,radius,area of effect,aoe,blast radius,all nearby,around it,cone|范围内所有,多个目标,影响范围,作用范围,半径,范围伤害,周围所有,区域伤害
+object|blast|bomb,bombs,explosive,explosion,blast,explodes|炸弹,爆炸,引爆,爆破
+condition|empty|empty,exhausted,runs out,run out,depletion,depleted,reach zero,at zero|打光,用光,耗尽,空了,归零,为零,降为零
+effect|failure|failure,lose the game,game over,defeat,loses the game|失败,游戏结束,落败,输掉
+object|cover|cover,concealment,obstacle|掩体,遮蔽,障碍物
+condition|nearby|approach,approaching,near,nearby,within range,in range|附近,靠近,接近,周围,射程内
+action|return|refund,refunds,refunded,return cost,returns the cost|返款,退款,返还,退还
+action|cancel|cancel,canceled,cancelled,cancels,abort|取消,撤销,中止
+object|production|build queue,crafting queue,production queue,crafting,order|生产队列,制造队列,在建订单,建造,生产
+condition|press|press,pressing,button,tap,input|按下,按键,输入,点击,轻按

@@ -1,0 +1,19 @@
+claim.action.recharge@0.2.0|12d03b6e6cce35c88793c6220bb909fcaf26fefe1fbae3c39af400f25815897d|zh|冷却时间|可重复使用的动作一经激活便暂时不可用，直到其计时的冷却期结束。
+claim.atom_active_frames.busy@0.2.0|6e3b3997e16a528654d97e730cc149389ec285b2e067854c2f83cf77beb7c9c7|zh|忙碌时忽略攻击|单位处于非空闲状态时，忽略攻击请求。
+claim.atom_active_frames.once@0.2.0|4cc4b11b0d3f30a86cc71ac1e442387b0f34c54df15ba6afbb0dcb235fc6ccae|zh|单次挥击命中上限|每次挥击最多计一次命中。
+claim.atom_active_frames.range@0.2.0|e9fdcf11d19a3558a50fafd5f7424e3f146da751a8c911b9c60e8fdb94c66edb|zh|有效帧距离判定|只要在任一攻击有效帧内目标处于 atk_range 范围内，即计为命中。
+claim.atom_active_frames.windup@0.2.0|6b5fbe96579466c9cd2019144bb0b9775d59d2943ff7ff0e767af3970bcd795a|zh|攻击前摇|攻击开始后，锁定的前摇阶段不会命中目标。
+claim.atom_attack_cooldown.debit@0.2.0|495c316ecfb793a1009bfa5383ef403df369ff7acecf3238087bd287476ac071|zh|共享储备扣费|请求获准后立即从公共储备中扣除 shot_cost。同一帧内的后续请求按扣减后的能量判定。
+claim.atom_attack_cooldown.grant@0.2.0|200f5c22c8d42e9870cc09b3b16e68c50b699a17042562636f9b27342b1c0d7c|zh|开火授权|当且仅当共享储备足以支付且提出请求的炮塔已恢复时，批准请求。否则拒绝。
+claim.atom_attack_cooldown.recovery@0.2.0|3a6ccb54a290bf5bd1a520bb5c805c9f5641937b5fdad93378da8fa725467c5d|zh|炮塔独立冷却|开火后，只有开火的炮塔须等待 turret_cooldown 秒游戏时间才能再次开火。其他炮塔各自的冷却状态保持不变。
+claim.combo.resale.1@0.1.0|9120282a2627678394ef2d2d41cbd8a81c59237248f49756f1cc6273eea13f11|zh|转售计价基准|以基础价格为基准计算转售比例。
+claim.combo.resale.2@0.1.0|27f5b25db401760e1f9d54d4de2fa637f48520e32c0982e7c644b394e08d97fe|zh|升级物品定价|须明确决定升级后物品的计价方式。
+claim.combo.resale.3@0.1.0|d24771dd8a25d8ad3e75a95c7ccba577b06f1190abbc6fb01a6f29c58f3bcbe9|zh|出售与入账一致性|若出售和入账未作为不可分割的一次操作完成，可能发生重复处理。
+claim.combo_boss.range@0.2.0|d36ea709757a96d37e45c30b74dbc899e43afae69b8e1dbcf246fc8e3f1a615f|zh|攻击距离限制|在 attack_range 范围外发动攻击会导致本局失败。
+claim.combo_boss.recovery@0.2.0|11557bfe1bd085b8c28f6a135e936aad183e23c0c3079391f4c05e40b6662321|zh|攻击恢复期|攻击后武器需等待 cooldown 秒才能恢复，提前再次攻击会导致本局失败。
+claim.combo_boss.stagger@0.2.0|02c30f7b4d40e114b0644d5f8c385d2d9cbf634631fd35f5021077d246b8b14e|zh|首领硬直|首领在硬直期间不得行动，硬直被刷新时也一样。
+claim.combo_boss.switch@0.2.0|6a15ba1e431481bf13bd245bbe7f2b2c2202e73ed70643326b6ea1e13eca66a0|zh|切换锁定目标|威胁值小幅波动时保持当前锁定，仅在其他目标明显领先时切换。
+claim.hand.discard@0.2.0|8bb3f07b665a7e75a6221121e60992550de7f4b0fd133d0159c98ce9a7e6d64c|zh|每回合弃牌或消耗|在《杀戮尖塔》中，每回合都会弃掉或消耗卡牌。
+claim.hand.draw@0.2.0|13af6d9ca7017b6634bedb9ed428de2b2083805f82e782c9c46c0808cf968e22|zh|回合抽牌|在《杀戮尖塔》的回合中，从牌组抽牌并加入容量有限的手牌区。
+claim.inventory.destroy@0.2.0|713b97e4bfceeb30c98443455f0a9cac90e46c1e32f8371db827199b17a047e0|zh|销毁超量奖励|背包溢出时移除多余奖励，使其无法再次领取。
+claim.inventory.reject@0.2.0|9c32480678e8d92ac50c006555d683ccf8b1fdea1ebd9816535aae9329b05aa8|zh|满容量拒收|没有剩余空间时，收到奖励也不会增加背包中的物品数。

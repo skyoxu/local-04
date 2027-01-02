@@ -1,0 +1,193 @@
+play.abyssal_chain.victory|definition.m:victory_route|After victory, descend to floor 16, surface at the Drydock or return to the title.|胜利后可下潜至第 16 层、浮出水面返回干船坞或回到标题画面。|L786-L790|-
+play.abyssal_chain|definition.c:reaction_network|Trigger a chain reaction while diving.|潜水时触发连锁反应。|L29-L31|-
+play.afterglow.damage|definition.o:invincibility_frames|Ignore eligible hits during immunity frames.|无敌帧内忽略相应命中。|L209-L217|-
+play.afterglow.damage|definition.o:health|Resolve Integrity loss and lethal terrain separately.|分别处理耐久损失和致命地形。|L209-L217|-
+play.afterglow|definition.m:auto_fire|Reposition near the weak zone while the stance fires automatically.|在弱点附近走位，当前姿态自动开火。|L26-L38|-
+play.afterglow_network|definition.g:loadout-customization|Select a weapon or tool and consumables at the operating base.|在行动基地选择武器或工具以及消耗品。|L38-L51|-
+play.alias_alchemy_shop|definition.o:idle_income|Claim accumulated offline earnings on returning to the shop.|返回商店时领取离线积累的收益。|L27-L40|-
+play.anomaly_factory|definition.c:buffer|Block barrel output until a destination is free.|出口被占用时阻塞桶的输出。|L293-L299|-
+play.anomaly_factory|definition.c:merge|Only one incoming barrel can enter the common output at a time.|同一时刻仅一个桶可进入共用出口。|L357-L359|-
+play.ashen_citadel|definition.g:real-time-unit-command|Issue orders to the selected group during battle.|战斗中向选中的队伍下达指令。|L41-L51|-
+play.ashen_citadel|definition.o:minimap|Read the threat on the minimap.|在小地图上查看威胁。|L41-L51|-
+play.backwalker_camp|definition.c:reset_scope|Some discoveries survive the reset while volatile progress is cleared.|重置时保留部分发现，清除临时进度。|L296-L298|-
+play.beat_bistro|definition.c:window|Resolve an eligible falling card only once.|每张可判定的下落卡片只结算一次。|L162-L169|-
+play.beat_bistro|definition.c:refocus|After focus returns, wait for physical key release.|恢复焦点后等待实体按键释放。|L249-L253|-
+play.beat_bistro|definition.o:note_lane|Match falling cards to lane keys.|用轨道对应按键匹配下落卡片。|L50-L64|-
+play.beat_reroute|definition.m:route_edit|Catch fragments at the line to change the route.|在捕获线上接取碎片以改变路线。|L39-L53|-
+play.beatstorm|definition.o:beat_matching|Align shots with the musical cue.|根据音乐提示调整射击时机。|L43-L56|-
+play.bin_bit.stats|definition.m:accuracy|Count correct, wrong and timeout outcomes in the session denominator.|本局准确率的分母包括正确、错误和超时次数。|L248-L257|-
+play.bin_bit|definition.m:classify|Classify the icon by direction before expiry. Count wrong inputs and timeouts separately.|在时限内按方向将图标分到对应侧，答错和超时分别计数。|L46-L57|input.sort_side,input.timed_sort,input.expiry
+play.blackout_dispatch|definition.m:allocation|Place two tokens on different bars and inspect projected values.|把两枚代币放在不同状态条上并查看预期结果。|L39-L54|-
+play.blink_count|definition.m:flash_count|Count the circle flashes and submit a number.|数出圆形闪烁次数并提交数字。|L21-L30|-
+play.bloom_or_weed|definition.m:go_nogo|Act on blooms and ignore weeds.|花朵出现时操作，杂草出现时不操作。|L40-L54|-
+play.borrowed_faces_2d|definition.g:disguise-infiltration|Select a borrowed identity to infiltrate a district.|选择借来的身份潜入街区。|L53-L67|-
+play.centerline|definition.m:moving_stop|Stamp as the marker approaches the center.|标记接近中心时按键定点。|L34-L46|-
+play.chalk_escape|definition.m:trace|Trace the chalk route through the maze.|沿迷宫路线描线且不碰墙。|L41-L54|-
+play.chameleon_slide|definition.c:slide_step|Resolve the slide before advancing the world by a step.|滑行结束后世界推进一步。|L63-L64|-
+play.chord_snap|definition.m:chord|Press the displayed pair together after both keys are released.|两键都已释放后同时按下指定组合。|L27-L39|-
+play.chroma_bastion|definition.m:role_shift|Switch from Painter to Gunner and back during the defense.|防守时从画师切到炮手再切回。|L23-L36|-
+play.chromashade|definition.m:shadow_platform|Rotate the beam and resize shadows before jumping.|转动光束并调整影子平台长度，再起跳。|L54-L69|-
+play.cloud_cast|definition.m:hook_set|Set the hook on the splash cue and then reel.|看到水花提示后提竿，再收线。|L58-L74|-
+play.clue_lock|definition.c:symbol_feedback|Submit a symbol combination for exact and misplaced counts.|提交符号组合，获得同位和异位匹配数量。|L21-L21|-
+play.cold_case_archive|definition.c:documents|Distinguish contradictory fields from missing evidence.|区分字段矛盾与证据缺失。|L217-L221|-
+play.cold_case_archive|definition.c:question|Use evidence to unlock a question within the slot budget.|用证据解锁问题并受提问次数限制。|L292-L305|-
+play.color_flood|definition.m:flood|Expand the outlined region by selecting a boundary color.|选择边界颜色扩大轮廓内区域。|L20-L29|-
+play.crate_corner|definition.o:sliding_block|Push the crate to a marked goal tile.|将箱子推到目标格。|L41-L58|-
+play.cursor_pursuit|definition.m:track_pointer|Follow the moving circle with the cursor.|让指针持续跟随移动圆圈。|L28-L38|-
+play.dh001_echo_gate_guild|definition.o:trading|Trade during guild settlement after returning from an expedition.|远征返回后在公会结算阶段进行交易。|L72-L74|economy.trade
+play.echo_three|definition.o:sequence_memory|Watch a panel pattern and reproduce the sequence.|观察面板图案并按顺序复现。|L43-L56|-
+play.equal_slice|definition.m:cut_area|Slice the shape and compare its two areas.|切开图形并比较两部分面积。|L25-L36|-
+play.fable_knot|definition.m:preview|Hold preview to inspect a direction, then commit the move.|按住预览键查看方向结果，再提交移动。|L30-L46|-
+play.fogfall_delivery|definition.m:route_commit|Carry out a committed route one node at a time.|按节点逐段执行已提交航线。|L24-L34|-
+play.four_of_the_depths|definition.m:expedition_order|Choose the next unfinished expedition from the base.|从据点选择下一场未完成的远征。|L31-L48|-
+play.gateline_2d|definition.g:turn-based-grid-strategy|Activate units in tactical rounds on the grid.|按战术回合激活网格上的单位。|L25-L38|-
+play.gateline_2d|definition.c:displacement|Resolve forced movement against obstacles and refresh threats.|依据障碍处理强制位移并刷新威胁。|L127-L133|-
+play.golem_workshop|definition.o:dash|Dash when the gaps between bullets close.|弹幕空隙消失时冲刺。|L45-L60|-
+play.grand_atelier_2d|definition.m:nesting|Rotate and nest garment pieces on the cutting board.|旋转衣片并在裁剪板上排料。|L51-L64|-
+play.greedy_die|definition.m:bank_score|Bank the running total or roll again and risk a bust.|把当前分数存下，或再掷一次承担爆掉的风险。|L34-L43|-
+play.half_beat_bell|definition.m:midpoint|Predict the halfway point between bell tones.|预判两次铃声的时间中点。|L34-L44|-
+play.harukaze_student_council_casebook|definition.c:history|Keep historical reading records separate from current route progress.|区分历史阅读记录与当前路线进度。|L869-L869|-
+play.hell_casino|definition.m:staffing|Place dealers in table slots before automated operation.|营业前将荷官放进赌桌工位。|L55-L69|-
+play.hidden_spot|definition.m:location_memory|Select the cell that was previously lit.|选出之前亮起的格子。|L39-L47|-
+play.key_under_cups|definition.m:hidden_track|Follow the cup holding the key through swaps.|交换杯子时跟踪藏有钥匙的杯子。|L36-L46|-
+play.last_announcement|definition.c:conditional|Resolve an available choice against state acquired earlier.|根据先前状态结算仍可选择的选项。|L923-L926|-
+play.last_catch|definition.m:ball_pass|Choose a pass or a throw during the court exchange.|持球时选择传球或投掷。|L30-L40|-
+play.last_match|definition.m:subtraction|Take one or two matches per turn.|每回合取一根或两根火柴。|L43-L56|-
+play.lighthouse_mirrors|definition.c:mirror_face|Distinguish reflective and absorbing faces.|区分镜子的反光面和吸收面。|L31-L31|-
+play.lighthouse_mirrors|definition.o:mirror_light_reflection|Rotate a mirror to complete the beam path.|旋转镜面接通光路。|L40-L53|-
+play.linkbound|definition.m:party_setup|Configure the party and skills at the Link Hub.|在连接枢纽配置队伍与技能。|L21-L33|-
+play.magma_arc|definition.m:steer_shot|Resize the arrow during flight to bend its fall.|飞行中调整箭矢大小以改变下落轨迹。|L47-L60|-
+play.magnet_dock|definition.c:polarity_flip|Toggle attraction and repulsion to brake near the dock.|切换吸引和排斥，在停靠点附近减速。|L7-L9|-
+play.mini_nonogram|definition.m:nonogram|Reconcile row and column clues to fill the puzzle.|综合行列提示填格。|L34-L45|-
+play.mobile_balance|definition.c:origin_vacancy|Treat the lifted weight's original hook as vacant during preview.|预览时视提起砝码的原挂钩为空。|L105-L105|-
+play.mobile_balance|definition.o:physics_weight_puzzle|Move weights between hooks to balance the mobile.|调整挂钩上的砝码使悬挂装置平衡。|L26-L37|-
+play.neon_spray|definition.m:prime_zone|Allocate paint across zones and decide when to ignite.|在多个区域分配涂料并决定点燃时机。|L44-L57|-
+play.night_shift_rx|definition.m:type_target|Type symptom words for the selected patient.|为选定的病人输入症状词。|L24-L36|-
+play.no_response_test|definition.m:abstain|Avoid pressing Space throughout the sequence.|整个信号序列中不按空格。|L54-L76|-
+play.odd_even_flash|definition.m:classify|Classify each displayed number as odd or even without an individual deadline.|逐个判断奇偶性，单个数字没有独立时限。|L41-L52|-
+play.odd_patch|definition.m:odd_one|Choose the mismatching patch.|选出不同的色块。|L39-L52|-
+play.one_fold_letter|definition.m:fold|Choose among three candidate axes for the shown points.|从三个候选轴中选择能使两点重合的折轴。|L21-L39|-
+play.one_segment_equation|definition.c:segment_equation|Move one lit segment to repair the equation.|移动一个亮段修复等式。|L39-L43|-
+play.ooga_ooga_tower|definition.m:stack_drop|Drop a moving block onto its support.|将横移中的方块落到支撑物上。|L49-L70|-
+play.orbit|definition.m:orbit_lane|Switch rings as a hazard approaches.|障碍靠近时切换轨道环。|L49-L66|-
+play.ozone_dash|definition.m:halt|Stop the marker to wait for an opening.|让标记暂停移动以等待空隙。|L45-L58|-
+play.pancake_prefix|definition.c:prefix_reverse|Flip a leading portion of the array to approach the target order.|翻转数组前缀以接近目标顺序。|L7-L8|-
+play.peg_garden|definition.m:peg_jump|Select a straight jump over a neighboring peg.|选择一条跨过相邻棋子的直线跳步。|L29-L50|-
+play.pixel_pennant|definition.m:substitute|Make substitutions as fatigue rises between innings.|随着疲劳累积在局间换人。|L38-L58|-
+play.pocket_curling|definition.m:sling|Drag and release a curling disc toward the target.|拖动并松开，把冰壶射向目标。|L48-L65|-
+play.rainbow_hoof|definition.o:radial_menu|Choose a mood-appropriate bonding action from the action wheel.|从操作轮盘选择符合当前心情的互动。|L25-L35|-
+play.rainwright|definition.g:mid-level-checkpoint|Return to the last checkpoint streetlamp after death.|死亡后回到上一盏已激活的检查点路灯。|L25-L37|-
+play.reaction_test|definition.c:false_start|React to green and avoid an early press.|见绿后反应，避免抢按。|L47-L47|-
+play.reef_bistro|definition.m:station_swing|Swing to the next station using directional input.|用方向输入摆向下一个工位。|L19-L29|-
+play.rhythm_of_response|definition.o:rhythm_timing|Echo rhythmic phrases for a timing judgment.|按节奏复现乐句并判定时机。|L65-L78|-
+play.rooftop_rumble|definition.m:timed_release|Release in the defense window at impact.|在攻击命中前的防御窗口内松键。|L53-L65|-
+play.safe_dial|definition.m:dial|Release within the target zone for each combination step.|每一段密码都要在目标区域松开方向键。|L36-L46|-
+play.same_or_shift|definition.m:same_change|Report whether consecutive symbols differ.|判断连续出现的符号是否不同。|L39-L52|-
+play.seamline|definition.g:character-switch-combos|Change characters to continue the ground-to-air sequence.|切换角色延续从地面到空中的连击。|L26-L40|-
+play.seamline|definition.g:combo-chain-system|Chain strikes within the combat cycle.|在战斗循环内衔接攻击。|L26-L40|-
+play.shadow_pair|definition.m:overlap|Drag the two shapes into alignment.|拖动两个图形使它们的重叠面积增大。|L37-L49|-
+play.siege_deck_2d|definition.m:program|Bind cards to formations and resolve slots one through three.|将卡牌绑定阵型并依次结算一至三号槽。|L40-L57|-
+play.snowfall_draw|definition.m:drawn_shape|Draw a ramp or shield while falling.|下落时画出斜坡或阻挡子弹的盾。|L51-L64|-
+play.ssitgim|definition.m:weapon_restore|Recover spirit power using the spirit sword.|用灵剑恢复灵力。|L35-L53|-
+play.stamp_register|definition.m:align|Drag a stamp and assess its alignment with the outline.|拖动印章并根据参考轮廓判断对齐程度。|L32-L41|-
+play.still_cursor|definition.c:target_dwell|Enter the target circle before the deadline and remain inside.|在时限内进入目标圆并保持在内。|L52-L54|-
+play.strata_keepers|definition.m:excavate|Use controlled tool strokes to uncover the artifact.|控制工具笔触，逐层显露文物。|L57-L76|-
+play.the_librarians_hook|definition.o:grappling_hook|Grapple a shelf to swing or snag a monster.|钩住书架摆荡或抓住怪物。|L26-L34|-
+play.three_letter_delivery|definition.m:type_target|Reproduce the displayed three-symbol prompt.|依次输入显示的三个符号。|L49-L66|-
+play.three_switches.budget|definition.m:move_budget|Count finalized switch actions against the attempt limit.|按已经结算的开关操作计算本次剩余步数。|L113-L119|-
+play.three_switches|definition.c:mask_toggle|Activate a switch to toggle linked lamps.|激活开关翻转关联灯的状态。|L38-L38|-
+play.tile_merge|definition.c:board_merge|Slide the board and merge like tiles.|滑动棋盘并合并同值块。|L38-L41|-
+play.tiny_moving_van|definition.g:grid-placement-puzzle|Pack silhouette pieces into the board until no spaces remain.|放置轮廓拼块直到棋盘没有空格。|L62-L74|-
+play.todays_best_spot|definition.m:conditional_clock|Advance the Sun Clock only in movement or combat.|仅在移动或战斗时推进太阳时钟。|L42-L58|-
+play.toybox_rider|definition.o:variable_jump_height|Hold jump to choose the higher riding line.|按住跳跃键选择更高的行进路线。|L26-L40|-
+play.toybox_rider|definition.o:upgrade_shop|Buy speed or jump tiers between runs.|局间购买速度或跳跃等级。|L26-L40|-
+play.traces_left|definition.g:evidence-deduction-puzzle|Infer a cause from traces gathered with two placed sensors.|根据两个传感器采集的轨迹推断原因。|L54-L75|-
+play.turning_keep|definition.g:perspective-rotation-puzzle|Rotate the room to change traversal paths.|旋转房间改变通行路径。|L43-L57|-
+play.u001_toyfit|definition.g:grid-placement-puzzle|Fit tray pieces to the target silhouette around fixed blocks.|围绕固定方块将托盘中的拼块放进目标轮廓。|L37-L50|-
+play.u003_acting_human_again|definition.g:dialogue-choice-consequences|Observe how a response changes relationships.|观察对话回复如何改变关系。|L48-L62|-
+play.u003_acting_human_again|definition.o:dialogue_choice|Select a response during dialogue.|在对话过程中选择回复。|L48-L62|-
+play.untangled_cords|definition.c:uncross|Drag connected points to remove crossings.|拖动相连的点消除交叉。|L31-L34|-
+play.warm_ascent|definition.o:stamina_movement|Spend Grip while rising and release to recover it.|上升消耗握力，松手恢复。|L51-L72|-
+play.wham_bam_logistics|definition.c:late_dispatch|A late delivery can still earn a reduced payout.|超期送达仍可获得折减报酬。|L21-L21|-
+play.wheel_steps|definition.m:detent|Turn the wheel by the indicated detents.|按指示滚动指定刻度。|L40-L48|-
+play.whisper_compass|definition.m:audio_direction|Listen to the stimulus and choose its direction.|听取提示并选择相应方向。|L25-L38|-
+play.whispers_of_the_wild|definition.m:photo|Approach wildlife, frame the subject and take the shot.|接近野生动物、构图并拍照。|L56-L69|-
+play.wind_winter_camp|definition.o:day_night_schedule|Use the day clock to plan gathering before nightfall.|根据昼夜时钟规划天黑前的采集。|L50-L63|-
+play.xl001_edens_debt|definition.m:tactical_pause|Plan interventions while paused and advance simulation to see changes.|暂停时规划干预，恢复模拟后观察变化。|L51-L67|-
+passage.a:chameleon_slide.L598-L618|definition.m:undo_move|Undo a single turn at rest, restoring the pre-turn snapshot.|静止时撤销一回合，恢复回合开始前的快照。|L598-L618|-
+passage.a:fable_knot.L258-L265|definition.m:undo_move|Restore a successful turn from the current puzzle history.|从当前谜题历史中撤销一次成功的回合。|L258-L265|-
+passage.a:u001_toyfit.L222-L247|definition.m:undo_move|Reverse the most recent action on the puzzle stack.|撤销拼图操作栈顶的动作。|L222-L247|-
+passage.a:grand_atelier_2d.L315-L334|definition.m:undo_move|Undo pattern-line edits on pieces that have not been cut.|撤销未裁剪衣片上的版线修改。|L315-L334|-
+passage.a:fable_knot.L270-L284|definition.m:hint_tier|Unlock one tier of puzzle guidance per request.|每次请求解锁一层谜题提示。|L270-L284|-
+passage.a:bloom_or_weed.L273-L290|definition.m:streak_feedback|Display a streak without changing accuracy, score or dwell.|展示连续成功次数，不改变准确率、分数或停留时间。|L273-L290|-
+passage.a:chroma_bastion.L142-L161|definition.m:pierce|Yellow shots can pierce up to two enemies.|黄色弹最多贯穿两名敌人。|L149-L155|-
+passage.a:chroma_bastion.L142-L161|definition.m:slow|Blue shots briefly reduce enemy speed.|蓝色弹暂时降低敌人速度。|L149-L153|-
+passage.a:four_of_the_depths.L234-L237|definition.m:intent|Enemy cards show the target, predicted damage and execution slot.|敌方卡片显示目标、预期伤害和行动槽。|L234-L237|-
+passage.a:afterglow.L501-L509|definition.g:bench-checkpoint|Rest at a beacon to restore Integrity, autosave and set a respawn point.|在信标休息恢复耐久、自动保存并设置重生点。|L501-L509|-
+passage.a:rainwright.L596-L605|definition.m:lethal|Lethal contact immediately kills the runner.|接触致命物体时角色立即死亡。|L596-L605|-
+passage.a:chroma_bastion.L238-L254|definition.o:dash|Use a dash during movement.|移动时使用冲刺。|L238-L254|-
+passage.a:afterglow.L59-L84|definition.o:double_jump|Second Coil unlocks a second jump that resets on ground or wall contact.|取得第二线圈后可二段跳，接触地面或墙面重置次数。|L59-L84|-
+passage.a:afterglow.L59-L84|definition.o:wall_slide|With Ferro-Grip, hold toward the wall to descend at 4 tiles per second.|取得铁磁抓握芯片后，贴墙并朝墙按住方向键，以每秒四格下滑。|L59-L84|-
+passage.a:afterglow.L59-L84|definition.o:wall_jump|Ferro-Grip enables a wall jump at 12 tiles/s away and 13 tiles/s up.|取得铁磁抓握芯片后可蹬墙跳，水平离墙速度每秒十二格，向上速度每秒十三格。|L59-L84|-
+passage.a:afterglow.L59-L84|definition.o:air_dash|Vector Coil permits one dash per airborne period.|取得矢量线圈后，每次腾空可冲刺一次。|L59-L84|-
+passage.a:afterglow.L59-L84|definition.o:coyote_time|Allow a 0.10 s grace period after leaving the ground.|离地后保留 0.10 秒起跳宽限期。|L59-L84|-
+passage.a:afterglow.L59-L84|definition.o:jump_buffering|Buffer jump input for 0.10 s.|缓存起跳输入 0.10 秒。|L59-L84|-
+passage.a:afterglow.L528-L536|definition.o:pressure_plate|Step on the plate for 0.2 s to toggle a linked mechanism.|踩住压板 0.2 秒切换相连机关的状态。|L528-L536|-
+passage.a:ashen_citadel.L75-L84|definition.o:fog_of_war|Retain explored terrain but hide enemy units and mutable structures outside vision.|视野外保留已探索地形，隐藏敌军与可变建筑。|L75-L84|-
+passage.a:chromashade.L281-L303|definition.o:one_way_platform|Project a horizontal one-way platform with a 12 px standing band.|投射水平单向平台，可站立带宽为 12 像素。|L281-L303|-
+passage.a:chromashade.L1175-L1234|definition.o:coyote_time|Allow a 0.10 s grace period for jumping.|起跳宽限期为 0.10 秒。|L1175-L1234|-
+passage.a:neon_spray.L78-L129|definition.o:coyote_time|Allow jump input on the ground or during the grace period.|在地面或离地宽限期内允许起跳。|L78-L129|-
+passage.a:neon_spray.L78-L129|definition.o:jump_buffering|Honor jump input up to 0.10 s before landing.|落地前 0.10 秒内按下跳跃键仍然有效。|L78-L129|-
+passage.a:neon_spray.L78-L129|definition.o:variable_jump_height|Releasing within 0.12 s caps ascent at 300 px/s.|在 0.12 秒内松键，将上升速度限制为每秒 300 像素。|L78-L129|-
+passage.a:neon_spray.L78-L129|definition.o:double_jump|Air-hop grants one extra jump at 520 px/s while airborne.|腾空时可额外跳跃一次，起跳速度为每秒 520 像素。|L78-L129|-
+passage.a:todays_best_spot.L90-L134|definition.o:one_way_platform|S and Space bypass collision with the current platform for 0.3 s.|同时按 S 和空格，忽略当前平台碰撞 0.3 秒。|L90-L134|-
+passage.a:todays_best_spot.L90-L134|definition.o:air_dash|Grabbing a climb surface restores the air dash.|抓住攀爬面时恢复空中冲刺。|L90-L134|-
+passage.a:turning_keep.L124-L171|definition.o:variable_jump_height|Releasing Space before the apex sets upward velocity to zero.|到达顶点前松开空格，将上升速度清零。|L124-L171|-
+passage.a:turning_keep.L241-L325|definition.o:wall_jump|Jump from a wall at a horizontal speed of 5 tiles/s without cooldown.|贴墙时可蹬墙跳，水平速度每秒五格，无冷却。|L241-L325|-
+passage.a:turning_keep.L241-L325|definition.o:double_jump|Jump again in the air and reset on landing or wall attachment.|空中可再跳一次，落地或附墙时重置次数。|L241-L325|-
+play.abyssal_chain|definition.o:meta_progression|Bank minerals after victory or death to upgrade at the Drydock between dives.|胜利或死亡后存下矿物，在两次潜水之间于干船坞升级。|L34-L34|progress.meta
+play.afterglow|definition.o:dash|Dash in response to telegraphed attacks while the emitter fires automatically.|发射器自动开火期间，用冲刺躲避预警攻击。|L33-L34|motion.dash
+play.afterglow|definition.g:ability-driven-backtracking|Return with the new boss chip to access previously blocked rewards.|取得首领芯片后折返，获取此前受阻的奖励。|L37-L37|progress.gate
+play.afterglow|definition.g:ability-gated-exploration|A chip opens a previously impassable gate.|获得芯片后才能通过原本无法穿越的门。|L37-L37|progress.gate
+play.afterglow_network|definition.o:time_freeze|Pause the clock while preparing at an operating base.|在运行中的基地整备时暂停计时。|L39-L39|time.freeze
+play.alias_alchemy_shop|definition.o:upgrade_shop|Purchase facility or click upgrades to increase production.|购买设施或点击升级，提高生产效率。|L35-L35|progress.upgrade
+play.alias_alchemy_shop|definition.o:inventory_limit|Cap the offline bottle claim at the shared stock limit.|离线领取瓶子的数量受共享库存上限限制。|L32-L32|inventory.limit
+play.anomaly_factory|definition.m:line_build|Drag across the grid to place or reconnect a transport line.|在网格上拖动以铺设或重新连接运输线。|L58-L61|world.network
+play.beatstorm|definition.g:telegraphed-threat-loop|Read the attack warning line and move into a safe gap.|观察攻击预警线并移动到安全空隙。|L46-L49|threat.cue
+play.bin_bit|definition.o:timed_challenge|Respond within the item time limit, subject to the session clock taking priority.|在单题时限内作答，总时限到期优先结算。|L46-L57|time.deadline
+play.chameleon_slide|definition.o:color_matching|Choose a color matching the intended colored landing tile.|选择与预定落点色块匹配的颜色。|L62-L62|-
+play.chameleon_slide|definition.g:collectathon-token-gating|Collect stars to open the bonus world.|积攒星星以解锁奖励世界。|L67-L69|progress.gate
+play.chroma_bastion|definition.m:jump|Jump to reposition after collecting ink.|收集墨水后可跳跃调整位置。|L31-L32|motion.jump
+play.chromashade|definition.m:jump|Jump from the current support as the projected platforms change.|投影平台变化时从当前支撑面起跳。|L60-L63|motion.jump
+play.dh001_echo_gate_guild|definition.m:party_setup|Select three creatures before setting out.|出发前选择三只生物组成队伍。|L67-L67|-
+play.dh001_echo_gate_guild|definition.g:loadout-customization|Select one tool and two charms before the expedition.|远征前选择一件工具和两枚护符。|L67-L67|gear.equip
+play.fogfall_delivery|definition.o:fog_of_war|Reveal nearby cells again as the ship advances one node.|船每前进一个节点便重新揭示附近格子。|L29-L31|explore.reveal
+play.fogfall_delivery|definition.o:inventory_limit|Only start fishing for cargo if a slot is available.|有空余货位时才能开始钓取货物。|L32-L33|inventory.limit
+play.four_of_the_depths|definition.o:shop|Buy Sunstone Tools at Haetmaru before departure.|出发前在据点购买日石工具。|L32-L32|economy.trade
+play.four_of_the_depths|definition.o:health|Treat injuries at the hub before the expedition.|远征前在据点治疗伤势。|L32-L32|resource.refill
+play.gateline_2d|definition.m:grid_move|Move the active unit to favorable ground before taking one action.|当前单位先移动到有利地形，再执行一次行动。|L29-L32|strategy.grid
+play.golem_workshop|definition.o:boss_phase_transition|Crossing an HP threshold adds a simultaneous pattern and opens a recovery window.|生命值跨过阈值时增加一种并行攻击模式并开启恢复窗口。|L55-L56|boss.phase
+play.golem_workshop|definition.m:auto_fire|A newly attached part starts firing immediately.|新装上的部件立即自动开火。|L54-L55|-
+play.linkbound|definition.o:health|Restore the party's HP at the Link Hub.|在连接枢纽恢复队伍生命值。|L26-L26|resource.refill
+play.last_catch|definition.o:charged_attack|Commit to a charged throw instead of an instant throw.|持球者可选择蓄力投掷或立即投掷。|L181-L185|attack.hold
+play.neon_spray|definition.o:minimap|Survey the block on the minimap before allocating paint.|分配涂料前通过小地图观察街区。|L54-L55|-
+play.rainbow_hoof|definition.o:trading|Sell resources produced on the ranch.|出售牧场生产的资源。|L34-L34|economy.trade
+play.rainwright|definition.o:breakable_object|Smash breakable obstacles with a construct and momentum.|借助构造物和动量撞碎可破坏障碍。|L32-L33|world.break
+play.siege_deck_2d|definition.g:card-draw-hand-management|Choose three of five cards, discard spent orders and refill to five.|五张手牌中选择三张，弃掉已用指令后补至五张。|L46-L50|card.hand
+play.ssitgim|definition.m:jump|Use jumps to gain height during the approach.|接近目标时通过跳跃取得高度优势。|L39-L39|motion.jump
+play.todays_best_spot|definition.o:climbing|Cling to marked surfaces and move vertically.|抓住标记的攀爬面并上下移动。|L99-L101|motion.climb
+play.todays_best_spot|definition.o:drop_through_platform|Press S and Space to ignore the current platform for 0.3 seconds.|同时按 S 和空格，在 0.3 秒内忽略当前平台。|L102-L102|motion.drop
+play.toybox_rider|definition.o:meta_progression|Spend banked Bolts on reusable Speed and Jump tiers between runs.|局间消耗已存螺栓，解锁可反复装备的速度和跳跃等级。|L33-L39|progress.meta
+play.turning_keep|definition.o:time_freeze|Holding the rotation key freezes time and prevents movement and attacks.|按住旋转键时冻结时间，禁用移动和攻击。|L24-L26|time.freeze
+play.turning_keep|definition.m:preview|Preview terrain and falling objects before committing a rotation.|确认旋转前预览地形及坠落物的位置。|L49-L52|-
+play.turning_keep|definition.o:key_and_lock|Insert a recovered shaft-rod part to unlock a grand shaft.|找回并装入轴杆部件，解锁大型转轴。|L55-L55|progress.gate
+play.wind_winter_camp|definition.m:horse_mount|Mount up at the start of the trip.|出发时骑上坐骑。|L56-L57|actor.mount
+play.afterglow|definition.o:cooldown_time|Wait 0.9 seconds between dashes.|冲刺冷却时间为 0.9 秒。|L66-L66|time.cooldown
+play.afterglow|definition.o:knockback|A surviving hit under K2 pushes the player three tiles in the opposite direction.|按 K2 结算的非致命命中将玩家向反方向击退三格。|L209-L217|combat.push
+play.neon_spray|definition.m:jump|Jump from the ground at 600 px/s or use the grace window.|在地面或离地宽限期内以每秒 600 像素起跳。|L87-L90|motion.jump
+play.turning_keep|definition.o:coyote_time|Keep the jump available for 0.1 s after leaving a platform.|离开平台后仍有 0.1 秒起跳宽限期。|L132-L136|motion.jump
+play.turning_keep|definition.o:jump_buffering|Buffer a jump press for 0.1 s.|缓存跳跃输入 0.1 秒。|L132-L136|input.buffer
+play.todays_best_spot|definition.o:coyote_time|Allow the jump for 0.1 s after leaving support.|离开支撑面后保留 0.1 秒起跳宽限。|L95-L99|motion.jump
+play.todays_best_spot|definition.o:jump_buffering|Buffer jump input for 0.1 s.|将起跳输入缓存 0.1 秒。|L95-L99|input.buffer
+play.last_catch|definition.o:cooldown_time|Block throw and pass inputs for 0.18 s after a throw.|投掷后的 0.18 秒内不可投掷或传球。|L183-L183|time.cooldown
+play.afterglow|definition.g:ability-loadout-switching|Switch between three stances and wait 0.3 s before the new emitter fires.|切换三种姿态，新发射器等待 0.3 秒后才能开火。|L68-L68|gear.swap

@@ -1,0 +1,22 @@
+task.repo_slayrobot_interceptor_chain|definition.m:status|Before resolution, status interceptors can modify the working values of an action for one target. An accepted action uses those values.|结算前，状态拦截器可针对单个目标修改行动的暂存数值。通过拦截链的行动使用修改后的数值。|L5-L39|-
+task.repo_openrpg_status_engine|definition.o:health|On each active round, dot removes magnitude HP and hot restores magnitude HP.|每个生效回合中，dot 按 magnitude 扣除生命值，hot 按 magnitude 恢复生命值。|L45-L46|-
+task.repo_damage_control|definition.o:oxygen|Fire and breaches deplete room oxygen. Crew below the asphyxiation threshold suffocate and die if left there.|火灾和舱体破损消耗舱室氧气。低于窒息阈值后，留在舱内的船员会窒息死亡。|L37-L39|-
+task.atom_jump_landing|definition.o:gravity|The jumper has a vertical acceleration of 980 units per second squared.|跳跃角色的竖直重力加速度为每平方秒 980 单位。|L38-L39|-
+task.combo_jump_x_platform_phase|definition.o:gravity|Constant gravity fixes the jump arc after takeoff. A second jump is unavailable.|恒定重力使起跳后的轨迹固定，不能二段跳。|L9-L11|-
+task.combo_magnus_roll_3d|definition.o:gravity|Gravity acts on the ball alongside drag and spin forces in flight.|球在空中同时受到重力、空气阻力和旋转力的作用。|L15-L18|-
+task.combo_platform_guard|definition.o:gravity|The guard accelerates downward at 980 units per second squared.|守卫的向下重力加速度为每平方秒 980 单位。|L75-L76|-
+task.repo_watch_rotation|definition.o:line_of_sight_detection|Guards must have a clear straight sight line to a quarry within vision range.|守卫必须在视距内且直线视野未被墙阻挡时才能看见目标。|L58-L59|-
+task.repo_amsg_movement_engine|definition.o:run|Use the active movement data for running speed and switch data immediately when gait, rotation mode or stance changes.|按当前移动数据确定跑步速度，步态、旋转模式或姿态改变时立即切换数据。|L51-L54|-
+task.repo_amsg_movement_engine|definition.o:sprint|Sprinting uses its current gait settings and coasts to a stop on input release.|快速奔跑使用当前步态参数，松开移动输入后滑行至停止。|L51-L54|-
+task.combo_duelist|definition.m:strike_range|A swing connects only if the rival is within atk_range during an active frame.|仅在攻击生效帧内对手处于 atk_range 范围时才能命中。|L22-L25|-
+task.combo_tactics_turn|definition.m:counter|A surviving enemy retaliates immediately if the attacker is within retaliation range. A lethal blow prevents retaliation.|敌人存活且攻击者在反击距离内时立即反击，致命一击不会触发反击。|L30-L34|-
+task.combo_tactics_turn|definition.m:strike_range|A normal attack requires a living enemy on an orthogonally adjacent cell.|普通攻击要求目标是正交相邻格内的存活敌人。|L26-L28|-
+task.combo_tactics_turn|definition.m:shared_budget|Each squad attack spends one shared team_ap point. Movement costs none.|小队每次攻击消耗 1 点共用 team_ap，移动不消耗。|L24-L28|-
+task.combo_formation_commit|definition.m:strike_range|Check Manhattan distance against the acting unit's range before striking.|按曼哈顿距离检查目标是否处于行动单位的攻击范围内。|L34-L34|-
+task.combo_formation_commit|definition.o:area_of_effect_attack|Splash deals equal damage to every opponent in the 3 by 3 impact area, including diagonals.|溅射对落点周围 3 乘 3 区域内的所有敌人造成相同伤害，包括对角格。|L34-L37|-
+task.combo_formation_commit|definition.m:pathing|Out of range, take a shortest four-neighbor path to firing range around living units. Stay still when blocked.|超出射程时绕过存活单位，沿四邻接最短路径接近至射程内，无路可走时停留原地。|L38-L40|-
+task.repo_abyssal_enemy_engine|definition.o:chase|Enemies chase the player and close the distance before attacking.|敌人追逐玩家，接近后发起攻击。|L73-L75|-
+task.repo_abyssal_enemy_engine|definition.g:telegraphed-threat-loop|Bosses display a warning while winding up heavy abilities before release.|首领在重型技能释放前的前摇期间显示预警。|L73-L76|-
+task.repo_abyssal_enemy_engine|definition.o:cooldown_time|Using a special ability restarts the boss ability cooldown.|使用特殊能力后重新开始计算首领技能冷却。|L54-L57|-
+task.repo_youtd2_attack_cycle|definition.m:auto_fire|The tower's attack cycle decides each tick whether to fire at passing creeps.|炮塔的攻击循环每个时刻自动决定是否向经过的敌人开火。|L9-L13|-
+task.repo_youtd2_attack_cycle|definition.m:strike_range|Only creeps in tower range are eligible for the initial attack.|初次攻击只能选择塔射程内的敌人。|L9-L13|-

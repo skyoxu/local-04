@@ -1,0 +1,155 @@
+task.atom_active_frames|definition.m:active_hit|Time the strike for the moving target's pass through attack range.|使攻击生效窗口与移动目标经过攻击范围的时机重合。|L23-L29|combat.active
+task.atom_attack_cooldown|definition.c:bank_debit|Each accepted shot immediately debits shared charge.|每次获准射击都立即扣减公共能量。|L21-L25|-
+task.atom_attack_cooldown|definition.o:cooldown_time|Only the firing turret enters recovery.|仅开火的炮塔进入冷却。|L26-L27|time.cooldown
+task.atom_boids|definition.o:flocking|Steer nearby agents as a flock toward a common goal.|让相邻单位成群地向共同目标移动。|L3-L6|-
+task.atom_death_trigger|definition.m:death_ack|Announce the death once after HP reaches zero and stop acting.|生命归零后仅通报一次死亡，并停止行动。|L28-L36|-
+task.atom_dice_read|definition.m:die_face|Identify the upward face after the die stops tumbling.|骰子停止翻滚后读取朝上的面。|L3-L6|-
+task.atom_dodge_hold|definition.o:dash|Commit to a fixed-distance dash in a locked direction to evade a throw.|锁定方向并冲刺固定距离来躲避投球。|L8-L13|motion.evade,motion.dash
+task.atom_group_avoidance|definition.m:avoidance|Steer units to assigned destinations without collisions.|单位前往指定位置时避免互撞。|L3-L6|-
+task.atom_hitbox|definition.c:swing_limit|Prevent repeat hits on the same target within one swing.|一次挥击内不重复命中同一目标。|L42-L52|-
+task.atom_hitbox|definition.o:melee_attack|Resolve the weapon hitbox against nearby targets.|用武器判定区检查附近目标。|L3-L7|-
+task.atom_hitstun_recovery|definition.c:status_replace|Replace the previous control effect and its timer.|替换之前的控制效果和计时。|L27-L29|-
+task.atom_hitstun_recovery|definition.o:hit_stun|Restore control after hit stun.|受击硬直结束后恢复控制。|L22-L33|-
+task.atom_jump_landing|definition.m:jump|Jump from the starting platform and land on the goal.|从起始平台跳到目标平台。|L3-L18|-
+task.atom_keeper_arc|definition.m:goal_save|Move the goalkeeper to intercept a fast shot.|移动守门员拦截高速射门。|L3-L12|motion.body
+task.atom_light_occlusion|definition.m:occlusion|Determine which chamber surfaces receive torchlight.|判断火把能照到地牢中的哪些表面。|L24-L29|-
+task.atom_move_navigation|definition.m:pathing|Move the enemy around arena walls to the goal.|让敌人绕过场地墙壁抵达目标。|L16-L22|-
+task.atom_move_navigation_3d|definition.m:pathing|Guide the agent around barriers in a three-dimensional level.|引导智能体绕过三维关卡障碍。|L15-L33|-
+task.atom_move_slide_3d|definition.m:surface_slide|Slide the character along corridor contact surfaces.|让角色沿走廊接触面滑动。|L18-L20|-
+task.atom_patrol_edge|definition.o:patrol|Patrol the platform and turn back at its edges.|在平台上巡逻，到边缘时折返。|L3-L11|-
+task.atom_plan_orchestrator|definition.o:needs_simulation|Choose survival actions as needs drift and warmth declines.|随着需求变化和温暖值下降选择生存行动。|L3-L18|ai.plan,resource.need
+task.atom_platform_ride|definition.o:moving_platform|Ride a moving platform to the destination.|搭乘移动平台抵达目的地。|L3-L18|-
+task.atom_production_queue|definition.c:queue_refund|Cancel the head order and refund its full prepaid cost.|取消队首订单并全额返还预付费用。|L26-L29|-
+task.atom_production_queue|definition.o:crafting_queue|Process factory production orders in a queue.|按队列处理工厂生产订单。|L3-L6|-
+task.atom_root_motion_3d|definition.m:root_motion|Apply displacement from the locomotion clip.|应用移动动画中的位移。|L3-L7|-
+task.atom_target_selection|definition.m:threat_lock|Track a hostile target as threats vary.|随威胁值变化锁定敌方目标。|L17-L22|-
+task.combo_alert_escalation_loop|definition.o:alert_state|Accumulate and decay suspicion to cross the suspicious and aggressive thresholds.|根据目击证据累积或衰减怀疑值，按阈值进入怀疑或敌对状态。|L29-L44|ai.alert
+task.combo_alert_escalation_loop|definition.o:line_of_sight_detection|Require an unobstructed view inside the passive vision cone.|被动观察时目标必须在视锥内且没有墙遮挡。|L28-L32|ai.vision
+task.combo_anim_events|definition.c:frame_events|Dispatch each crossed combat event while animation advances.|动画推进时派发跨过的每个战斗事件。|L34-L37|action.queue
+task.combo_boss|definition.m:threat_lock|Stay on the highest threat and switch only for a clear lead.|锁定最高威胁目标，只在其他目标明显领先时切换。|L21-L24|combat.target
+task.combo_boss|definition.o:cooldown_time|Respect the attack recovery interval.|遵守攻击冷却间隔。|L28-L30|time.cooldown
+task.combo_boss|definition.m:death_ack|Acknowledge defeat once and stay down.|只确认一次死亡，之后保持倒地。|L34-L36|-
+task.combo_chaser|definition.o:chase|Pursue intruders and return to the guard post.|追击入侵者后返回岗哨。|L22-L28|ai.pursue,ai.patrol
+task.combo_corridor_deadlock|definition.c:cell_contest|Stop both units contesting one destination.|两单位争同格时双方停步。|L10-L11|-
+task.combo_corridor_deadlock|definition.c:swap_denial|Deny simultaneous swaps of adjacent cells.|拒绝相邻单位同时互换格子。|L12-L13|-
+task.combo_crew_slots|definition.m:staffing|Dispatch crew to ship stations with open slots.|派遣船员前往有空位的工位。|L19-L28|strategy.assign
+task.combo_dualgrid_terrain|definition.m:terrain_update|Refresh excavation boundaries after removing rock.|挖掉岩石后更新地形边界。|L3-L9|-
+task.combo_duelist|definition.m:melee_timing|Time the fencing strike against an approaching rival.|在击剑对手靠近时择机进攻。|L22-L28|attack.melee
+task.combo_escort_tow|definition.m:escort|Guide both scout and slower follower to the exit.|带领侦察员和行动较慢的跟随者抵达出口。|L3-L18|-
+task.combo_formation_commit|definition.m:formation|Arrange units in a deployment zone before the automatic battle.|自动战斗开始前将单位配置到部署区域。|L3-L22|strategy.assign,strategy.grid
+task.combo_harvest_gate|definition.m:haul|Carry mined ore to the command center.|把开采的矿石运回指挥中心。|L3-L6|-
+task.combo_interest_ledger|definition.c:bond_return|Receive the principal and interest on maturity.|到期收回本金和利息。|L36-L39|-
+task.combo_interest_ledger|definition.c:field_cap|Field the best units under a deployment cap.|在上场人数上限内派出最强单位。|L29-L32|-
+task.combo_jump_reach_graph|definition.m:jump_route|Plan a sequence of reachable ledges across a drop.|规划可跳到的连续落脚点跨过深渊。|L3-L14|motion.jump,motion.route
+task.combo_jump_x_platform_phase|definition.m:jump|Time the jump to reach the platform.|把握起跳时机登上平台。|L3-L11|-
+task.combo_jump_x_platform_phase|definition.o:moving_platform|Board the platform while it moves.|登上正在移动的平台。|L3-L11|-
+task.combo_kite|definition.c:kite_cycle|Withdraw from pursuing melee units during ranged recovery.|远程攻击冷却时撤离近战追兵。|L24-L28|-
+task.combo_lane_deny|definition.c:lane_intercept|Position the defender to cut off a pass.|让防守者提前站位拦截传球。|L4-L11|combat.deflect,motion.body
+task.combo_magnus_roll_3d|definition.m:spin|Resolve spin force and air drag before ground contact.|触地前结算旋转力与空气阻力。|L13-L18|-
+task.combo_platform_guard|definition.o:chase|Close to within 130 units on the ground while the visitor is visible, then return when quiet.|目标可见时在地面接近至 130 单位内，恢复平静后返回。|L38-L47|ai.pursue
+task.combo_push_commit|definition.o:sliding_block|Push crates to their matching warehouse delivery zones.|将不同箱子推到仓库对应的交付区。|L3-L25|strategy.grid
+task.combo_reverse_dock|definition.c:reverse_dock|Approach the station port tail first.|船尾朝前接近空间站接口。|L4-L7|motion.body
+task.combo_search_last_known|definition.o:last_known_position_search|Search the last known location after losing direct contact.|失去直接接触后搜索最后已知位置。|L24-L29|ai.search,ai.patrol
+task.combo_snake_forage|definition.m:snake|Steer the snake through the walled grid to food.|引导蛇穿过带墙网格吃到食物。|L3-L13|strategy.grid,motion.route
+task.combo_squad|definition.m:avoidance|Reach assault stations without colliding with squad members.|到达突击位置的同时避免队员碰撞。|L3-L6|-
+task.combo_supply_lines|definition.m:supply|Use roads and rails connecting depots to strongpoints.|用连接仓库和据点的公路及铁路供应物资。|L3-L10|-
+task.combo_sweep_collision|definition.m:sweep|Prevent the moving body from crossing walls during a step.|防止移动物体在单步内穿过墙壁。|L3-L7|-
+task.combo_tactics_turn|definition.g:turn-based-grid-strategy|Issue squad movement and actions during a grid tactics turn.|在网格战术回合中指挥小队移动和行动。|L16-L24|-
+task.combo_throw_tech|definition.c:throw_break|Break a hold with a timely defensive input.|被抓后及时输入防御以挣脱。|L40-L45|-
+task.combo_throw_tech|definition.c:throw_clash|Cancel both throws on a same-frame clash.|同帧互投时双方投技抵消。|L31-L34|-
+task.combo_wolfpack|definition.m:surround|Surround prey with the pack when the attack starts.|群体发动攻击时包围猎物。|L27-L32|motion.flock
+task.repo_abyssal_enemy_engine|definition.m:combat_ai|Choose when an enemy closes distance or uses an ability.|决定敌人何时接近或施放技能。|L9-L13|-
+task.repo_amsg_movement_engine|definition.o:crouch|Remain crouched under an obstruction until full height is clear.|头顶受阻时保持蹲姿，空间足够后才能站起。|L55-L57|motion.stance
+task.repo_amsg_movement_engine|definition.m:jump|Jump only from the ground and never gain height under a blocking ceiling.|只能从地面起跳，头顶受阻时不能通过跳跃抬高身体。|L55-L60|motion.jump
+task.repo_damage_control|definition.m:staffing|Assign crew to room positions to contain damage.|将船员分配至各房间岗位以控制损失。|L3-L8|-
+task.repo_dothop_move_engine|definition.m:grid_hop|Apply one directional hop across a board of dots.|在布满圆点的棋盘上执行一次定向跳步。|L3-L12|-
+task.repo_euwar_conquest_engine|definition.o:territory_control|Expand across cities and resource nodes on the strategic map.|在战略地图上围绕城市与资源点扩张。|L6-L12|-
+task.repo_factory_grid_lifeline|definition.c:salvage_ore|Convert monster remains into ore.|将怪物残骸加工成矿。|L6-L8|-
+task.repo_factory_grid_lifeline|definition.g:resource-chain-logistics|Connect the resource supply to factory production.|将物资供应连接到工厂生产。|L3-L18|-
+task.repo_ftl_weapon_charge|definition.m:weapon_ready|Charge ship weapons before projectile or beam fire.|飞船武器充能后再发射弹体或光束。|L9-L12|-
+task.repo_openrpg_battle_ai|definition.m:combat_ai|Choose battle actions and targets for the party.|为队伍选择战斗动作和目标。|L7-L19|-
+task.repo_openrpg_battle_ai|definition.g:turn-based-party-combat|Collect the party's actions for the round.|收集本回合的队伍行动指令。|L7-L19|-
+task.repo_openrpg_status_engine|definition.m:status|Resolve active effects once per round after actions.|每回合行动结束后结算一次生效中的状态。|L24-L36|combat.status
+task.repo_rts_engagement_chain|definition.m:engagement|Drive the engagement chain of an RTS unit.|驱动即时战略单位的接敌流程。|L22-L35|combat.target
+task.repo_rts_harvest_engine|definition.m:haul|Workers gather, haul and unload resources.|工人采集、运送并卸载资源。|L57-L61|-
+task.repo_slayrobot_action_stack|definition.m:action_stack|Schedule combat actions from the action stack.|从行动栈中调度战斗动作。|L72-L94|action.queue
+task.repo_slayrobot_deck_ledger|definition.c:discard_recycle|Recycle discards on draw demand while moving cards between piles.|抽牌有需要时把弃牌洗回抽牌堆。|L73-L75|-
+task.repo_slayrobot_interceptor_chain|definition.c:action_veto|Allow attached interceptors to veto a queued action before it resolves.|允许附加的拦截器在结算前否决排队中的行动。|L5-L8|-
+task.repo_td_income|definition.m:ammo|Pay gold on acceptance and let the arsenal build siege shells one at a time.|接单时立即扣除金币，军械库逐枚生产攻城炮弹。|L13-L16|economy.queue,resource.spend
+task.repo_turbofat_piece_phase|definition.m:piece_cycle|Spawn, settle and replace the active puzzle piece.|生成当前拼块、落定并切换到下一块。|L59-L61|-
+task.repo_valley_day_engine|definition.m:daily_labor|Spend household labor on assigned chores at the end of each day.|每日结束时将家庭劳动力用于已分配的工作。|L5-L7|resource.budget
+task.repo_watch_rotation|definition.m:guard_shift|Coordinate two guards between posts and searches.|在岗位值守和搜索之间协调两名守卫。|L3-L8|strategy.assign,ai.patrol
+task.repo_worldwarii_conquest|definition.o:territory_control|Plan strategic orders to gain territory in the campaign.|制定争夺战役领土的战略命令。|L50-L55|-
+task.repo_wwii_battle_doctrine|definition.m:overwatch|Fire at most once per path, using the terrain of the hex entered. Stop further shots on a lethal hit.|每条移动路径上每名警戒者最多开火一次，按进入格的地形结算，致死后停止后续射击。|L55-L63|strategy.grid
+task.repo_youtd2_attack_cycle|definition.m:auto_target|A tower selects passing enemies within its attack range.|炮塔从射程内经过的敌人中选择目标。|L9-L14|-
+task.repo_youtd2_buff_aura_engine|definition.c:aura_range|Project buffs to units inside an aura.|对光环范围内的单位施加增益。|L9-L12|-
+task.repo_youtd2_projectile_engine|definition.m:shot_flight|Move tower projectiles to impact or arrival.|使防御塔弹体飞行至碰撞或到达目标。|L9-L13|-
+passage.t:repo_wwii_battle_doctrine.L43-L64|definition.m:morale|Calculate morale loss after applying resistance to pressure.|扣除抵抗后根据压力计算士气损失。|L49-L52|-
+passage.t:repo_wwii_battle_doctrine.L43-L64|definition.m:suppression|Damaging nonlethal indirect fire inflicts at least 3 suppression even on unlisted unit types.|间接火力造成非致命伤害时至少附加 3 点压制，未列出的单位类型也适用。|L47-L48|combat.status
+passage.t:repo_wwii_battle_doctrine.L43-L64|definition.m:counter|Reverse the roles and apply the original attacker's terrain protection.|交换攻击双方角色并应用原攻击者的地形防护。|L45-L46|-
+passage.t:repo_openrpg_status_engine.L24-L51|definition.m:hot|Restore health each active round.|每个生效回合恢复生命。|L45-L61|-
+passage.t:repo_openrpg_status_engine.L24-L51|definition.o:damage_over_time|Only dot deducts its magnitude in HP at each active round resolution. attack_down only reduces attack.|仅 dot 在每个生效回合结算时按效果数值扣减生命，attack_down 只降低攻击力。|L45-L66|-
+passage.t:repo_openrpg_status_engine.L24-L51|definition.m:weaken|Lower the affected battler's attack while the effect is active.|效果生效时降低战斗者的攻击力。|L47-L65|-
+passage.t:repo_slayrobot_deck_ledger.L61-L76|definition.m:energy_card|Pay energy to play a card and restore energy on the next turn.|打出卡牌支付能量，在下一回合恢复能量。|L61-L76|-
+task.atom_active_frames|definition.c:swing_limit|Allow only one hit per swing.|每次挥击最多命中一次。|L23-L31|combat.hit
+task.atom_death_trigger|definition.o:health|Counterblows deplete the boss's HP without regeneration. At zero the boss stops acting.|反击削减首领生命，不会自动恢复，归零后停止行动。|L28-L33|combat.vitality
+task.atom_death_trigger|definition.o:cooldown_time|Do not strike again until recovery finishes.|攻击后必须等待冷却结束才能再攻击。|L25-L26|time.cooldown
+task.atom_dodge_hold|definition.o:cooldown_time|A committed dash must recover before another dash.|一次冲刺结束后须等冷却才能再次冲刺。|L8-L12|time.cooldown
+task.combo_alert_escalation_loop|definition.o:chase|Pursue an intruder in range and clear sight without the passive cone restriction.|进入敌对状态后，追逐范围内无遮挡的目标，不再受被动视锥限制。|L46-L47|ai.pursue
+task.combo_alert_escalation_loop|definition.o:last_known_position_search|Advance to the last sighting if nearby cover obscures the intruder.|近处入侵者被遮挡时前往最后目击地点搜索。|L49-L52|ai.search
+task.combo_boss|definition.m:pathing|Route the boss through the doorway without grazing either wall.|引导首领穿过门洞，身体不得擦碰墙壁。|L25-L27|motion.route
+task.combo_boss|definition.o:hit_stun|Block actions while staggered. Another hit may refresh the timer.|受击硬直期间禁止行动，再次受击可刷新计时。|L31-L33|combat.stun
+task.combo_boss|definition.o:health|Counterblows reduce non-regenerating HP until zero ends the fight.|反击削减无法再生的生命值，归零时首领死亡。|L34-L36|combat.vitality
+task.combo_chaser|definition.o:line_of_sight_detection|Require range and a clear line of sight to spot the intruder.|在视距内且视线未被阻挡时发现入侵者。|L20-L21|ai.vision
+task.combo_chaser|definition.m:threat_lock|Choose the most threatening visible intruder without switching on minor changes.|优先追击可见入侵者中威胁最高者，忽略微小波动。|L22-L25|combat.target
+task.combo_chaser|definition.m:pathing|Route the guard without letting its body touch a wall.|规划守卫路线，身体不得碰墙。|L29-L30|motion.route
+task.combo_duelist|definition.m:active_hit|Time the active frames for the opponent's arrival in range.|让攻击生效帧与对手进入攻击范围的时机重合。|L22-L26|combat.active
+task.combo_duelist|definition.c:swing_limit|Limit each swing to one hit.|每次挥击只命中一次。|L23-L25|combat.hit
+task.combo_duelist|definition.o:cooldown_time|Separate landed hits by at least the cooldown interval.|两次命中之间至少间隔一个冷却周期。|L29-L29|time.cooldown
+task.combo_duelist|definition.o:hit_stun|Block attacks while staggered and refresh the full duration on another hit.|硬直时禁止攻击，再次受击将硬直刷新至完整时长。|L30-L32|combat.stun
+task.combo_duelist|definition.m:windup_cancel|Cancel a swing if an opposing blow lands during windup.|攻击前摇期间受击会取消此次挥击。|L33-L35|-
+task.combo_escort_tow|definition.m:pathing|Route the scout so the trailing unit can clear the walls.|为侦察员规划路线，确保跟随者能避开墙壁。|L19-L23|motion.route
+task.combo_escort_tow|definition.o:companion_follow|The straggler follows the scout without direct steering.|落后者自动跟随侦察员，玩家无法直接操控它。|L16-L24|ai.follow
+task.combo_interest_ledger|definition.m:shared_budget|Fund the fronts and investments from a single treasury.|各条战线和投资共用一个资金池。|L3-L12|economy.pool
+task.combo_kite|definition.m:threat_lock|Keep the current chaser targeted until another has a clear threat lead.|保持当前追兵为目标，直到另一追兵的威胁明显领先。|L20-L23|combat.target
+task.combo_kite|definition.o:cooldown_time|Disengage while the weapon recovers and re-enter range when ready.|武器冷却期间撤离，就绪时重新进入射程。|L24-L28|time.cooldown
+task.combo_platform_guard|definition.o:patrol|Patrol at least 34 percent of the walkable home platform during quiet periods.|平静期间巡逻覆盖驻守平台至少 34% 的可行走范围。|L31-L34|ai.patrol
+task.combo_platform_guard|definition.o:line_of_sight_detection|Check distance and occlusion by towers and platforms.|按距离及塔楼、平台的遮挡判断目标是否可见。|L35-L37|ai.vision
+task.combo_platform_guard|definition.m:jump|Land near the visitor after a pursuit jump. Passing overhead does not count.|追击跳跃必须落在来访者附近，从上方掠过不算成功。|L38-L42|motion.jump
+task.combo_search_last_known|definition.o:chase|Pursue the visible intruder and close the distance.|追赶可见入侵者并缩短距离。|L22-L23|ai.pursue
+task.combo_search_last_known|definition.o:line_of_sight_detection|Visibility requires both range and an unobstructed line of sight.|必须在视距范围内且没有遮挡才能看见目标。|L20-L21|ai.vision
+task.combo_search_last_known|definition.m:pathing|Avoid wall contact during the guard's route.|守卫沿路径移动时不得碰墙。|L30-L31|motion.route
+task.combo_snake_forage|definition.m:lethal|The snake dies on contact with a wall or its own body.|蛇头碰墙或撞到自身时立即死亡。|L8-L10|combat.vitality
+task.combo_squad|definition.m:threat_lock|Engage the most threatening enemy within striking reach.|锁定攻击范围内威胁最高的敌人。|L25-L29|combat.target
+task.combo_supply_lines|definition.m:shared_budget|Fund the war effort from one shared treasury.|所有战备开支共用一个资金池。|L3-L10|economy.pool
+task.combo_throw_tech|definition.m:active_hit|A throw can grab a rival in range only during active frames.|仅在投技生效帧内才能抓住范围内对手。|L25-L28|combat.active
+task.combo_wolfpack|definition.m:avoidance|Keep wolves separated while approaching, circling and striking.|靠近、包围和攻击期间狼群成员均不得重叠。|L24-L26|motion.group
+task.combo_wolfpack|definition.o:cooldown_time|Track each wolf's recovery separately after a strike.|每只狼在攻击后独立计算冷却时间。|L36-L39|time.cooldown
+task.repo_amsg_movement_engine|definition.o:walk|Apply the active movement data's walking speed and coast on release.|按当前移动数据的步行速度行走，松键后滑行至停止。|L51-L54|motion.body
+task.repo_amsg_movement_engine|definition.o:gravity|Delay gravity until the 0.1 s fall confirmation window has elapsed.|离地后经过 0.1 秒下落确认期才应用重力。|L61-L63|motion.gravity
+task.repo_openrpg_status_engine|definition.m:strengthen|Raise attack by the attack_up magnitude while active.|attack_up 在生效期间按效果数值提高攻击力。|L48-L48|combat.status
+task.repo_rts_engagement_chain|definition.m:auto_target|Watch for an attackable enemy and engage it automatically.|发现可攻击的敌人后自动接敌。|L19-L23|combat.target
+task.repo_rts_engagement_chain|definition.o:cooldown_time|Fire on the unit's attack cooldown while its target stays in reach.|目标处于射程内时按单位攻击冷却间隔开火。|L29-L32|time.cooldown
+task.repo_td_income|definition.m:shot_flight|Wait for flight_ticks before a fired bolt strikes.|射出的弩箭经过 flight_ticks 个时刻后才命中。|L10-L12|combat.shot
+task.repo_td_income|definition.m:shared_budget|Ammunition purchases and siege shell funding draw from the same gold balance.|购买弹药与生产攻城炮弹使用同一份金币余额。|L10-L19|economy.pool,resource.spend
+task.repo_watch_rotation|definition.o:chase|Have guards chase intruders and search after losing contact.|守卫追击入侵者，失去接触后转入搜索。|L5-L8|ai.pursue
+task.repo_watch_rotation|definition.o:alert_state|Build suspicion per post and raise an alarm when warranted.|每个岗位独立累积怀疑值，并在满足条件时报警。|L5-L8|ai.alert
+task.repo_youtd2_buff_aura_engine|definition.m:slow|Apply a tower's slowing field as a buff.|通过增益效果系统施加炮塔减速场。|L9-L12|combat.status
+task.repo_youtd2_buff_aura_engine|definition.o:damage_over_time|Represent stacked periodic damage with buffs.|使用状态效果承载可叠加的持续伤害。|L9-L12|combat.status
+task.combo_squad|definition.o:cooldown_time|Each unit waits for its own weapon cooldown after striking.|每个单位攻击后独立等待武器冷却。|L27-L31|time.cooldown
+task.repo_ftl_weapon_charge|definition.o:cooldown_time|Return each fired weapon to charging before it can fire again.|武器开火后重新充能，再次就绪后才能开火。|L9-L12|time.cooldown
+task.repo_rts_engagement_chain|definition.o:chase|Approach a moving target until it comes within the specified distance.|靠近移动目标，直到进入指定距离。|L33-L35|ai.pursue
+task.repo_youtd2_attack_cycle|definition.o:cooldown_time|Track remaining attack cooldown as part of the tower's firing cycle.|在炮塔攻击循环中跟踪剩余攻击冷却时间。|L9-L41|time.cooldown
+task.repo_youtd2_attack_cycle|definition.m:ricochet|Chain a bouncing projectile from one creep to another.|弹射型弹体在多个敌人之间依次跳转。|L10-L13|combat.shot
+task.repo_slayrobot_deck_ledger|definition.g:card-draw-hand-management|Draw a fixed number of cards per turn and clear remaining hand cards at turn end.|每回合抽取固定数量的卡牌，回合结束时清空剩余手牌。|L63-L69|card.hand
+task.repo_damage_control|definition.m:door_seal|Select ship doors to seal in response to breaches or fire.|根据船舱破损或火灾情况选择要封闭的舱门。|L3-L12|-
+task.repo_turbofat_piece_phase|definition.m:drop_input|Allow both soft and hard drop inputs for the active piece.|当前方块允许软降与硬降两种输入。|L60-L62|puzzle.piece
+task.repo_watch_rotation|definition.o:last_known_position_search|Search the last sighting if cover breaks contact within range. Return directly on a range escape.|目标在范围内被遮挡时搜索最后目击点，逃出范围时直接返回。|L51-L56|ai.search
+task.combo_boss|definition.m:strike_range|A strike outside attack_range fails the encounter.|超出 attack_range 发起攻击会导致战斗失败。|L28-L30|-
+task.atom_death_trigger|definition.m:strike_range|Reject attacks beyond the weapon's reach.|禁止在武器射程外发起攻击。|L23-L24|-
+task.combo_squad|definition.m:strike_range|Check each attack against its unit's reach.|按每个单位的攻击范围检查攻击是否合法。|L27-L30|-
+task.combo_wolfpack|definition.m:strike_range|Check the wolf's range before resolving a hit.|判定命中前检查该狼的攻击距离。|L36-L39|-
+task.atom_move_slide_3d|definition.m:jump|Jump from the floor to clear a low step. Ignore airborne jump requests.|从地面起跳越过低台阶，忽略空中的跳跃请求。|L21-L25|motion.jump
+task.atom_move_slide_3d|definition.m:pathing|Steer through a side opening when the wall is too tall to jump.|遇到无法跳过的高墙时从侧边开口绕行。|L26-L27|motion.route
+task.atom_move_slide_3d|definition.o:gravity|Apply gravity while sliding along the corridor geometry.|沿走廊接触面滑动时施加重力。|L18-L20|motion.gravity
+task.atom_boids|definition.m:avoidance|Follow the moving anchor as a flock without collisions.|群体跟随移动锚点时避免彼此碰撞。|L3-L6|motion.group

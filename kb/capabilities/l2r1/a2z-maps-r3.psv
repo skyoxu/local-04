@@ -1,0 +1,33 @@
+play.afterglow|definition.m:jump|Kinetic Coil (CHIP-1) unlocks the ground jump with an initial upward speed of 14 tiles/s.|取得动能线圈（CHIP-1）后解锁地面起跳，向上初速度为每秒 14 格。|L64-L64|-
+play.afterglow|definition.o:gravity|Gravity accelerates the player downward at 44 tiles/s squared.|角色受到每平方秒 44 格的向下重力加速度。|L64-L64|-
+play.afterglow.damage|definition.m:lethal|A void fall or crushing hazard kills the player regardless of remaining Integrity.|坠入虚空或遭遇挤压致死陷阱时，无论剩余耐久多少都立即死亡。|L216-L216|-
+play.afterglow.damage|definition.g:mid-level-checkpoint|On lethal damage under K3, respawn at the last active Beacon with full Integrity.|按 K3 受到致命伤害后，在最后激活的信标处以满耐久重生。|L215-L215|-
+play.chroma_bastion|definition.o:teleport_blink|Q/E relocates the Colorist to the previous or next guard post with no path collision.|按 Q 或 E 瞬移至上一个或下一个岗哨，途中不检测碰撞。|L244-L247|-
+play.chroma_bastion|definition.o:sprint|Hold Shift to sprint at 384 px/s for free. Release it to decelerate to base speed.|按住 Shift 以每秒 384 像素快速奔跑，不消耗资源，松开后减速至基础速度。|L242-L242|-
+play.chroma_bastion|definition.o:invincibility_frames|The refill dash grants 0.15 s of invincibility.|补充冲刺提供 0.15 秒无敌时间。|L243-L243|-
+play.chroma_bastion|definition.o:cooldown_time|The refill dash has a 1.2 s cooldown and the guard blink has a 0.5 s cooldown.|补充冲刺冷却 1.2 秒，岗哨瞬移冷却 0.5 秒。|L243-L244|-
+play.chromashade|definition.o:gravity|Pip accelerates downward at 1800 px/s squared.|Pip 的向下重力加速度为每平方秒 1800 像素。|L1203-L1203|-
+play.chromashade|definition.o:variable_jump_height|Release jump during ascent to clamp upward speed to 300 px/s.|上升期间松开跳跃键，将向上速度限制为每秒 300 像素。|L1204-L1205|-
+play.todays_best_spot|definition.m:jump|Space launches the cat upward at 600 px/s. No double jump is available.|按空格以每秒 600 像素起跳，不允许二段跳。|L97-L98|-
+play.todays_best_spot|definition.o:gravity|Gravity of 2000 px/s squared limits the initial jump to 90 px of rise.|重力加速度为每平方秒 2000 像素，初始跳跃最多上升 90 像素。|L97-L98|-
+play.todays_best_spot|definition.o:dash|Dash 90 px in 0.12 s toward the nearest of eight cursor directions. Attack hitboxes still apply.|沿最接近光标方向的八向之一在 0.12 秒内冲刺 90 像素，攻击判定仍然生效。|L194-L199|-
+play.todays_best_spot|definition.o:cooldown_time|Reusing the dash on the ground requires a 0.3 s cooldown.|地面冲刺再次使用前需冷却 0.3 秒。|L201-L201|-
+play.todays_best_spot|definition.o:knockback|Hits push the cat back 90 px. Recovery lasts 0.35 s and prevents further hits.|受击后击退 90 像素，恢复时间为 0.35 秒，期间额外命中无效。|L1007-L1007|-
+play.todays_best_spot|definition.m:active_hit|Paw Punch has a 0.12 s active window between startup and recovery.|猫爪拳在前摇和收招之间有 0.12 秒的攻击生效窗口。|L1002-L1002|-
+play.turning_keep|definition.m:jump|Press Space to jump at 12.65 tiles/s upward with a full apex height of 2 tiles.|按空格以每秒 12.65 格向上起跳，完整跳跃的顶点高度为 2 格。|L133-L135|-
+play.turning_keep|definition.o:gravity|The jump arc uses downward acceleration of 40 tiles/s squared.|跳跃轨迹使用每平方秒 40 格的向下加速度。|L133-L134|-
+play.turning_keep|definition.o:walk|Walk left or right with A/D at up to 7 tiles/s.|按 A 或 D 左右行走，速度上限为每秒 7 格。|L130-L132|-
+play.turning_keep|definition.o:melee_attack|J performs a three-hit shaft-rod attack even while moving or airborne.|按 J 发动轴杆三连击，移动或腾空期间也能使用。|L136-L136|-
+play.turning_keep|definition.o:health|Start with 5 health slots and gain a slot every 4 fragments up to 9 slots.|初始有 5 格生命值，每收集 4 枚碎片增加一格，上限为 9 格。|L148-L152|-
+play.turning_keep|definition.o:dash|Shaft-Rod Dash travels 3 tiles horizontally in 0.2 s.|轴杆冲刺在 0.2 秒内水平移动 3 格。|L282-L286|-
+play.turning_keep|definition.o:cooldown_time|Shaft-Rod Dash has a 0.6 s cooldown.|轴杆冲刺的冷却时间为 0.6 秒。|L282-L286|-
+play.backwalker_camp|definition.o:hiding|Within 96 px of a hiding point, hide when the pursuer is Approaching or Far. Capture Imminent causes failure.|距藏身点不超过 96 像素时，追击者处于接近或远离状态可藏身，即将被捕时则失败。|L415-L421|-
+play.backwalker_camp|definition.o:safe_room|After entering the safe room, close the door with E to end the chase and update the stable point.|进入安全屋后按 E 关门，结束追逐并更新稳定点。|L433-L433|-
+play.cloud_cast|definition.o:coins|Deduct coins on a successful purchase. Insufficient funds cause no deduction.|购买成功时扣除金币，余额不足时不扣款。|L604-L606|-
+play.cloud_cast|definition.o:shop|Buy affordable bait, unowned cosmetics or the next unowned gear tier.|余额充足时可购买鱼饵、未拥有的装饰品或尚未拥有的下一档装备。|L604-L606|-
+play.gateline_2d|definition.o:shop|Select a slot on the six-slot shelf and confirm the purchase using gate credits.|从六格货架中选择商品，确认使用关卡信用点购买。|L711-L711|-
+play.seamline|definition.o:parry|Haewon fully parries a purple frontal hit in the first 0.12 s and halves damage for the rest of the 0.35 s window. Orange attacks bypass parry.|Haewon在 0.35 秒招架窗口的前 0.12 秒完全招架紫色正面攻击，其余时间伤害减半。橙色攻击无法招架。|L155-L157|-
+play.seamline|definition.o:invincibility_frames|Sion avoids both purple and orange attacks during the first 0.15 s of phase-dodge. Only purple grants the buff.|Sion 在相位闪避的前 0.15 秒内免疫紫色和橙色攻击，只有躲过紫色攻击才获得增益。|L158-L160|-
+play.seamline|definition.g:telegraphed-threat-loop|A purple signal warns of a frontal strike and orange signals a grab or terrain attack.|紫色预警表示正面攻击，橙色预警表示抓取或地形攻击。|L149-L149|-
+play.snowfall_draw|definition.o:shield|A drawn shield consumes one Ice Shard or Homing Flake and then breaks. Lasers pass through.|绘制的盾牌挡下一枚冰片或追踪雪花后破碎，激光可穿过盾牌。|L106-L109|-
+play.whispers_of_the_wild|definition.o:flee|At awareness 80 or higher or within the flee radius, flee to the specified destination or directly away from the player.|警觉值达到 80 或玩家进入逃跑半径时，动物逃往指定目的地，未指定时直接远离玩家。|L399-L402|-
